@@ -1,6 +1,6 @@
 {
- "name": "Calories Paglu",
- "short_name": "Calories Paglu",
+ "name": "Calorie Paglu",
+ "short_name": "Calorie Paglu",
  "start_url": "./",
  "display": "standalone",
  "background_color": "#ffffff",
