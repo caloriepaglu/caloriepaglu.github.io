@@ -8,6 +8,7 @@ a4,AS-IT-IS Nutrition,ATOM High Protein Bar Protein | (60g x 6),L2_shared_url,in
 a5,AS-IT-IS Nutrition,ATOM High Protein Bar Protein | (60g x 6),L2_shared_url,info,offs,"Brand site URL also used by ['a4', 'a6', 'a7']",one listing reused for several variants (check flavour/size)
 a6,AS-IT-IS Nutrition,ATOM High Protein Bar Protein | (60g x 6),L2_shared_url,info,offs,"Brand site URL also used by ['a4', 'a5', 'a7']",one listing reused for several variants (check flavour/size)
 a7,AS-IT-IS Nutrition,ATOM High Protein Bar Protein | (60g x 6),L2_shared_url,info,offs,"Brand site URL also used by ['a4', 'a5', 'a6']",one listing reused for several variants (check flavour/size)
+a15,Beastlife,Snack'D Protein Bar - Cookies & Cream x 35 g),P3_size_vs_url,warn,offs,1mg: stored size 175 but URL says [35.0],pack size mismatch (multipack vs single)
 a19,Beyond Food,Protein Bar,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a20,Beyond Food,Protein Bar,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a24,CaliBar,10g Protein Bar - Berry Almond Crispy Bar,L1_flavour_vs_url,warn,w,Instamart URL mentions ['choco'] not in product name,link points at another flavour/variant
@@ -17,6 +18,7 @@ a30,CaliBar,20g Protein Bar - Almond Choco Crispy Bar,P1_price_gt_mrp,error,offs
 a30,CaliBar,20g Protein Bar - Almond Choco Crispy Bar,P3_size_vs_url,warn,offs,Instamart: stored size 65 but URL says [20.0],pack size mismatch (multipack vs single)
 a31,CaliBar,20g Protein Bar - Banana Binge Crispy Bar,L1_flavour_vs_url,warn,w,"Instamart URL mentions ['choco', 'almond'] not in product name",link points at another flavour/variant
 a32,CaliBar,20g Protein Bar - Cookie Crunch Crispy Bar,L1_flavour_vs_url,warn,w,"Instamart URL mentions ['choco', 'almond'] not in product name",link points at another flavour/variant
+a36,Calopro,Whey Isolate Protein Bar n Bites,P3_size_vs_url,warn,offs,1mg: stored size 270 but URL says [45.0],pack size mismatch (multipack vs single)
 a53,Chase Protein,Choco Peanut Butter 12g Protein Bars /18?),L2_shared_url,info,offs,Brand site URL also used by ['a54'],one listing reused for several variants (check flavour/size)
 a54,Chase Protein,Choco Peanut Butter 12g Protein Bars,L2_shared_url,info,offs,Brand site URL also used by ['a53'],one listing reused for several variants (check flavour/size)
 a54,Chase Protein,Choco Peanut Butter 12g Protein Bars,L2_shared_url,info,offs,Brand site URL also used by ['a53'],one listing reused for several variants (check flavour/size)
@@ -30,6 +32,7 @@ a110,Endura,Protein Bar,M1_no_nutrition,info,n,no usable nutrition (not shown in
 a116,Fitsport Nutrition,"20g Protein Bar - Energy Booster, No Preservatives",M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a117,Fitsport Nutrition,"Happy Sport Protein Bar - Energy Booster, No Preservatives",M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a118,Flat Tummies,Protein Bars - Cocoa,P3_size_vs_url,warn,offs,BigBasket: stored size 210 but URL says [35.0],pack size mismatch (multipack vs single)
+a122,Grenade,Carb Killa High Protein Bar - Fudge Brownie,P3_size_vs_url,warn,offs,1mg: stored size 720 but URL says [60.0],pack size mismatch (multipack vs single)
 a134,HYP,"Protein Bar - Sugar Free, Berry Burst",N1_atwater,info,kcal,kcal 377.5 vs 4P+4C+9F 439 (-16%); sweeteners/fibre counted in carbs explain this,label counts polyols/fibre inside carbs (usually not a mistake)
 a142,HYP,"Whey Protein Bar (60gm X 6), Almond Fudge",M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a145,HYP,"Whey Protein Bar (60gm X 6), Peanut Butter",M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
@@ -200,6 +203,7 @@ a512,RiteBite,Millet Wafer Protein Bar - Strawberry Truffle,P3_size_vs_url,warn,
 a513,Snactivate,Protein Wafer Bar - Cookies & Creme,L1_flavour_vs_url,warn,w,Flipkart URL mentions ['chocolate'] not in product name,link points at another flavour/variant
 a516,Snactivate,Protein Wafer Bar - French Vanilla,L1_flavour_vs_url,warn,w,1mg URL mentions ['chocolate'] not in product name,link points at another flavour/variant
 a516,Snactivate,Protein Wafer Bar - French Vanilla,L1_flavour_vs_url,warn,w,Flipkart URL mentions ['chocolate'] not in product name,link points at another flavour/variant
+a517,Snactivate,Protein Wafer Bar - Mixed Berries,P3_size_vs_url,warn,offs,1mg: stored size 240 but URL says [40.0],pack size mismatch (multipack vs single)
 a517,Snactivate,Protein Wafer Bar - Mixed Berries,L1_flavour_vs_url,warn,w,Flipkart URL mentions ['chocolate'] not in product name,link points at another flavour/variant
 a525,SuperYou,5g Choco Hazelnut Mini Protein Wafer,P3_size_vs_url,warn,offs,Brand site: stored size 200 but URL says [5.0],pack size mismatch (multipack vs single)
 a527,SuperYou,5g Mango Mini Protein Wafer,P3_size_vs_url,warn,offs,Brand site: stored size 200 but URL says [5.0],pack size mismatch (multipack vs single)
@@ -310,6 +314,8 @@ a799,Avvatar,Protein Cold Coffee Hazelnut (15g protein),M1_no_nutrition,info,n,n
 a800,Avvatar,Protein Cold Coffee Vanilla Cold Coffee (15g protein),P3_size_vs_url,warn,offs,Brand site: stored size 3000 but URL says [250.0],pack size mismatch (multipack vs single)
 a816,Grenade,Carb Killa High Protein Shake (330ml Each),M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a816,Grenade,Carb Killa High Protein Shake (330ml Each),P3_size_vs_url,warn,offs,1mg: stored size 2640 but URL says [330.0],pack size mismatch (multipack vs single)
+a836,MuscleBlaze,18g Protein Shake (No Added Sugar),P3_size_vs_url,warn,offs,1mg: stored size 2400 but URL says [200.0],pack size mismatch (multipack vs single)
+a837,MuscleBlaze,18g Protein Shake (No Added Sugar),P3_size_vs_url,warn,offs,1mg: stored size 1200 but URL says [200.0],pack size mismatch (multipack vs single)
 a864,Nuvie,Lactose Free 20g Protein Milkshake,P0_third_party_source,error,offs,"Blinkit price comes from quickcommercedata.com, a tracker/aggregator, not the shop",price copied from a price-tracker or data site instead of the live shop page
 a887,Raw Pressery,25g Protein Milkshake,P3_size_vs_url,warn,offs,BigBasket: stored size 250 but URL says [200.0],pack size mismatch (multipack vs single)
 a888,Raw Pressery,25g Protein Milkshake,P3_size_vs_url,warn,offs,BigBasket: stored size 250 but URL says [200.0],pack size mismatch (multipack vs single)

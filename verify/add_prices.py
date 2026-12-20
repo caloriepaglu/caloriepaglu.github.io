@@ -33,8 +33,34 @@ def stock_ok(v):
     return v is True
 
 
+ONEMG_EACH = re.compile(r'\((\d+(?:\.\d+)?)\s*(gm|g|ml)\s+each\)', re.I)
+ONEMG_BUY = re.compile(r'buy (?:a |an )?(?:box|combo pack|packet|pack|bucket|jar|bottle|pouch|tin|can|container|carton|tub) of (\d+(?:\.\d+)?)\s*([a-z]+)', re.I)
+
+
+def onemg_size(x, title):
+    """1mg titles: '<name> (35gm Each) <flavour>: Buy box of 5.0 bars at best price' or 'Buy jar of 925.0 gm Butter'"""
+    m = ONEMG_BUY.search(title or '')
+    if not m:
+        return None
+    n, unit = float(m.group(1)), m.group(2).lower()
+    if unit in ('gm', 'g', 'ml'):
+        return [n], '1mg pack weight'
+    if unit in ('kg', 'l', 'ltr', 'litre'):
+        return [n * 1000], '1mg pack weight'
+    e = ONEMG_EACH.search(title)
+    if e:
+        return [n * float(e.group(1))], f'1mg {n:g} x {e.group(1)}{e.group(2)}'
+    if x['c'] == 'Bars' and x.get('sv') and unit.startswith('bar'):
+        return [n * x['sv']], f'1mg {n:g} bars x serving {x["sv"]:g}'
+    return [], None
+
+
 def sizes_for(x, r, vtext):
     """(size, evidence) candidates for the pack this listing price buys"""
+    if '1mg.com' in (r.get('host') or r.get('url') or ''):
+        got = onemg_size(x, r.get('title'))
+        if got is not None:
+            return got
     nq = R.page_net_qty(r) if not r.get('variants') else ''
     if nq:
         t = R.pack_totals(nq)

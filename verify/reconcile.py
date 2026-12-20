@@ -66,6 +66,23 @@ def num(s):
 
 
 def live_mrp(r):
+    m = _live_mrp(r)
+    # 1mg renders "MRP ₹390" and "10% off" back to back, read as ₹39010: split it when MRP less that % gives the price
+    try:
+        price = float(r.get('price'))
+    except (TypeError, ValueError):
+        price = None
+    if m and price and m > 3 * price and float(m).is_integer():
+        s = str(int(m))
+        for k in (1, 2):
+            if len(s) > k:
+                base, pct = int(s[:-k]), int(s[-k:])
+                if 0 < pct < 100 and abs(base * (1 - pct / 100) - price) <= max(2, 0.02 * price):
+                    return float(base)
+    return m
+
+
+def _live_mrp(r):
     if r.get('mrp'):
         return float(r['mrp'])
     for w in r.get('mrp_words') or []:
