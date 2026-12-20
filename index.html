@@ -427,7 +427,7 @@ body.dopen #fbtoast,body.sropen #fbtoast,body.fsopen #fbtoast{display:none}
     <div><b>Low protein</b>under 20% of calories</div><div><b>Mid protein</b>20–35%</div><div><b>High protein</b>35% and up</div>
   </div>
   <div class="scale pz" aria-label="Price grades">
-    <div><b>Costly</b>over ₹6 per 1g protein</div><div><b>Mid-price</b>₹3–6 per 1g protein</div><div><b>Cheap</b>₹3 or less per 1g protein</div>
+    <div><b>Costly</b>over ₹60 per 10 g protein</div><div><b>Mid-price</b>₹30–60 per 10 g protein</div><div><b>Cheap</b>₹30 or less per 10 g protein</div>
   </div>
   <div class="notes">
     <p>Built from two research sets compiled in December 2026, plus a third pass of 112 products from brand websites and new launches. 143 products appeared in both of the first two sets. Where both had a label, 49 agreed and 24 disagreed, usually because one copy recorded per-serving figures as per-100 g; we kept the panel whose protein, carbs and fat add up to its calories. Pack sizes of the same product are grouped.</p>
@@ -817,7 +817,7 @@ const vmark = r => `<i class="vm${r.nv ? ' nv' : ''}" title="${r.nv ? 'Non-veg' 
 const noLab = r => r.part ? `${f1(r.n.pro)} g protein per 100 ${esc(r.u)} · calories not published` : 'Nutrition label not readable';
 // cost word: what a gram of protein costs, ₹3 and ₹6 per g as the cut-offs (c10 is per 10 g)
 const cword = r => !r.c10 ? null : r.c10 <= 30 ? ['Cheap', 'k1'] : r.c10 <= 60 ? ['Mid-price', 'k2'] : ['Costly', 'k3'];
-const perG = r => r.c10 ? `<b>${inr(r.c10 / 10)}</b> per 1g protein` : '<span class="mute">price not found</span>';
+const perG = r => r.c10 ? `<b>${inr0(r.c10)}</b> per 10 g protein` : '<span class="mute">price not found</span>';
 // two-word verdict on the photo: protein share word, then cost word
 // signal colours: green good, amber middle, red-orange poor
 const VC = {'High protein': 'vg', 'Mid protein': 'va', 'Low protein': 'vr', Cheap: 'vg', 'Mid-price': 'va', Costly: 'vr'};
