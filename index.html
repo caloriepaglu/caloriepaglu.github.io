@@ -1506,7 +1506,7 @@ async function load(saved) {
   else { try { const s = JSON.parse(localStorage.getItem('leanidx-v2') || 'null'); if (s && s.mode) S = {...DEF, mode: s.mode, diet: s.diet || '', rb: s.rb || DEF.rb, rc: s.rc || DEF.rc, sort: s.sort && s.sort !== 'rel' ? s.sort : DEF.sort}; } catch (e) {} }
   const t0 = performance.now();
   try {
-    const res = await fetch('products.json');
+    const res = await fetch('products.json', {cache: 'no-cache'});
     const rd = res.body.getReader(); const parts = []; let got = 0;
     for (;;) { const {done, value} = await rd.read(); if (done) break; parts.push(value); got += value.length; $('#loading').textContent = `Loading products… ${Math.round(got / 1024)} KB`; }
     P = JSON.parse(await new Blob(parts).text());
