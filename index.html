@@ -286,9 +286,9 @@ header{will-change:transform}
 .pb .hd em{margin-left:auto;font-size:11px}
 .pb .mt{flex:none;height:7px}
 .pb .l2{font-size:13px;margin-top:2px}.pb .l3{font-size:13px}
-.vd{position:absolute;left:8px;bottom:8px;display:flex;border:1.5px solid var(--ink);border-radius:7px;overflow:hidden;font-size:11.5px;font-weight:700;line-height:1.5;background:var(--card)}
-.vd i{font-style:normal;padding:1px 7px;white-space:nowrap}.vd i+i{border-left:1.5px solid var(--ink)}
-.vd .g3{background:var(--card)}.k1{background:var(--ink);color:var(--acc)}.k2{background:var(--card)}.k3{background:var(--card);color:var(--mute)}
+.vd{position:absolute;left:8px;bottom:8px;display:flex;gap:2px;padding:2px;border-radius:8px;background:#fff;box-shadow:0 1px 5px rgb(0 0 0/.22);font-size:11.5px;font-weight:700;line-height:1.5}
+.vd i{font-style:normal;padding:1px 7px;border-radius:6px;white-space:nowrap;color:#fff}
+.vg{background:#15803d}.vb{background:#1d4ed8}.va{background:#f5b700;color:#1c1917!important}.vr{background:#c2410c}
 .grid.cd-e{grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px}
 .pe{display:flex;flex-direction:column;border:2px solid var(--ink);border-radius:6px;padding:8px 10px 10px;background:var(--card)}
 .pe:hover{box-shadow:0 8px 20px rgb(0 0 0/.1)}
@@ -778,7 +778,9 @@ const noLab = r => r.part ? `${f1(r.n.pro)} g protein per 100 ${esc(r.u)} · cal
 const cword = r => !r.c10 ? null : r.c10 <= 30 ? ['Cheap', 'k1'] : r.c10 <= 60 ? ['Okay', 'k2'] : ['Costly', 'k3'];
 const perG = r => r.c10 ? `<b>${inr(r.c10 / 10)}</b> per 1g protein` : '<span class="mute">price not found</span>';
 // two-word verdict on the photo: protein share word, then cost word
-const verdict = r => { if (!r.ok) return ''; const c = cword(r); return `<span class="vd"><i class="${gcls(r.pct)}">${grade(r.pct)}</i>${c ? `<i class="${c[1]}">${c[0]}</i>` : ''}</span>`; };
+// signal colours: green good, blue fairly good, amber middle, red-orange poor
+const VC = {Lean: 'vg', Strong: 'vb', Fair: 'va', Heavy: 'vr', Cheap: 'vg', Okay: 'va', Costly: 'vr'};
+const verdict = r => { if (!r.ok) return ''; const g = grade(r.pct), c = cword(r); return `<span class="vd"><i class="${VC[g]}">${g}</i>${c ? `<i class="${VC[c[0]]}">${c[0]}</i>` : ''}</span>`; };
 function cardFor(r) {
   const id = esc(r.id), nm = `${esc(r.b)} · ${esc(r.nm)}`, p = r.ok ? Math.round(r.pct) : null;
   return `<button class="pc pb" data-pid="${id}" type="button"><span class="art pi">${art(r)}${photo(r)}<span class="ci">${II}</span>${r.nw ? '<span class="new">New</span>' : ''}${verdict(r)}</span><span class="tx"><small class="n">${vmark(r)}${nm}</small>${r.ok
