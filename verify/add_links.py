@@ -18,7 +18,7 @@ ADDED = os.path.join(D, 'added.json')
 PLAT = {'zepto': 'Zepto', 'amazon': 'Amazon', 'flipkart': 'Flipkart', '1mg': '1mg', 'healthkart': 'HealthKart', 'swiggy': 'Instamart',
         'instamart': 'Instamart', 'jiomart': 'JioMart', 'bigbasket': 'BigBasket', 'blinkit': 'Blinkit', 'pharmeasy': 'PharmEasy',
         'nykaa': 'Nykaa', 'smytten': 'Smytten'}
-BAD = re.compile(r'/search|[?&](q|k|query|search)=|/s\?|/collections/?$|/category|/blog|/blogs/|/news', re.I)
+BAD = re.compile(r'pricehistory|quickcommercedata|desertcart|indiamart|/search|[?&](q|k|query|search)=|/s\?|/collections/?$|/category|/blog|/blogs/|/news', re.I)
 
 
 def clean(u):

@@ -105,6 +105,14 @@ NETQ = re.compile(r'(?:net\s*qty|net\s*quantity|net\s*weight|net\s*wt\.?|pack\s*
 
 
 def page_net_qty(r):
+    if r.get('net_qty_text'):  # Amazon product-details row, e.g. 'Net Quantity : 400.0 Grams'
+        t = re.sub(r'\bkilo ?grams?\b', 'kg', r['net_qty_text'], flags=re.I)
+        t = re.sub(r'\bgrams?\b', 'g', t, flags=re.I)
+        t = re.sub(r'\bmilli ?litres?\b|\bmilliliters?\b', 'ml', t, flags=re.I)
+        t = re.sub(r'(\d)\.0\b', r'\1', t)
+        m = re.search(r'(\d+(?:\.\d+)?\s*(?:kg|g|ml|l)\b)', t, re.I)
+        if m and not re.search(r'count|piece|unit', t, re.I):
+            return m.group(1)
     m = NETQ.search((r.get('text_head') or '')[:3500])
     return m.group(1) if m else ''
 

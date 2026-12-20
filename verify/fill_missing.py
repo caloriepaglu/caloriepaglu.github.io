@@ -154,6 +154,8 @@ def apply(dry=False):
         for r in json.load(open(f)):
             res[r['id']] = r
     today = datetime.date.today().isoformat()
+    acc_path = os.path.join(FILL, 'accepted.json')
+    ACC = json.load(open(acc_path)) if os.path.exists(acc_path) else {}  # owner-approved exceptions, with reason
     applied, held = [], []
     for pid, r in res.items():
         x = by.get(pid)
@@ -161,23 +163,32 @@ def apply(dry=False):
             continue
         v = {k: (r.get('per100') or {}).get(k) for k in ('pro', 'kcal', 'carb', 'sug', 'asug', 'fat', 'sfat', 'fib')}
         probs = check(v)
+        a = ACC.get(pid)
+        if a and a.get('iss'):  # clear label whose printed kcal doesn't add up: publish as printed, flagged
+            probs = [q for q in probs if not q.startswith('energy')]
         if not r.get('same_product'):
             probs.append('image may be another product or flavour')
-        if r.get('confidence') != 'high':
+        if r.get('confidence') != 'high' and not (a and r.get('confidence') == 'medium'):
             probs.append('agent confidence ' + str(r.get('confidence')))
         if probs or r.get('status') != 'found':
             held.append((pid, x, r, probs or [r.get('status')]))
             continue
         old = dict(x.get('n') or {})
         x['n'] = {k: (round(float(v[k]), 2) if v[k] is not None else None) for k in v}
-        if r.get('serving_g'):
+        if a and a.get('sv'):
+            x['sv'] = float(a['sv']); x.pop('svt', None)
+        elif r.get('serving_g'):
             x['sv'] = float(r['serving_g']); x.pop('svt', None)
+        if a and a.get('v'):
+            x['v'] = a['v']
         x['ok'] = True
         x['ns'] = r.get('source_label') or 'pack label'
         x['dt'] = today
         for k in ('iss', 'fl'):
             x.pop(k, None)
-        x['notes'] = (x.get('notes') or []) + [f"Nutrition filled {today} from {r.get('source_label') or 'label'}: {r.get('source_url') or ''}"]
+        if a and a.get('iss'):
+            x['iss'] = ["Printed calories don't match protein, carbs and fat"]
+        x['notes'] = (x.get('notes') or []) + [f"Nutrition filled {today} from {r.get('source_label') or 'label'}: {r.get('source_url') or ''}" + (f" (accepted: {a['why']})" if a else '')]
         applied.append((pid, x, r, old))
     print('applied', len(applied), 'held', len(held))
     if dry:

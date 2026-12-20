@@ -12,3 +12,4 @@ verify/data/fill/*
 !verify/data/links/
 verify/data/links/*
 !verify/data/links/result*.json
+!verify/data/fill/accepted.json

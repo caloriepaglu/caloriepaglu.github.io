@@ -79,6 +79,31 @@ async () => {
     }
   }
 
+  // ---- Amazon: buy-box price, M.R.P., availability, net quantity, hi-res gallery ----
+  if (/amazon\./.test(H) && document.getElementById('productTitle')) {
+    const q = s => document.querySelector(s);
+    const off = s => { const e = q(s); return e ? num(e.textContent) : null; };
+    out.variant = (q('#productTitle') || {}).textContent.trim();
+    const first = sels => { for (const x of sels) { const v = off(x); if (v) return v; } return null; };
+    out.price = first(['#corePriceDisplay_desktop_feature_div .priceToPay .a-offscreen', '#tp_price_block_total_price_ww .a-offscreen',
+                       '#corePrice_feature_div .a-price:not(.a-text-price) .a-offscreen', '#apex_desktop .a-price:not(.a-text-price) .a-offscreen',
+                       '#corePrice_desktop .a-price:not(.a-text-price) .a-offscreen']);
+    out.mrp = first(['#corePriceDisplay_desktop_feature_div .basisPrice .a-offscreen', '#apex_desktop .basisPrice .a-offscreen',
+                     '#corePrice_feature_div .a-text-price .a-offscreen', '#corePrice_desktop .a-text-price .a-offscreen']);
+    const av = ((q('#availability') || {}).textContent || '').trim();
+    out.stock_text = av.slice(0, 80);
+    out.in_stock = out.price != null && !/unavailable|out of stock/i.test(av) && !q('#outOfStock');
+    const det = [...document.querySelectorAll('#detailBullets_feature_div li, #productDetails_techSpec_section_1 tr, #productDetails_detailBullets_sections1 tr, #prodDetails tr')].map(e => e.innerText.replace(/\s+/g, ' ').trim());
+    const nq = det.find(t => /^(Net Quantity|Item Weight|Net Content)/i.test(t));
+    out.net_qty_text = nq || null;
+    out.details = det.slice(0, 30).join(' || ').slice(0, 2500);
+    out.bullets = [...document.querySelectorAll('#feature-bullets li')].map(e => e.innerText.trim()).join(' || ').slice(0, 2500);
+    const html = document.documentElement.innerHTML, ci = html.indexOf("'colorImages'");
+    if (ci >= 0) (html.slice(ci, ci + 20000).match(/"hiRes":"https:[^"]+"/g) || []).forEach(m => addImg(m.slice(9, -1)));
+    out.seller = ((q('#sellerProfileTriggerId') || q('#merchant-info') || {}).textContent || '').trim().slice(0, 80);
+    out.method.push('amazon');
+  }
+
   // ---- JSON-LD Product ----
   const lds = [...document.querySelectorAll('script[type="application/ld+json"]')];
   for (const s of lds) {
@@ -210,11 +235,16 @@ async def main():
     ap.add_argument('--workers', type=int, default=4); ap.add_argument('--gap', type=float, default=3.0)
     ap.add_argument('--settle', type=int, default=2500); ap.add_argument('--max-age', type=float, default=72)
     ap.add_argument('--shots', action='store_true'); ap.add_argument('--profile', default='chrome-profile'); ap.add_argument('--exclude'); ap.add_argument('--headless', action='store_true')
+    ap.add_argument('--urls', help='JSON file [{url, platform, ids}] to fetch instead of the catalogue links (e.g. new products)')
     args = ap.parse_args()
     os.makedirs(SHOTS, exist_ok=True)
     d = lib.load()
     ids = set(args.ids.split(',')) if args.ids else None
-    todo = listing_urls(d, args.only, ids)
+    if args.urls:
+        todo = [{'url': e['url'], 'platform': e.get('platform') or '', 'host': urlparse(e['url']).netloc.lower(), 'ids': e.get('ids') or [],
+                 'kinds': {'new'}} for e in json.load(open(args.urls))]
+    else:
+        todo = listing_urls(d, args.only, ids)
     recent = done_recently(args.max_age) if args.max_age > 0 else set()
     todo = [e for e in todo if e['url'] not in recent]
     if args.exclude:
