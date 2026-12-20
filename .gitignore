@@ -6,3 +6,6 @@ verify/data/*
 !verify/data/review/
 verify/data/review/*
 !verify/data/review/*.json
+!verify/data/fill/
+verify/data/fill/*
+!verify/data/fill/result*.json

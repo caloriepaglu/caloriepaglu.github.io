@@ -159,7 +159,7 @@ def apply(dry=False):
         x = by.get(pid)
         if not x or x.get('ok'):
             continue
-        v = {k: r.get('per100', {}).get(k) for k in ('pro', 'kcal', 'carb', 'sug', 'asug', 'fat', 'sfat', 'fib')}
+        v = {k: (r.get('per100') or {}).get(k) for k in ('pro', 'kcal', 'carb', 'sug', 'asug', 'fat', 'sfat', 'fib')}
         probs = check(v)
         if not r.get('same_product'):
             probs.append('image may be another product or flavour')
@@ -177,7 +177,7 @@ def apply(dry=False):
         x['dt'] = today
         for k in ('iss', 'fl'):
             x.pop(k, None)
-        x['src'] = (x.get('src') or '') + ('; ' if x.get('src') else '') + 'label read ' + today + ': ' + (r.get('source_url') or '')
+        x['notes'] = (x.get('notes') or []) + [f"Nutrition filled {today} from {r.get('source_label') or 'label'}: {r.get('source_url') or ''}"]
         applied.append((pid, x, r, old))
     print('applied', len(applied), 'held', len(held))
     if dry:
