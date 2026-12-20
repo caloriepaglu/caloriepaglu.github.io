@@ -1321,3 +1321,11 @@ date,id,brand,name,field,problem,ours,found,source,likely_cause,action
 2026-12-21,b77,Pintola,High Protein Peanut Butter Chocolate,offs+,,1mg ₹702.1 for 1000.0g,https://1mg.com/otc/pintola-high-protein-peanut-butter-creamy-dark-chocolate-otc720898,price added: link had no captured price
 2026-12-21,b88,Cookie Man,Sugar Free Multigrain Protein Cookie,offs+,,Zepto ₹322.0 for 200.0g,https://www.zepto.com/pn/cookieman-sugar-free-multigrain-cookies/pvid/592aa291-13a0-4e78-a2a2-6411b4278cf4,price added: link had no captured price
 2026-12-21,b88,Cookie Man,Sugar Free Multigrain Protein Cookie,offs+,,Flipkart ₹364.0 for 200.0g,https://www.flipkart.com/cookieman-sugarless-multigrain-protein-cookies-200g/p/itm6e54ad4330c8a,price added: link had no captured price
+2026-12-21,a53,Chase Protein,Choco Peanut Butter 12g Protein Bars /18?),deleted,,merged into a54,,"identical record (name had stray ""/18?)"")"
+2026-12-21,a665,RiteBite,Max Protein Chips Desi Masala,deleted,,merged into a668,,"same RiteBite Max Protein Desi Masala chips, same Zepto listing; a668 has the brand-site label"
+2026-12-21,a1132,Alpino,High Protein Dark Chocolate Peanut Butter Crunch,deleted,,merged into a1133,,"same Alpino product+flavour, identical nutrition; only pack size differed"
+2026-12-21,a1246,Pintola,Dark Chocolate Performance Peanut Butter (Vegan Protein),deleted,,merged into a1244,,Pintola Performance (vegan) Creamy listed twice
+2026-12-21,a1245,Pintola,Dark Chocolate Performance Peanut Butter (Vegan Protein),deleted,,merged into a1253,,whey-line Crunchy values under the Performance name; same as a1253
+2026-12-21,a1251,Pintola,High Protein Dark Chocolate Peanut Butter (added whey protein),deleted,,merged into a1253,,Pintola High Protein (whey) Crunchy listed twice; a1251 carried the vegan line values
+2026-12-21,a1254,Pintola,High Protein Dark Chocolate Peanut Butter (added whey protein),deleted,,merged into a1252,,Pintola High Protein (whey) Creamy listed twice; a1252 has the brand-site label
+2026-12-21,a1349,Pintola,High Protein Dark Chocolate Oats,deleted,,merged into a1348,,same Pintola Dark Chocolate oats; only pack size differed
