@@ -22,6 +22,20 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<script>
+/* PostHog: usage analytics + feedback. The project token is public by design (it can only send events). */
+!function(t,e){var o,n,p,r;e.__SV||(window.posthog && window.posthog.__loaded)||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}p||((p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",p.onerror=function(){p=null},(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r));var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],Object.defineProperty(u,"toString",{configurable:!0,enumerable:!0,writable:!0,value:function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e}}),Object.defineProperty(u.people,"toString",{configurable:!0,enumerable:!0,writable:!0,value:function(){return u.toString(1)+".people (stub)"}}),o="init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagResult isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+if (location.hostname === 'caloriepaglu.github.io' || /[?&]phtest\b/.test(location.search)) posthog.init('phc_AhM6M79FEwynmAfgKggsCnUTWSQycL4Lwq7iVbmyKQRc', {
+  api_host: 'https://us.i.posthog.com',
+  defaults: '2026-08-30',
+  person_profiles: 'identified_only',
+  capture_performance: {web_vitals: true},
+  enable_heatmaps: true,
+  capture_dead_clicks: true,
+  capture_exceptions: true,
+  session_recording: {maskAllInputs: false}
+});
+</script>
 <style>
 :root{color-scheme:light dark;--glass:light-dark(rgb(255 255 255/.88),rgb(22 22 21/.86));--glass2:light-dark(rgb(255 255 255/.95),rgb(22 22 21/.94));--gline:light-dark(rgb(0 0 0/.07),rgb(255 255 255/.09));--blur:blur(22px) saturate(180%);--bg:light-dark(#fff,#0c0c0c);--ink:light-dark(#0c0c0c,#f3f3f0);--mute:light-dark(#66665f,#a09f99);--line:light-dark(#e6e5df,#292927);--soft:light-dark(#f5f4ef,#171716);--card:light-dark(#fff,#141413);--acc:#ffe14d;--on-acc:#0c0c0c;--warn:light-dark(#cf3a1c,#ff7759)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -376,6 +390,31 @@ header{will-change:transform}
 .notes p{margin:0}
 @media(max-width:760px){.rules,.notes{grid-template-columns:minmax(0,1fr)}.scale{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:12px}}
 footer{padding-block:24px;font-size:14px;color:var(--mute)}
+footer .linkb{font-size:inherit;color:inherit;min-height:0}
+/* feedback: small, inline, never blocking */
+.fb{margin-top:22px;padding-top:14px;border-top:1px solid var(--line);font-size:14.5px}
+.fb .linkb{font-size:14.5px}
+.fbf{display:grid;gap:10px;margin-top:10px}
+.fbf textarea,.fbf input{font:inherit;font-size:16px;width:100%;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);padding:10px 12px;font-size:16px;resize:vertical}
+.fbf textarea:focus,.fbf input:focus{outline:none;border-color:var(--ink)}
+.fbf .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.fbk{height:34px;padding:0 12px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);font-size:14px;cursor:pointer}
+.fbk[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.fbs{height:42px;padding:0 18px;border-radius:999px;border:0;background:var(--ink);color:var(--bg);font-weight:700;font-size:15px;cursor:pointer}
+.fbs:disabled{opacity:.4;cursor:default}
+.fbok{color:var(--mute)}
+.fbthumbs{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:8px;margin-top:18px;font-size:14.5px}
+.fbthumbs button{width:44px;height:38px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);font-size:17px;cursor:pointer}
+.fbthumbs button:hover{border-color:var(--ink)}
+#fbtoast{position:fixed;left:50%;bottom:max(16px,env(safe-area-inset-bottom));transform:translate(-50%,calc(100% + 40px));width:min(400px,calc(100% - 24px));background:var(--glass2);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);border:1px solid var(--gline);border-radius:18px;box-shadow:0 10px 40px rgb(0 0 0/.18);padding:14px 16px 16px;z-index:39;transition:transform .3s cubic-bezier(.2,.7,.3,1)}
+#fbtoast.on{transform:translate(-50%,0)}
+#fbtoast .x{position:absolute;top:6px;right:6px;width:36px;height:36px;border:0;background:none;font-size:22px;line-height:1;color:var(--mute);cursor:pointer}
+#fbtoast b{display:block;padding-right:30px;font-size:15.5px}
+.fbrate{display:flex;gap:6px;margin-top:10px}
+.fbrate button{flex:1;height:42px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);font-size:16px;font-weight:700;cursor:pointer}
+.fbrate button:hover{border-color:var(--ink)}
+.fbrate+small{display:flex;justify-content:space-between;color:var(--mute);font-size:12.5px;margin-top:4px}
+body.dopen #fbtoast,body.sropen #fbtoast,body.fsopen #fbtoast{display:none}
 </style>
 <section id="method" class="band sec"><div class="wrap">
   <h2>How it's scored</h2>
@@ -395,7 +434,8 @@ footer{padding-block:24px;font-size:14px;color:var(--mute)}
     <p>Product photos load from retailer and brand listings; products without one yet show their brand name. Prices are one listing per platform on the day checked and move often. Veg or non-veg is read from each product's name and ingredients (egg, meat, fish, gelatine and collagen count as non-veg); check the mark on the pack. Products whose label couldn't be read are hidden unless you search for them. Assorted, variety and combo packs are left out unless they print one label for the whole pack. Protein powders are out of scope.</p>
   </div>
 </div></section>
-<footer class="band"><div class="wrap">Calorie Paglu · data checked 17–18 Dec 2026 · Not medical or nutrition advice.</div></footer>
+<footer class="band"><div class="wrap">Calorie Paglu · data checked 17–18 Dec 2026 · Not medical or nutrition advice. · <button class="linkb" type="button" data-fbopen>Send feedback</button><br><small>We count visits and clicks anonymously to improve the site. No sign-up, no ads.</small></div></footer>
+<div id="fbtoast" role="dialog" aria-label="Feedback" hidden></div>
 
 <style>
 #scrim{position:fixed;inset:0;background:rgb(0 0 0/.3);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);z-index:40;display:none}
@@ -928,6 +968,7 @@ svg.addEventListener('pointerleave', () => { tip.style.display = 'none'; if (hov
 svg.addEventListener('click', e => {
   const p = nearest(e, lastPointer === 'mouse' ? 16 : 26);
   if (!p) return;
+  T('map_dot_tapped', {...pInfo(byId[p.id]), fullscreen: fsOpen});
   if (fsOpen) { sel = p.id; drawDots(); fsCard(p.id); return; }
   if (lastPointer === 'mouse') return openP(p.id);
   sel = p.id; drawDots(); mapCard(p.id);
@@ -1048,7 +1089,7 @@ function swapBody() {
   b += `<h3 class="swt">Same protein, fewer calories</h3><div class="mute" style="font-size:13.5px;margin-bottom:6px">${esc(r.c)} with ${f1(Math.ceil(r.ps * .9))} g or more protein, most calories saved first</div>`
     + sw.map(({x, dk, dp}) => `<button class="swrow" data-pid="${esc(x.id)}" type="button">${thumb(x)}<span class="tx" style="min-width:0"><b class="n">${esc(x.b)} · ${esc(x.nm)}</b><span class="kb" style="width:${(x.ks / mx * 100).toFixed(1)}%"><i style="width:${Math.min(100, x.pct).toFixed(1)}%"></i></span><span class="bdg"><span class="k">${Math.round(dk)} fewer kcal</span>${dp == null ? '' : dp >= 1 ? `<span class="c">${inr0(dp)} cheaper</span>` : dp <= -1 ? `<span class="m">${inr0(-dp)} more</span>` : '<span class="m">same price</span>'}<span class="m">${f1(x.ps)} g protein</span></span></span>${II}</button>`).join('');
   const t = sw[0];
-  return b + `<div class="month"><small>Swap one ${r.c === 'Bars' ? 'bar' : 'serving'} a day for a month, for ${esc(t.x.b)}</small><b>${nf(Math.round(t.dk * 30))} fewer kcal</b><span>${t.dp >= 1 ? `and ${inr0(t.dp * 30)} saved, ` : t.dp <= -1 ? `for ${inr0(-t.dp * 30)} more, ` : ''}with about the same protein</span></div>`;
+  return b + `<div class="month"><small>Swap one ${r.c === 'Bars' ? 'bar' : 'serving'} a day for a month, for ${esc(t.x.b)}</small><b>${nf(Math.round(t.dk * 30))} fewer kcal</b><span>${t.dp >= 1 ? `and ${inr0(t.dp * 30)} saved, ` : t.dp <= -1 ? `for ${inr0(-t.dp * 30)} more, ` : ''}with about the same protein</span></div>` + fbSwapBlock(r);
 }
 function swapResults(q) {
   const QQ = parseQuery(q);
@@ -1070,7 +1111,7 @@ function pickSwap(id) {
   sheetSetTop({id});
 }
 let swt;
-document.addEventListener('input', e => { if (e.target.id !== 'swq') return; clearTimeout(swt); swt = setTimeout(() => { const q = e.target.value.trim(); $('#swbody').innerHTML = q ? swapResults(q) : swapBody(); }, 90); });
+document.addEventListener('input', e => { if (e.target.id !== 'swq') return; clearTimeout(swt); swt = setTimeout(() => { const q = e.target.value.trim(); if (!$('#swbody')) return; $('#swbody').innerHTML = q ? swapResults(q) : swapBody(); if (q) trackSearch(q, $('#swbody').querySelectorAll('[data-sw]').length, 'swap'); }, 90); });
 
 /* ---------- drawer ---------- */
 const premTxt = p => p >= 0.9 && p <= 1.1 ? 'about category median' : `${f1(p)}× category median`;
@@ -1104,7 +1145,7 @@ function renderP(id) {
     <h4>Where to buy</h4>${buy || '<p class="mute">No listing captured yet.</p>'}
     ${alts.length ? `<h4>Same category, more protein per rupee</h4><div class="alts alts-b">${alts.map(cardFor).join('')}</div>` : ''}
     ${facts.length ? `<h4>Details</h4><dl class="facts">${facts.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl>` : ''}
-    <p class="mute" style="font-size:13px;margin-top:24px">Checked ${esc(r.dt)}. ${r.im ? 'Photo from the retailer or brand listing.' : 'Photo not found yet.'} Prices change often; confirm on the platform before buying.</p>`;
+    <p class="mute" style="font-size:13px;margin-top:24px">Checked ${esc(r.dt)}. ${r.im ? 'Photo from the retailer or brand listing.' : 'Photo not found yet.'} Prices change often; confirm on the platform before buying.</p>${fbProductBlock(r)}`;
 }
 
 /* ---------- sheet navigation: a back-stack, like an app ----------
@@ -1127,9 +1168,10 @@ function sheetOpen(v, opt = {}) {
   if (opt.replaceEntry) { SH = [{...v, pushed: true}]; history.replaceState({sheet: 1}, '', shHash(v)); }
   else { SH.push({...v, pushed: !opt.noPush}); history[opt.noPush ? 'replaceState' : 'pushState']({sheet: SH.length}, '', shHash(v)); }
   renderSheet();
+  trackSheet(v, opt); if (v.t === 'p') fbViews++;
 }
 function sheetSetTop(v) { Object.assign(SH[SH.length - 1], v); history.replaceState({sheet: SH.length}, '', shHash(SH[SH.length - 1])); }
-function closeSheetUI() { document.body.classList.remove('dopen'); $('#drawer').setAttribute('aria-hidden', 'true'); sel = null; swapOpen = false; drawDots(); }
+function closeSheetUI() { endView(); document.body.classList.remove('dopen'); $('#drawer').setAttribute('aria-hidden', 'true'); sel = null; swapOpen = false; drawDots(); }
 function sheetBack() {
   const top = SH[SH.length - 1]; if (!top) return closeSheetUI();
   if (top.pushed) return history.back();
@@ -1174,7 +1216,7 @@ function renderDrop() {
   if (!res.length) res = P.filter(r => match(r, {ignoreMode: true, ignoreCat: true, loose: true}));
   res.sort(QQ.C.sort ? SORTS[QQ.C.sort] : SORTS.rel);
   Q = save; S.q = sq;
-  dropItems = res.slice(0, 6);
+  dropItems = res.slice(0, 6); trackSearch(q, res.length, 'dropdown');
   $('#drop').innerHTML = (QQ.und.length ? `<div class="und">Looking for ${QQ.und.map(u => `<span>${esc(u)}</span>`).join('')}</div>` : '') +
     (dropItems.length ? dropItems.map((r, i) => `<button class="sr ${i === dropSel ? 'act' : ''}" data-id="${esc(r.id)}" role="option" type="button"><span class="th">${art(r)}${photo(r)}</span><span><b>${esc(r.nm)}</b><small>${esc(r.b)}${r.v ? ' · ' + esc(r.v) : ''}</small></span><span class="r">${r.ok ? `<b>${Math.round(r.pct)}%</b><br>${Math.round(r.ks)} kcal` : '<small>no label</small>'}</span></button>`).join('') + `<button class="seeall" id="seeall" type="button">See all ${nf(res.length)} results</button>`
     : `<p class="mute" style="padding:8px 10px;margin:0">No matches yet. Try a food, a flavour or a brand.</p>`);
@@ -1209,6 +1251,7 @@ function runSearch(q) {
   SR = {q: t, list: res, shown: PAGE};
   const nc = QQ.concepts.length;
   $('#srund').innerHTML = t && QQ.und.length ? 'Looking for ' + QQ.und.map((u, i) => `<span class="${i >= nc ? 'y' : ''}">${esc(u)}</span>`).join('') : '';
+  trackSearch(t, res.length, 'results_page');
   $('#srcount').textContent = t ? `${nf(res.length)} result${res.length === 1 ? '' : 's'}${S.diet ? (S.diet === 'veg' ? ' · veg only' : ' · non-veg only') : ''}` : '';
   renderSR();
 }
@@ -1314,16 +1357,151 @@ function goTo(el) {
 TABS.addEventListener('click', e => { const a = e.target.closest('a[href^="#"]'); if (!a) return; e.preventDefault(); goTo(document.querySelector(a.getAttribute('href'))); history.replaceState(null, '', a.getAttribute('href')); });
 window.claude?.hot?.snapshot?.(() => S);
 
+/* ---------- analytics (PostHog) ----------
+   One helper, one capture-phase click listener that names what was tapped, and a few direct calls
+   (product opened, search, map dot). Event names: snake_case verbs. Never send emails or names in events. */
+const T = (ev, props) => { try { window.posthog && posthog.capture(ev, props || {}); } catch (e) {} };
+const pInfo = r => r ? {product_id: r.id, brand: r.b, product_name: r.nm, category: r.c, food_type: r.pr, scored: !!r.ok,
+  protein_pct: r.ok ? Math.round(r.pct) : null, price_per_10g_protein: r.c10 ? Math.round(r.c10 * 10) / 10 : null, has_price: !!r.c10} : {};
+let lastSrc = '', lastSrcAt = 0, lastPos = null, viewing = null;
+function endView() { if (viewing) { T('product_view_ended', {product_id: viewing.id, seconds: Math.round((Date.now() - viewing.t) / 1000)}); viewing = null; } }
+const srcOf = el => el.closest('#drop') ? 'search_dropdown' : el.closest('#sres') ? 'search_results' : el.closest('#swbody') ? 'swap'
+  : el.closest('#dbody .alts') ? 'alternatives' : el.closest('#mapcard,#fsmap,#top') ? 'map' : el.closest('#rank') ? 'rankings'
+  : el.closest('#browse') ? 'browse_grid' : el.closest('#aisles') ? 'categories' : el.closest('header') ? 'header' : 'other';
+function trackSheet(v, opt) {
+  const src = opt.noPush ? 'shared_link' : Date.now() - lastSrcAt < 2000 ? lastSrc : 'keyboard';
+  endView();
+  const fresh = Date.now() - lastSrcAt < 2000;
+  if (v.t === 'p') { T('product_viewed', {...pInfo(byId[v.id]), source: src, position: fresh ? lastPos : null, nested: !!opt.nested}); viewing = {id: v.id, t: Date.now()}; }
+  else { const r = v.id && byId[v.id]; T('swap_opened', {...pInfo(r), source: src, swaps_found: r && r.ok ? swapsFor(r).length : null}); }
+}
+let srT, srLast = '';
+function trackSearch(q, n, where) {
+  clearTimeout(srT); if (q.length < 2) return;
+  srT = setTimeout(() => { if (q === srLast) return; srLast = q; T('search_performed', {query: q.slice(0, 80), results: n, zero_results: !n, where}); }, 1200);
+}
+document.addEventListener('click', e => {
+  const el = e.target; if (!(el instanceof Element)) return;
+  lastSrc = srcOf(el); lastSrcAt = Date.now();
+  const pc = el.closest('[data-pid],[data-id],.dot'); lastPos = null;
+  if (pc && pc.parentNode) { const sib = [...pc.parentNode.children].filter(c => c.matches('[data-pid],[data-id]')); lastPos = sib.indexOf(pc) + 1 || null; }
+  if (pc && pc.closest('#rklist')) lastPos = [...$('#rklist').children].indexOf(pc.closest('li')) + 1;
+  const a = el.closest('#dbody .buy a');
+  if (a) { const r = byId[sel], row = a.closest('.buy'), i = [...row.parentNode.querySelectorAll('.buy')].indexOf(row), o = r && r.offs && r.offs[i];
+    return T('shop_link_clicked', {...pInfo(r), platform: row.querySelector('.pl').firstChild.textContent.trim(), price: o ? o.pr : null, best_value: row.classList.contains('best'), price_known: !!o}); }
+  let x;
+  if ((x = el.closest('[data-mc]'))) return T('map_category_selected', {category: x.dataset.mc});
+  if ((x = el.closest('#corners [data-z]'))) return T('map_corner_selected', {corner: x.dataset.z});
+  if (el.closest('#fsbtn')) return T('map_fullscreen_opened');
+  if ((x = el.closest('[data-rb]'))) return T('ranking_changed', {rank_by: x.dataset.rb, category: S.rc});
+  if ((x = el.closest('[data-rc]'))) return T('ranking_changed', {rank_by: S.rb, category: x.dataset.rc});
+  if (el.closest('#rkall')) return T('ranking_see_all', {rank_by: S.rb, category: S.rc});
+  if ((x = el.closest('.tile[data-c]'))) return T('category_tile_selected', {category: x.dataset.c});
+  if ((x = el.closest('[data-m]'))) return T('filter_changed', {filter: 'food_type', value: x.dataset.m});
+  if ((x = el.closest('#quick [data-k]'))) return T('filter_changed', {filter: 'quick', value: x.dataset.k, on: !S.quick.includes(x.dataset.k)});
+  if ((x = el.closest('#diet [data-d]'))) return T('filter_changed', {filter: 'diet', value: x.dataset.d || 'all'});
+  if (el.closest('#reset')) return T('filters_cleared');
+  if (el.closest('#more')) return T('list_show_more', {where: 'browse_grid', shown, total: filtered.length});
+  if (el.closest('#srmore')) return T('list_show_more', {where: 'search_results', shown: SR.shown, total: SR.list.length, query: SR.q});
+  if (el.closest('#ftog')) return T('filters_panel_toggled', {open: $('#fpanel').hidden});
+  if ((x = el.closest('.tabs a'))) return T('nav_tab_clicked', {tab: x.getAttribute('href').slice(1)});
+  if (el.closest('#fsx')) return T('map_fullscreen_closed');
+  if (el.closest('[data-swchange]')) return T('swap_product_changed');
+  if (el.closest('#seeall')) return T('search_see_all', {query: $('#q').value.trim()});
+  if ((x = el.closest('[data-hq]'))) return T('search_example_tapped', {query: x.dataset.hq});
+  if ((x = el.closest('[data-hc]'))) return T('category_tile_selected', {category: x.dataset.hc, from: 'search_hint'});
+  if ((x = el.closest('[data-swex]'))) return T('swap_example_tapped', {query: x.dataset.swex});
+  if ((x = el.closest('[data-sw]'))) return T('swap_product_chosen', {...pInfo(byId[x.dataset.sw]), swaps_found: swapsFor(byId[x.dataset.sw]).length});
+}, true);
+document.addEventListener('change', e => {
+  const id = e.target.id; if (id === 'cat' || id === 'sort' || id === 'plat') T('filter_changed', {filter: {cat: 'category', sort: 'sort', plat: 'platform'}[id], value: e.target.value || 'all'});
+}, true);
+/* properties on every event: device size, theme, visit number, current diet and food-type choice */
+const devOf = () => innerWidth < 600 ? 'phone' : innerWidth < 1024 ? 'tablet' : 'desktop';
+try { posthog.register({screen: devOf(), theme: matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light', visit_number: +(localStorage.getItem('cp-visits') || 0) + 1}); } catch (e) {}
+const regState = () => { try { posthog.register({diet: S.diet || 'all', food_type_view: S.mode}); } catch (e) {} };
+document.addEventListener('click', () => setTimeout(regState, 0));
+addEventListener('pagehide', endView);
+document.addEventListener('visibilitychange', () => { if (document.hidden) endView(); });
+const seenSec = new Set(), secObs = new IntersectionObserver(es => {
+  for (const e of es) if (e.isIntersecting && !seenSec.has(e.target.id)) { seenSec.add(e.target.id); T('section_viewed', {section: e.target.id}); }
+}, {threshold: .2});
+['top', 'rank', 'aisles', 'browse', 'method'].forEach(id => { const el = document.getElementById(id); if (el) secObs.observe(el); });
+
+/* ---------- feedback ----------
+   Inline asks where they fit (product page, swap result) plus one gentle rating card per visitor.
+   Searches with no results are not asked about: search_performed with zero_results=true records them.
+   Rules: never in the first 30 s, at most one card per visit, never again once answered or dismissed. */
+const LS = {get: k => { try { return localStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} }};
+const fbSend = (type, props) => T('feedback_submitted', {feedback_type: type, ...props});
+const ISSUE = [['price', 'Price'], ['nutrition', 'Nutrition'], ['photo', 'Photo'], ['link', 'Shop link'], ['other', 'Other']];
+function fbProductBlock(r) {
+  return `<div class="fb" data-fbp="${esc(r.id)}"><button class="linkb" type="button" data-fbwrong>Spot a wrong number? Tell us</button></div>`;
+}
+function fbProductForm(box) {
+  box.innerHTML = `<b>What looks wrong?</b><div class="fbf"><div class="row">${ISSUE.map(([k, l]) => `<button class="fbk" type="button" data-fbk="${k}" aria-pressed="false">${l}</button>`).join('')}</div>
+    <textarea rows="2" maxlength="500" placeholder="Optional: what should it say? A link helps."></textarea><div class="row"><button class="fbs" type="button" data-fbsend disabled>Send</button></div></div>`;
+}
+const fbSwapBlock = r => `<div class="fbthumbs" data-fbswap="${esc(r.id)}"><span>Would you make one of these swaps?</span><button type="button" data-fbsw="yes" aria-label="Yes">👍</button><button type="button" data-fbsw="no" aria-label="No">👎</button></div>`;
+const FBT = $('#fbtoast'), visitStart = Date.now();
+function fbToast(mode) {
+  FBT.hidden = false;
+  FBT.innerHTML = mode === 'open' ? `<button class="x" type="button" data-fbx aria-label="Close">×</button><b>What should we fix or add?</b><div class="fbf"><textarea rows="3" maxlength="800" placeholder="Anything: a missing product, a wrong number, an idea…"></textarea><div class="row"><button class="fbs" type="button" data-fbsendopen disabled>Send</button></div></div>`
+    : `<button class="x" type="button" data-fbx aria-label="Not now">×</button><b>Quick one: how useful is Calorie Paglu for you?</b><div class="fbrate">${[1, 2, 3, 4, 5].map(n => `<button type="button" data-fbrate="${n}">${n}</button>`).join('')}</div><small><span>Not useful</span><span>Very useful</span></small>`;
+  FBT.dataset.mode = mode;
+  requestAnimationFrame(() => requestAnimationFrame(() => FBT.classList.add('on')));
+  if (mode === 'rate') { LS.set('cp-fb-rate', 'shown'); T('feedback_prompt_shown', {prompt: 'rating'}); }
+}
+function fbToastClose() { FBT.classList.remove('on'); setTimeout(() => { FBT.hidden = true; }, 320); }
+function fbThanks(el, msg) { el.innerHTML = `<span class="fbok">${msg || 'Thanks! We read every note.'}</span>`; }
+let fbViews = 0;
+function fbMaybeAsk() {
+  if (LS.get('cp-fb-rate') || !FBT.hidden || Date.now() - visitStart < 30000) return;
+  const visits = +(LS.get('cp-visits') || 1);
+  if (fbViews >= 3 || (visits >= 2 && fbViews >= 1) || Date.now() - visitStart > 120000) fbToast('rate');
+}
+LS.set('cp-visits', String(+(LS.get('cp-visits') || 0) + 1));
+setInterval(() => { if (!document.hidden && !document.body.classList.contains('dopen') && !document.body.classList.contains('sropen')) fbMaybeAsk(); }, 5000);
+document.addEventListener('click', e => {
+  const el = e.target; if (!(el instanceof Element)) return; let x;
+  if (el.closest('[data-fbopen]')) { fbToast('open'); FBT.querySelector('textarea').focus(); return T('feedback_prompt_shown', {prompt: 'footer'}); }
+  if (el.closest('[data-fbx]')) { if (FBT.dataset.mode === 'rate') T('feedback_dismissed', {prompt: 'rating'}); return fbToastClose(); }
+  if ((x = el.closest('[data-fbrate]'))) {
+    const n = +x.dataset.fbrate; fbSend('rating', {rating: n}); LS.set('cp-fb-rate', 'done');
+    FBT.innerHTML = `<button class="x" type="button" data-fbx aria-label="Close">×</button><b>${n >= 4 ? 'Glad it helps! What would make it even better?' : 'Thanks. What should we fix first?'}</b><div class="fbf"><textarea rows="2" maxlength="800" placeholder="Optional"></textarea><div class="row"><button class="fbs" type="button" data-fbsendopen data-rating="${n}" disabled>Send</button></div></div>`;
+    FBT.dataset.mode = 'followup'; FBT.querySelector('textarea').focus(); return;
+  }
+  if ((x = el.closest('[data-fbsendopen]'))) {
+    const t = FBT.querySelector('textarea').value.trim(); if (!t) return;
+    fbSend(x.dataset.rating ? 'rating_comment' : 'general', {message: t, rating: x.dataset.rating ? +x.dataset.rating : null});
+    fbThanks(FBT.querySelector('.fbf')); setTimeout(fbToastClose, 1800); return;
+  }
+  if (el.closest('[data-fbwrong]')) { const box = el.closest('[data-fbp]'); fbProductForm(box); T('feedback_prompt_shown', {prompt: 'product_issue', product_id: box.dataset.fbp}); return; }
+  if ((x = el.closest('[data-fbk]'))) { x.setAttribute('aria-pressed', x.getAttribute('aria-pressed') !== 'true'); const box = x.closest('[data-fbp]'); box.querySelector('[data-fbsend]').disabled = !box.querySelector('[data-fbk][aria-pressed=true]'); return; }
+  if ((x = el.closest('[data-fbsend]'))) {
+    const box = x.closest('[data-fbp]'), r = byId[box.dataset.fbp];
+    fbSend('product_issue', {...pInfo(r), issue: [...box.querySelectorAll('[data-fbk][aria-pressed=true]')].map(b => b.dataset.fbk).join(','), message: box.querySelector('textarea').value.trim()});
+    fbThanks(box, 'Thanks! We’ll re-check this product.'); return;
+  }
+  if ((x = el.closest('[data-fbsw]'))) { const box = x.closest('[data-fbswap]'); fbSend('swap_useful', {...pInfo(byId[box.dataset.fbswap]), useful: x.dataset.fbsw === 'yes'}); fbThanks(box, 'Thanks!'); return; }
+});
+document.addEventListener('input', e => {
+  const b = e.target.closest && e.target.closest('#fbtoast .fbf'); if (b) { const s = b.querySelector('[data-fbsendopen]'); if (s) s.disabled = !e.target.value.trim(); }
+});
+
 /* ---------- load ---------- */
 async function load(saved) {
   if (saved && typeof saved === 'object' && saved.mode) S = {...DEF, ...saved};
   else { try { const s = JSON.parse(localStorage.getItem('leanidx-v2') || 'null'); if (s && s.mode) S = {...DEF, mode: s.mode, diet: s.diet || '', rb: s.rb || DEF.rb, rc: s.rc || DEF.rc, sort: s.sort && s.sort !== 'rel' ? s.sort : DEF.sort}; } catch (e) {} }
+  const t0 = performance.now();
   try {
     const res = await fetch('products.json');
     const rd = res.body.getReader(); const parts = []; let got = 0;
     for (;;) { const {done, value} = await rd.read(); if (done) break; parts.push(value); got += value.length; $('#loading').textContent = `Loading products… ${Math.round(got / 1024)} KB`; }
     P = JSON.parse(await new Blob(parts).text());
-  } catch (err) { $('#loading').textContent = "Couldn't load the product list. Reload to try again."; return; }
+  } catch (err) { $('#loading').textContent = "Couldn't load the product list. Reload to try again."; T('catalog_load_failed', {error: String(err).slice(0, 200)}); return; }
+  T('catalog_loaded', {ms: Math.round(performance.now() - t0), products: P.length});
+  regState();
   P.forEach(r => { r.ps_src = r.ps; prep(r); });
   P.forEach(indexProduct);
   const meds = {};
