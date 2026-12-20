@@ -1114,6 +1114,18 @@ let swt;
 document.addEventListener('input', e => { if (e.target.id !== 'swq') return; clearTimeout(swt); swt = setTimeout(() => { const q = e.target.value.trim(); if (!$('#swbody')) return; $('#swbody').innerHTML = q ? swapResults(q) : swapBody(); if (q) trackSearch(q, $('#swbody').querySelectorAll('[data-sw]').length, 'swap'); }, 90); });
 
 /* ---------- drawer ---------- */
+/* where the nutrition numbers came from, in plain words (the data keeps the detailed provenance for re-checks) */
+function srcTxt(ns) {
+  const t = (ns || '').toLowerCase();
+  if (!t || t.startsWith('none')) return '';
+  if (/pack image|label|ocr/.test(t)) return 'the pack label';
+  if (/open food facts/.test(t)) return 'Open Food Facts (a community food database)';
+  if (/press|article|launch|funding|business today/.test(t)) return 'the brand\u2019s launch announcement';
+  if (/bigbasket/.test(t)) return 'the BigBasket listing';
+  if (/brand|products\.json|amul\.com|myprotein|lofoods/.test(t)) return 'the brand\u2019s website';
+  return 'the shop listing';
+}
+const ISS_TXT = {"Printed calories don't match protein, carbs and fat": 'The calories printed on the pack don\u2019t add up from its protein, carbs and fat. We show the label as printed.'};
 const premTxt = p => p >= 0.9 && p <= 1.1 ? 'about category median' : `${f1(p)}× category median`;
 const svLabel = r => `per ${f1(r.sv)} ${r.u}${r.svt ? ' (typical)' : ''}`;
 function labelRows(r) {
@@ -1126,22 +1138,21 @@ function renderP(id) {
   sel = id; drawDots(); closeDrop(); swapOpen = false;
   const kp = r.ok ? `<div class="kpis"><div class="${r.pct >= 50 ? 'lean' : ''}"><b>${Math.round(r.pct)}%</b><span>calories from protein · ${grade(r.pct)}</span></div>
       <div><b>${r.c10 ? inr(r.c10) : '—'}</b><span>per 10 g protein${r.prem != null ? ` · ${premTxt(r.prem)}` : ''}</span></div>
-      <div><b>${r.sc ?? '—'}</b><span>lean score${r.est ? ' (est.)' : ''}</span></div></div>` : (r.part ? `<div class="warnbox">The brand states ${f1(r.n.pro)} g protein per 100 ${esc(r.u)} in text, but its calories are only printed on a pack image, so it can't be scored yet.</div>` : `<div class="warnbox">This product's nutrition label couldn't be read, so it isn't scored. Price and links are below.</div>`);
+      <div><b>${r.sc ?? '—'}</b><span>lean score${r.est ? ' (est.)' : ''}</span></div></div>` : (r.part ? `<div class="warnbox n">Only the protein figure (${f1(r.n.pro)} g per 100 ${esc(r.u)}) is published for this product. Without calories we can\u2019t score it yet.</div>` : `<div class="warnbox n">We haven\u2019t found a readable nutrition label for this product yet, so it isn\u2019t scored. Price and links are below.</div>`);
   const lab = r.ok ? `<div class="lab"><h3>Nutrition</h3><table><thead><tr><th></th><th>per 100 ${esc(r.u)}</th><th>${esc(svLabel(r))}</th></tr></thead><tbody>${labelRows(r)}</tbody></table>
-      <div class="foot">${r.ns ? 'Source: ' + esc(r.ns) + '. ' : ''}${r.svt ? 'Serving size not printed; a typical serve for this category is used.' : ''}</div></div>` : '';
+      <div class="foot">${srcTxt(r.ns) ? 'Source: ' + esc(srcTxt(r.ns)) + '. ' : ''}${r.svt ? 'Serving size not printed; a typical serve for this category is used.' : ''}</div></div>` : '';
   const offs = r.offs || []; const seen = new Set(offs.map(o => o.p));
   const buy = offs.map((o, i) => `<div class="buy ${i === 0 ? 'best' : ''}"><div class="pl">${esc(o.p)}${i === 0 && offs.length > 1 ? '<span class="tag">Best value</span>' : ''}<small>${inr(o.pr)} for ${f1(o.sz)} ${esc(r.u)}${o.mrp && o.mrp > o.pr ? ` · MRP ${inr(o.mrp)}` : ''} · ${inr(o.per)} per 100 ${esc(r.u)}</small></div>${o.url ? `<a href="${esc(o.url)}" target="_blank" rel="noopener">Open</a>` : ''}</div>`).join('')
     + (r.w || []).filter(w => !seen.has(w.p) && w.url).map(w => `<div class="buy"><div class="pl">${esc(w.p)}<small>${w.k === 'search' ? 'Listed here; price not captured' : 'Price not captured'}</small></div><a href="${esc(w.url)}" target="_blank" rel="noopener">${w.k === 'search' ? 'Search' : 'Open'}</a></div>`).join('');
   const alts = r.ok ? P.filter(x => x.c === r.c && x.ok && x.id !== r.id && x.c10 && x.pct >= r.pct && (!r.c10 || x.c10 < r.c10 * 0.85)).sort(SORTS.sc).slice(0, 3) : [];
-  const facts = [['Protein source', r.ps_src], ['Sweetener', r.sw], ['Ingredients and claims', r.cl], ['Data note', r.fl]].filter(x => x[1]);
-  const issues = (r.iss || []).map(i => `<div class="warnbox">${esc(i)}</div>`).join('');
-  const notes = (r.notes || []).map(i => `<div class="warnbox n">${esc(i)}</div>`).join('');
+  const facts = [['Protein source', r.ps_src], ['Sweetener', r.sw], ['Ingredients and claims', r.cl]].filter(x => x[1] && !/^none listed$/i.test(x[1]));
+  const issues = r.ok ? (r.iss || []).filter(i => ISS_TXT[i]).map(i => `<div class="warnbox n">${esc(ISS_TXT[i])}</div>`).join('') : '';
   const tags = [r.nv ? 'Non-veg' : 'Veg', r.c, r.pr === 'cook' ? 'Kitchen staple' : 'Ready to eat', ...(r.tg || [])];
   const swb = r.ok ? `<button class="swapbtn" type="button" data-swap="${esc(r.id)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h11l-3-3M17 17H6l3 3"/></svg>Find a leaner swap for this</button>` : '';
   $('#dbody').innerHTML = `<div class="dart" style="margin:-20px -22px 18px">${art(r, 1)}${photo(r)}</div>
     <div class="br">${esc(r.b)}</div><h2>${esc(r.nm)}</h2>${r.v ? `<div class="mute">${esc(r.v)}</div>` : ''}
     <div class="tags">${tags.map(t => `<span>${esc(t[0].toUpperCase() + t.slice(1))}</span>`).join('')}</div>
-    ${kp}${swb}${issues}${notes}${lab}
+    ${kp}${swb}${issues}${lab}
     <h4>Where to buy</h4>${buy || '<p class="mute">No listing captured yet.</p>'}
     ${alts.length ? `<h4>Same category, more protein per rupee</h4><div class="alts alts-b">${alts.map(cardFor).join('')}</div>` : ''}
     ${facts.length ? `<h4>Details</h4><dl class="facts">${facts.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl>` : ''}
