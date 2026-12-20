@@ -47,11 +47,6 @@ header{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:1px s
 .logo i{display:block;width:20px;height:20px;background:var(--acc);border:3px solid var(--ink);border-radius:5px}
 .logo a{text-decoration:none}
 .mark{border:0;background:none;padding:6px;margin:-6px -3px -6px -6px;cursor:pointer;display:block;-webkit-tap-highlight-color:transparent}
-#cdpick{position:absolute;left:0;top:calc(100% + 12px);z-index:50;background:var(--bg);border:1px solid var(--line);border-radius:18px;box-shadow:0 18px 40px rgb(0 0 0/.16);padding:8px;width:250px;font-size:14.5px;font-weight:400;font-stretch:100%;letter-spacing:0}
-#cdpick b{display:block;padding:4px 8px 6px;font-size:12.5px;color:var(--mute);font-weight:600}
-#cdpick button{display:block;width:100%;border:0;background:none;padding:9px 8px;border-radius:8px;cursor:pointer;text-align:left}
-#cdpick button:hover{background:var(--soft)}
-#cdpick button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .sbox{position:relative;max-width:640px;width:100%;justify-self:center}
 .sbox input{width:100%;height:46px;border:1px solid var(--gline);background:light-dark(rgb(0 0 0/.045),rgb(255 255 255/.08));border-radius:999px;padding:0 18px 0 44px;font-size:16px;outline:none}
 .sbox input:focus{border-color:var(--ink);background:var(--bg)}
@@ -101,8 +96,7 @@ header{will-change:transform}
 </style>
 <header class="band"><div class="wrap">
   <div class="hrow">
-    <div class="logo"><button class="mark" id="mark" type="button" aria-label="Card style" aria-haspopup="true" aria-expanded="false"><i></i></button><a href="#top">Calorie Paglu</a>
-      <div id="cdpick" hidden><b>Card style · preview only</b><button data-cd="cur">Current cards</button><button data-cd="b">B · Photo tile, numbers first</button><button data-cd="e">E · Mini nutrition label</button></div></div>
+    <div class="logo"><i aria-hidden="true"></i><a href="#top">Calorie Paglu</a></div>
     <div class="sbox">
       <svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg>
       <input type="search" id="q" placeholder="Try “chocolate bar under 200 kcal”" aria-label="Search products" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="drop">
@@ -292,6 +286,9 @@ header{will-change:transform}
 .pb .hd em{margin-left:auto;font-size:11px}
 .pb .mt{flex:none;height:7px}
 .pb .l2{font-size:13px;margin-top:2px}.pb .l3{font-size:13px}
+.vd{position:absolute;left:8px;bottom:8px;display:flex;border:1.5px solid var(--ink);border-radius:7px;overflow:hidden;font-size:11.5px;font-weight:700;line-height:1.5;background:var(--card)}
+.vd i{font-style:normal;padding:1px 7px;white-space:nowrap}.vd i+i{border-left:1.5px solid var(--ink)}
+.vd .g3{background:var(--card)}.k1{background:var(--ink);color:var(--acc)}.k2{background:var(--card)}.k3{background:var(--card);color:var(--mute)}
 .grid.cd-e{grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px}
 .pe{display:flex;flex-direction:column;border:2px solid var(--ink);border-radius:6px;padding:8px 10px 10px;background:var(--card)}
 .pe:hover{box-shadow:0 8px 20px rgb(0 0 0/.1)}
@@ -373,6 +370,7 @@ header{will-change:transform}
 .scale div:nth-child(3)::before{background:color-mix(in srgb,var(--bg) 80%,transparent)}
 .scale div:nth-child(4)::before{background:var(--acc)}
 .scale b{display:block}
+.scale.pz{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:14px}.scale.pz div:nth-child(3)::before{background:var(--acc)}
 .notes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:36px;font-size:15px;opacity:.85}
 .notes p{margin:0}
 @media(max-width:760px){.rules,.notes{grid-template-columns:minmax(0,1fr)}.scale{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:12px}}
@@ -386,7 +384,10 @@ footer{padding-block:24px;font-size:14px;color:var(--mute)}
     <div><h3>Lean score, out of 100</h3><p>60% protein share (full marks at 50% of calories from protein) and 40% price (full marks at ₹4 per 10 g, zero at ₹40). Where no price was found, the category median stands in and the score is marked as estimated.</p></div>
   </div>
   <div class="scale" aria-label="Protein share grades">
-    <div><b>Calorie-heavy</b>under 20%</div><div><b>Fair</b>20–35%</div><div><b>Strong</b>35–50%</div><div><b>Lean</b>50% and up</div>
+    <div><b>Heavy</b>under 20%</div><div><b>Fair</b>20–35%</div><div><b>Strong</b>35–50%</div><div><b>Lean</b>50% and up</div>
+  </div>
+  <div class="scale pz" aria-label="Price grades">
+    <div><b>Costly</b>over ₹6 per 1g protein</div><div><b>Okay</b>₹3–6 per 1g protein</div><div><b>Cheap</b>₹3 or less per 1g protein</div>
   </div>
   <div class="notes">
     <p>Built from two research sets compiled in December 2026, plus a third pass of 112 products from brand websites and new launches. 143 products appeared in both of the first two sets. Where both had a label, 49 agreed and 24 disagreed, usually because one copy recorded per-serving figures as per-100 g; we kept the panel whose protein, carbs and fat add up to its calories. Pack sizes of the same product are grouped.</p>
@@ -545,7 +546,7 @@ const inr = v => '₹' + (v >= 100 ? Math.round(v).toLocaleString('en-IN') : (Ma
 const inr0 = v => '₹' + Math.round(v).toLocaleString('en-IN');
 const f1 = v => (Math.round(v * 10) / 10).toLocaleString('en-IN');
 const nf = v => v.toLocaleString('en-IN');
-const grade = p => p >= 50 ? 'Lean' : p >= 35 ? 'Strong' : p >= 20 ? 'Fair' : 'Calorie-heavy';
+const grade = p => p >= 50 ? 'Lean' : p >= 35 ? 'Strong' : p >= 20 ? 'Fair' : 'Heavy';
 
 /* ---------- pack art ---------- */
 const FC = {chocolate:'#6b3e26', coffee:'#4b3527', peanut:'#c98b4a', caramel:'#d99b36', berry:'#e2507c', tropical:'#f2a22b', nut:'#b48a5c', vanilla:'#f0dfb8', masala:'#e4572e', date:'#8a4b2e', plain:'#e3e8ec'};
@@ -765,15 +766,6 @@ function apply(keep) {
 }
 
 /* ---------- cards ---------- */
-function card(r) {
-  const best = r.offs && r.offs[0];
-  const pill = r.ok ? `<span class="pill ${r.pct >= 50 ? 'lean' : ''}">${Math.round(r.pct)}% protein</span>` : `<span class="pill nl">${r.part ? 'Calories not published' : 'No label data'}</span>`;
-  const priceW = r.prem >= 1.6 ? ' w' : '';
-  return `<button class="card" data-pid="${esc(r.id)}" type="button"><div class="art">${art(r)}${photo(r)}${pill}${r.nw ? '<span class="new">New</span>' : ''}<span class="ci">${II}</span></div>
-    <div class="bd"><div class="br"><i class="vm${r.nv ? ' nv' : ''}" title="${r.nv ? 'Non-veg' : 'Veg'}"></i>${esc(r.b)}</div><div class="nm">${esc(r.nm)}</div><div class="vr">${esc(r.v || '')}</div>
-    <div class="stats">${r.ok ? `<div><b>${f1(r.ps)} g</b><small>protein</small></div><div><b>${Math.round(r.ks)}</b><small>kcal</small></div>` : (r.part ? `<div><b>${f1(r.n.pro)} g</b><small>protein /100 g</small></div>` : '<div><b>—</b><small>protein</small></div>') + '<div><b>—</b><small>kcal</small></div>'}<div class="${priceW}"><b>${r.c10 ? inr0(r.c10) : '—'}</b><small>per 10 g</small></div></div>
-    <div class="ft">${best ? `<b>${inr0(best.pr)}</b> on ${esc(best.p)}${r.plist.length > 1 ? ` · +${r.plist.length - 1} more` : ''}` : (r.plist.length ? 'On ' + esc(r.plist.slice(0, 2).join(', ')) : 'No listing found')}</div></div></button>`;
-}
 const II = `<svg class="ii" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v5.5M12 7.6v.01"/></svg>`;
 const pserv = r => r.ok && r.ppu ? r.ppu * r.sv / 100 : null;
 const perW = r => r.c === 'Bars' ? 'a bar' : 'a serving';
@@ -781,28 +773,20 @@ const gcls = p => p >= 50 ? 'g1' : p >= 35 ? 'g2' : 'g3';
 const meter = p => `<span class="mt"><i style="width:${Math.max(0, Math.min(100, p)).toFixed(0)}%"></i></span>`;
 const thumb = (r, c = '') => `<span class="th ${c}">${art(r)}${photo(r)}</span>`;
 const vmark = r => `<i class="vm${r.nv ? ' nv' : ''}" title="${r.nv ? 'Non-veg' : 'Veg'}"></i>`;
-const priceTxt = r => { const p = pserv(r); return p ? `<b>${inr0(p)}</b> ${perW(r)}` : '<span class="mute">price not found</span>'; };
 const noLab = r => r.part ? `${f1(r.n.pro)} g protein per 100 ${esc(r.u)} · calories not published` : 'Nutrition label not readable';
-const CDS = ['cur', 'b', 'e'];
-let CD = 'cur';
-try { const u = new URLSearchParams(location.search).get('cards'); const s = localStorage.getItem('leanidx-card'); CD = CDS.includes(u) ? u : CDS.includes(s) ? s : 'cur'; } catch (e) {}
+// cost word: what a gram of protein costs, ₹3 and ₹6 per g as the cut-offs (c10 is per 10 g)
+const cword = r => !r.c10 ? null : r.c10 <= 30 ? ['Cheap', 'k1'] : r.c10 <= 60 ? ['Okay', 'k2'] : ['Costly', 'k3'];
+const perG = r => r.c10 ? `<b>${inr(r.c10 / 10)}</b> per 1g protein` : '<span class="mute">price not found</span>';
+// two-word verdict on the photo: protein share word, then cost word
+const verdict = r => { if (!r.ok) return ''; const c = cword(r); return `<span class="vd"><i class="${gcls(r.pct)}">${grade(r.pct)}</i>${c ? `<i class="${c[1]}">${c[0]}</i>` : ''}</span>`; };
 function cardFor(r) {
-  if (CD === 'cur') return card(r);
   const id = esc(r.id), nm = `${esc(r.b)} · ${esc(r.nm)}`, p = r.ok ? Math.round(r.pct) : null;
-  if (CD === 'b') return `<button class="pc pb" data-pid="${id}" type="button"><span class="art pi">${art(r)}${photo(r)}<span class="ci">${II}</span>${r.nw ? '<span class="new">New</span>' : ''}</span><span class="tx"><small class="n">${vmark(r)}${nm}</small>${r.ok
-      ? `<span class="hd"><b>${p}%</b><span>protein</span><em class="gp ${gcls(r.pct)}">${grade(r.pct)}</em></span>${meter(r.pct)}<span class="l2"><b>${f1(r.ps)} g</b> protein · <b>${Math.round(r.ks)}</b> kcal</span><span class="l3">${priceTxt(r)}</span>`
+  return `<button class="pc pb" data-pid="${id}" type="button"><span class="art pi">${art(r)}${photo(r)}<span class="ci">${II}</span>${r.nw ? '<span class="new">New</span>' : ''}${verdict(r)}</span><span class="tx"><small class="n">${vmark(r)}${nm}</small>${r.ok
+      ? `<span class="hd"><b>${p}%</b><span>protein</span></span>${meter(r.pct)}<span class="l2"><b>${f1(r.ps)} g</b> protein · <b>${Math.round(r.ks)}</b> kcal</span><span class="l3">${perG(r)}</span>`
       : `<span class="l2 mute">${noLab(r)}</span>`}</span></button>`;
-  return `<button class="pc pe" data-pid="${id}" type="button"><span class="top">${thumb(r)}${II}</span><small class="n">${vmark(r)}${nm}</small><span class="lh">Per ${r.c === 'Bars' ? 'bar' : 'serving'}</span>${r.ok
-      ? `<span class="rw"><b>Protein</b><b>${f1(r.ps)} g</b></span><span class="rw b3"><span>Calories</span><b>${Math.round(r.ks)}</b></span><span class="rw"><span>Protein share</span><b class="hl ${gcls(r.pct)}">${p}%</b></span><span class="rw"><span>Price</span><b>${pserv(r) ? inr0(pserv(r)) : '—'}</b></span>`
-      : `<span class="rw mute" style="font-size:12.5px">${noLab(r)}</span>`}</button>`;
-}
-function setCD(v) {
-  CD = CDS.includes(v) ? v : 'cur'; try { localStorage.setItem('leanidx-card', CD); } catch (e) {}
-  document.querySelectorAll('#cdpick [data-cd]').forEach(b => b.setAttribute('aria-pressed', b.dataset.cd === CD));
-  renderList(); if (srOpen) renderSR();
 }
 function renderList() {
-  $('#list').className = 'grid cd-' + CD;
+  $('#list').className = 'grid cd-b';
   $('#list').innerHTML = filtered.length ? filtered.slice(0, shown).map(cardFor).join('') : `<p class="mute" style="grid-column:1/-1;padding:24px 0">Nothing matches. Try fewer words or clear a filter.</p>`;
   $('#more').style.display = filtered.length > shown ? '' : 'none';
   $('#more').textContent = `Show more (${nf(filtered.length - shown)} left)`;
@@ -1115,7 +1099,7 @@ function renderP(id) {
     <div class="tags">${tags.map(t => `<span>${esc(t[0].toUpperCase() + t.slice(1))}</span>`).join('')}</div>
     ${kp}${swb}${issues}${notes}${lab}
     <h4>Where to buy</h4>${buy || '<p class="mute">No listing captured yet.</p>'}
-    ${alts.length ? `<h4>Same category, more protein per rupee</h4><div class="alts alts-${CD}">${alts.map(cardFor).join('')}</div>` : ''}
+    ${alts.length ? `<h4>Same category, more protein per rupee</h4><div class="alts alts-b">${alts.map(cardFor).join('')}</div>` : ''}
     ${facts.length ? `<h4>Details</h4><dl class="facts">${facts.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl>` : ''}
     <p class="mute" style="font-size:13px;margin-top:24px">Checked ${esc(r.dt)}. ${r.im ? 'Photo from the retailer or brand listing.' : 'Photo not found yet.'} Prices change often; confirm on the platform before buying.</p>`;
 }
@@ -1211,7 +1195,7 @@ function searchAll(q) {
 }
 function renderSR() {
   const {list, shown} = SR;
-  $('#srlist').className = 'grid cd-' + CD;
+  $('#srlist').className = 'grid cd-b';
   $('#srlist').innerHTML = list.length ? list.slice(0, shown).map(cardFor).join('')
     : SR.q ? `<div style="grid-column:1/-1;padding:16px 0"><p class="mute" style="margin:0 0 10px">Nothing matches “${esc(SR.q)}”. Try fewer words, or one of these:</p><div class="hac" style="padding:0">${EX.map(x => `<button type="button" data-srex="${esc(x)}">${esc(x)}</button>`).join('')}</div></div>` : '';
   $('#srmore').style.display = list.length > shown ? '' : 'none';
@@ -1290,9 +1274,6 @@ $('#dclose').addEventListener('click', sheetBack);
 $('#scrim').addEventListener('click', sheetCloseAll);
 addEventListener('keydown', e => { if (e.key !== 'Escape') return; if (document.body.classList.contains('dopen')) sheetBack(); else if (fsOpen) closeFs(); else if (srOpen) closeSearch(); });
 addEventListener('hashchange', () => { const h = location.hash; if (fsOpen && h !== '#fullmap') { closeFs(true); return; } if (srOpen && h !== '#search' && !h.startsWith('#p-') && !h.startsWith('#swap')) { SH = []; closeSheetUI(); closeSearch(true); return; } if (history.state && history.state.sheet) return; if (h.startsWith('#p-') && byId[h.slice(3)]) sheetOpen({t: 'p', id: h.slice(3)}, {noPush: true}); else if (h.startsWith('#swap')) sheetOpen({t: 'swap', id: h.slice(6)}, {noPush: true}); });
-$('#mark').addEventListener('click', () => { const pk = $('#cdpick'); pk.hidden = !pk.hidden; $('#mark').setAttribute('aria-expanded', String(!pk.hidden)); });
-$('#cdpick').addEventListener('click', e => { const b = e.target.closest('[data-cd]'); if (!b) return; setCD(b.dataset.cd); $('#cdpick').hidden = true; $('#mark').setAttribute('aria-expanded', 'false'); goTo($('#browse')); });
-document.addEventListener('pointerdown', e => { if (!e.target.closest('.logo') && !$('#cdpick').hidden) { $('#cdpick').hidden = true; $('#mark').setAttribute('aria-expanded', 'false'); } });
 addEventListener('claude:export', e => e.detail.setRows('#list', filtered.map(r => ({
   Brand: r.b, Product: r.nm, Variant: r.v || '', Category: r.c, Diet: r.nv ? 'Non-veg' : 'Veg', Type: r.pr === 'cook' ? 'Kitchen staple' : 'Ready to eat',
   'Calories from protein (%)': r.ok ? Math.round(r.pct) : '', 'Protein per serving (g)': r.ok ? f1(r.ps) : '', 'Calories per serving': r.ok ? Math.round(r.ks) : '',
@@ -1315,7 +1296,7 @@ function setOff(v, anim) {
 }
 addEventListener('scroll', () => {
   const y = Math.max(0, scrollY), dy = y - lastY; lastY = y;
-  const busy = $('#drop').classList.contains('open') || !$('#cdpick').hidden || document.activeElement === $('#q');
+  const busy = $('#drop').classList.contains('open') || document.activeElement === $('#q');
   if (busy) { if (off) setOff(0, true); return; }
   setOff(Math.min(off + dy, y));
   clearTimeout(snapT);
@@ -1347,7 +1328,6 @@ async function load(saved) {
   for (const [c, a] of Object.entries(meds)) { a.sort((x, y) => x - y); if (a.length >= 3) MED[c] = a.length % 2 ? a[(a.length - 1) / 2] : (a[a.length / 2 - 1] + a[a.length / 2]) / 2; }
   $('#loading').remove();
   $('#q').value = S.q;
-  document.querySelectorAll('#cdpick [data-cd]').forEach(b => b.setAttribute('aria-pressed', b.dataset.cd === CD));
   renderControls(); apply(); drawMap();
   const hh = location.hash;
   if (hh.startsWith('#p-') && byId[hh.slice(3)]) sheetOpen({t: 'p', id: hh.slice(3)}, {noPush: true}); else if (hh.startsWith('#swap')) sheetOpen({t: 'swap', id: hh.slice(6)}, {noPush: true}); else if (hh === '#search' || hh === '#fullmap') history.replaceState(null, '', location.pathname + location.search);
