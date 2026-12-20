@@ -286,8 +286,9 @@ header{will-change:transform}
 .pb .hd em{margin-left:auto;font-size:11px}
 .pb .mt{flex:none;height:7px}
 .pb .l2{font-size:13px;margin-top:2px}.pb .l3{font-size:13px}
-.vd{position:absolute;left:8px;bottom:8px;display:flex;gap:2px;padding:2px;border-radius:8px;background:#fff;box-shadow:0 1px 5px rgb(0 0 0/.22);font-size:11.5px;font-weight:700;line-height:1.5}
-.vd i{font-style:normal;padding:1px 7px;border-radius:6px;white-space:nowrap;color:#fff}
+.vd{position:absolute;left:6px;bottom:6px;max-width:calc(100% - 12px);display:flex;flex-wrap:wrap;gap:2px;padding:2px;border-radius:8px;background:#fff;box-shadow:0 1px 5px rgb(0 0 0/.22);font-size:11px;font-weight:700;line-height:1.5}
+.vd i{font-style:normal;padding:1px 6px;border-radius:6px;white-space:nowrap;color:#fff}
+@media(max-width:380px){.vd{font-size:10px;padding:1.5px;gap:1.5px;left:5px;bottom:5px;max-width:calc(100% - 10px)}.vd i{padding:1px 4.5px}}
 .vg{background:#15803d}.vb{background:#1d4ed8}.va{background:#f5b700;color:#1c1917!important}.vr{background:#c2410c}
 .grid.cd-e{grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px}
 .pe{display:flex;flex-direction:column;border:2px solid var(--ink);border-radius:6px;padding:8px 10px 10px;background:var(--card)}
@@ -363,11 +364,11 @@ header{will-change:transform}
 .rules div{border-top:3px solid var(--acc);padding-top:14px}
 .rules h3{font-size:19px;margin-bottom:8px}
 .rules p{margin:0;font-size:15.5px;opacity:.85}
-.scale{display:grid;grid-template-columns:20fr 15fr 15fr 50fr;margin-top:32px;font-size:14px}
+.scale{display:grid;grid-template-columns:20fr 15fr 65fr;margin-top:32px;font-size:14px}
 .scale div{padding:10px 10px 0;border-left:1px solid color-mix(in srgb,var(--bg) 40%,transparent)}
 .scale div::before{content:"";display:block;height:12px;margin:-10px -10px 10px;background:color-mix(in srgb,var(--bg) 25%,transparent)}
 .scale div:nth-child(2)::before{background:color-mix(in srgb,var(--bg) 50%,transparent)}
-.scale div:nth-child(3)::before{background:color-mix(in srgb,var(--bg) 80%,transparent)}
+.scale div:nth-child(3)::before{background:var(--acc)}
 .scale div:nth-child(4)::before{background:var(--acc)}
 .scale b{display:block}
 .scale.pz{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:14px}.scale.pz div:nth-child(3)::before{background:var(--acc)}
@@ -384,10 +385,10 @@ footer{padding-block:24px;font-size:14px;color:var(--mute)}
     <div><h3>Lean score, out of 100</h3><p>60% protein share (full marks at 50% of calories from protein) and 40% price (full marks at ₹4 per 10 g, zero at ₹40). Where no price was found, the category median stands in and the score is marked as estimated.</p></div>
   </div>
   <div class="scale" aria-label="Protein share grades">
-    <div><b>Heavy</b>under 20%</div><div><b>Fair</b>20–35%</div><div><b>Strong</b>35–50%</div><div><b>Lean</b>50% and up</div>
+    <div><b>Low protein</b>under 20% of calories</div><div><b>Mid protein</b>20–35%</div><div><b>High protein</b>35% and up</div>
   </div>
   <div class="scale pz" aria-label="Price grades">
-    <div><b>Costly</b>over ₹6 per 1g protein</div><div><b>Okay</b>₹3–6 per 1g protein</div><div><b>Cheap</b>₹3 or less per 1g protein</div>
+    <div><b>Costly</b>over ₹6 per 1g protein</div><div><b>Mid-price</b>₹3–6 per 1g protein</div><div><b>Cheap</b>₹3 or less per 1g protein</div>
   </div>
   <div class="notes">
     <p>Built from two research sets compiled in December 2026, plus a third pass of 112 products from brand websites and new launches. 143 products appeared in both of the first two sets. Where both had a label, 49 agreed and 24 disagreed, usually because one copy recorded per-serving figures as per-100 g; we kept the panel whose protein, carbs and fat add up to its calories. Pack sizes of the same product are grouped.</p>
@@ -546,7 +547,7 @@ const inr = v => '₹' + (v >= 100 ? Math.round(v).toLocaleString('en-IN') : (Ma
 const inr0 = v => '₹' + Math.round(v).toLocaleString('en-IN');
 const f1 = v => (Math.round(v * 10) / 10).toLocaleString('en-IN');
 const nf = v => v.toLocaleString('en-IN');
-const grade = p => p >= 50 ? 'Lean' : p >= 35 ? 'Strong' : p >= 20 ? 'Fair' : 'Heavy';
+const grade = p => p >= 35 ? 'High protein' : p >= 20 ? 'Mid protein' : 'Low protein';
 
 /* ---------- pack art ---------- */
 const FC = {chocolate:'#6b3e26', coffee:'#4b3527', peanut:'#c98b4a', caramel:'#d99b36', berry:'#e2507c', tropical:'#f2a22b', nut:'#b48a5c', vanilla:'#f0dfb8', masala:'#e4572e', date:'#8a4b2e', plain:'#e3e8ec'};
@@ -775,11 +776,11 @@ const thumb = (r, c = '') => `<span class="th ${c}">${art(r)}${photo(r)}</span>`
 const vmark = r => `<i class="vm${r.nv ? ' nv' : ''}" title="${r.nv ? 'Non-veg' : 'Veg'}"></i>`;
 const noLab = r => r.part ? `${f1(r.n.pro)} g protein per 100 ${esc(r.u)} · calories not published` : 'Nutrition label not readable';
 // cost word: what a gram of protein costs, ₹3 and ₹6 per g as the cut-offs (c10 is per 10 g)
-const cword = r => !r.c10 ? null : r.c10 <= 30 ? ['Cheap', 'k1'] : r.c10 <= 60 ? ['Okay', 'k2'] : ['Costly', 'k3'];
+const cword = r => !r.c10 ? null : r.c10 <= 30 ? ['Cheap', 'k1'] : r.c10 <= 60 ? ['Mid-price', 'k2'] : ['Costly', 'k3'];
 const perG = r => r.c10 ? `<b>${inr(r.c10 / 10)}</b> per 1g protein` : '<span class="mute">price not found</span>';
 // two-word verdict on the photo: protein share word, then cost word
-// signal colours: green good, blue fairly good, amber middle, red-orange poor
-const VC = {Lean: 'vg', Strong: 'vb', Fair: 'va', Heavy: 'vr', Cheap: 'vg', Okay: 'va', Costly: 'vr'};
+// signal colours: green good, amber middle, red-orange poor
+const VC = {'High protein': 'vg', 'Mid protein': 'va', 'Low protein': 'vr', Cheap: 'vg', 'Mid-price': 'va', Costly: 'vr'};
 const verdict = r => { if (!r.ok) return ''; const g = grade(r.pct), c = cword(r); return `<span class="vd"><i class="${VC[g]}">${g}</i>${c ? `<i class="${VC[c[0]]}">${c[0]}</i>` : ''}</span>`; };
 function cardFor(r) {
   const id = esc(r.id), nm = `${esc(r.b)} · ${esc(r.nm)}`, p = r.ok ? Math.round(r.pct) : null;
