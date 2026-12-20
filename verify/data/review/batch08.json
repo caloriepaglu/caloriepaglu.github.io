@@ -1,0 +1,261 @@
+[
+ {
+  "id": "a1328",
+  "brand": "MuscleBlaze",
+  "name": "High Protein Oats",
+  "variant": "Banana",
+  "unit": "g",
+  "serving": 50.0,
+  "ours_per100": {
+   "pro": 27.0,
+   "kcal": 367.18,
+   "carb": 56.53,
+   "sug": 16.75,
+   "asug": 9.0,
+   "fat": 6.34,
+   "sfat": 1.02,
+   "fib": 12.0
+  },
+  "label_image_files": [
+   "verify/data/img/f68ffe44f57eca7e62a3.png"
+  ],
+  "label_image_urls": [
+   "https://img10.hkrtcdn.com/46096/prd_4609529-MuscleBlaze-High-Protein-Oats-1-kg-Banana-Strawberry_o.jpg"
+  ],
+  "page_text": null,
+  "listing": "https://www.muscleblaze.com/sv/muscleblaze-high-protein-oats/SP-98284?navKey=VRNT-291757",
+  "ocr_disagrees_on": [
+   "numbers look like ours x 9.26"
+  ]
+ },
+ {
+  "id": "a1329",
+  "brand": "MuscleBlaze",
+  "name": "High Protein Oats",
+  "variant": "Strawberry",
+  "unit": "g",
+  "serving": 50.0,
+  "ours_per100": {
+   "pro": 27.0,
+   "kcal": 367.18,
+   "carb": 56.53,
+   "sug": 16.75,
+   "asug": 9.0,
+   "fat": 6.34,
+   "sfat": 1.02,
+   "fib": 12.0
+  },
+  "label_image_files": [
+   "verify/data/img/f68ffe44f57eca7e62a3.png"
+  ],
+  "label_image_urls": [
+   "https://img10.hkrtcdn.com/46096/prd_4609529-MuscleBlaze-High-Protein-Oats-1-kg-Banana-Strawberry_o.jpg"
+  ],
+  "page_text": null,
+  "listing": "https://www.muscleblaze.com/sv/muscleblaze-high-protein-oats/SP-98284?navKey=VRNT-291757",
+  "ocr_disagrees_on": [
+   "numbers look like ours x 9.26"
+  ]
+ },
+ {
+  "id": "a1330",
+  "brand": "MuscleBlaze",
+  "name": "High Protein Oats",
+  "variant": "Cocoa Rich Chocolate",
+  "unit": "g",
+  "serving": 50.0,
+  "ours_per100": {
+   "pro": 26.0,
+   "kcal": 368.91,
+   "carb": 55.55,
+   "sug": 11.49,
+   "asug": 5.19,
+   "fat": 7.45,
+   "sfat": 1.5,
+   "fib": 12.17
+  },
+  "label_image_files": [
+   "verify/data/img/92771908ed6b161492df.png"
+  ],
+  "label_image_urls": [
+   "https://img10.hkrtcdn.com/43608/prd_4360799-MuscleBlaze-High-Protein-Oats-1-kg-Cocoa-Rich-Chocolate_o.jpg"
+  ],
+  "page_text": null,
+  "listing": "https://www.muscleblaze.com/sv/muscleblaze-high-protein-oats/SP-98284?navKey=VRNT-282927",
+  "ocr_disagrees_on": [
+   "numbers look like ours x 1.00"
+  ]
+ },
+ {
+  "id": "a1341",
+  "brand": "MuscleBlaze",
+  "name": "High Protein Oats Special Naruto Edition",
+  "variant": "Cocoa Rich Chocolate",
+  "unit": "g",
+  "serving": 50.0,
+  "ours_per100": {
+   "pro": 26.0,
+   "kcal": 368.91,
+   "carb": 55.55,
+   "sug": 11.49,
+   "asug": 5.19,
+   "fat": 7.45,
+   "sfat": 1.5,
+   "fib": 12.17
+  },
+  "label_image_files": [
+   "verify/data/img/964d0a83a1646681c117.png"
+  ],
+  "label_image_urls": [
+   "https://img10.hkrtcdn.com/47109/prd_4710819-MuscleBlaze-High-Protein-Oats-1-kg-Cocoa-Rich-Chocolate-Special-Naruto-Edition_o.jpg"
+  ],
+  "page_text": null,
+  "listing": "https://www.muscleblaze.com/sv/muscleblaze-high-protein-oats/SP-98284?navKey=VRNT-295559",
+  "ocr_disagrees_on": [
+   "numbers look like ours x 1.00"
+  ]
+ },
+ {
+  "id": "a1394",
+  "brand": "Alpino",
+  "name": "High Protein Muesli",
+  "variant": "Dark Chocolate",
+  "unit": "g",
+  "serving": 40,
+  "ours_per100": {
+   "pro": 25.0,
+   "kcal": 421.79,
+   "carb": 64.8,
+   "sug": 17.0,
+   "asug": 10.0,
+   "fat": 9.41,
+   "sfat": 3.2,
+   "fib": 11.25
+  },
+  "label_image_files": [
+   "verify/data/img/3641a6abf354b4674e95.png"
+  ],
+  "label_image_urls": [
+   "https://cdn.shopify.com/s/files/1/0520/1572/6762/files/HM-DC-1000_Back.webp?v=1791978010"
+  ],
+  "page_text": null,
+  "listing": "https://alpino.store/products/high-protein-muesli-dark-chocolate-v2",
+  "ocr_disagrees_on": [
+   "numbers look like ours x 1.00"
+  ]
+ },
+ {
+  "id": "a1395",
+  "brand": "Alpino",
+  "name": "High Protein Super Muesli",
+  "variant": "Cold Coffee",
+  "unit": "g",
+  "serving": 40,
+  "ours_per100": {
+   "pro": 24.0,
+   "kcal": 428.0,
+   "carb": 59.0,
+   "sug": 15.0,
+   "asug": 10.0,
+   "fat": 12.53,
+   "sfat": 4.3,
+   "fib": 8.5
+  },
+  "label_image_files": [
+   "verify/data/img/dc9b274003fea12f5cb0.png"
+  ],
+  "label_image_urls": [
+   "https://cdn.shopify.com/s/files/1/0520/1572/6762/files/02_-_1kg_64c36a4c-4c5a-4c20-9967-426f9a760c40.webp?v=1779180255"
+  ],
+  "page_text": null,
+  "listing": "https://alpino.store/products/coffee-lovers-breakfast-combo-oats-muesli-protein-powder",
+  "ocr_disagrees_on": [
+   "numbers look like ours x 0.08"
+  ]
+ },
+ {
+  "id": "a1396",
+  "brand": "Alpino",
+  "name": "High Protein Super Muesli",
+  "variant": "Fruit & Nuts",
+  "unit": "g",
+  "serving": 40,
+  "ours_per100": {
+   "pro": 12.0,
+   "kcal": 383.0,
+   "carb": 75.56,
+   "sug": 16.54,
+   "asug": 8.1,
+   "fat": 6.5,
+   "sfat": 1.6,
+   "fib": 12.76
+  },
+  "label_image_files": [
+   "verify/data/img/63dcc57e035f9dd1a20b.png"
+  ],
+  "label_image_urls": [
+   "https://cdn.shopify.com/s/files/1/0520/1572/6762/files/02_501207e1-6c42-41c7-b701-7aad34fcf392.webp?v=1779207861"
+  ],
+  "page_text": null,
+  "listing": "https://alpino.store/products/super-muesli-fruit-nuts",
+  "ocr_disagrees_on": [
+   "numbers look like ours x 0.13"
+  ]
+ },
+ {
+  "id": "b6",
+  "brand": "The Whole Truth",
+  "name": "Cocoa Cranberry Fudge Bar",
+  "variant": null,
+  "unit": "g",
+  "serving": 52.0,
+  "ours_per100": {
+   "pro": 23.46,
+   "kcal": 486.92,
+   "carb": 38.27,
+   "sug": 20.96,
+   "asug": 0.0,
+   "fat": 26.71,
+   "fib": 6.35
+  },
+  "label_image_files": [
+   "verify/data/img/bc41dbe77b4dd5cd2ed1.png"
+  ],
+  "label_image_urls": [
+   "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/NI_CATALOG/IMAGES/CIW/2026/8/24/3915efa5-2c63-4576-9d99-4b311598161b_6394_2.png"
+  ],
+  "page_text": null,
+  "listing": "https://instamart.in/p/the-whole-truth-cocoa-cranberry-fudge-bar-NQ0HL72FLD",
+  "ocr_disagrees_on": [
+   "numbers look like ours x 0.13"
+  ]
+ },
+ {
+  "id": "b24",
+  "brand": "Yoga Bar",
+  "name": "10g Protein Bar",
+  "variant": "Dark Choco Chip",
+  "unit": "g",
+  "serving": 50.0,
+  "ours_per100": {
+   "pro": 21.8,
+   "kcal": 398.0,
+   "carb": 53.8,
+   "sug": 42.8,
+   "asug": 2.0,
+   "fat": 10.6,
+   "fib": 7.6
+  },
+  "label_image_files": [
+   "verify/data/img/b139479e10f57df06f27.png"
+  ],
+  "label_image_urls": [
+   "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/NI_CATALOG/IMAGES/CIW/2026/2/28/cd50971d-11f4-4152-9966-0cae485a679e_48665_2.png"
+  ],
+  "page_text": null,
+  "listing": "https://instamart.in/p/yogabar-10g-protein-dark-choco-chip-protein-bar-CPOW7DBAK4",
+  "ocr_disagrees_on": [
+   "numbers look like ours x 0.14"
+  ]
+ }
+]

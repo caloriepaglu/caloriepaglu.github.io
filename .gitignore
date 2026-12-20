@@ -1,2 +1,8 @@
 .venv/
 __pycache__/
+# verification cache: big or reproducible. Keep only the label match and the agents' review results.
+verify/data/*
+!verify/data/label_match.json
+!verify/data/review/
+verify/data/review/*
+!verify/data/review/*.json

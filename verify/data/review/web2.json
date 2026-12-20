@@ -1,0 +1,588 @@
+[
+ {
+  "id": "a894",
+  "brand": "Yoga Bar",
+  "name": "10g Protein Shake - Cold Coffee",
+  "variant": null,
+  "unit": "ml",
+  "serving": 180.0,
+  "ours_per100": {
+   "pro": 5.6,
+   "kcal": 74.0,
+   "carb": 12.0,
+   "sug": 5.6,
+   "asug": 0.0,
+   "fat": 1.8,
+   "sfat": 1.2,
+   "fib": 1.3
+  },
+  "our_note_on_source": "pack image (retailer listing)",
+  "known_links": []
+ },
+ {
+  "id": "a930",
+  "brand": "SUPR",
+  "name": "Water (24g protein)",
+  "variant": "Grape",
+  "unit": "ml",
+  "serving": 330.0,
+  "ours_per100": {
+   "pro": 7.27,
+   "kcal": 39.39,
+   "carb": 0.3,
+   "sug": 0.0,
+   "asug": 0.0,
+   "fat": 0.0,
+   "sfat": 0.0,
+   "fib": 0.0
+  },
+  "our_note_on_source": "pack image (retailer listing)",
+  "known_links": [
+   "https://www.1mg.com/otc/supr-water-24gm-of-protein-grape-otc1092414",
+   "https://www.stack3d.com/2025/08/introducing-indias-supr-water/"
+  ]
+ },
+ {
+  "id": "a931",
+  "brand": "SUPR",
+  "name": "Water (24g protein)",
+  "variant": "Lemonade",
+  "unit": "ml",
+  "serving": 330.0,
+  "ours_per100": {
+   "pro": 7.27,
+   "kcal": 39.39,
+   "carb": 0.3,
+   "sug": 0.0,
+   "asug": 0.0,
+   "fat": 0.0,
+   "sfat": 0.0,
+   "fib": 0.0
+  },
+  "our_note_on_source": "pack image (retailer listing)",
+  "known_links": [
+   "https://www.1mg.com/otc/supr-water-24gm-of-protein-lemonade-otc1092413",
+   "https://www.stack3d.com/2025/08/introducing-indias-supr-water/"
+  ]
+ },
+ {
+  "id": "a937",
+  "brand": "Amul",
+  "name": "High Protein Milk",
+  "variant": "Vanilla flavoured, lactose free",
+  "unit": "ml",
+  "serving": 250.0,
+  "ours_per100": {
+   "pro": 14.0,
+   "kcal": 90.0,
+   "carb": 8.0,
+   "sug": 8.0,
+   "asug": 0.0,
+   "fat": 0.2,
+   "sfat": 0.12
+  },
+  "our_note_on_source": "brand page text",
+  "known_links": []
+ },
+ {
+  "id": "a947",
+  "brand": "Provilac",
+  "name": "High Protein Coffee",
+  "variant": null,
+  "unit": "ml",
+  "serving": 250.0,
+  "ours_per100": {
+   "pro": 10.4,
+   "kcal": 64.0,
+   "carb": 5.2,
+   "sug": 5.2,
+   "asug": 0.0
+  },
+  "our_note_on_source": "pack image (brand site)",
+  "known_links": [
+   "https://provilac.in/products.json?limit=250"
+  ]
+ },
+ {
+  "id": "a949",
+  "brand": "Provilac",
+  "name": "High Protein Kesar Elaichi",
+  "variant": null,
+  "unit": "ml",
+  "serving": 250.0,
+  "ours_per100": {
+   "pro": 10.4,
+   "kcal": 64.0,
+   "carb": 5.2,
+   "sug": 5.2,
+   "asug": 0.0
+  },
+  "our_note_on_source": "pack image (brand site)",
+  "known_links": [
+   "https://provilac.in/products.json?limit=250"
+  ]
+ },
+ {
+  "id": "a951",
+  "brand": "Provilac",
+  "name": "High Protein Matcha",
+  "variant": null,
+  "unit": "ml",
+  "serving": 250.0,
+  "ours_per100": {
+   "pro": 10.0,
+   "kcal": 60.8,
+   "fat": 0.0
+  },
+  "our_note_on_source": "brand page text",
+  "known_links": [
+   "https://provilac.com/products/High-Protein-Matcha",
+   "https://provilac.com/products/High-Protein-Matcha"
+  ]
+ },
+ {
+  "id": "a957",
+  "brand": "Provilac",
+  "name": "High Protein Thandai Milk",
+  "variant": "Thandai (limited edition)",
+  "unit": "ml",
+  "serving": 250.0,
+  "ours_per100": {
+   "pro": 10.0,
+   "kcal": 88.4
+  },
+  "our_note_on_source": "brand page text",
+  "known_links": [
+   "https://www.provilac.com/products/High-Protein-Thandai-Milk"
+  ]
+ },
+ {
+  "id": "a960",
+  "brand": "Sid's Farm",
+  "name": "High Protein Toned Milk (Daily Pro+)",
+  "variant": "Plain",
+  "unit": "ml",
+  "serving": 200,
+  "ours_per100": {
+   "pro": 4.4,
+   "kcal": 65.4,
+   "carb": 5.2,
+   "sug": 5.2,
+   "asug": 0.0,
+   "fat": 3.0,
+   "sfat": 2.2
+  },
+  "our_note_on_source": "pack image (brand site)",
+  "known_links": [
+   "https://sidsfarm.com/collections/daily-pro"
+  ]
+ },
+ {
+  "id": "a962",
+  "brand": "The Brooklyn Creamery",
+  "name": "High Protein Milk",
+  "variant": "Not specified",
+  "unit": "ml",
+  "serving": 200,
+  "ours_per100": {
+   "pro": 6.5,
+   "kcal": 64.0,
+   "carb": 7.52,
+   "sug": 4.9,
+   "asug": 0.0,
+   "fat": 1.5,
+   "sfat": 0.95,
+   "fib": 2.75
+  },
+  "our_note_on_source": "pack image (retailer listing)",
+  "known_links": [
+   "https://www.bigbasket.com/pd/40328207/the-brooklyn-creamery-high-protein-milk-200-ml-carton",
+   "https://www.bigbasket.com/pd/40328207/the-brooklyn-creamery-high-protein-milk-200-ml-carton"
+  ]
+ },
+ {
+  "id": "a967",
+  "brand": "Amul",
+  "name": "High Protein Plain Lassi",
+  "variant": null,
+  "unit": "ml",
+  "serving": 200.0,
+  "ours_per100": {
+   "pro": 7.5,
+   "kcal": 53.5,
+   "carb": 6.0,
+   "sug": 1.6,
+   "asug": 0.0,
+   "fat": 0.85,
+   "sfat": 0.5
+  },
+  "our_note_on_source": "brand page text",
+  "known_links": []
+ },
+ {
+  "id": "a968",
+  "brand": "Amul",
+  "name": "High Protein Rose Lassi",
+  "variant": null,
+  "unit": "ml",
+  "serving": 200.0,
+  "ours_per100": {
+   "pro": 7.5,
+   "kcal": 53.5,
+   "carb": 6.0,
+   "sug": 1.6,
+   "asug": 0.0,
+   "fat": 0.85,
+   "sfat": 0.5
+  },
+  "our_note_on_source": "brand page text",
+  "known_links": []
+ },
+ {
+  "id": "a969",
+  "brand": "Amul",
+  "name": "High Protein Buttermilk",
+  "variant": "Plain (salted)",
+  "unit": "ml",
+  "serving": 200.0,
+  "ours_per100": {
+   "pro": 7.5,
+   "kcal": 54.0,
+   "carb": 4.0,
+   "sug": 4.0,
+   "asug": 0.0,
+   "fat": 0.5,
+   "sfat": 0.3
+  },
+  "our_note_on_source": "pack image (brand site)",
+  "known_links": []
+ },
+ {
+  "id": "a996",
+  "brand": "Epigamia",
+  "name": "Greek Yogurt - Honey Banana",
+  "variant": null,
+  "unit": "g",
+  "serving": 100,
+  "ours_per100": {
+   "pro": 6.24,
+   "kcal": 130.74,
+   "carb": 22.08,
+   "asug": 7.5,
+   "fat": 1.94
+  },
+  "our_note_on_source": "pack image (retailer listing)",
+  "known_links": [
+   "https://www.bigbasket.com/pd/40046551/epigamia-greek-yogurt-honey-banana-90-g-cup/",
+   "https://www.bigbasket.com/pd/40046551/epigamia-greek-yogurt-honey-banana-90-g-cup/"
+  ]
+ },
+ {
+  "id": "a1001",
+  "brand": "Epigamia",
+  "name": "Greek Yogurt, Natural",
+  "variant": null,
+  "unit": "g",
+  "serving": 100.0,
+  "ours_per100": {
+   "pro": 7.0,
+   "kcal": 65.0,
+   "carb": 5.0,
+   "sug": 5.0,
+   "asug": 0.0,
+   "fat": 2.0,
+   "sfat": 1.4
+  },
+  "our_note_on_source": "pack image (brand site)",
+  "known_links": [
+   "https://epigamiastore.com/collections/yogurt-curd/products.json"
+  ]
+ },
+ {
+  "id": "a1003",
+  "brand": "Epigamia",
+  "name": "Greek Yogurt, No Added Sugar, Mixed Berries",
+  "variant": "Mixed Berries, no added sugar",
+  "unit": "g",
+  "serving": 100,
+  "ours_per100": {
+   "pro": 7.3,
+   "kcal": 88.9,
+   "carb": 9.9,
+   "asug": 0.0,
+   "fat": 2.3,
+   "sfat": 1.7
+  },
+  "our_note_on_source": "pack image (brand site)",
+  "known_links": []
+ },
+ {
+  "id": "a1004",
+  "brand": "Epigamia",
+  "name": "Greek Yogurt, No Added Sugar, Strawberry",
+  "variant": "Strawberry, no added sugar",
+  "unit": "g",
+  "serving": 100,
+  "ours_per100": {
+   "pro": 6.8,
+   "kcal": 89.4,
+   "carb": 10.3,
+   "asug": 0.0,
+   "fat": 2.2,
+   "sfat": 1.6
+  },
+  "our_note_on_source": "pack image (brand site)",
+  "known_links": []
+ },
+ {
+  "id": "a1035",
+  "brand": "Nestle a+",
+  "name": "Greek Yoghurt - Unsweetened & Low Fat",
+  "variant": "Plain, unsweetened, low fat",
+  "unit": "g",
+  "serving": 90.0,
+  "ours_per100": {
+   "pro": 5.7,
+   "kcal": 65.0,
+   "carb": 7.4,
+   "sug": 4.0,
+   "asug": 0.0,
+   "fat": 1.7,
+   "sfat": 1.6
+  },
+  "our_note_on_source": "pack image (retailer listing)",
+  "known_links": []
+ },
+ {
+  "id": "a1039",
+  "brand": "Pride of Cows",
+  "name": "Blueberry Greek Yogurt - No Added Sugar",
+  "variant": null,
+  "unit": "g",
+  "serving": 100.0,
+  "ours_per100": {
+   "pro": 8.0,
+   "kcal": 130.6,
+   "carb": 10.8,
+   "sug": 7.0,
+   "asug": 0.0,
+   "fat": 7.0,
+   "sfat": 4.5,
+   "fib": 3.8
+  },
+  "our_note_on_source": "pack image (retailer listing)",
+  "known_links": [
+   "https://www.bigbasket.com/pd/40371106/pride-of-cows-blueberry-greek-yogurt-100-g/",
+   "https://www.bigbasket.com/pd/40371106/pride-of-cows-blueberry-greek-yogurt-100-g/",
+   "https://agronfoodprocessing.com/parag-milk-foods-strengthens-its-products-portfolio-with-high-protein-nutrient-rich-offerings/"
+  ]
+ },
+ {
+  "id": "a1040",
+  "brand": "Pride of Cows",
+  "name": "Fig & Honey Greek Yogurt - No Added Sugar",
+  "variant": null,
+  "unit": "g",
+  "serving": 100.0,
+  "ours_per100": {
+   "pro": 8.0,
+   "kcal": 130.6,
+   "carb": 10.8,
+   "sug": 7.0,
+   "asug": 0.0,
+   "fat": 7.0,
+   "sfat": 4.5,
+   "fib": 3.8
+  },
+  "our_note_on_source": "pack image (retailer listing)",
+  "known_links": [
+   "https://www.bigbasket.com/pd/40371108/pride-of-cows-fig-honey-greek-yogurt-100-g/",
+   "https://www.bigbasket.com/pd/40371108/pride-of-cows-fig-honey-greek-yogurt-100-g/",
+   "https://agronfoodprocessing.com/parag-milk-foods-strengthens-its-products-portfolio-with-high-protein-nutrient-rich-offerings/"
+  ]
+ },
+ {
+  "id": "a1045",
+  "brand": "Amul",
+  "name": "High Protein Paneer (Tin)",
+  "variant": "Plain, sterilized tin",
+  "unit": "g",
+  "serving": 50.0,
+  "ours_per100": {
+   "pro": 25.0,
+   "kcal": 170.0,
+   "carb": 4.0,
+   "sug": 4.0,
+   "asug": 0.0,
+   "fat": 6.0,
+   "sfat": 4.0
+  },
+  "our_note_on_source": "brand page text",
+  "known_links": []
+ },
+ {
+  "id": "a1057",
+  "brand": "Pride of Cows",
+  "name": "Low-Fat & High-Protein Paneer",
+  "variant": "Low fat",
+  "unit": "g",
+  "serving": 100,
+  "ours_per100": {
+   "pro": 22.5,
+   "kcal": 143.0,
+   "carb": 2.0,
+   "asug": 0.0,
+   "fat": 5.0
+  },
+  "our_note_on_source": "brand page text",
+  "known_links": [
+   "https://agronfoodprocessing.com/parag-milk-foods-strengthens-its-products-portfolio-with-high-protein-nutrient-rich-offerings/"
+  ]
+ },
+ {
+  "id": "a1075",
+  "brand": "Get-A-Whey",
+  "name": "Strawberry Cheesecake Ice Cream - High Protein, No Added Sugar",
+  "variant": null,
+  "unit": "ml",
+  "serving": 125.0,
+  "ours_per100": {
+   "pro": 9.8,
+   "kcal": 222.0,
+   "carb": 6.5,
+   "asug": 0.0,
+   "fat": 18.0,
+   "sfat": 8.89
+  },
+  "our_note_on_source": "pack image (retailer listing)",
+  "known_links": [
+   "https://www.bigbasket.com/pd/40203131/get-a-whey-keto-friendly-belgian-chocolate-80-g/",
+   "https://www.bigbasket.com/pd/40203131/get-a-whey-keto-friendly-belgian-chocolate-80-g/"
+  ]
+ },
+ {
+  "id": "a1081",
+  "brand": "NOTO",
+  "name": "Ice Cream (cup)",
+  "variant": "Mocha Choco Chip",
+  "unit": "ml",
+  "serving": 125.0,
+  "ours_per100": {
+   "pro": 4.24,
+   "kcal": 76.0,
+   "carb": 7.92,
+   "sug": 3.68,
+   "fat": 2.64,
+   "fib": 3.28
+  },
+  "our_note_on_source": "pack image (retailer listing)",
+  "known_links": [
+   "https://www.bigbasket.com/pd/40182802/noto-mocha-choco-chip-ice-cream-125-ml/",
+   "https://www.bigbasket.com/pd/40182802/noto-mocha-choco-chip-ice-cream-125-ml/",
+   "https://www.restaurantindia.in/news/noto-targeting-health-conscious-consumers-with-launch-of-its-new-low-calorie-high-protein-ice-cream-range.n18765"
+  ]
+ },
+ {
+  "id": "a1082",
+  "brand": "NOTO",
+  "name": "Ice Cream (cup)",
+  "variant": "Mangoes & Cream",
+  "unit": "ml",
+  "serving": 125.0,
+  "ours_per100": {
+   "pro": 3.36,
+   "kcal": 60.0,
+   "carb": 6.0,
+   "sug": 2.8,
+   "fat": 1.6,
+   "fib": 3.2
+  },
+  "our_note_on_source": "pack image (retailer listing)",
+  "known_links": [
+   "https://www.bigbasket.com/pd/40182801/noto-mangoes-cream-ice-cream-125-ml/",
+   "https://www.bigbasket.com/pd/40182801/noto-mangoes-cream-ice-cream-125-ml/",
+   "https://www.restaurantindia.in/news/noto-targeting-health-conscious-consumers-with-launch-of-its-new-low-calorie-high-protein-ice-cream-range.n18765"
+  ]
+ },
+ {
+  "id": "a1085",
+  "brand": "NOTO",
+  "name": "Ice Cream (cup)",
+  "variant": "Spicy Pink Guava",
+  "unit": "ml",
+  "serving": 125.0,
+  "ours_per100": {
+   "pro": 3.68,
+   "kcal": 60.0,
+   "carb": 5.6,
+   "sug": 2.48,
+   "fat": 1.84,
+   "fib": 3.36
+  },
+  "our_note_on_source": "pack image (retailer listing)",
+  "known_links": [
+   "https://www.bigbasket.com/pd/40182800/noto-spicy-pink-guava-ice-cream-125-ml/",
+   "https://www.bigbasket.com/pd/40182800/noto-spicy-pink-guava-ice-cream-125-ml/",
+   "https://www.restaurantindia.in/news/noto-targeting-health-conscious-consumers-with-launch-of-its-new-low-calorie-high-protein-ice-cream-range.n18765"
+  ]
+ },
+ {
+  "id": "a1100",
+  "brand": "Darkins",
+  "name": "55% Dark Chocolate (7.38g Protein)",
+  "variant": "55% - Cacao",
+  "unit": "g",
+  "serving": 65.0,
+  "ours_per100": {
+   "pro": 11.35,
+   "kcal": 582.77,
+   "carb": 50.46,
+   "fat": 41.43,
+   "sfat": 23.54,
+   "fib": 7.86
+  },
+  "our_note_on_source": "pack image (retailer listing)",
+  "known_links": [
+   "https://www.healthkart.com/sv/darkins-55-dark-chocolate-7dot38g-protein/SP-77025",
+   "https://www.healthkart.com/sv/darkins-55-dark-chocolate-7dot38g-protein/SP-77025"
+  ]
+ },
+ {
+  "id": "a1114",
+  "brand": "FitFeast",
+  "name": "Protein Dessert Bar",
+  "variant": "Mocha Boost",
+  "unit": "g",
+  "serving": 45.0,
+  "ours_per100": {
+   "pro": 28.0,
+   "kcal": 445.0,
+   "carb": 38.0,
+   "sug": 4.73,
+   "asug": 0.0,
+   "fat": 20.11,
+   "sfat": 8.73,
+   "fib": 12.02
+  },
+  "our_note_on_source": "pack image (retailer listing)",
+  "known_links": []
+ },
+ {
+  "id": "a1116",
+  "brand": "Myprotein",
+  "name": "Protein Brownie (Lean Brownie)",
+  "variant": "Chocolate Chip",
+  "unit": "g",
+  "serving": 75.0,
+  "ours_per100": {
+   "pro": 30.0,
+   "kcal": 378.67,
+   "carb": 35.33,
+   "sug": 5.33,
+   "fat": 12.93,
+   "fib": 2.67
+  },
+  "our_note_on_source": "brand page text",
+  "known_links": []
+ }
+]

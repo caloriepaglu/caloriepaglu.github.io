@@ -1,0 +1,507 @@
+[
+ {
+  "id": "b42",
+  "brand": "Amul",
+  "name": "Protein Lassi",
+  "variant": "Plain (lactose free)",
+  "unit": "ml",
+  "serving": 200.0,
+  "ours_per100": {
+   "pro": 7.5,
+   "kcal": 53.5,
+   "carb": 6.0,
+   "sug": 1.6,
+   "asug": 0.0,
+   "fat": 0.85,
+   "fib": 32.0
+  },
+  "our_note_on_source": "page-stated",
+  "known_links": [
+   "http://www.amul.com/products/amul-protein-lassi-plain-info.php",
+   "http://www.amul.com/products/amul-protein-lassi-plain-info.php"
+  ]
+ },
+ {
+  "id": "b43",
+  "brand": "Amul",
+  "name": "High Protein Lassi",
+  "variant": "Rose (lactose free)",
+  "unit": "ml",
+  "serving": 200.0,
+  "ours_per100": {
+   "pro": 7.5,
+   "kcal": 53.5,
+   "carb": 6.0,
+   "sug": 1.6,
+   "asug": 0.0,
+   "fat": 0.85,
+   "fib": 32.0
+  },
+  "our_note_on_source": "page-stated",
+  "known_links": [
+   "https://amul.com/products/amul-highprotein-roselassi-info.php",
+   "https://amul.com/products/amul-highprotein-roselassi-info.php"
+  ]
+ },
+ {
+  "id": "b54",
+  "brand": "Nuvie",
+  "name": "20g Protein Milkshake",
+  "variant": "Chocolate",
+  "unit": "ml",
+  "serving": 100.0,
+  "ours_per100": {
+   "pro": 8.0,
+   "kcal": 74.0,
+   "carb": 8.5,
+   "sug": 8.5,
+   "asug": 0.0,
+   "fib": 4.5
+  },
+  "our_note_on_source": "page-stated (partial)",
+  "known_links": [
+   "https://quickcommercedata.com/products/blinkit--nuvie--chocolate-protein-milkshake--628798",
+   "https://quickcommercedata.com/products/blinkit--nuvie--chocolate-protein-milkshake--628798"
+  ]
+ },
+ {
+  "id": "b55",
+  "brand": "Nuvie",
+  "name": "20g Protein Milkshake",
+  "variant": "Vanilla",
+  "unit": "ml",
+  "serving": 100.0,
+  "ours_per100": {
+   "pro": 8.0,
+   "kcal": 72.0,
+   "carb": 3.4,
+   "sug": 3.4,
+   "asug": 0.0,
+   "fib": 1.8
+  },
+  "our_note_on_source": "page-stated (partial)",
+  "known_links": [
+   "https://quickcommercedata.com/products/swiggy-instamart--nuvie--vanilla-20gm-protein-milkshake-lactose-free--H56P2PNSZZ",
+   "https://quickcommercedata.com/products/swiggy-instamart--nuvie--vanilla-20gm-protein-milkshake-lactose-free--H56P2PNSZZ"
+  ]
+ },
+ {
+  "id": "b66",
+  "brand": "Country Delight",
+  "name": "25g Protein Zero Maida Milk Bread",
+  "variant": null,
+  "unit": "g",
+  "serving": 50,
+  "ours_per100": {
+   "pro": 13.0,
+   "kcal": 249.0,
+   "carb": 42.4,
+   "asug": 4.3,
+   "fat": 3.1,
+   "fib": 5.7
+  },
+  "our_note_on_source": "page-stated",
+  "known_links": [
+   "https://instamart.in/p/country-delight-25g-protein-zero-maida-milk-bread"
+  ]
+ },
+ {
+  "id": "b67",
+  "brand": "Country Delight",
+  "name": "25g Protein Zero Maida Whole Wheat Bread",
+  "variant": null,
+  "unit": "g",
+  "serving": 50,
+  "ours_per100": {
+   "pro": 12.8,
+   "kcal": 241.0,
+   "carb": 41.9,
+   "sug": 4.4,
+   "asug": 2.5,
+   "fat": 2.4,
+   "fib": 4.9
+  },
+  "our_note_on_source": "page-stated",
+  "known_links": [
+   "https://instamart.in/p/country-delight-25g-protein-zero-maida-whole-wheat-bread"
+  ]
+ },
+ {
+  "id": "b68",
+  "brand": "DiSano",
+  "name": "Classic Creamy Peanut Butter",
+  "variant": "Creamy, 25% protein",
+  "unit": "g",
+  "serving": 32,
+  "ours_per100": {
+   "pro": 25.0,
+   "kcal": 625.0,
+   "carb": 19.0,
+   "sug": 10.0,
+   "asug": 7.0,
+   "fat": 50.0,
+   "fib": 5.0
+  },
+  "our_note_on_source": "page-stated",
+  "known_links": [
+   "https://instamart.in/p/disano-classic-creamy-peanut-butter"
+  ]
+ },
+ {
+  "id": "b69",
+  "brand": "Health On Plants",
+  "name": "Organic Classic Tofu",
+  "variant": null,
+  "unit": "g",
+  "serving": 100.0,
+  "ours_per100": {
+   "pro": 20.6,
+   "kcal": 174.0,
+   "carb": 3.2
+  },
+  "our_note_on_source": "page-stated (partial)",
+  "known_links": [
+   "https://instamart.in/p/health-on-plants-organic-classic-tofu"
+  ]
+ },
+ {
+  "id": "b74",
+  "brand": "Pillsbury",
+  "name": "Multigrain Atta",
+  "variant": "7-grain blend",
+  "unit": "g",
+  "serving": 50,
+  "ours_per100": {
+   "pro": 14.5,
+   "kcal": 367.0,
+   "carb": 72.9,
+   "fat": 1.9,
+   "fib": 11.25
+  },
+  "our_note_on_source": "page-stated (partial)",
+  "known_links": [
+   "https://instamart.in/p/pillsbury-multigrain-atta"
+  ]
+ },
+ {
+  "id": "b77",
+  "brand": "Pintola",
+  "name": "High Protein Peanut Butter Chocolate",
+  "variant": "Chocolate, creamy",
+  "unit": "g",
+  "serving": 32,
+  "ours_per100": {
+   "pro": 30.0,
+   "kcal": 583.0,
+   "carb": 27.0,
+   "sug": 15.5,
+   "asug": 13.0,
+   "fat": 38.0,
+   "fib": 6.2
+  },
+  "our_note_on_source": "page-stated",
+  "known_links": [
+   "https://instamart.in/p/pintola-high-protein-peanut-butter-chocolate-flavour"
+  ]
+ },
+ {
+  "id": "b78",
+  "brand": "Protein Chef",
+  "name": "42g Protein Bread",
+  "variant": "5 superfoods, no maida",
+  "unit": "g",
+  "serving": 50,
+  "ours_per100": {
+   "pro": 15.0,
+   "kcal": 291.7,
+   "carb": 37.9,
+   "sug": 2.7,
+   "asug": 0.0,
+   "fat": 8.9,
+   "fib": 6.9
+  },
+  "our_note_on_source": "page-stated",
+  "known_links": [
+   "https://instamart.in/p/protein-chef-42g-protein-bread"
+  ]
+ },
+ {
+  "id": "b79",
+  "brand": "Protein Chef",
+  "name": "Gluten Free Butter Millet Cookies",
+  "variant": "Butter millet, jaggery",
+  "unit": "g",
+  "serving": 80.0,
+  "ours_per100": {
+   "pro": 8.3,
+   "kcal": 505.7,
+   "carb": 63.7,
+   "sug": 2.1,
+   "asug": 0.0,
+   "fat": 24.2,
+   "fib": 2.4
+  },
+  "our_note_on_source": "page-stated",
+  "known_links": [
+   "https://instamart.in/p/protein-chef-gluten-free-butter-millet-cookies"
+  ]
+ },
+ {
+  "id": "b80",
+  "brand": "Protein Chef",
+  "name": "Gluten Free Cashew Millet Cookies",
+  "variant": null,
+  "unit": "g",
+  "serving": 75.0,
+  "ours_per100": {
+   "pro": 7.5,
+   "kcal": 531.9,
+   "carb": 58.3,
+   "sug": 3.0,
+   "asug": 0.0,
+   "fat": 29.9,
+   "fib": 2.1
+  },
+  "our_note_on_source": "page-stated",
+  "known_links": [
+   "https://instamart.in/p/protein-chef-gluten-free-cashew-millet-cookies"
+  ]
+ },
+ {
+  "id": "b84",
+  "brand": "The Better Flour",
+  "name": "Protein Multigrain Flour",
+  "variant": null,
+  "unit": "g",
+  "serving": 50,
+  "ours_per100": {
+   "pro": 16.59,
+   "kcal": 363.21,
+   "carb": 57.85,
+   "sug": 2.0,
+   "asug": 0.0,
+   "fat": 3.21,
+   "fib": 9.14
+  },
+  "our_note_on_source": "page-stated",
+  "known_links": [
+   "https://instamart.in/p/the-better-flour-protein-multigrain"
+  ]
+ },
+ {
+  "id": "b85",
+  "brand": "The Health Factory",
+  "name": "Protein Bread",
+  "variant": "Zero maida",
+  "unit": "g",
+  "serving": 50,
+  "ours_per100": {
+   "pro": 15.2,
+   "kcal": 246.88,
+   "carb": 42.46,
+   "asug": 1.99,
+   "fib": 4.92
+  },
+  "our_note_on_source": "page-stated (partial)",
+  "known_links": [
+   "https://instamart.in/p/the-health-factory-protein-bread-zero-maida"
+  ]
+ },
+ {
+  "id": "b86",
+  "brand": "Wonderland Foods",
+  "name": "Phool Makhana",
+  "variant": "Raw fox nuts",
+  "unit": "g",
+  "serving": 30,
+  "ours_per100": {
+   "pro": 9.7,
+   "kcal": 347.0,
+   "carb": 76.0,
+   "sug": 0.0,
+   "asug": 0.0,
+   "fat": 0.1,
+   "fib": 14.5
+  },
+  "our_note_on_source": "page-stated",
+  "known_links": [
+   "https://instamart.in/p/wonderland-foods-phool-makhana-fox-nuts"
+  ]
+ },
+ {
+  "id": "b88",
+  "brand": "Cookie Man",
+  "name": "Sugar Free Multigrain Protein Cookie",
+  "variant": "Multigrain, sugar free",
+  "unit": "g",
+  "serving": 40,
+  "ours_per100": {
+   "pro": 11.0,
+   "kcal": 540.0,
+   "carb": 56.0,
+   "fat": 30.0,
+   "fib": 5.0
+  },
+  "our_note_on_source": "page-stated (partial)",
+  "known_links": [
+   "https://instamart.in/p/cookie-man-sugar-free-multigrain-maida-free-protein-cookie"
+  ]
+ },
+ {
+  "id": "c27",
+  "brand": "Amul",
+  "name": "High Protein Cubes",
+  "variant": "Assorted (5 seasonings: Peri Peri, Korean Kimchi, Tandoori, Cheese & Herbs, Tomato)",
+  "unit": "g",
+  "serving": 38.0,
+  "ours_per100": {
+   "pro": 65.8,
+   "kcal": 394.7
+  },
+  "our_note_on_source": "shop.amul.com product text + Business Today",
+  "known_links": []
+ },
+ {
+  "id": "c28",
+  "brand": "Amul",
+  "name": "High Protein Dark Chocolate Peanut Spread",
+  "variant": null,
+  "unit": "g",
+  "serving": 25.0,
+  "ours_per100": {
+   "pro": 40.0,
+   "kcal": 580.0
+  },
+  "our_note_on_source": "shop.amul.com product text",
+  "known_links": []
+ },
+ {
+  "id": "c29",
+  "brand": "Amul",
+  "name": "High Protein Cookies",
+  "variant": null,
+  "unit": "g",
+  "serving": 20.0,
+  "ours_per100": {
+   "pro": 30.0,
+   "kcal": 471.0,
+   "carb": 36.0,
+   "sug": 28.0,
+   "asug": 28.0,
+   "fat": 23.0,
+   "sfat": 14.0
+  },
+  "our_note_on_source": "amul.com product info page",
+  "known_links": []
+ },
+ {
+  "id": "c58",
+  "brand": "Aquatein",
+  "name": "Pro 21g Protein Water",
+  "variant": "Strawberry",
+  "unit": "ml",
+  "serving": 500.0,
+  "ours_per100": {
+   "pro": 4.2,
+   "kcal": 18.5,
+   "carb": 0.0,
+   "sug": 0.0,
+   "fat": 0.0
+  },
+  "our_note_on_source": "1mg listing",
+  "known_links": [
+   "https://www.1mg.com/otc/aquatein-pro-21g-protein-water-strawberry-no-added-sugar-otc1118722",
+   "https://www.1mg.com/otc/aquatein-pro-21g-protein-water-strawberry-no-added-sugar-otc1118722"
+  ]
+ },
+ {
+  "id": "c67",
+  "brand": "Sunfeast",
+  "name": "25g Protein Drink",
+  "variant": "Choco Mocha",
+  "unit": "ml",
+  "serving": 300.0,
+  "ours_per100": {
+   "pro": 8.3,
+   "kcal": 56.0,
+   "asug": 0.0,
+   "fib": 1.9
+  },
+  "our_note_on_source": "launch press (Lapaas Voice / Eastern Herald, 17 Nov 2026)",
+  "known_links": [
+   "https://easternherald.com/2026/11/17/sunfeast-plant-based-protein-drink-price/",
+   "https://easternherald.com/2026/11/17/sunfeast-plant-based-protein-drink-price/"
+  ]
+ },
+ {
+  "id": "c88",
+  "brand": "The Whole Truth",
+  "name": "Unsweetened Peanut Butter",
+  "variant": "Creamy",
+  "unit": "g",
+  "serving": 35.0,
+  "ours_per100": {
+   "pro": 25.1,
+   "kcal": 651.0,
+   "carb": 17.7,
+   "sug": 3.4,
+   "asug": 0.0,
+   "fat": 53.4,
+   "sfat": 5.1,
+   "fib": 8.6
+  },
+  "our_note_on_source": "Open Food Facts (barcode 8906143890053, user-contributed lab",
+  "known_links": [
+   "https://thewholetruthfoods.com/products/creamy-unsweetened-peanut-butter-6?sku_id=38729855",
+   "https://thewholetruthfoods.com/products/creamy-unsweetened-peanut-butter-6?sku_id=38729856",
+   "https://thewholetruthfoods.com/products/creamy-unsweetened-peanut-butter-6?sku_id=38729856"
+  ]
+ },
+ {
+  "id": "c89",
+  "brand": "The Whole Truth",
+  "name": "Unsweetened Peanut Butter",
+  "variant": "Crunchy",
+  "unit": "g",
+  "serving": 35.0,
+  "ours_per100": {
+   "pro": 25.1,
+   "kcal": 651.0,
+   "carb": 17.7,
+   "sug": 3.4,
+   "asug": 0.0,
+   "fat": 53.4,
+   "sfat": 5.1,
+   "fib": 8.6
+  },
+  "our_note_on_source": "Open Food Facts (barcode 8906143890053, user-contributed lab",
+  "known_links": [
+   "https://thewholetruthfoods.com/products/creamy-unsweetened-peanut-butter-7?sku_id=38729858",
+   "https://thewholetruthfoods.com/products/creamy-unsweetened-peanut-butter-7?sku_id=38729857",
+   "https://thewholetruthfoods.com/products/creamy-unsweetened-peanut-butter-7?sku_id=38729858"
+  ]
+ },
+ {
+  "id": "c90",
+  "brand": "The Whole Truth",
+  "name": "Dark Chocolate Peanut Spread",
+  "variant": "Crunchy",
+  "unit": "g",
+  "serving": 32,
+  "ours_per100": {
+   "pro": 17.7,
+   "kcal": 590.0,
+   "carb": 42.0,
+   "sug": 14.0,
+   "fat": 39.1,
+   "sfat": 5.7,
+   "fib": 10.0
+  },
+  "our_note_on_source": "Open Food Facts (barcode 8906143890107)",
+  "known_links": [
+   "https://thewholetruthfoods.com/products/crunchy-dark-chocolate-peanut-butter-925-single?sku_id=38729853",
+   "https://thewholetruthfoods.com/products/crunchy-dark-chocolate-peanut-butter-925-single?sku_id=38729854",
+   "https://thewholetruthfoods.com/products/crunchy-dark-chocolate-peanut-butter-925-single?sku_id=38729854"
+  ]
+ }
+]

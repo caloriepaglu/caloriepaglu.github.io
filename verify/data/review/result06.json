@@ -1,0 +1,246 @@
+{
+ "b60": {
+  "verdict": "wrong",
+  "label_per100": {
+   "pro": 5.6,
+   "kcal": 49,
+   "carb": 3.6,
+   "sug": 3.6,
+   "asug": 0,
+   "fat": 1.3,
+   "sfat": 0.9
+  },
+  "label_serving_g": 200,
+  "fields_wrong": [
+   "kcal",
+   "fat",
+   "fib"
+  ],
+  "confident": true,
+  "cause": "kcal and fat look copied from a full-fat or toned milk, and the '22g' from the product name was entered as fibre",
+  "image": "verify/data/img/5a6a309388fb4119633c.png",
+  "notes": "The label is Country Delight Low Fat High Protein Milk (22 g protein per 400 ml pack). The label prints no fibre, and milk has none, so fib should be 0 or empty, not 22. Serving is 200 ml. sfat 0.9 is printed on the label but missing from our data."
+ },
+ "b62": {
+  "verdict": "wrong",
+  "label_per100": {
+   "pro": 4,
+   "kcal": 84,
+   "carb": 14,
+   "sug": 13,
+   "asug": 11,
+   "fat": 1.3,
+   "sfat": 0.9
+  },
+  "label_serving_g": 250,
+  "fields_wrong": [
+   "fib"
+  ],
+  "confident": true,
+  "cause": "an impossible fibre value of 22 was entered (likely carried over from the 22g milk); the label prints no fibre",
+  "image": "verify/data/img/8232f35354bec0fe59b0.png",
+  "notes": "The label is the Mango lassi (ingredients list mango pulp). Added sugar of 11 matches the label, so the OCR asug disagreement was an OCR mistake. All other values match. Serving is 250 ml."
+ },
+ "b63": {
+  "verdict": "wrong",
+  "label_per100": {
+   "pro": 4,
+   "kcal": 84,
+   "carb": 14,
+   "sug": 13,
+   "asug": 11,
+   "fat": 1.3,
+   "sfat": 0.9
+  },
+  "label_serving_g": 250,
+  "fields_wrong": [
+   "fib"
+  ],
+  "confident": true,
+  "cause": "an impossible fibre value of 22 was entered (likely carried over from the 22g milk); the label prints no fibre",
+  "image": "verify/data/img/fc11b0271cd6cd5dd7ca.png",
+  "notes": "The label is the Blueberry lassi (ingredients list blueberry puree). Its values are the same as Mango. Added sugar of 11 matches the label, so the OCR asug disagreement was an OCR mistake. Serving is 250 ml."
+ },
+ "b103": {
+  "verdict": "wrong",
+  "label_per100": {
+   "pro": 8.0,
+   "kcal": 480,
+   "carb": 66.3,
+   "sug": 3.0,
+   "asug": 1.0,
+   "fat": 20.7,
+   "sfat": 9.0
+  },
+  "label_serving_g": 25,
+  "fields_wrong": [
+   "fat"
+  ],
+  "confident": true,
+  "cause": "saturated fat (9.0) was entered as total fat (20.7)",
+  "image": "verify/data/img/9dc8460b7b247e4eec3f.png",
+  "notes": "The pack image (6022c266e17fb09a303c.png) confirms Sattviko Mint Antioxidant Makhana. The label prints no fibre, so our fib of 5.0 has no label source. Label serving is 25 g; our site uses 30."
+ },
+ "b104": {
+  "verdict": "wrong",
+  "label_per100": {
+   "pro": 19.1,
+   "kcal": 468,
+   "carb": 55.3,
+   "sug": 0,
+   "fat": 18.1,
+   "sfat": 7.4,
+   "fib": 18.1
+  },
+  "label_serving_g": 94,
+  "fields_wrong": [
+   "fat",
+   "fib",
+   "asug",
+   "kcal",
+   "pro",
+   "carb"
+  ],
+  "confident": false,
+  "cause": "per-serving (94 g) values were entered as per-100, and saturated fat (7) was used for both fat and fibre",
+  "image": "verify/data/img/28eed0d65357b35c693b.png",
+  "notes": "This is a generic US-style 'Nutrition Facts' panel with no brand or product name. Per serving (94 g) it shows: 440 kcal, fat 17, sat fat 7, carb 52 (misprinted as 'mg'), fibre 17, sugars 0, protein 18. I converted these to per 100 g by multiplying by 100/94. Our kcal, pro and carb equal the per-serving figures and are about 6% low. Fat and fib are clearly wrong (7 vs 17-18). The label prints no added sugar, and our asug of 1 cannot exceed total sugar of 0. Confidence is low because the panel cannot be tied to Chheda's."
+ },
+ "b118": {
+  "verdict": "wrong",
+  "label_per100": {
+   "pro": 19.32,
+   "kcal": 169.98,
+   "carb": 6.21,
+   "fat": 7.54
+  },
+  "label_serving_g": null,
+  "fields_wrong": [
+   "kcal",
+   "carb",
+   "sug",
+   "asug"
+  ],
+  "confident": true,
+  "cause": "kcal typo (169.98 entered as 269.98), carb 6.21 replaced by 2.75, and invented sugar values",
+  "image": "verify/data/img/a0cdc7af72f99a0962b2.png",
+  "notes": "The label is a text strip only: per 100 g, calories 169.98, protein 19.32, carb 6.21, fat 7.54, cholesterol 0. page_text agrees. The label prints no sugar, added sugar or fibre. Our sug 20.2 and asug 15 are impossible, since they exceed total carbs. Our fib 2.11 also has no label source."
+ },
+ "b120": {
+  "verdict": "wrong",
+  "label_per100": {
+   "pro": 15.0,
+   "kcal": 137.0,
+   "carb": 5.43,
+   "sug": 0.0,
+   "fat": 1.73,
+   "sfat": 0.32
+  },
+  "label_serving_g": null,
+  "fields_wrong": [
+   "sug"
+  ],
+  "confident": true,
+  "cause": "carbohydrate (5.43) was copied into total sugar; the label says sugars 0.00",
+  "image": "verify/data/img/f7b158c8e2120c98fd45.png",
+  "notes": "The pack image (5a36af09fbc8a3877962.png) confirms Treet Tofu, 200 g pack. The label gives per-100 g values only."
+ },
+ "b121": {
+  "verdict": "wrong",
+  "label_per100": {
+   "pro": 15.07,
+   "kcal": 261,
+   "carb": 44.7,
+   "sug": 3.6,
+   "asug": 3.0,
+   "fat": 3,
+   "sfat": 0.5
+  },
+  "label_serving_g": 43,
+  "fields_wrong": [
+   "pro",
+   "fat",
+   "asug"
+  ],
+  "confident": true,
+  "cause": "protein and fat entered as 9 instead of 15.07 and 3, apparently from a different bread",
+  "image": "https://cdn.zeptonow.com/production/ik-seo/cms/product_variant/5be9291e-0197-4fc3-992f-aada09bd710e/Britannia-Protein-Bread-No-Maida.jpg",
+  "notes": "The panel image prints no brand name, but it is the image from the Britannia Protein Bread listing URL, and kcal, carb and sugar match ours exactly. The label's values agree with its own kcal (about 266 by calculation vs 261 printed); ours (pro 9, fat 9) would give about 296. Serving is 43 g (2 slices); our site uses 50."
+ },
+ "b122": {
+  "verdict": "wrong",
+  "label_per100": {
+   "pro": 15.19,
+   "kcal": 241.64,
+   "carb": 39.12,
+   "sug": 4.04,
+   "asug": 3.46,
+   "fat": 2.71,
+   "sfat": 0.61,
+   "fib": 6.2
+  },
+  "label_serving_g": 50,
+  "fields_wrong": [
+   "carb",
+   "sug",
+   "fat"
+  ],
+  "confident": true,
+  "cause": "fat was taken from the RDA% column (2.02), added sugar was copied into total sugar, and carb 44.7 looks copied from the Britannia protein bread",
+  "image": "verify/data/img/5da5e84a69bccfe7b11d.png",
+  "notes": "The label is marketed by Bimbo Bakeries India (Modern's owner). The per-100 g column gives carb 39.12, total sugars 4.04 and fat 2.71. The 2.02 we use for fat is the %RDA per 50 g serving."
+ },
+ "c65": {
+  "verdict": "ok",
+  "label_per100": {
+   "pro": 15.97,
+   "kcal": 430.54,
+   "carb": 63,
+   "fat": 12.74,
+   "sfat": 3.18
+  },
+  "label_serving_g": 40,
+  "fields_wrong": [],
+  "confident": true,
+  "cause": "",
+  "image": "verify/data/img/52eae504eddab1080099.png",
+  "notes": "The label prints '-' (dash) for sugar and fibre. Our sug of 0 is not contradicted, but the label does not support it either. Every other value matches, so the OCR sug disagreement was an OCR mistake or misread of the dash."
+ },
+ "c74": {
+  "verdict": "wrong",
+  "label_per100": {
+   "pro": 57.9,
+   "kcal": 372,
+   "carb": 19.9,
+   "sug": 2.0,
+   "fat": 12.4
+  },
+  "label_serving_g": 30,
+  "fields_wrong": [
+   "pro",
+   "kcal"
+  ],
+  "confident": true,
+  "cause": "the same generic values (pro 48.3, kcal 350) were entered for both Hookd flavours instead of the Tandoori label",
+  "image": "https://cdn.shopify.com/s/files/1/0692/6336/0168/files/hookd_nutrition_value_tandoori.webp?v=1793877223",
+  "notes": "The panel itself prints no flavour name. It is identified as Tandoori by its image URL (hookd_nutrition_value_tandoori) and differs from the Classic panel. Per serving (30 g) it shows 111.6 kcal and 17.5 g protein, consistent with the per-100 column. The label's own numbers don't fully add up: macros give about 423 kcal against 372 printed. Our data has no carb, sug or fat; the label provides them."
+ },
+ "c75": {
+  "verdict": "wrong",
+  "label_per100": {
+   "pro": 56.8,
+   "kcal": 335.5,
+   "carb": 17.9,
+   "sug": 2.0,
+   "fat": 11.4
+  },
+  "label_serving_g": 30,
+  "fields_wrong": [
+   "pro"
+  ],
+  "confident": true,
+  "cause": "protein entered as 48.3 instead of the label's 56.8, the same value used for the Tandoori flavour",
+  "image": "https://cdn.shopify.com/s/files/1/0692/6336/0168/files/hookd_nutrition_value.webp?v=1793877223",
+  "notes": "This is the Classic panel (image URL hookd_nutrition_value, purple, different from Tandoori). Our kcal of 350 is within 5% of 335.5 but is better set to 335.5. Our data has no carb, sug or fat; the label provides them."
+ }
+}

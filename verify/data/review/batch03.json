@@ -1,0 +1,461 @@
+[
+ {
+  "id": "a914",
+  "brand": "Not Rocket Science",
+  "name": "Protein Water 22g",
+  "variant": "Lemon Lime",
+  "unit": "ml",
+  "serving": 500.0,
+  "ours_per100": {
+   "pro": 4.4,
+   "kcal": 23.0,
+   "carb": 1.44,
+   "sug": 0.0,
+   "asug": 0.0,
+   "fat": 0.0
+  },
+  "label_image_files": [
+   "verify/data/img/964a3eb759ff6ad7a866.png",
+   "verify/data/img/160b9e5bf4a8e06def54.png"
+  ],
+  "label_image_urls": [
+   "https://cdn.shopify.com/s/files/1/0575/5289/6082/files/Protein_Water_India_LemonLime_BO_1.jpg?v=1777291205"
+  ],
+  "page_text": null,
+  "listing": "https://www.notrocketscience.in/products/lemon-lime-protein-water",
+  "ocr_disagrees_on": [
+   "sug",
+   "fat"
+  ]
+ },
+ {
+  "id": "a940",
+  "brand": "Godrej Jersey",
+  "name": "Full Cream Milk - 14g Protein",
+  "variant": "Plain",
+  "unit": "ml",
+  "serving": 50.0,
+  "ours_per100": {
+   "pro": 3.0,
+   "kcal": 58.6,
+   "carb": 4.9,
+   "sug": 4.9,
+   "asug": 0.0,
+   "fat": 3.0,
+   "sfat": 2.3
+  },
+  "label_image_files": [
+   "verify/data/img/1c6fd40a63788dd68142.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40147595-4_6-x.jpg"
+  ],
+  "page_text": null,
+  "listing": "https://www.bigbasket.com/pd/40147595/godrej-jersey-rich-full-cream-milk-500-ml-pouch/",
+  "ocr_disagrees_on": [
+   "kcal",
+   "sfat",
+   "fat"
+  ]
+ },
+ {
+  "id": "a941",
+  "brand": "Godrej Jersey",
+  "name": "Toned Milk - 14g Protein",
+  "variant": "Plain",
+  "unit": "ml",
+  "serving": 200,
+  "ours_per100": {
+   "pro": 3.2,
+   "kcal": 88.0,
+   "carb": 5.3,
+   "sug": 5.3,
+   "asug": 0.0,
+   "fat": 6.0,
+   "sfat": 4.1
+  },
+  "label_image_files": [
+   "verify/data/img/957ea046f0d6ca77cceb.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40185392-5_7-x.jpg"
+  ],
+  "page_text": null,
+  "listing": "https://www.bigbasket.com/pd/40185392/godrej-jersey-homogenised-fresh-toned-milk-500-ml-pouch/",
+  "ocr_disagrees_on": [
+   "kcal",
+   "sfat",
+   "fat",
+   "pro"
+  ]
+ },
+ {
+  "id": "a965",
+  "brand": "XLR8",
+  "name": "FitMilk Roasted Almond Flavour Protein Milkshake (High Protein Milk)",
+  "variant": null,
+  "unit": "ml",
+  "serving": 250.0,
+  "ours_per100": {
+   "pro": 8.0,
+   "kcal": 62.0,
+   "carb": 3.0,
+   "sug": 2.0,
+   "fat": 2.0,
+   "sfat": 1.3,
+   "fib": 2.0
+  },
+  "label_image_files": [
+   "verify/data/img/d84754463d8717b6fe20.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40342969-4_4-x.jpg"
+  ],
+  "page_text": null,
+  "listing": "https://www.bigbasket.com/pd/40342969/xlr8-fitmilk-roasted-almond-flavour-high-protein-milk-300-ml/",
+  "ocr_disagrees_on": [
+   "fat",
+   "fib"
+  ]
+ },
+ {
+  "id": "a966",
+  "brand": "XLR8",
+  "name": "More Than Milk Ultra Filtered Fat Free 2X Double Protein Skimmed Milk",
+  "variant": "Plain, skimmed, ultra-filtered",
+  "unit": "ml",
+  "serving": 250.0,
+  "ours_per100": {
+   "pro": 6.5,
+   "kcal": 40.0,
+   "carb": 3.0,
+   "sug": 3.0,
+   "fat": 0.2,
+   "sfat": 0.2,
+   "fib": 0.0
+  },
+  "label_image_files": [
+   "verify/data/img/aeedb8ec41266f3cf631.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40352743-4_1-x.jpg"
+  ],
+  "page_text": null,
+  "listing": "https://www.bigbasket.com/pd/40352743/xlr8-more-than-milk-ultra-filtered-fat-free-skimmed-milk-250-ml/",
+  "ocr_disagrees_on": [
+   "fib"
+  ]
+ },
+ {
+  "id": "a976",
+  "brand": "Mother Dairy",
+  "name": "High Protein Curd",
+  "variant": "Plain",
+  "unit": "g",
+  "serving": 100.0,
+  "ours_per100": {
+   "pro": 3.57,
+   "kcal": 50.86,
+   "carb": 5.77,
+   "sug": 5.77,
+   "asug": 0.0,
+   "fat": 1.5,
+   "sfat": 1.05
+  },
+  "label_image_files": [
+   "verify/data/img/9d08ac14c0ef20fe8bdb.png",
+   "verify/data/img/e56d90b22befc7840819.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40343422-2_1-x.jpg"
+  ],
+  "page_text": null,
+  "listing": "https://www.bigbasket.com/pd/40343422/mother-dairy-high-protein-curd-800-g/",
+  "ocr_disagrees_on": [
+   "carb"
+  ]
+ },
+ {
+  "id": "a1008",
+  "brand": "Epigamia",
+  "name": "Natural Greek Yogurt With Granola - Crunch",
+  "variant": "Natural with granola",
+  "unit": "g",
+  "serving": 115.0,
+  "ours_per100": {
+   "pro": 8.26,
+   "kcal": 120.87,
+   "carb": 12.17,
+   "sug": 8.7,
+   "asug": 1.74,
+   "fat": 4.35,
+   "sfat": 2.52
+  },
+  "label_image_files": [
+   "verify/data/img/5543b0d6f93380f3a6bd.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40103426-4_5-x.jpg"
+  ],
+  "page_text": null,
+  "listing": "https://www.bigbasket.com/pd/40103426/epigamia-snack-pack-mango-with-chunky-granola-112-g-cup/",
+  "ocr_disagrees_on": [
+   "kcal",
+   "asug",
+   "sug",
+   "carb"
+  ]
+ },
+ {
+  "id": "a1020",
+  "brand": "Milky Mist",
+  "name": "Blueberry Greek Yogurt",
+  "variant": null,
+  "unit": "g",
+  "serving": 100.0,
+  "ours_per100": {
+   "pro": 9.0,
+   "kcal": 115.4,
+   "carb": 15.8,
+   "sug": 15.8,
+   "asug": 6.6,
+   "fat": 1.8,
+   "sfat": 0.4
+  },
+  "label_image_files": [
+   "verify/data/img/9decddee049b85a046f4.png",
+   "verify/data/img/bb38f9f8123a564e88ea.png",
+   "verify/data/img/cb9eb9a6a9307567f506.png",
+   "verify/data/img/8657d977fb00abddc220.png"
+  ],
+  "label_image_urls": [
+   "https://cdn.zeptonow.com/production/ik-seo/cms/product_variant/44a00ff1-bdf8-4f8c-ba72-cc8ce8ef8182/Milky-Mist-Greek-Yogurt-Blueberry.jpeg"
+  ],
+  "page_text": null,
+  "listing": "https://www.zepto.com/pn/milky-mist-greek-yogurt-blueberry/pvid/e1cf8f4d-e21a-4d41-8c6e-a2c8761ef082",
+  "ocr_disagrees_on": [
+   "kcal",
+   "sfat",
+   "asug",
+   "sug",
+   "carb",
+   "pro"
+  ]
+ },
+ {
+  "id": "a1028",
+  "brand": "Milky Mist",
+  "name": "Probiotic Plain Greek Yogurt",
+  "variant": null,
+  "unit": "g",
+  "serving": 100,
+  "ours_per100": {
+   "pro": 8.6,
+   "kcal": 80.2,
+   "carb": 6.5,
+   "sug": 6.5,
+   "asug": 0.0,
+   "fat": 2.2,
+   "sfat": 1.6
+  },
+  "label_image_files": [
+   "verify/data/img/1627b25830d9fcc64d77.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40354216-4_2-x.jpg"
+  ],
+  "page_text": null,
+  "listing": "https://www.bigbasket.com/pd/40354216/milky-mist-greek-yogurt-700-g-cup/",
+  "ocr_disagrees_on": [
+   "kcal",
+   "sug",
+   "carb"
+  ]
+ },
+ {
+  "id": "a1031",
+  "brand": "Milky Mist",
+  "name": "Skyr High Protein Plain Yogurt - Probiotic",
+  "variant": null,
+  "unit": "g",
+  "serving": 100.0,
+  "ours_per100": {
+   "pro": 11.0,
+   "kcal": 95.5,
+   "carb": 9.5,
+   "sug": 6.87,
+   "asug": 0.0,
+   "fat": 1.5,
+   "sfat": 0.5
+  },
+  "label_image_files": [
+   "verify/data/img/3b3bcd52996cf3006c07.png",
+   "verify/data/img/c9f23fac38855b328685.png",
+   "verify/data/img/3097f2e10f7e39aa7146.png",
+   "verify/data/img/200f7025805a9ad47f34.png"
+  ],
+  "label_image_urls": [
+   "https://cdn.zeptonow.com/production/ik-seo/cms/product_variant/a2edc1f4-7697-4ca9-a3c7-e1e34fe908a8/Milky-Mist-Skyr-High-Protein-Yogurt.jpg"
+  ],
+  "page_text": null,
+  "listing": "https://www.zepto.com/pn/milky-mist-skyr/pvid/ba6a58a0-d07b-4e3b-86be-b62c6f2de799",
+  "ocr_disagrees_on": [
+   "sug"
+  ]
+ },
+ {
+  "id": "a1034",
+  "brand": "Milky Mist",
+  "name": "Skyr Yogurt",
+  "variant": "Plain",
+  "unit": "g",
+  "serving": 100.0,
+  "ours_per100": {
+   "pro": 12.0,
+   "kcal": 99.5,
+   "carb": 9.5,
+   "sug": 9.5,
+   "asug": 0.0,
+   "fat": 1.5,
+   "sfat": 0.5
+  },
+  "label_image_files": [
+   "verify/data/img/1ae0009baa59d734e9c4.png",
+   "verify/data/img/d855b71c423b7fd90bf9.png",
+   "verify/data/img/8696d160436689fb5f1a.png",
+   "verify/data/img/0247d4466aa2d4182a06.png"
+  ],
+  "label_image_urls": [
+   "https://cdn.zeptonow.com/production/ik-seo/cms/product_variant/7148aa4d-ee42-41a2-8fc6-5b725d70d593/Milky-Mist-Skyr-High-Protein-Yogurt.png"
+  ],
+  "page_text": null,
+  "listing": "https://www.zepto.com/pn/milky-mist-skyr/pvid/b80aaaac-a1e2-4385-99ce-d6071250f44a",
+  "ocr_disagrees_on": [
+   "sfat",
+   "fat",
+   "pro"
+  ]
+ },
+ {
+  "id": "a1055",
+  "brand": "Mother Dairy",
+  "name": "Ultimate Malai Paneer - Fresh, High Protein",
+  "variant": null,
+  "unit": "g",
+  "serving": 20.0,
+  "ours_per100": {
+   "pro": 15.5,
+   "kcal": 324.0,
+   "carb": 2.5,
+   "sug": 2.5,
+   "asug": 0.0,
+   "fat": 28.0,
+   "sfat": 19.8
+  },
+  "label_image_files": [
+   "verify/data/img/005bef7e70a2906d7e69.png",
+   "verify/data/img/bfa9dce5ee1199b5565e.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40189284_4-x.jpg"
+  ],
+  "page_text": null,
+  "listing": "https://www.bigbasket.com/pd/40189284/mother-dairy-ultimate-paneer-fresh-high-protein-200-g/",
+  "ocr_disagrees_on": [
+   "asug"
+  ]
+ },
+ {
+  "id": "a1060",
+  "brand": "Get-A-Whey",
+  "name": "Belgian Chocolate Ice Cream (cup)",
+  "variant": null,
+  "unit": "g",
+  "serving": 100.0,
+  "ours_per100": {
+   "pro": 12.6,
+   "kcal": 167.2,
+   "carb": 13.0,
+   "asug": 0.0,
+   "fat": 7.2
+  },
+  "label_image_files": [
+   "verify/data/img/acabdb77df85687ee1d2.png",
+   "verify/data/img/d96ea67901ecc2db1582.png",
+   "verify/data/img/4d9ab69ffa6f42e52b69.png",
+   "verify/data/img/e11c06f8085781c0ce8c.png"
+  ],
+  "label_image_urls": [
+   "https://cdn.zeptonow.com/production/ik-seo/cms/product_variant/b7679bb8-357e-4b0f-a115-4b0334326b9f/Get-A-Way-Belgian-Choco-Chunk-High-Protein-Ice-Cream-Cup.png"
+  ],
+  "page_text": null,
+  "listing": "https://www.zepto.com/pn/get-a-way-belgian-chocolate-high-protein-ice-cream-cup-zero-added-sugar/pvid/f19e60af-fec7-4e79-a21c-9de1a2e8773a",
+  "ocr_disagrees_on": [
+   "kcal",
+   "carb",
+   "pro"
+  ]
+ },
+ {
+  "id": "a1069",
+  "brand": "Get-A-Whey",
+  "name": "Keto Very Berry Ice Cream With No Added Sugar",
+  "variant": null,
+  "unit": "ml",
+  "serving": 100.0,
+  "ours_per100": {
+   "pro": 9.5,
+   "kcal": 222.0,
+   "carb": 5.5,
+   "asug": 0.0,
+   "fat": 18.0,
+   "sfat": 8.89
+  },
+  "label_image_files": [
+   "verify/data/img/f562fb00f075d58074cc.png",
+   "verify/data/img/8917b60277d99b9991d6.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40203130-4_2-x.jpg"
+  ],
+  "page_text": null,
+  "listing": "https://www.bigbasket.com/pd/40203130/get-a-whey-keto-friendly-very-berry-80-g/",
+  "ocr_disagrees_on": [
+   "kcal",
+   "sfat",
+   "fat",
+   "carb",
+   "pro"
+  ]
+ },
+ {
+  "id": "a1177",
+  "brand": "MyFitness",
+  "name": "Peanut Butter Chocolate - 26g Protein",
+  "variant": "Chocolate Crunchy",
+  "unit": "g",
+  "serving": 32.0,
+  "ours_per100": {
+   "pro": 26.7,
+   "kcal": 634.6,
+   "carb": 23.6,
+   "sug": 8.0,
+   "asug": 7.1,
+   "fat": 48.0,
+   "sfat": 14.3,
+   "fib": 8.9
+  },
+  "label_image_files": [
+   "verify/data/img/98f1dfd38c8cdc880311.png",
+   "verify/data/img/4b742b4c329606a07355.png"
+  ],
+  "label_image_urls": [
+   "https://cdn.shopify.com/s/files/1/0440/7921/8842/files/6_11_a0a88446-a530-43a9-b798-4833a0610ca2.webp?v=1796673709"
+  ],
+  "page_text": null,
+  "listing": "https://myfitness.in/collections/all/products/myfitness-chocolate-peanut-butter-crunchy",
+  "ocr_disagrees_on": [
+   "carb"
+  ]
+ }
+]

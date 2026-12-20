@@ -1,0 +1,488 @@
+{
+ "b42": {
+  "verdict": "wrong",
+  "label_per100": {
+   "pro": 7.5,
+   "kcal": 53.5,
+   "carb": 6.0,
+   "sug": 1.6,
+   "asug": 0.0,
+   "fat": 0.85,
+   "sfat": 0.5
+  },
+  "label_serving_g": 200,
+  "fields_wrong": [
+   "fib"
+  ],
+  "confident": true,
+  "source_url": "https://shop.amul.com/s/62fa94df8c13af2e242eba16/66bcadc7725b4400240a96af/webp/07-ni-table_amul-protein-lassi-plain-200ml-1024x1024.jpg",
+  "source_kind": "brand site",
+  "cause": "fib=32 looks like sodium (64 mg per 200 ml = 32 mg/100 ml) entered into the fibre field; label prints no fibre",
+  "notes": "Label is per 200 ml pack; halved. All other values match. Label also gives sat fat 1.0 g/pack (0.5/100 ml), sodium 64 mg/pack."
+ },
+ "b43": {
+  "verdict": "wrong",
+  "label_per100": {
+   "pro": 7.5,
+   "kcal": 53.5,
+   "carb": 6.0,
+   "sug": 1.6,
+   "asug": 0.0,
+   "fat": 0.85,
+   "sfat": 0.5
+  },
+  "label_serving_g": 200,
+  "fields_wrong": [
+   "fib"
+  ],
+  "confident": true,
+  "source_url": "https://shop.amul.com/s/62fa94df8c13af2e242eba16/6635f0ba24d569bdf7bb80d3/webp/07-ni-table_amul-protein-lassi-rose-200ml-1024x1024.jpg",
+  "source_kind": "brand site",
+  "cause": "fib=32 looks like sodium (64 mg per 200 ml = 32 mg/100 ml) entered into the fibre field; label prints no fibre",
+  "notes": "Rose label identical to plain. Per 200 ml pack halved. Sat fat 0.5/100 ml missing from ours."
+ },
+ "b54": {
+  "verdict": "wrong",
+  "label_per100": {
+   "kcal": 74.0,
+   "pro": 8.0,
+   "carb": 5.58,
+   "sug": 3.4,
+   "asug": 0.0,
+   "fib": 1.8,
+   "fat": 2.01,
+   "sfat": 1.2
+  },
+  "label_serving_g": 250,
+  "fields_wrong": [
+   "carb",
+   "sug",
+   "fib"
+  ],
+  "confident": true,
+  "source_url": "https://www.bbassets.com/media/uploads/p/xxl/40338419-4_1-x.jpg",
+  "source_kind": "retailer listing",
+  "cause": "per-250 ml pack values (sugar 8.5 g, fibre 4.5 g) entered as per-100; carb took the total-sugar value",
+  "notes": "BigBasket pid 40338419 'Nuvie Choco Loco 20 g Protein Milkshake Lactose Free 0 Added Sugar 250 ml'. Label per 250 ml: 184.93 kcal, pro 20, carb 13.94, sugars 8.5, added 0, fibre 4.5, fat 5.03, sat fat 3, sodium 131.8 mg. Converted /2.5. Fat and sat fat missing from ours. Older yellow-bottle back label (40338419-2) shows the same numbers."
+ },
+ "b55": {
+  "verdict": "wrong",
+  "label_per100": {
+   "kcal": 71.96,
+   "pro": 8.0,
+   "carb": 5.3,
+   "sug": 3.4,
+   "asug": 0.0,
+   "fib": 1.8,
+   "fat": 1.96,
+   "sfat": 1.2
+  },
+  "label_serving_g": 250,
+  "fields_wrong": [
+   "carb"
+  ],
+  "confident": true,
+  "source_url": "https://www.bbassets.com/media/uploads/p/xxl/40338420-4_1-x.jpg",
+  "source_kind": "retailer listing",
+  "cause": "carb filled with the total-sugar value (3.4) instead of total carbohydrate (13.25/250 ml = 5.3/100 ml)",
+  "notes": "BigBasket pid 40338420 'Nuvie Wah Vanilla 20 g Protein Milkshake Lactose Free'. Label per 250 ml: 179.9 kcal, pro 20, carb 13.25, sugars 8.5, added 0, fibre 4.5, fat 4.9, sat fat 3. Converted /2.5. Fat/sat fat missing from ours."
+ },
+ "b66": {
+  "verdict": "not_found",
+  "label_per100": {},
+  "label_serving_g": null,
+  "fields_wrong": [],
+  "confident": false,
+  "source_url": "",
+  "source_kind": "",
+  "cause": "",
+  "notes": "Product sold mainly via Country Delight app and Swiggy Instamart (JS/blocked). Not on BigBasket/Zepto/Blinkit in search results; only FatSecret (excluded) found for sister whole-wheat variant."
+ },
+ "b67": {
+  "verdict": "not_found",
+  "label_per100": {},
+  "label_serving_g": null,
+  "fields_wrong": [],
+  "confident": false,
+  "source_url": "",
+  "source_kind": "",
+  "cause": "",
+  "notes": "Only FatSecret (excluded) lists it: 241 kcal, 12.8 pro, 41.9 carb, 2.4 fat per 100 g - matches ours, suggesting ours may come from a similar source; no official panel found (Instamart page blocked)."
+ },
+ "b68": {
+  "verdict": "not_found",
+  "label_per100": {},
+  "label_serving_g": null,
+  "fields_wrong": [],
+  "confident": false,
+  "source_url": "",
+  "source_kind": "",
+  "cause": "",
+  "notes": "Swiggy/Zepto pages blocked; BigBasket 40159668 (DiSano Peanut Butter Creamy 350 g) images have no nutrition panel. Swiggy snippet for sister Classic Crunchy says 625 kcal and 25 g protein per 100 g (consistent with ours) but not the creamy SKU."
+ },
+ "b69": {
+  "verdict": "ok",
+  "label_per100": {
+   "pro": 20.6,
+   "carb": 3.2,
+   "fat": 8.8,
+   "kcal": 174
+  },
+  "label_serving_g": null,
+  "fields_wrong": [],
+  "confident": true,
+  "source_url": "https://healthonplants.com/products/classic-tofu",
+  "source_kind": "brand site",
+  "cause": "",
+  "notes": "Brand page 'Nutritional info (per 100gm): Protein 20.6g, Carbs 3.2g, Fats 8.8g, Calories 174'. Ours is missing fat 8.8. Older BigBasket pack image (40238511) prints different values (116 kcal, protein 14.4, carb 13, fat 0.6, no basis) - likely old label."
+ },
+ "b74": {
+  "verdict": "wrong",
+  "label_per100": {
+   "kcal": 364,
+   "pro": 12.3,
+   "carb": 73.5,
+   "sug": 4.4,
+   "asug": 0,
+   "fib": 12.2,
+   "fat": 2.3,
+   "sfat": 0.5
+  },
+  "label_serving_g": 30,
+  "fields_wrong": [
+   "pro",
+   "fib"
+  ],
+  "confident": true,
+  "source_url": "https://www.bbassets.com/media/uploads/p/xxl/255516-4_8-x.jpg",
+  "source_kind": "retailer listing",
+  "cause": "probably values from an older pack/recipe or a different source; protein 14.5 vs 12.3 on current label",
+  "notes": "BigBasket pid 255516 'Pillsbury Atta Multigrain 1 kg' (current pack: Multigrain Atta, 7 natural grains, High Protein, 6 hour softness). kcal, carb, fat within tolerance (fat 1.9 vs 2.3). Ours lacks sugar 4.4, added 0, sat fat 0.5."
+ },
+ "b77": {
+  "verdict": "wrong",
+  "label_per100": {
+   "kcal": 560.5,
+   "pro": 30,
+   "carb": 25.7,
+   "fib": 7.2,
+   "sug": 12.6,
+   "asug": 11,
+   "fat": 38.8,
+   "sfat": 6.3
+  },
+  "label_serving_g": 32,
+  "fields_wrong": [
+   "sug",
+   "asug",
+   "fib"
+  ],
+  "confident": true,
+  "source_url": "https://www.bbassets.com/media/uploads/p/xxl/40127464-4_7-x.jpg",
+  "source_kind": "retailer listing",
+  "cause": "likely older recipe/label (older listings cite 6.2 g fibre); current jaggery-sweetened pack has lower sugars and more fibre",
+  "notes": "BigBasket pid 40127464 'Pintola High Protein Peanut Butter Dark Chocolate Creamy 510 g' (current orange tub, with whey). kcal 583 vs 560.5 (+4%) and carb 27 vs 25.7 (+5%) are borderline. Ours lacks sat fat 6.3. Assumes Instamart 'High Protein Peanut Butter Chocolate flavour' is this Dark Chocolate SKU (Pintola sells no other high-protein chocolate PB)."
+ },
+ "b78": {
+  "verdict": "wrong",
+  "label_per100": {
+   "kcal": 245,
+   "pro": 15.6,
+   "carb": 46.4,
+   "sug": 3.8,
+   "asug": 0.6,
+   "fib": 8.6,
+   "fat": 1.6,
+   "sfat": 0.2
+  },
+  "label_serving_g": 54,
+  "fields_wrong": [
+   "kcal",
+   "carb",
+   "sug",
+   "asug",
+   "fat",
+   "fib"
+  ],
+  "confident": true,
+  "source_url": "https://cdn.shopify.com/s/files/1/0642/7685/7087/files/nivalues_31.png?v=1777356089",
+  "source_kind": "brand site",
+  "cause": "values look like a different/older bread recipe (fat 8.9 vs 1.6, kcal 292 vs 245); only protein roughly matches",
+  "notes": "proteinchef.in product 'Protein Chef 42g Protein Bread (Wheat Bread, No Maida)' = 5 Superfoods Bread 270 g (42 g protein per loaf, 8.4 g per 2 slices). Back-of-pack image (bop_32.png) shows the same panel. Protein 15.0 vs 15.6 within tolerance."
+ },
+ "b79": {
+  "verdict": "wrong",
+  "label_per100": {
+   "kcal": 499,
+   "pro": 8.4,
+   "carb": 64.5,
+   "sug": 24.4,
+   "asug": 21.5,
+   "fib": 2.9,
+   "fat": 23.7,
+   "sfat": 17.6
+  },
+  "label_serving_g": 24,
+  "fields_wrong": [
+   "sug",
+   "asug"
+  ],
+  "confident": true,
+  "source_url": "https://cdn.shopify.com/s/files/1/0642/7685/7087/files/nivalues_19.png?v=1775909216",
+  "source_kind": "brand site",
+  "cause": "jaggery (21% of ingredients) counted as no added sugar; sugars 2.1 maybe from an older/sugar-free recipe",
+  "notes": "proteinchef.in 'Lo Foods Butter Millet Cookies' 80 g (Protein Chef/Lo Foods brand), jowar + jaggery. Back of pack (bop_17) shows same panel. Other fields match within tolerance (fibre 2.4 vs 2.9 at 0.5 g limit). Ours lacks sat fat 17.6."
+ },
+ "b80": {
+  "verdict": "wrong",
+  "label_per100": {
+   "kcal": 521,
+   "pro": 7.9,
+   "carb": 59.1,
+   "sug": 1.2,
+   "asug": 0,
+   "fib": 2.5,
+   "fat": 29.4,
+   "sfat": 20.3
+  },
+  "label_serving_g": 19,
+  "fields_wrong": [
+   "sug"
+  ],
+  "confident": true,
+  "source_url": "https://cdn.shopify.com/s/files/1/0642/7685/7087/files/nivalues_17.png?v=1775889639",
+  "source_kind": "brand site",
+  "cause": "sugar 3.0 vs 1.2 - likely older label version; small difference",
+  "notes": "proteinchef.in 'Lo Foods Gluten Free Cashew Millet Cookies with Jowar & Pistachio' 75 g; sweetener blend, label also prints polyol 17 g/100 g. Back of pack (bop_19, 75 g) shows same panel. Other fields within tolerance. Ours lacks sat fat 20.3."
+ },
+ "b84": {
+  "verdict": "ok",
+  "label_per100": {
+   "kcal": 363.21,
+   "pro": 16.59,
+   "carb": 57.85,
+   "sug": 2.0,
+   "asug": 0,
+   "fib": 9.14,
+   "fat": 3.21,
+   "sfat": 1.27
+  },
+  "label_serving_g": null,
+  "fields_wrong": [],
+  "confident": true,
+  "source_url": "https://onemg.gumlet.io/a_ignore,w_1000,h_1000,c_fit,q_auto,f_auto/1b3d935f236149228387b7a7c7a72062.jpg",
+  "source_kind": "retailer listing",
+  "cause": "",
+  "notes": "1mg otc885967 'The Better Flour Protein Rich Low Carb Gluten Free Flour, 100% Natural Multigrain Wheat Free Atta' = Original Blend (chickpea+rice+sorghum) 500 g; back-of-pack image shows same panel. Every value matches exactly. Caveat: label's 57.85 is NET carbohydrate (kcal 363.21 = 4x(pro+net carb+fibre)+9x fat), so total carb is about 66.99 g if the site expects total carbs. Total sugar printed as 'less than 2.00'. Ours lacks sat fat 1.27."
+ },
+ "b85": {
+  "verdict": "ok",
+  "label_per100": {
+   "kcal": 241.99,
+   "pro": 15.24,
+   "carb": 41.5,
+   "sug": 3.34,
+   "asug": 1.79,
+   "fib": 4.87,
+   "fat": 1.67,
+   "sfat": 0.21
+  },
+  "label_serving_g": 50,
+  "fields_wrong": [],
+  "confident": true,
+  "source_url": "https://thehealthfactory.in/products/zero-maida-super-fibre-bread-copy",
+  "source_kind": "brand site",
+  "cause": "",
+  "notes": "Brand page 'Zero Maida Protein Bread' 250 g (10 slices, 7.6 g protein per 2 slices). All our fields within tolerance (kcal 246.88 vs 241.99, carb 42.46 vs 41.5, added sugar 1.99 vs 1.79) - probably an older label revision. Ours lacks total sugar 3.34, fat 1.67, sat fat 0.21."
+ },
+ "b86": {
+  "verdict": "ok",
+  "label_per100": {
+   "kcal": 347,
+   "pro": 9.7,
+   "carb": 76,
+   "sug": 0,
+   "asug": 0,
+   "fib": 14.5,
+   "fat": 0.1,
+   "sfat": 0
+  },
+  "label_serving_g": 20,
+  "fields_wrong": [],
+  "confident": true,
+  "source_url": "https://www.bbassets.com/media/uploads/p/xxl/40338029-3_2-x.jpg",
+  "source_kind": "retailer listing",
+  "cause": "",
+  "notes": "BigBasket pid 40338029 'Wonderland Foods Phool Makhana Fox Nuts 100% Natural 100 g'. All values match exactly. Label serve size is 20 g (ours 30 g)."
+ },
+ "b88": {
+  "verdict": "wrong",
+  "label_per100": {
+   "kcal": 419,
+   "carb": 49,
+   "sug": 0,
+   "fib": 0.7,
+   "pro": 9,
+   "fat": 26,
+   "sfat": 12
+  },
+  "label_serving_g": 25,
+  "fields_wrong": [
+   "pro",
+   "kcal",
+   "carb",
+   "fat",
+   "fib"
+  ],
+  "confident": true,
+  "source_url": "https://rukminim2.flixcart.com/image/1200/1600/xif0q/cookie-biscuit/t/x/g/0-2-sugar-free-protein-cookies-healthy-1-cookieman-original-imahdx3bjwzx5w5t.jpeg?q=90",
+  "source_kind": "retailer listing",
+  "cause": "ours does not match any printed panel; probably taken from a different source or estimate",
+  "notes": "Flipkart 'Cookieman Sugar Free Protein Cookies' 200 g tin = Multigrain Protein Cookies (sugar free, no maida); back panel per 100 g. BigBasket 40308063 (Sugar Free Multigrain Cookies 150 g box, same ingredients) prints the identical panel (serving 20 g there). Label also prints polyols 10%. Caution: label itself is internally inconsistent (9 pro/49 carb/26 fat imply about 466 kcal, not 419)."
+ },
+ "c27": {
+  "verdict": "ok",
+  "label_per100": {
+   "kcal": 394.7,
+   "fat": 10.0,
+   "sfat": 7.37,
+   "carb": 10.53,
+   "sug": 0,
+   "asug": 0,
+   "pro": 65.79
+  },
+  "label_serving_g": 38,
+  "fields_wrong": [],
+  "confident": true,
+  "source_url": "https://shop.amul.com/s/62fa94df8c13af2e242eba16/6ae399b3b68b2d3becb84fba/webp/07-ni-table_amul-high-protein-cubes-190g-1024x1024.jpg",
+  "source_kind": "brand site",
+  "cause": "",
+  "notes": "shop.amul.com 'Amul High Protein Cubes 190 g | Pack of 5'. Label per 38 g serving: 150 kcal, fat 3.8, sat fat 2.8, carb 4.0, sugars 0, added 0, protein 25.0, sodium 215 mg; converted /0.38. Ours matches; ours lacks fat, sat fat, carb, sugars. Panel does not say whether seasoning sachet is included."
+ },
+ "c28": {
+  "verdict": "ok",
+  "label_per100": {
+   "kcal": 579,
+   "fat": 40.0,
+   "sfat": 7.4,
+   "carb": 14.8,
+   "sug": 6.0,
+   "asug": 0,
+   "pro": 40.0
+  },
+  "label_serving_g": 25,
+  "fields_wrong": [],
+  "confident": true,
+  "source_url": "https://shop.amul.com/s/62fa94df8c13af2e242eba16/6ad9e2b7482525ae74f7bf4a/webp/07-ni-table_amul-high-protein-peanut-spread-250g-1024x1024.jpg",
+  "source_kind": "brand site",
+  "cause": "",
+  "notes": "shop.amul.com 'Amul High Protein Dark Chocolate Peanut Spread, 250 g | Pack of 2'; label per 100 g. Ours (pro 40, kcal 580) matches; ours lacks fat 40, sat fat 7.4, carb 14.8, sugars 6.0, added sugar 0."
+ },
+ "c29": {
+  "verdict": "ok",
+  "label_per100": {
+   "kcal": 471,
+   "fat": 23,
+   "sfat": 14,
+   "carb": 36,
+   "sug": 28,
+   "asug": 28,
+   "pro": 30
+  },
+  "label_serving_g": 20,
+  "fields_wrong": [],
+  "confident": true,
+  "source_url": "http://web.archive.org/web/20260129093349/https://www.amul.com/products/amul-high-protein-cookies-info.php",
+  "source_kind": "brand site",
+  "cause": "",
+  "notes": "Amul brand product page (now 404 on the live site after redesign; read from Wayback snapshot 29 Jan 2026). Per 100 g, 150 g pack, 20 g serving. Every value matches exactly. Sodium 4 mg."
+ },
+ "c58": {
+  "verdict": "ok",
+  "label_per100": {
+   "kcal": 18.5,
+   "pro": 4.2,
+   "carb": 0,
+   "sug": 0,
+   "fat": 0
+  },
+  "label_serving_g": 500,
+  "fields_wrong": [],
+  "confident": true,
+  "source_url": "https://onemg.gumlet.io/a_ignore,w_1200,h_1200,c_fit,q_auto,f_auto/9382756c04344e0daa0f4ee38d724adb.jpg",
+  "source_kind": "retailer listing",
+  "cause": "",
+  "notes": "1mg otc1118722 Aquatein Pro 21g Protein Water Strawberry 500 ml; back label Nutrition Facts per serving (500 ml, 1 per container): 92.5 kcal, protein 21 g, carbs 0, sugars 0, fats 0, BCAA 6 g, glutamine 4 g. Converted /5. Matches ours."
+ },
+ "c67": {
+  "verdict": "not_found",
+  "label_per100": {},
+  "label_serving_g": null,
+  "fields_wrong": [],
+  "confident": false,
+  "source_url": "",
+  "source_kind": "",
+  "cause": "",
+  "notes": "New launch (Nov 2026); no brand page, retailer listing or pack photo found. Launch coverage (lapaasvoice.com) states 300 ml pack, 25 g protein, 5.8 g fibre per pack, about 56 kcal/100 ml, no added sugar - consistent with ours (8.3 pro, 56 kcal, 1.9 fibre per 100 ml) but not a label."
+ },
+ "c88": {
+  "verdict": "ok",
+  "label_per100": {
+   "kcal": 651.4,
+   "pro": 25.14,
+   "carb": 17.71,
+   "sug": 3.43,
+   "asug": 0,
+   "fib": 8.57,
+   "fat": 53.43,
+   "sfat": 5.14
+  },
+  "label_serving_g": 35,
+  "fields_wrong": [],
+  "confident": true,
+  "source_url": "https://thewholetruthfoods.com/products/creamy-unsweetened-peanut-butter-6?sku_id=38729856",
+  "source_kind": "brand site",
+  "cause": "",
+  "notes": "Brand page (embedded nutritional_facts, variant 'CREAMY- Unsweetened Peanut Butter' 325 g) per 35 g serving: 228 kcal, protein 8.8, carb 6.2, added sugar 0.0, natural sugar 1.2, fibre 3.0, fat 18.7, sat fat 1.8, sodium 9.1 mg; converted /0.35. Matches ours exactly."
+ },
+ "c89": {
+  "verdict": "ok",
+  "label_per100": {
+   "kcal": 651.4,
+   "pro": 25.14,
+   "carb": 17.71,
+   "sug": 3.43,
+   "asug": 0,
+   "fib": 8.57,
+   "fat": 53.43,
+   "sfat": 5.14
+  },
+  "label_serving_g": 35,
+  "fields_wrong": [],
+  "confident": true,
+  "source_url": "https://thewholetruthfoods.com/products/creamy-unsweetened-peanut-butter-7?sku_id=38729858",
+  "source_kind": "brand site",
+  "cause": "",
+  "notes": "Brand page titled 'Crunchy Unsweetened Peanut Butter' (325 g/925 g) prints the same per-35 g panel as creamy: 228 kcal, protein 8.8, carb 6.2, added 0, natural sugar 1.2, fibre 3.0, fat 18.7, sat fat 1.8. Converted /0.35; matches ours. (Our source note cites the creamy barcode, but the crunchy brand panel is identical.)"
+ },
+ "c90": {
+  "verdict": "ok",
+  "label_per100": {
+   "kcal": 590.3,
+   "pro": 17.71,
+   "carb": 42.0,
+   "sug": 14.0,
+   "asug": 0,
+   "fib": 10.0,
+   "fat": 39.14,
+   "sfat": 5.71
+  },
+  "label_serving_g": 35,
+  "fields_wrong": [],
+  "confident": true,
+  "source_url": "https://thewholetruthfoods.com/products/crunchy-dark-chocolate-peanut-butter-925-single?sku_id=38729854",
+  "source_kind": "brand site",
+  "cause": "",
+  "notes": "Brand page 'Crunchy Dark Chocolate Peanut Butter' (CRUNCHY - Dark Chocolate Peanut Spread) per 35 g serving: 206.6 kcal, protein 6.2, carb 14.7, added sugar 0.0, natural sugar 4.9, fibre 3.5, fat 13.7, sat fat 2.0, sodium 36.4 mg; converted /0.35. Matches ours exactly; ours lacks added sugar 0. Brand serving is 35 g (ours 32 g)."
+ }
+}

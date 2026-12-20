@@ -1,0 +1,231 @@
+{
+ "a23": {
+  "verdict": "ok",
+  "label_per100": {
+   "pro": 31.69,
+   "kcal": 450.77,
+   "carb": 50.31,
+   "sug": 1.23,
+   "asug": 0.0,
+   "fat": 13.23,
+   "sfat": 6.46,
+   "fib": 7.85
+  },
+  "label_serving_g": 65,
+  "fields_wrong": [],
+  "confident": true,
+  "cause": "",
+  "image": "verify/data/img/30caf31d172eb53b3da7.png",
+  "notes": "Label per 65 g: 293 kcal, 20.6 pro, 32.7 carb, 0.8 sug, 0 asug, 5.1 fib, 8.6 fat, 4.2 sfat. Carb 32.7/0.65=50.31 matches ours; OCR misread."
+ },
+ "a114": {
+  "verdict": "label_is_other_product",
+  "label_per100": {},
+  "label_serving_g": null,
+  "fields_wrong": [],
+  "confident": false,
+  "cause": "Image comes from the Choco Fudge pack listing, not Blueberry.",
+  "image": "verify/data/img/3b2dbfcc1bdad2480c33.png",
+  "notes": "The image URL is for 'Choco Fudge Pack of 4'. Its table has no flavour or serving weight printed. Per serving: 201 kcal, carb 22, sug 1.9, fib 0.8, fat 3.8, sfat 0.6, pro 20.2. Our protein (33.67/100 x 60 g = 20.2) matches, but carb/fat do not. Without a Blueberry label and a printed bar weight, per-100 values cannot be checked."
+ },
+ "a125": {
+  "verdict": "wrong",
+  "label_per100": {
+   "pro": 20.2,
+   "kcal": 458.2,
+   "carb": 47.8,
+   "sug": 35.6,
+   "asug": 29.8,
+   "fat": 22.2,
+   "sfat": 16.8,
+   "fib": 4.0
+  },
+  "label_serving_g": 50,
+  "fields_wrong": [
+   "asug"
+  ],
+  "confident": true,
+  "cause": "Added sugar mis-entered: label says 14.9 g per 50 g (29.8 per 100 g), not 12.4.",
+  "image": "verify/data/review/big_a125.jpg (https://www.bbassets.com/media/uploads/p/xxl/40327073-3_1-x.jpg)",
+  "notes": "The given image was the front of the pack. The table comes from the same listing's 3rd image (Happilo blue pack, per 50 g: 229.1 kcal, fat 11.1, sfat 8.4, carb 23.9, fib 2.0, sug 17.8, asug 14.9, pro 10.1). kcal agrees; OCR was wrong on kcal. Protein 19.6 vs 20.2 is within tolerance."
+ },
+ "a129": {
+  "verdict": "label_is_other_product",
+  "label_per100": {},
+  "label_serving_g": 50,
+  "fields_wrong": [],
+  "confident": true,
+  "cause": "Image is the Choco Peanut flavour label, not Mixed Berry.",
+  "image": "verify/data/img/c5f951da28de99e9cd88.png",
+  "notes": "Image is titled 'Choco Peanut Protein Bar'. Its column says 'Per 100g' but holds per-50 g-serving values (236.2 kcal, 13.3 pro). It is not usable for Mixed Berry."
+ },
+ "a130": {
+  "verdict": "label_is_other_product",
+  "label_per100": {},
+  "label_serving_g": 50,
+  "fields_wrong": [],
+  "confident": true,
+  "cause": "Image is the Choco Peanut flavour label, not Rich Cocoa.",
+  "image": "verify/data/img/c5f951da28de99e9cd88.png",
+  "notes": "Same Choco Peanut image as a129. It is not usable for Rich Cocoa."
+ },
+ "a149": {
+  "verdict": "label_is_other_product",
+  "label_per100": {},
+  "label_serving_g": null,
+  "fields_wrong": [],
+  "confident": false,
+  "cause": "Shop image is a 60 g / 20 g-protein bar's table, not this 30 g / 10 g-protein bar.",
+  "image": "verify/data/img/f4d1f0b816f8a8d73c3f.png",
+  "notes": "All 4 label images (and the shop's NI webp) are the same generic table: serving 60 g, 20 g protein/serve; per 100 g: kcal 403.13, pro 33.33, carb 34.80, fib 13.20, sug 1.13, asug 0, fat 14.52, sfat 2.67. But the shop's front-of-pack image for this 30 g bar says 10 g protein per bar, so this 60 g/20 g-protein table is not this bar's label. Our values (34.75 g protein/100 g = 10.4 g per 30 g bar) fit the 10 g claim but could not be checked against a real 30 g-bar label."
+ },
+ "a150": {
+  "verdict": "label_is_other_product",
+  "label_per100": {},
+  "label_serving_g": null,
+  "fields_wrong": [],
+  "confident": false,
+  "cause": "Shop image is a 60 g / 20 g-protein bar's table, not this 30 g / 10 g-protein bar.",
+  "image": "verify/data/img/f4d1f0b816f8a8d73c3f.png",
+  "notes": "All 4 label images (and the shop's NI webp) are the same generic table: serving 60 g, 20 g protein/serve; per 100 g: kcal 403.13, pro 33.33, carb 34.80, fib 13.20, sug 1.13, asug 0, fat 14.52, sfat 2.67. But the shop's front-of-pack image for this 30 g bar says 10 g protein per bar, so this 60 g/20 g-protein table is not this bar's label. Our values (34.75 g protein/100 g = 10.4 g per 30 g bar) fit the 10 g claim but could not be checked against a real 30 g-bar label."
+ },
+ "a152": {
+  "verdict": "label_is_other_product",
+  "label_per100": {},
+  "label_serving_g": null,
+  "fields_wrong": [],
+  "confident": false,
+  "cause": "Shop image is a 60 g / 20 g-protein bar's table, not this 30 g / 10 g-protein bar.",
+  "image": "verify/data/img/f4d1f0b816f8a8d73c3f.png",
+  "notes": "All 4 label images (and the shop's NI webp) are the same generic table: serving 60 g, 20 g protein/serve; per 100 g: kcal 403.13, pro 33.33, carb 34.80, fib 13.20, sug 1.13, asug 0, fat 14.52, sfat 2.67. But the shop's front-of-pack image for this 30 g bar says 10 g protein per bar, so this 60 g/20 g-protein table is not this bar's label. Our values (34.75 g protein/100 g = 10.4 g per 30 g bar) fit the 10 g claim but could not be checked against a real 30 g-bar label."
+ },
+ "a153": {
+  "verdict": "label_is_other_product",
+  "label_per100": {},
+  "label_serving_g": null,
+  "fields_wrong": [],
+  "confident": false,
+  "cause": "Shop image is a 60 g / 20 g-protein bar's table, not this 30 g / 10 g-protein bar.",
+  "image": "verify/data/img/f4d1f0b816f8a8d73c3f.png",
+  "notes": "All 4 label images (and the shop's NI webp) are the same generic table: serving 60 g, 20 g protein/serve; per 100 g: kcal 403.13, pro 33.33, carb 34.80, fib 13.20, sug 1.13, asug 0, fat 14.52, sfat 2.67. But the shop's front-of-pack image for this 30 g bar says 10 g protein per bar, so this 60 g/20 g-protein table is not this bar's label. Our values (34.75 g protein/100 g = 10.4 g per 30 g bar) fit the 10 g claim but could not be checked against a real 30 g-bar label."
+ },
+ "a178": {
+  "verdict": "label_is_other_product",
+  "label_per100": {},
+  "label_serving_g": 45,
+  "fields_wrong": [],
+  "confident": true,
+  "cause": "Image is from the Choco Almond 10 g bar listing, not Choco Cranberry.",
+  "image": "verify/data/img/321c00bd563747107b1d.png",
+  "notes": "Image URL is 'Choco Almond'. Its table per 45 g: 196.05 kcal, pro 10, carb 21.87, sug 8.33, asug 1.98, fib 3.56, fat 8.41, sfat 4.01 (per 100: 435.7, 22.22, 48.6, 18.5, 4.4, 7.9, 18.7, 8.9). The table does not name a flavour. Our Cranberry values differ, which is expected if the recipes differ."
+ },
+ "a180": {
+  "verdict": "wrong",
+  "label_per100": {
+   "pro": 28.57,
+   "kcal": 422.79,
+   "carb": 39.2,
+   "sug": 17.29,
+   "asug": 12.69,
+   "fat": 19.1,
+   "sfat": 14.16,
+   "fib": 10.1
+  },
+  "label_serving_g": 70,
+  "fields_wrong": [
+   "carb",
+   "sug",
+   "asug",
+   "fat",
+   "sfat",
+   "fib"
+  ],
+  "confident": true,
+  "cause": "Our values do not come from this label (probably an older recipe or another listing); only protein and kcal are close.",
+  "image": "verify/data/img/2268344e9843a6abfbf4.png",
+  "notes": "Image is from the Choco Almond 20 g listing (6 x 70 g pack). Per 70 g: 295.95 kcal, pro 20, carb 27.44, sug 12.1, asug 8.88, fib 7.07, fat 13.37, sfat 9.91. Our kcal 436 vs 422.8 is about 3% off, so within tolerance."
+ },
+ "a190": {
+  "verdict": "ok",
+  "label_per100": {
+   "pro": 10.23,
+   "kcal": 448.8,
+   "carb": 69.57,
+   "sug": 15.91,
+   "fat": 14.4,
+   "sfat": 3.18,
+   "fib": 9.05
+  },
+  "label_serving_g": null,
+  "fields_wrong": [],
+  "confident": true,
+  "cause": "",
+  "image": "verify/data/img/be655b24802c0c75a1a7.png",
+  "notes": "The box table is per 100 g ('Serving Size (100g)'). All values match ours; OCR was wrong. The wrapper seems to print net wt 40 g (small text, not sure), but our serving is 50 g; please check."
+ },
+ "a198": {
+  "verdict": "wrong",
+  "label_per100": {
+   "pro": 20.0,
+   "kcal": 392.62,
+   "carb": 52.64,
+   "sug": 0.6,
+   "asug": 0.0,
+   "fat": 14.9,
+   "sfat": 7.28,
+   "fib": 14.56
+  },
+  "label_serving_g": 50,
+  "fields_wrong": [
+   "sug"
+  ],
+  "confident": true,
+  "cause": "Our values look like rounded guesses (20/400/50/15/15); total sugar 15 is far from the label's 0.3 g per 50 g.",
+  "image": "verify/data/img/e2f16bd51ba55ff08e56.png",
+  "notes": "Label per 50 g: 196.31 kcal, pro 10.00, carb 26.32, sug 0.30, asug 0.00, fib 7.28, fat 7.45, sfat 3.64. The table is the Phab 10 g bar with almonds 14%; the back of the pack confirms a 50 g bar. Carb 50 vs 52.64 is right at 5% (borderline). We are missing asug, sfat and fib; add them."
+ },
+ "a219": {
+  "verdict": "wrong",
+  "label_per100": {
+   "pro": 32.31,
+   "kcal": 350.46,
+   "carb": 41.23,
+   "sug": 15.08,
+   "asug": 3.08,
+   "fat": 8.92,
+   "sfat": 4.0,
+   "fib": 11.85
+  },
+  "label_serving_g": 65,
+  "fields_wrong": [
+   "kcal",
+   "carb",
+   "asug",
+   "fat",
+   "sfat",
+   "fib"
+  ],
+  "confident": true,
+  "cause": "The listing URL is the Mocha Nut Fudge bar, and our numbers seem partly taken from it (our 332 kcal is close to Mocha's 333 kcal/100 g) rather than the Strawberry label.",
+  "image": "verify/data/img/7aa53b4b9520cdca57e6.png",
+  "notes": "Strawberry & Greek Yogurt label (dehydrated strawberry, yogurt powder) per 65 g: 227.80 kcal, pro 21.00, carb 26.80, sug 9.80, asug 2.00, fib 7.70, fat 5.80, sfat 2.60. Our kcal 332.2 vs 350.5 is 5.2% off, so borderline. We are missing sug. Other images in the set are the Mocha Nut Fudge label (per 65 g: 216.58 kcal, 21 pro, 21.45 carb, 6.83 asug, 3.9 fib, 5.2 fat, 1.14 sfat)."
+ },
+ "a223": {
+  "verdict": "ok",
+  "label_per100": {
+   "pro": 20.0,
+   "kcal": 513.27,
+   "carb": 33.33,
+   "asug": 5.53,
+   "fat": 33.33,
+   "sfat": 7.33,
+   "fib": 17.67
+  },
+  "label_serving_g": 15,
+  "fields_wrong": [],
+  "confident": true,
+  "cause": "",
+  "image": "verify/data/review/big_a223.jpg",
+  "notes": "Label per 15 g: 76.99 kcal, pro 3, carb 5, asug 0.83, fib 2.65, fat 5, SFA 1.1. Fat 5/0.15=33.33 matches; OCR was wrong. The label prints no total sugar."
+ }
+}

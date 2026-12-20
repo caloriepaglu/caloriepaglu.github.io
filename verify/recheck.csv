@@ -1,0 +1,238 @@
+id,what,reason,url
+a30,price,P1_price_gt_mrp: Instamart: price 126.5 > MRP 125.0,
+a32,price,Brand site: no price on the linked page,https://calibar.in/products.json
+a114,nutrition,"only label found is for another product/flavour: The image URL is for 'Choco Fudge Pack of 4'. Its table has no flavour or serving weight printed. Per serving: 201 kcal, carb 22, sug 1.9, fib 0.8, fat 3.8, sfat 0.6, pro 20.2. Our protein (33.67/100 x 60 g = 20.2) matches, but carb/fat do not. Without a Blueberry label and a printed bar weight, per-100 values cannot be checked.",verify/data/img/3b2dbfcc1bdad2480c33.png
+a129,nutrition,"only label found is for another product/flavour: Image is titled 'Choco Peanut Protein Bar'. Its column says 'Per 100g' but holds per-50 g-serving values (236.2 kcal, 13.3 pro). It is not usable for Mixed Berry.",verify/data/img/c5f951da28de99e9cd88.png
+a130,nutrition,only label found is for another product/flavour: Same Choco Peanut image as a129. It is not usable for Rich Cocoa.,verify/data/img/c5f951da28de99e9cd88.png
+a149,nutrition,"only label found is for another product/flavour: All 4 label images (and the shop's NI webp) are the same generic table: serving 60 g, 20 g protein/serve; per 100 g: kcal 403.13, pro 33.33, carb 34.80, fib 13.20, sug 1.13, asug 0, fat 14.52, sfat 2.67. But the shop's front-of-pack image for this 30 g bar says 10 g protein per bar, so this 60 g/20 g-protein table is not this bar's label. Our values (34.75 g protein/100 g = 10.4 g per 30 g bar) fit the 10 g claim but could not be checked against a real 30 g-bar label.",verify/data/img/f4d1f0b816f8a8d73c3f.png
+a150,nutrition,"only label found is for another product/flavour: All 4 label images (and the shop's NI webp) are the same generic table: serving 60 g, 20 g protein/serve; per 100 g: kcal 403.13, pro 33.33, carb 34.80, fib 13.20, sug 1.13, asug 0, fat 14.52, sfat 2.67. But the shop's front-of-pack image for this 30 g bar says 10 g protein per bar, so this 60 g/20 g-protein table is not this bar's label. Our values (34.75 g protein/100 g = 10.4 g per 30 g bar) fit the 10 g claim but could not be checked against a real 30 g-bar label.",verify/data/img/f4d1f0b816f8a8d73c3f.png
+a152,nutrition,"only label found is for another product/flavour: All 4 label images (and the shop's NI webp) are the same generic table: serving 60 g, 20 g protein/serve; per 100 g: kcal 403.13, pro 33.33, carb 34.80, fib 13.20, sug 1.13, asug 0, fat 14.52, sfat 2.67. But the shop's front-of-pack image for this 30 g bar says 10 g protein per bar, so this 60 g/20 g-protein table is not this bar's label. Our values (34.75 g protein/100 g = 10.4 g per 30 g bar) fit the 10 g claim but could not be checked against a real 30 g-bar label.",verify/data/img/f4d1f0b816f8a8d73c3f.png
+a153,nutrition,"only label found is for another product/flavour: All 4 label images (and the shop's NI webp) are the same generic table: serving 60 g, 20 g protein/serve; per 100 g: kcal 403.13, pro 33.33, carb 34.80, fib 13.20, sug 1.13, asug 0, fat 14.52, sfat 2.67. But the shop's front-of-pack image for this 30 g bar says 10 g protein per bar, so this 60 g/20 g-protein table is not this bar's label. Our values (34.75 g protein/100 g = 10.4 g per 30 g bar) fit the 10 g claim but could not be checked against a real 30 g-bar label.",verify/data/img/f4d1f0b816f8a8d73c3f.png
+a178,nutrition,"only label found is for another product/flavour: Image URL is 'Choco Almond'. Its table per 45 g: 196.05 kcal, pro 10, carb 21.87, sug 8.33, asug 1.98, fib 3.56, fat 8.41, sfat 4.01 (per 100: 435.7, 22.22, 48.6, 18.5, 4.4, 7.9, 18.7, 8.9). The table does not name a flavour. Our Cranberry values differ, which is expected if the recipes differ.",verify/data/img/321c00bd563747107b1d.png
+a187,price,Brand site: no price on the linked page,https://www.myprotein.co.in/p/sports-nutrition/impact-protein-bar/14568965/?rctxt=fbt
+a188,nutrition,no label image found on any listing,
+a195,price,"P0_third_party_source: Instamart price comes from quickcommercedata.com, a tracker/aggregator, not the shop",
+a226,nutrition,"only label found is for another product/flavour: Generic table with no flavour name; URL says Peanut-Butter-Chocolate. Same image is used for a228. label_per100 is that other flavour, converted from per-50 g (205 kcal, fat 8.8, sfat 3.0, carb 25.5, fibre 8.0, sugar 10.4, protein 10.0). It differs from ours on fat/sfat/kcal, which is what OCR flagged. Need the Choco Nutty label.",verify/data/img/5a3671856fc831f7d62a.png
+a228,nutrition,only label found is for another product/flavour: Same shared image as a226. Need the Sweet Nut label.,verify/data/img/5a3671856fc831f7d62a.png
+a235,nutrition,"only label found is for another product/flavour: The image header says CHOCO BERRY PROTEIN BAR. label_per100 is for Choco Berry (per 60 g: 240.6 kcal, pro 20.0, carb 31.2, sugar 3.9, added sugar <1, fibre 6.0, fat 4.05, sfat 4.01). Need the Choco Peanut Butter label.",verify/data/img/6065769b52da70d0e539.png
+a237,price/size,KindLife: stored size 600 vs listing [50.0],https://www.kindlife.in/protein-bar-hazelnut-pack-of-12-50gm-each/
+a283,price,"Brand site: link is a category/home page, not this product",https://maxprotein.in/collections/ghee-jaggery-protein-bars
+a284,price,"Brand site: link is a category/home page, not this product",https://maxprotein.in/collections/ghee-jaggery-protein-bars
+a285,price,"Brand site: link is a category/home page, not this product",https://maxprotein.in/collections/ghee-jaggery-protein-bars
+a292,price/size,Instamart: stored size 40 vs listing [80.0],https://instamart.in/p/ritebite-max-protein-snacking-bar-choco-delight-bars-CBP7T659FM
+a346,price,Brand site: ours 962.0 vs live 494.0; size not confirmed on page,https://thewholetruthfoods.com/products/coconut-cocoa?sku_id=variant_01M8KK1K8SNRSSY3N06KYW6PCF
+a346,price,Brand site: ours 209.0 vs live 494.0; size not confirmed on page,https://thewholetruthfoods.com/products/coconut-cocoa?sku_id=variant_01M8KJWZN5N7Y068GEJJQDC0FV
+a378,price,Brand site: ours 1552.0 vs live 326.0; size not confirmed on page,https://thewholetruthfoods.com/products/hazelnut-cocoa-box-of-8?sku_id=variant_01M8K6G9WCFMQ5W5AQ4YD8ZHPM
+a378,price,Brand site: ours 779.0 vs live 326.0; size not confirmed on page,https://thewholetruthfoods.com/products/hazelnut-cocoa-box-of-8?sku_id=variant_01M8K6D7TJZ3Y7JZ9JQ08TQV0T
+a382,price,Brand site: ours 1473.0 vs live 310.0; size not confirmed on page,https://thewholetruthfoods.com/products/hazelnut-millet-protein-bars?sku_id=variant_01M8H91VB3N44QCE0RX00ZB1T4
+a382,price,Brand site: ours 769.0 vs live 310.0; size not confirmed on page,https://thewholetruthfoods.com/products/hazelnut-millet-protein-bars?sku_id=variant_01M8H6G12VB2SGZNCZ5EX7563S
+a385,price,Brand site: ours 1173.0 vs live 249.0; size not confirmed on page,https://thewholetruthfoods.com/products/lemon-cranberry-box-of-6?sku_id=variant_01M7A50XFH9SKV33PPBK71T0VX
+a385,price,Brand site: ours 589.0 vs live 249.0; size not confirmed on page,https://thewholetruthfoods.com/products/lemon-cranberry-box-of-6?sku_id=variant_01M7A4V4AZ1VC39W1H67NAEVW8
+a388,price,Brand site: ours 675.0 vs live 1295.0; size not confirmed on page,https://thewholetruthfoods.com/products/mocha-millet-protein-bars-box-of-8?sku_id=variant_01M8HBPDX3B5XHK09K3937T675
+a388,price,Brand site: ours 273.0 vs live 1295.0; size not confirmed on page,https://thewholetruthfoods.com/products/mocha-millet-protein-bars-box-of-8?sku_id=variant_01M8H9QDJC58XK503CSSV352GB
+a394,price,Brand site: ours 1099.0 vs live 562.0; size not confirmed on page,https://thewholetruthfoods.com/products/peanut-butter?sku_id=variant_01M8KHS9HKK13ZWNHHZKRM9JDG
+a394,price,Brand site: ours 230.0 vs live 562.0; size not confirmed on page,https://thewholetruthfoods.com/products/peanut-butter?sku_id=variant_01M8KHJVXX9X71GGE8B6TMA6DT
+a400,price,Brand site: ours 1512.0 vs live 317.0; size not confirmed on page,https://thewholetruthfoods.com/products/high-protein-peanut-cocoa-box-of-5?sku_id=variant_01M8KC71TFZVHTDJQV6CS7HMZ4
+a400,price,Brand site: ours 775.0 vs live 317.0; size not confirmed on page,https://thewholetruthfoods.com/products/high-protein-peanut-cocoa-box-of-5?sku_id=38750757
+a408,price,Brand site: ours 1365.0 vs live 287.0; size not confirmed on page,https://thewholetruthfoods.com/products/peanut-millet-cocoa-pack-of-8-millet-bars?sku_id=variant_01M8HJZ5CK3GMF5FAQMN5ST4GY
+a408,price,Brand site: ours 689.0 vs live 287.0; size not confirmed on page,https://thewholetruthfoods.com/products/peanut-millet-cocoa-pack-of-8-millet-bars?sku_id=variant_01M8HJKZYVQHG6149AZ734308F
+a424,price,Brand site: ours 1629.0 vs live 856.0; size not confirmed on page,https://thewholetruthfoods.com/products/walnut-fudge-protein-bars?sku_id=variant_01M3VB3T2PQ0TH7J471WYYM8BF
+a444,price/size,"Flipkart: stored size 50 vs listing [5.5, 20.0]",https://www.flipkart.com/voll-pro-plant-protein-bar-daily-greens-50g-protein-20g-fiber-5-5g-0g-sugar-bars/p/itme18b1b998da39?pid=PSLHDMMXFXUQZ5XX
+a450,price,Flipkart: no price on the linked page,https://www.flipkart.com/yeti-bar-strawberry-white-chocolate-protein-bars/p/itme72d5a172b2b3?pid=PSLHQ5Z8RFVJGBN5
+a479,price,HealthKart: 299.0 is >50% below MRP 630.0 (offer?) - confirm on a 2nd source,https://www.healthkart.com/sv/yogabar-strong-12g-protein-bar/SP-136849?navKey=VRNT-272349
+a479,price,P2_deep_discount: HealthKart: price 299.0 is 53% below MRP 630.0,
+a487,price,Brand site: no price on the linked page,https://www.avvatarindia.com/product/protein-wafer-bar-cheese-flavour-320g
+a488,price,Brand site: no price on the linked page,https://www.avvatarindia.com/product/protein-wafer-bar-chocolate-flavour-320-g
+a489,price,Brand site: no price on the linked page,https://www.avvatarindia.com/product/protein-wafer-bar-coffee-flavour-320g
+a490,price,Brand site: no price on the linked page,https://www.avvatarindia.com/product/protein-wafer-bar-matcha-flavour-320g
+a491,price,Brand site: no price on the linked page,https://www.avvatarindia.com/product/protein-wafer-bar-tiramisu-flavour-320g
+a497,price,Zepto: 59.0 is >50% below MRP 1899.0 (offer?) - confirm on a 2nd source,https://www.zepto.com/pn/gnc-protein-wafer-bar-coffee-10g-whey-protein/pvid/e2840251-12e2-45e8-9a7a-15ab72ffb812
+a497,price,P2_deep_discount: Zepto: price 57.0 is 97% below MRP 1899.0,
+a498,link,Zepto: only 33% of our name words on the listing: GNC Protein Wafer Bar - Peanut Butter GNC Protein Wafer Bar - Peanut Butter - Buy at ₹51 Online | Instant Delivery - Zepto,https://www.zepto.com/pn/gnc-protein-wafer-bar-peanut-butter-10g-whey-protein/pvid/85571d7f-62b0-462b-9f5e-a64e6052dacb
+a498,price,Zepto: 51.0 is >50% below MRP 120.0 (offer?) - confirm on a 2nd source,https://www.zepto.com/pn/gnc-protein-wafer-bar-peanut-butter-10g-whey-protein/pvid/85571d7f-62b0-462b-9f5e-a64e6052dacb
+a527,price/size,"Brand site: stored size 200 vs listing [5.0, 50.0]",https://superyou.in/products/5g-mango-mini-protein-wafer-pack-of-10
+a533,price,"P0_third_party_source: BigBasket price comes from quickcommercedata.com, a tracker/aggregator, not the shop",
+a536,price,"P0_third_party_source: BigBasket price comes from quickcommercedata.com, a tracker/aggregator, not the shop",
+a555,price,Brand site: no price on the linked page,https://www.avvatarindia.com/product/protein-chips-magic-masala-flavour-350g
+a556,price,Brand site: no price on the linked page,https://www.avvatarindia.com/product/protein-chips-pudina-flavour-350g
+a601,price,P2_deep_discount: Brand site: price 499.0 is 58% below MRP 1197.0,
+a601,price,P2_deep_discount: Brand site: price 375.0 is 53% below MRP 798.0,
+a601,price,P2_deep_discount: Brand site: price 195.0 is 51% below MRP 399.0,
+a604,price,P2_deep_discount: Brand site: price 499.0 is 58% below MRP 1197.0,
+a604,price,P2_deep_discount: Brand site: price 375.0 is 53% below MRP 798.0,
+a604,price,P2_deep_discount: Brand site: price 195.0 is 51% below MRP 399.0,
+a607,price,P2_deep_discount: Brand site: price 499.0 is 58% below MRP 1197.0,
+a607,price,P2_deep_discount: Brand site: price 375.0 is 53% below MRP 798.0,
+a607,price,P2_deep_discount: Brand site: price 195.0 is 51% below MRP 399.0,
+a610,price,P2_deep_discount: Brand site: price 499.0 is 58% below MRP 1197.0,
+a610,price,P2_deep_discount: Brand site: price 195.0 is 51% below MRP 399.0,
+a638,nutrition,"only label found is for another product/flavour: Label gives per 50 g pack only: 227 kcal, pro 11.1, carb 24.5, sug 1.4, asug 0, fib 7.3, fat 11.0, sfat 2.5; numbers above are those doubled. The same listing's image _1 (xxl) shows the old 40 g '12G PROTEIN' front pack, and our pro 30.23 = 12.09 g/40 g, so our numbers likely come from that older formulation, whose back label was not in the images. If the listing now sells the new 50 g pack, pro, carb, fat, sfat and fib would all need updating (kcal and sug are within tolerance).",verify/data/review/big_a638.jpg
+a786,price,Brand site: no price on the linked page,https://shop.amul.com/en/product/amul-high-protein-blueberry-shake-200-ml-or-pack-of-8
+a786,price,Brand site: no price on the linked page,https://shop.amul.com/en/product/amul-high-protein-blueberry-shake-200-ml-or-pack-of-30
+a786,price,Brand site: no price on the linked page,http://www.amul.com/products/amul-highprotein-blueberryshake-info.php
+a788,price,Brand site: no price on the linked page,https://shop.amul.com/en/product/amul-kool-protein-milkshake-or-chocolate-180-ml-or-pack-of-8
+a788,price,Brand site: no price on the linked page,https://shop.amul.com/en/product/amul-kool-protein-milkshake-or-chocolate-180-ml-or-pack-of-30
+a797,price,Brand site: no price on the linked page,https://www.avvatarindia.com/product/protein-shake-classic-cold-coffee-flavour-250-ml
+a797,price,Brand site: no price on the linked page,https://www.avvatarindia.com/product/protein-cold-coffee-classic-cold-coffee-1-l
+a799,price,Brand site: no price on the linked page,https://www.avvatarindia.com/product/protein-cold-coffee-hazelnut-flavour-1-l
+a800,price,Brand site: no price on the linked page,https://www.avvatarindia.com/product/protein-shake-vanilla-cold-coffee-250-ml
+a800,price,Brand site: no price on the linked page,https://www.avvatarindia.com/product/protein-cold-coffee-vanilla-cold-coffee-1-l
+a816,price,1mg: no price on the linked page,https://jupiter.1mg.com/otc/grenade-carb-killa-high-protein-shake-330ml-each-white-chocolate-otc599120
+a830,nutrition,no label image found on any listing,
+a864,price,"P0_third_party_source: Blinkit price comes from quickcommercedata.com, a tracker/aggregator, not the shop",
+a894,nutrition,no label image found on any listing,
+a900,price/size,Brand site: stored size 160 vs listing [1920.0],https://www.yogabars.in/products/og-smoothie
+a935,price,Brand site: price source is a news/launch article,https://themachinemaker.com/news/akshayakalpa-organic-adds-high-protein-dahi-and-flavoured-milk-to-dairy-portfolio/
+a936,price,Brand site: price source is a news/launch article,https://themachinemaker.com/news/akshayakalpa-organic-adds-high-protein-dahi-and-flavoured-milk-to-dairy-portfolio/
+a939,price,Brand site: price source is a news/launch article,https://www.tribuneindia.com/news/business/country-delight-launches-high-protein-cow-milk-with-2x-30g-protein-a-game-changer-in-indias-protein-revolution
+a939,price,P0_price_from_news: price Rs41.0 from a news site www.tribuneindia.com,
+a940,nutrition,N6_claim: name claims 14 g protein; per serving (50) = 1.6; per pack options [16.0],
+a947,price,Brand site: no price on the linked page,https://provilac.in/products.json?limit=250
+a949,price,Brand site: no price on the linked page,https://provilac.in/products.json?limit=250
+a951,price,Brand site: no price on the linked page,https://provilac.com/products/High-Protein-Matcha
+a951,nutrition,no label image found on any listing,
+a952,price,Brand site: no price on the linked page,https://provilac.in/products.json?limit=250
+a953,price,Brand site: no price on the linked page,https://provilac.in/products.json?limit=250
+a957,nutrition,no label image found on any listing,
+a958,price,Brand site: no price on the linked page,https://provilac.in/products.json?limit=250
+a970,price,Brand site: price source is a news/launch article,https://themachinemaker.com/news/akshayakalpa-organic-adds-high-protein-dahi-and-flavoured-milk-to-dairy-portfolio/
+a982,price,Brand site: price source is a news/launch article,https://www.5dariyanews.com/news/468380-Verka-Launches-Premium-High-Protein-Probiotic-Curd
+a982,price,P0_price_from_news: price Rs55.0 from a news site www.5dariyanews.com,
+a1001,price,Brand site: no price on the linked page,https://epigamiastore.com/collections/yogurt-curd/products.json
+a1002,price,Brand site: no price on the linked page,https://epigamiastore.com/collections/yogurt-curd/products.json
+a1008,nutrition,"only label found is for another product/flavour: The listing URL is the Epigamia snack pack Mango with Chunky Granola. The listing's other images (40103426-2/3) show mango cup ingredients (Alphonso mango pulp 20%). The label gives per 115 g: 163 kcal, 8 g protein, 23 g carb, 15 g sugar, 8 g added sugar, 5 g fat, 2 g sat fat. label_per100 above is that mango label converted, for reference only. Our values (per 115 g: about 139 kcal, 9.5 g protein, 14 g carb, 10 g sugar, 2 g added sugar) cannot be checked against this image.",verify/data/img/5543b0d6f93380f3a6bd.png
+a1010,price,Zepto: ours 42.0 vs live 70.0; deep discount vs MRP (possible limited-time offer),https://www.zepto.com/pn/epigamia-no-added-sugar-mixed-berry-yogurt/pvid/c3fbff7b-cbee-4bd5-8568-5907562403e4
+a1010,price,Zepto: 70.0 is >50% below MRP 141.0 (offer?) - confirm on a 2nd source,https://www.zepto.com/pn/epigamia-no-added-sugar-mixed-berry-yogurt/pvid/c3fbff7b-cbee-4bd5-8568-5907562403e4
+a1020,nutrition,"label differs but read not confident: All 4 images are the same nutrition table with no brand or flavour shown (2.2 servings per pack, serving 100 g). It is the image file named Milky-Mist-Greek-Yogurt-Blueberry on the Zepto listing, so identity relies on the listing. Sat fat is printed as '<1.4', so our 0.4 is not necessarily wrong. Fat 2.0 vs ours 1.8 is within tolerance.",https://cdn.zeptonow.com/production/ik-seo/cms/product_variant/44a00ff1-bdf8-4f8c-ba72-cc8ce8ef8182/Milky-Mist-Greek-Yogurt-Blueberry.jpeg (saved as big_a1020.jpg; same as the local PNGs)
+a1035,nutrition,no label image found on any listing,
+a1039,nutrition,no label image found on any listing,
+a1040,nutrition,no label image found on any listing,
+a1057,nutrition,no label image found on any listing,
+a1060,nutrition,"label differs but read not confident: The label is per 100 ml serve (1 serving, 100 ml cup) from the Zepto Belgian Choco Chunk listing. The table and cup photo do not show the flavour name, so identity rests on the listing. Polyol 12.67 g and net carbs 2.63 g are printed. Our unit is g but the label is per ml.",https://cdn.zeptonow.com/production/ik-seo/cms/product_variant/b7679bb8-357e-4b0f-a115-4b0334326b9f/Get-A-Way-Belgian-Choco-Chunk-High-Protein-Ice-Cream-Cup.png (saved as big_a1060.jpg)
+a1081,nutrition,no label image found on any listing,
+a1082,nutrition,no label image found on any listing,
+a1085,nutrition,no label image found on any listing,
+a1121,price/size,Brand site: stored size 400 vs listing [1000.0],https://alpino.store/products/alpino-chocolate-peanut-butter-crunch
+a1124,price,"Brand site: link is a category/home page, not this product",https://alpino.store/collections/peanut-butter
+a1125,price/size,Brand site: stored size 400 vs listing [1000.0],https://alpino.store/products/alpino-chocolate-peanut-butter-smooth
+a1128,price/size,Brand site: stored size 400 vs listing [1000.0],https://alpino.store/products/alpino-classic-peanut-butter-crunch
+a1134,price/size,Brand site: stored size 800 vs listing [2000.0],https://alpino.store/products/alpino-natural-peanut-butter-crunch
+a1134,price/size,Brand site: stored size 400 vs listing [1000.0],https://alpino.store/products/alpino-natural-peanut-butter-crunch
+a1138,price/size,Brand site: stored size 800 vs listing [2000.0],https://alpino.store/products/alpino-natural-peanut-butter-smooth
+a1138,price/size,Brand site: stored size 400 vs listing [1000.0],https://alpino.store/products/alpino-natural-peanut-butter-smooth
+a1146,price,Zepto: ours 220.0 vs live 369.0; price moved 68%,https://www.zepto.com/pn/dr-oetker-funfoods-high-protein-peanut-butter-dark-chocolate-smooth/pvid/98152352-1b7e-45eb-a2a7-06fbdb935cc7
+a1157,price/size,Brand site: stored size 25 vs listing [1000.0],https://www.muscleblaze.com/sv/muscleblaze-chocolate-peanut-butter/SP-88015?navKey=VRNT-164813
+a1162,price/size,Brand site: stored size 1000 vs listing [750.0],https://www.muscleblaze.com/sv/muscleblaze-high-protein-peanut-butter/SP-58705?navKey=VRNT-149261
+a1162,price/size,Brand site: stored size 340 vs listing [750.0],https://www.muscleblaze.com/sv/muscleblaze-high-protein-peanut-butter/SP-58705?navKey=VRNT-149261
+a1164,price/size,Brand site: stored size 2500 vs listing [750.0],https://www.muscleblaze.com/sv/muscleblaze-high-protein-peanut-butter/SP-58705?navKey=VRNT-183022
+a1177,price/size,Brand site: stored size 900 vs listing [1200.0],https://myfitness.in/collections/all/products/myfitness-chocolate-peanut-butter-crunchy
+a1178,price/size,"Brand site: stored size 1020 vs listing [1200.0, 2400.0]",https://myfitness.in/collections/all/products/myfitness-chocolate-peanut-butter-crispy
+a1178,price/size,Brand site: stored size 510 vs listing [1200.0],https://myfitness.in/collections/all/products/myfitness-chocolate-peanut-butter-crispy
+a1188,price/size,Brand site: stored size 900 vs listing [1200.0],https://myfitness.in/collections/all/products/myfitness-chocolate-peanut-butter-smooth
+a1205,price/size,Brand site: stored size 510 vs listing [1000.0],https://myfitness.in/collections/all/products/myfitness-peanut-butter-dark-chocolate-29-protein-crispy-rich-chocolate-peanut-butter-spread
+a1213,price/size,"Brand site: stored size 1020 vs listing [1200.0, 2400.0]",https://myfitness.in/collections/all/products/myfitness-all-natural-peanut-butter-crunchy
+a1213,price/size,Brand site: stored size 510 vs listing [1200.0],https://myfitness.in/collections/all/products/myfitness-all-natural-peanut-butter-crunchy
+a1217,price/size,"Brand site: stored size 1020 vs listing [1200.0, 2400.0]",https://myfitness.in/collections/all/products/myfitness-original-peanut-butter-smooth
+a1217,price/size,Brand site: stored size 510 vs listing [1200.0],https://myfitness.in/collections/all/products/myfitness-original-peanut-butter-smooth
+a1218,price/size,"Brand site: stored size 1020 vs listing [1200.0, 2400.0]",https://myfitness.in/collections/all/products/myfitness-original-peanut-butter-crunchy
+a1218,price/size,Brand site: stored size 510 vs listing [1200.0],https://myfitness.in/collections/all/products/myfitness-original-peanut-butter-crunchy
+a1241,nutrition,N6_claim: name claims 18.6 g protein; per serving (32) = 7.7; per pack options [240.0],
+a1242,nutrition,N6_claim: name claims 24 g protein; per serving (32) = 7.7; per pack options [240.0],
+a1245,nutrition,"label differs but read not confident: The first image (d76c9db8cd72130bd668.png, bigbasket 40233962) is the High Protein whey Dark Chocolate tub (European whey protein), so it is another product, and our values match it. The only Performance label found is for the CREAMY Dark Chocolate (26% protein, plant protein): 597 kcal, 26 g protein, 30 g carbs, 5 g fibre, 15 g sugar, 12 g added sugar, 41 g fat, 13 g sat fat. No Crunchy-specific label was available, so confident is false. kcal 597 vs 583 is within 5%. Our a1252 has these Performance values, so the two products look swapped.",verify/data/img/3f9183d43d1bda7e5c53.png
+a1260,nutrition,N6_claim: name claims 30 g protein; per serving (32) = 9.6; per pack options [300.0],
+a1305,price/size,Brand site: stored size 400 vs listing [1000.0],https://alpino.store/products/high-protein-oats-dark-chocolate
+a1311,price/size,Brand site: stored size 400 vs listing [1000.0],https://alpino.store/products/high-protein-coffee-rolled-oats
+a1313,price/size,Brand site: stored size 400 vs listing [1000.0],https://alpino.store/products/chocolate-rolled-oats
+a1345,price,Brand site: ours 529.0 vs live 59.0; price moved 89%,https://nutrabay.com/product/nutrabay-high-protein-oats?pId=3574874&vId=1034107
+a1368,price,"P0_third_party_source: Amazon price comes from pricehistory.app, a tracker/aggregator, not the shop",
+a1369,price,"P0_third_party_source: Amazon price comes from pricehistory.app, a tracker/aggregator, not the shop",
+a1389,nutrition,"only label found is for another product/flavour: All 3 images are Green Habit products (Steel Cut Oats, Little Millet Flakes, Horse Gram Flakes), not Yoga Bar High Protein Oats Fruits, Nuts & Seeds. The Flipkart image URL is for a Green Habit oats listing. Our values could not be checked.",verify/data/img/38a4388d02ccdcc87657.png
+a1389,nutrition,N6_claim: name claims 20 g protein; per serving (50) = 11.5; per pack options [],
+a1395,nutrition,"only label found is for another product/flavour: The image came from a combo listing. The label_per100 values are for the Super Oats Coffee product. Our values (428 kcal, fat 12.53, sfat 4.3, fib 8.5, sug 15) differ from the oats label, but protein, carbs and added sugar are the same. We need the real Cold Coffee muesli label to confirm them.",verify/data/img/dc9b274003fea12f5cb0.png
+a1401,nutrition,no label image found on any listing,
+a1405,price,Brand site: ours 299.0 vs live 499.0; price moved 67%,https://www.muscleblaze.com/sv/muscleblaze-high-protein-muesli/SP-93734?navKey=VRNT-282929
+a1425,nutrition,no label image found on any listing,
+a1426,nutrition,no label image found on any listing,
+a1429,price,P2_deep_discount: BigBasket: price 99.04 is 57% below MRP 230.0,
+a1472,price/size,"Brand site: stored size 10000 vs listing [100.0, 5000.0]",https://milld.com/products/milld-high-protein-atta
+a1480,price/size,Brand site: stored size 80 vs listing [160.0],https://shop.orklaindia.com/products/mtr-3-minute-poha-with-10g-protein
+a1601,nutrition,no label image found on any listing,
+b6,price/size,Instamart: stored size 52 vs listing [40.0],https://instamart.in/p/the-whole-truth-cocoa-cranberry-fudge-bar-NQ0HL72FLD
+b6,nutrition,"only label found is for another product/flavour: The label gives per-serve (40 g) values only: 200.6 kcal, protein 4.9, carbs 19.6, total sugar 11.3, added sugar 0, fibre 4.3, fat 11.4, saturated fat 4.7. label_per100 is converted from those numbers. Our protein of 23.46/100 g (12.2 g per 52 g bar) fits the protein-bar version, so we need that product's label to verify.",verify/data/img/bc41dbe77b4dd5cd2ed1.png
+b41,price,"P0_third_party_source: Instamart price comes from quickcommercedata.com, a tracker/aggregator, not the shop",
+b42,price,Brand site: no price on the linked page,http://www.amul.com/products/amul-protein-lassi-plain-info.php
+b43,price,Brand site: no price on the linked page,https://amul.com/products/amul-highprotein-roselassi-info.php
+b54,price,"P0_third_party_source: Blinkit price comes from quickcommercedata.com, a tracker/aggregator, not the shop",
+b55,price,"P0_third_party_source: Instamart price comes from quickcommercedata.com, a tracker/aggregator, not the shop",
+b66,nutrition,no label image found on any listing,
+b66,nutrition,N6_claim: name claims 25 g protein; per serving (50) = 6.5; per pack options [],
+b67,nutrition,no label image found on any listing,
+b67,nutrition,N6_claim: name claims 25 g protein; per serving (50) = 6.4; per pack options [],
+b68,nutrition,no label image found on any listing,
+b78,nutrition,N6_claim: name claims 42 g protein; per serving (50) = 7.8; per pack options [],
+b103,price,Zepto: 61.0 is >50% below MRP 130.0 (offer?) - confirm on a 2nd source,https://www.zepto.com/pn/sattviko-antioxidant-mint-roasted-makhana/pvid/f0652d61-27c0-4c61-9326-ffbca389b83e
+b103,price,P2_deep_discount: Zepto: price 61.0 is 53% below MRP 130.0,
+b104,nutrition,"label differs but read not confident: This is a generic US-style 'Nutrition Facts' panel with no brand or product name. Per serving (94 g) it shows: 440 kcal, fat 17, sat fat 7, carb 52 (misprinted as 'mg'), fibre 17, sugars 0, protein 18. I converted these to per 100 g by multiplying by 100/94. Our kcal, pro and carb equal the per-serving figures and are about 6% low. Fat and fib are clearly wrong (7 vs 17-18). The label prints no added sugar, and our asug of 1 cannot exceed total sugar of 0. Confidence is low because the panel cannot be tied to Chheda's.",verify/data/img/28eed0d65357b35c693b.png
+b104,nutrition,N1_atwater: kcal 440.0 vs 4P+4C+9F 343 (+22%),
+b104,nutrition,N3_addsug_gt_sug: added sugar 1.0 > total sugar 0.0,
+b120,nutrition,N1_atwater: kcal 137.0 vs 4P+4C+9F 97 (+29%),
+b143,price,Zepto: ours 140.0 vs live 125.0; deep discount vs MRP (possible limited-time offer),https://www.zepto.com/pn/daily-good-makhana-foxnuts-phool-makhana/pvid/9089d753-f1b2-4771-99bf-f7b4edcd8598
+b143,price,Zepto: 125.0 is >50% below MRP 295.0 (offer?) - confirm on a 2nd source,https://www.zepto.com/pn/daily-good-makhana-foxnuts-phool-makhana/pvid/9089d753-f1b2-4771-99bf-f7b4edcd8598
+b143,price,P2_deep_discount: Zepto: price 140.0 is 53% below MRP 295.0,
+b147,price,Zepto: 249.0 is >50% below MRP 500.0 (offer?) - confirm on a 2nd source,https://www.zepto.com/pn/disano-natural-peanut-butter-creamy-unsweetened-283-protein-no-added-sugar100-peanut/pvid/e9f3bde6-e2b8-478f-8284-a93b5246623f
+b147,price,P2_deep_discount: Zepto: price 244.0 is 51% below MRP 500.0,
+b148,price,P2_deep_discount: Zepto: price 247.0 is 51% below MRP 500.0,
+b149,price,Zepto: ours 214.0 vs live 200.0; deep discount vs MRP (possible limited-time offer),https://www.zepto.com/pn/disano-peanut-butter-crunchy-26-protein-no-trans-fat-preservatives/pvid/f727750a-d453-4a78-bd17-c390337128b9
+b149,price,Zepto: 200.0 is >50% below MRP 450.0 (offer?) - confirm on a 2nd source,https://www.zepto.com/pn/disano-peanut-butter-crunchy-26-protein-no-trans-fat-preservatives/pvid/f727750a-d453-4a78-bd17-c390337128b9
+b149,price,P2_deep_discount: Zepto: price 214.0 is 52% below MRP 450.0,
+b170,link,Zepto: brand 'Lo! Foods' not in listing title: Protein Chef Keto Almond Cookies Protein Chef Keto Almond Cookies - Buy at ₹123 Online | Instant Delivery - Zepto,https://www.zepto.com/pn/lo-foods-keto-almond-cookies-sugar-free-biscuit-high-protein-healthy-biscuits/pvid/222813b4-9a2d-4813-8425-7c57c614b4b2
+b185,price,Zepto: 272.0 is >50% below MRP 629.0 (offer?) - confirm on a 2nd source,https://www.zepto.com/pn/nutraj-phool-makhana-popped-lotus-seeds/pvid/8f8a9c74-9c27-49b2-bf37-292d0a16855e
+b185,price,P2_deep_discount: Zepto: price 278.0 is 56% below MRP 629.0,
+c15,price,Brand site: 89.0 is >50% below MRP 225.0 (offer?) - confirm on a 2nd source,https://ditchtheguilt.fit/products/death-by-chocolate-25g-protein-sugar-free-center-filled-chocolate-bar-100g
+c15,price,P2_deep_discount: Brand site: price 89.0 is 60% below MRP 225.0,
+c16,price,Brand site: 89.0 is >50% below MRP 225.0 (offer?) - confirm on a 2nd source,https://ditchtheguilt.fit/products/roasted-almonds-kashmiri-25g-protein-sugar-free-center-filled-chocolate-bar-100g-copy
+c16,price,P2_deep_discount: Brand site: price 89.0 is 60% below MRP 225.0,
+c17,price,Brand site: 89.0 is >50% below MRP 225.0 (offer?) - confirm on a 2nd source,https://ditchtheguilt.fit/products/death-by-chocolate-25g-protein-sugar-free-center-filled-chocolate-bar-100g-copy
+c17,price,P2_deep_discount: Brand site: price 89.0 is 60% below MRP 225.0,
+c18,price,Brand site: 89.0 is >50% below MRP 225.0 (offer?) - confirm on a 2nd source,https://ditchtheguilt.fit/products/roasted-almonds-kashmiri-25g-protein-sugar-free-center-filled-chocolate-bar-100g
+c18,price,P2_deep_discount: Brand site: price 89.0 is 60% below MRP 225.0,
+c19,price,Brand site: 89.0 is >50% below MRP 225.0 (offer?) - confirm on a 2nd source,https://ditchtheguilt.fit/products/ferrero-rocher-sugar-free-center-filled-chocolate-bar-100g
+c19,price,P2_deep_discount: Brand site: price 89.0 is 60% below MRP 225.0,
+c20,price,Brand site: 89.0 is >50% below MRP 225.0 (offer?) - confirm on a 2nd source,https://ditchtheguilt.fit/products/dubai-pista-sugar-free-bean-to-bar-chocolates-40g
+c20,price,P2_deep_discount: Brand site: price 89.0 is 60% below MRP 225.0,
+c21,price,Brand site: 89.0 is >50% below MRP 225.0 (offer?) - confirm on a 2nd source,https://ditchtheguilt.fit/products/dubai-pista-white-chocolate-sugar-free-center-filled-chocolate-bar-100g-copy
+c21,price,P2_deep_discount: Brand site: price 89.0 is 60% below MRP 225.0,
+c22,price,Brand site: 89.0 is >50% below MRP 225.0 (offer?) - confirm on a 2nd source,https://ditchtheguilt.fit/products/brownie-obsession-25g-protein-dark-chocolate-100g
+c22,price,P2_deep_discount: Brand site: price 89.0 is 60% below MRP 225.0,
+c23,price,Brand site: 89.0 is >50% below MRP 225.0 (offer?) - confirm on a 2nd source,https://ditchtheguilt.fit/products/cranberry-kiss-25g-protein-sugar-free-white-chocolate-100g-copy
+c23,price,P2_deep_discount: Brand site: price 89.0 is 60% below MRP 225.0,
+c24,price,Brand site: 89.0 is >50% below MRP 225.0 (offer?) - confirm on a 2nd source,https://ditchtheguilt.fit/products/blueberry-cheesecake-23g-protein-sugar-free-white-chocolate-bar-100g
+c24,price,P2_deep_discount: Brand site: price 89.0 is 60% below MRP 225.0,
+c25,price,Brand site: 89.0 is >50% below MRP 225.0 (offer?) - confirm on a 2nd source,https://ditchtheguilt.fit/products/make-a-wish-34g-protein-sugar-free-white-chocolate-100g-copy
+c25,price,P2_deep_discount: Brand site: price 89.0 is 60% below MRP 225.0,
+c26,price,Brand site: 89.0 is >50% below MRP 225.0 (offer?) - confirm on a 2nd source,https://ditchtheguilt.fit/products/biscoff-40g-protein-sugar-free-high-protein-brownie-100g
+c26,price,P2_deep_discount: Brand site: price 89.0 is 60% below MRP 225.0,
+c53,price,"Brand site: link is a category/home page, not this product",https://www.licious.in/
+c54,price,"Brand site: link is a category/home page, not this product",https://www.licious.in/
+c55,price,"Brand site: link is a category/home page, not this product",https://www.licious.in/
+c56,price,"Brand site: link is a category/home page, not this product",https://www.licious.in/
+c57,price,"Brand site: link is a category/home page, not this product",https://www.licious.in/
+c67,price,Brand site: price source is a news/launch article,https://easternherald.com/2026/11/17/sunfeast-plant-based-protein-drink-price/
+c67,nutrition,no label image found on any listing,
+c67,price,P0_price_from_news: price Rs125.0 from a news site easternherald.com,
+c68,price,Myprotein India site: no price on the linked page,https://www.myprotein.co.in/p/sports-nutrition/protein-biskoot/16081460/
+c69,price,Myprotein India site: no price on the linked page,https://www.myprotein.co.in/p/sports-nutrition/protein-biskoot/16081460/
+c70,price,Brand site: no price on the linked page,https://poptein.in/product/peanut-butter
+c71,price,Brand site: no price on the linked page,https://poptein.in/product/kimchi
+c72,price,Brand site: no price on the linked page,https://poptein.in/product/brownie
+c73,price,Brand site: no price on the linked page,https://poptein.in/product/herb-n-zing
+c75,nutrition,N1_atwater: kcal 335.5 vs 4P+4C+9F 401 (-20%),
+c78,price/size,Brand site: stored size 25 vs listing [150.0],https://www.urbanplatter.com/products/roasted-salted-edamame
+c88,price,Brand site: ours 191.0 vs live 510.0; size not confirmed on page,https://thewholetruthfoods.com/products/creamy-unsweetened-peanut-butter-6?sku_id=38729856
+c89,price,Brand site: ours 179.0 vs live 510.0; size not confirmed on page,https://thewholetruthfoods.com/products/creamy-unsweetened-peanut-butter-7?sku_id=38729858
+c90,price,Brand site: ours 288.0 vs live 743.0; size not confirmed on page,https://thewholetruthfoods.com/products/crunchy-dark-chocolate-peanut-butter-925-single?sku_id=38729854
+c98,price,Brand site: price source is a news/launch article,https://theprint.in/ani-press-releases/athena-protein-raises-pre-seed-round-from-campus-fund-to-make-high-protein-food-an-everyday-habit-in-india/3040876/
+c98,price,P0_price_from_news: price Rs75.0 from a news site theprint.in,
+c99,price,Brand site: no price on the linked page,https://lofoods.fit/products/
+c101,price,Brand site: no price on the linked page,https://lofoods.fit/products/
+c102,price,Brand site: no price on the linked page,https://lofoods.fit/products/

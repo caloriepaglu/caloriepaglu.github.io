@@ -1,0 +1,636 @@
+[
+ {
+  "id": "a394",
+  "brand": "The Whole Truth",
+  "name": "Peanut Butter Protein Bars",
+  "variant": null,
+  "unit": "g",
+  "serving": 52.0,
+  "ours_per100": {
+   "pro": 25.0,
+   "kcal": 497.88,
+   "carb": 37.12,
+   "sug": 23.85,
+   "asug": 0.0,
+   "fat": 27.69,
+   "sfat": 9.42,
+   "fib": 8.46
+  },
+  "our_note_on_source": "brand page text",
+  "known_links": [
+   "https://thewholetruthfoods.com/products/peanut-butter?sku_id=variant_01M8KHPXK1CWMEM7DHSDDKJ2RK",
+   "https://thewholetruthfoods.com/products/peanut-butter?sku_id=variant_01M8KHS9HKK13ZWNHHZKRM9JDG",
+   "https://thewholetruthfoods.com/products/peanut-butter?sku_id=variant_01M8KHJVXX9X71GGE8B6TMA6DT",
+   "https://thewholetruthfoods.com/products/peanut-butter"
+  ]
+ },
+ {
+  "id": "a399",
+  "brand": "The Whole Truth",
+  "name": "Peanut Cocoa Mini Protein Bars",
+  "variant": null,
+  "unit": "g",
+  "serving": 27.0,
+  "ours_per100": {
+   "pro": 28.89,
+   "kcal": 468.89,
+   "carb": 41.11,
+   "sug": 24.07,
+   "asug": 0.0,
+   "fat": 21.11,
+   "sfat": 5.19,
+   "fib": 5.19
+  },
+  "our_note_on_source": "brand page text",
+  "known_links": [
+   "https://thewholetruthfoods.com/products/peanut-cocoa-mini-bars?sku_id=38710734",
+   "https://thewholetruthfoods.com/categories/protein-bars"
+  ]
+ },
+ {
+  "id": "a400",
+  "brand": "The Whole Truth",
+  "name": "Peanut Cocoa Pro (20g protein)",
+  "variant": null,
+  "unit": "g",
+  "serving": 67.0,
+  "ours_per100": {
+   "pro": 30.6,
+   "kcal": 519.1,
+   "carb": 29.7,
+   "sug": 19.85,
+   "asug": 0.0,
+   "fat": 30.9,
+   "sfat": 8.51,
+   "fib": 6.72
+  },
+  "our_note_on_source": "brand page text",
+  "known_links": [
+   "https://thewholetruthfoods.com/products/high-protein-peanut-cocoa-box-of-5?sku_id=variant_01M8KC71TFZVHTDJQV6CS7HMZ4",
+   "https://thewholetruthfoods.com/products/high-protein-peanut-cocoa-box-of-5?sku_id=38750757",
+   "https://thewholetruthfoods.com/products/high-protein-peanut-cocoa-box-of-5?sku_id=variant_01M8KC04MKHR151Q6ZSK0ZZAXB",
+   "https://thewholetruthfoods.com/products/high-protein-peanut-cocoa-box-of-5",
+   "https://www.zepto.com/search?query=The+Whole+Truth+Peanut+Cocoa+Pro+%2820g+protein%29+-+Box+of+10",
+   "https://www.swiggy.com/instamart/search?query=The+Whole+Truth+Peanut+Cocoa+Pro+%2820g+protein%29+-+Box+of+10"
+  ]
+ },
+ {
+  "id": "a408",
+  "brand": "The Whole Truth",
+  "name": "Peanut Millet Cocoa Protein Bars",
+  "variant": null,
+  "unit": "g",
+  "serving": 55.0,
+  "ours_per100": {
+   "pro": 24.73,
+   "kcal": 492.55,
+   "carb": 42.36,
+   "sug": 21.27,
+   "asug": 0.0,
+   "fat": 24.91,
+   "sfat": 7.09,
+   "fib": 8.36
+  },
+  "our_note_on_source": "brand page text",
+  "known_links": [
+   "https://thewholetruthfoods.com/products/peanut-millet-cocoa-pack-of-8-millet-bars?sku_id=variant_01M8HJZ5CK3GMF5FAQMN5ST4GY",
+   "https://thewholetruthfoods.com/products/peanut-millet-cocoa-pack-of-8-millet-bars?sku_id=variant_01M8HJKZYVQHG6149AZ734308F",
+   "https://thewholetruthfoods.com/products/peanut-millet-cocoa-pack-of-8-millet-bars?sku_id=variant_01M8HJ05N4RHYC3YSNKJHYVFD8",
+   "https://thewholetruthfoods.com/products/peanut-millet-cocoa-pack-of-8-millet-bars",
+   "https://www.swiggy.com/instamart/search?query=The+Whole+Truth+Peanut+Millet+Cocoa+Protein+Bars+-+Box+of+10"
+  ]
+ },
+ {
+  "id": "a424",
+  "brand": "The Whole Truth",
+  "name": "Walnut Fudge Protein Bars",
+  "variant": null,
+  "unit": "g",
+  "serving": 55.0,
+  "ours_per100": {
+   "pro": 20.55,
+   "kcal": 535.64,
+   "carb": 37.82,
+   "sug": 22.55,
+   "asug": 0.0,
+   "fat": 33.45,
+   "sfat": 10.0,
+   "fib": 7.64
+  },
+  "our_note_on_source": "brand page text",
+  "known_links": [
+   "https://thewholetruthfoods.com/products/walnut-fudge-protein-bars?sku_id=variant_01M3VB3T2PQ0TH7J471WYYM8BF",
+   "https://thewholetruthfoods.com/products/walnut-fudge-protein-bars?sku_id=variant_01KRQRPDXCQPVDCJGS7S0KYGA9",
+   "https://thewholetruthfoods.com/categories/protein-bars"
+  ]
+ },
+ {
+  "id": "a426",
+  "brand": "Tots and Moms",
+  "name": "Choco & Dates Protein Bars",
+  "variant": null,
+  "unit": "g",
+  "serving": 25.0,
+  "ours_per100": {
+   "pro": 14.0,
+   "kcal": 440.0,
+   "carb": 62.0,
+   "sug": 16.0,
+   "fat": 18.0,
+   "sfat": 4.0,
+   "fib": 7.2
+  },
+  "our_note_on_source": "pack image (retailer listing)",
+  "known_links": [
+   "https://www.flipkart.com/tots-moms-choco-dates-protein-bars/p/itmcbf1c7412223f"
+  ]
+ },
+ {
+  "id": "a449",
+  "brand": "Whey To Go",
+  "name": "Protein Bar Crunchy Choco Fudge",
+  "variant": null,
+  "unit": "g",
+  "serving": 60.0,
+  "ours_per100": {
+   "pro": 33.5,
+   "kcal": 377.7,
+   "carb": 36.37,
+   "sug": 11.83,
+   "asug": 0.0,
+   "fat": 10.93,
+   "sfat": 2.37,
+   "fib": 10.83
+  },
+  "our_note_on_source": "pack image (retailer listing)",
+  "known_links": [
+   "https://www.1mg.com/otc/whey-to-go-protein-bar-crunchy-choco-fudge-otc773875",
+   "https://www.healthkart.com/search?txtQ=Whey+To+Go+Protein+Bar+Crunchy+Choco+Fudge"
+  ]
+ },
+ {
+  "id": "a450",
+  "brand": "Yeti Bar",
+  "name": "Strawberry White Chocolate Protein Bars",
+  "variant": null,
+  "unit": "g",
+  "serving": 50.0,
+  "ours_per100": {
+   "pro": 30.0,
+   "kcal": 413.66,
+   "carb": 38.5,
+   "sug": 0.58,
+   "asug": 0.0,
+   "fat": 15.52,
+   "sfat": 5.76,
+   "fib": 9.7
+  },
+  "our_note_on_source": "pack image (retailer listing)",
+  "known_links": [
+   "https://www.flipkart.com/yeti-bar-strawberry-white-chocolate-protein-bars/p/itme72d5a172b2b3?pid=PSLHQ5Z8RFVJGBN5",
+   "https://www.flipkart.com/yeti-bar-strawberry-white-chocolate-protein-bars/p/itme72d5a172b2b3?pid=PSLHQ5Z8RFVJGBN5"
+  ]
+ },
+ {
+  "id": "a484",
+  "brand": "Avvatar",
+  "name": "Cheese 10g Protein Wafer Bar",
+  "variant": null,
+  "unit": "g",
+  "serving": 40.0,
+  "ours_per100": {
+   "pro": 25.0,
+   "kcal": 490.0,
+   "carb": 41.0,
+   "sug": 0.0,
+   "fat": 25.0,
+   "sfat": 15.0,
+   "fib": 4.0
+  },
+  "our_note_on_source": "pack image (retailer listing)",
+  "known_links": []
+ },
+ {
+  "id": "a485",
+  "brand": "Avvatar",
+  "name": "Chocolate 10g Protein Wafer Bar",
+  "variant": null,
+  "unit": "g",
+  "serving": 40.0,
+  "ours_per100": {
+   "pro": 25.0,
+   "kcal": 332.0,
+   "carb": 31.0,
+   "sug": 0.0,
+   "fat": 12.0,
+   "sfat": 6.0,
+   "fib": 5.0
+  },
+  "our_note_on_source": "pack image (retailer listing)",
+  "known_links": []
+ },
+ {
+  "id": "a487",
+  "brand": "Avvatar",
+  "name": "Protein Wafer Bar | Cheese Flavour",
+  "variant": null,
+  "unit": "g",
+  "serving": 40.0,
+  "ours_per100": {
+   "pro": 25.0,
+   "kcal": 490.0,
+   "carb": 41.0,
+   "sug": 0.0,
+   "fat": 25.0,
+   "sfat": 15.0,
+   "fib": 4.0
+  },
+  "our_note_on_source": "pack image (retailer listing)",
+  "known_links": [
+   "https://www.avvatarindia.com/product/protein-wafer-bar-cheese-flavour-320g",
+   "https://www.avvatarindia.com/product/protein-wafer-bar-cheese-flavour-320g"
+  ]
+ },
+ {
+  "id": "a520",
+  "brand": "SuperYou",
+  "name": "20G Mega Protein Wafer - Cranberry Crunch x 2",
+  "variant": null,
+  "unit": "g",
+  "serving": 60.0,
+  "ours_per100": {
+   "pro": 33.33,
+   "kcal": 473.33,
+   "carb": 41.67,
+   "sug": 10.17,
+   "asug": 3.5,
+   "fat": 25.0,
+   "sfat": 10.83,
+   "fib": 9.67
+  },
+  "our_note_on_source": "pack image (brand site)",
+  "known_links": []
+ },
+ {
+  "id": "a548",
+  "brand": "Supply6",
+  "name": "Protein Wafer",
+  "variant": "Chocolate",
+  "unit": "g",
+  "serving": 40.0,
+  "ours_per100": {
+   "pro": 25.75,
+   "kcal": 457.25,
+   "carb": 26.0,
+   "sug": 3.0,
+   "asug": 0.0,
+   "fat": 28.75,
+   "sfat": 24.75,
+   "fib": 7.5
+  },
+  "our_note_on_source": "pack image (retailer listing)",
+  "known_links": [
+   "https://shop.broadwaylive.in/products/supply6-protein-wafer.oembed"
+  ]
+ },
+ {
+  "id": "a549",
+  "brand": "Supply6",
+  "name": "Protein Wafer",
+  "variant": "Strawberry",
+  "unit": "g",
+  "serving": 40.0,
+  "ours_per100": {
+   "pro": 25.75,
+   "kcal": 457.25,
+   "carb": 26.0,
+   "sug": 3.0,
+   "asug": 0.0,
+   "fat": 28.75,
+   "sfat": 24.75,
+   "fib": 7.5
+  },
+  "our_note_on_source": "pack image (retailer listing)",
+  "known_links": [
+   "https://shop.broadwaylive.in/products/supply6-protein-wafer.oembed"
+  ]
+ },
+ {
+  "id": "a580",
+  "brand": "Chase Protein",
+  "name": "20g Protein Chips Mint Masala",
+  "variant": null,
+  "unit": "g",
+  "serving": 70.0,
+  "ours_per100": {
+   "pro": 28.71,
+   "kcal": 412.86,
+   "carb": 46.43,
+   "asug": 0.0,
+   "fat": 12.71,
+   "sfat": 3.14,
+   "fib": 6.0
+  },
+  "our_note_on_source": "pack image (retailer listing)",
+  "known_links": [
+   "https://www.1mg.com/otc/chase-protein-20g-protein-chips-mint-masala-otc1120257"
+  ]
+ },
+ {
+  "id": "a765",
+  "brand": "Taali",
+  "name": "Roasted Makhana - Caramel Crunch",
+  "variant": null,
+  "unit": "g",
+  "serving": 28.0,
+  "ours_per100": {
+   "pro": 5.0,
+   "kcal": 421.0,
+   "carb": 76.0,
+   "sug": 43.0,
+   "asug": 43.0,
+   "fat": 13.0,
+   "sfat": 8.0,
+   "fib": 2.0
+  },
+  "our_note_on_source": "pack image (retailer listing)",
+  "known_links": [
+   "https://www.bigbasket.com/pd/40268487/taali-roasted-makhana-caramel-crunch-plant-protein-gluten-free-healthy-snacking-75-g-pouch/",
+   "https://www.bigbasket.com/pd/40268487/taali-roasted-makhana-caramel-crunch-plant-protein-gluten-free-healthy-snacking-75-g-pouch/"
+  ]
+ },
+ {
+  "id": "a769",
+  "brand": "Taali",
+  "name": "Roasted Makhana - Jaggery",
+  "variant": null,
+  "unit": "g",
+  "serving": 28.0,
+  "ours_per100": {
+   "pro": 5.0,
+   "kcal": 421.0,
+   "carb": 76.0,
+   "sug": 40.0,
+   "asug": 40.0,
+   "fat": 13.0,
+   "sfat": 5.0,
+   "fib": 2.0
+  },
+  "our_note_on_source": "pack image (retailer listing)",
+  "known_links": [
+   "https://www.bigbasket.com/pd/40268486/taali-roasted-makhana-jaggery-plant-protein-gluten-free-healthy-snacking-75-g-pouch/",
+   "https://www.bigbasket.com/pd/40268486/taali-roasted-makhana-jaggery-plant-protein-gluten-free-healthy-snacking-75-g-pouch/"
+  ]
+ },
+ {
+  "id": "a771",
+  "brand": "Taali",
+  "name": "Roasted Makhana - Pudina Pop",
+  "variant": null,
+  "unit": "g",
+  "serving": 22.0,
+  "ours_per100": {
+   "pro": 9.0,
+   "kcal": 440.0,
+   "carb": 74.0,
+   "sug": 2.0,
+   "asug": 2.0,
+   "fat": 12.0,
+   "sfat": 5.0,
+   "fib": 3.0
+  },
+  "our_note_on_source": "pack image (retailer listing)",
+  "known_links": [
+   "https://www.bigbasket.com/pd/40277401/taali-roasted-makhana-pudina-pop-non-gmo-plant-protein-gluten-free-25-g-pouch/",
+   "https://www.bigbasket.com/pd/40277401/taali-roasted-makhana-pudina-pop-non-gmo-plant-protein-gluten-free-25-g-pouch/"
+  ]
+ },
+ {
+  "id": "a775",
+  "brand": "Taali",
+  "name": "Roasted Makhana - Tikka Masala",
+  "variant": null,
+  "unit": "g",
+  "serving": 22.0,
+  "ours_per100": {
+   "pro": 9.0,
+   "kcal": 438.0,
+   "carb": 74.0,
+   "sug": 0.0,
+   "asug": 0.0,
+   "fat": 12.0,
+   "sfat": 5.0,
+   "fib": 3.0
+  },
+  "our_note_on_source": "pack image (retailer listing)",
+  "known_links": [
+   "https://www.bigbasket.com/pd/40277403/taali-roasted-makhana-tikka-masala-non-gmo-plant-protein-gluten-free-25-g-pouch/",
+   "https://www.bigbasket.com/pd/40277403/taali-roasted-makhana-tikka-masala-non-gmo-plant-protein-gluten-free-25-g-pouch/"
+  ]
+ },
+ {
+  "id": "a781",
+  "brand": "Tata Sampann",
+  "name": "High Protein Makhana",
+  "variant": "Natural, 100 g",
+  "unit": "g",
+  "serving": 50.0,
+  "ours_per100": {
+   "pro": 9.8,
+   "kcal": 358.0,
+   "carb": 79.8,
+   "sug": 0.5,
+   "asug": 0.0,
+   "fat": 0.5,
+   "fib": 7.7
+  },
+  "our_note_on_source": "pack image (retailer listing)",
+  "known_links": [
+   "https://bigbasket.com/pd/40313338/tata-sampann-natural-high-protein-makhana-premium-quality-200-g",
+   "https://bigbasket.com/pd/40313337/tata-sampann-natural-high-protein-makhana-premium-quality-100-g"
+  ]
+ },
+ {
+  "id": "a786",
+  "brand": "Amul",
+  "name": "High Protein Blueberry Shake",
+  "variant": null,
+  "unit": "ml",
+  "serving": 200.0,
+  "ours_per100": {
+   "pro": 10.0,
+   "kcal": 69.0,
+   "carb": 9.5,
+   "sug": 1.65,
+   "asug": 0.0,
+   "fat": 0.75,
+   "sfat": 0.5
+  },
+  "our_note_on_source": "pack image (brand site)",
+  "known_links": [
+   "https://shop.amul.com/en/product/amul-high-protein-blueberry-shake-200-ml-or-pack-of-30",
+   "http://www.amul.com/products/amul-highprotein-blueberryshake-info.php"
+  ]
+ },
+ {
+  "id": "a788",
+  "brand": "Amul",
+  "name": "Kool Protein Milkshake (HP Kool)",
+  "variant": "Chocolate",
+  "unit": "ml",
+  "serving": 180.0,
+  "ours_per100": {
+   "pro": 5.56,
+   "kcal": 73.89,
+   "carb": 13.89,
+   "sug": 4.61,
+   "asug": 0.0,
+   "fat": 1.5,
+   "sfat": 0.89
+  },
+  "our_note_on_source": "brand page text",
+  "known_links": [
+   "https://shop.amul.com/en/product/amul-kool-protein-milkshake-or-chocolate-180-ml-or-pack-of-8",
+   "https://shop.amul.com/en/product/amul-kool-protein-milkshake-or-chocolate-180-ml-or-pack-of-8"
+  ]
+ },
+ {
+  "id": "a789",
+  "brand": "Amul",
+  "name": "Kool Protein Milkshake (HP Kool)",
+  "variant": "Kesar",
+  "unit": "ml",
+  "serving": 180.0,
+  "ours_per100": {
+   "pro": 5.56,
+   "kcal": 73.89,
+   "carb": 13.89,
+   "sug": 5.22,
+   "asug": 0.0,
+   "fat": 1.5,
+   "sfat": 0.89
+  },
+  "our_note_on_source": "brand page text",
+  "known_links": []
+ },
+ {
+  "id": "a790",
+  "brand": "Amul",
+  "name": "Kool Protein Milkshake (HP Kool)",
+  "variant": "Arabica Coffee",
+  "unit": "ml",
+  "serving": 180.0,
+  "ours_per100": {
+   "pro": 5.56,
+   "kcal": 73.89,
+   "carb": 13.78,
+   "sug": 5.22,
+   "asug": 0.0,
+   "fat": 1.5,
+   "sfat": 0.89
+  },
+  "our_note_on_source": "brand page text",
+  "known_links": []
+ },
+ {
+  "id": "a791",
+  "brand": "Amul",
+  "name": "Kool Protein Milkshake (HP Kool)",
+  "variant": "Vanilla",
+  "unit": "ml",
+  "serving": 180.0,
+  "ours_per100": {
+   "pro": 5.56,
+   "kcal": 73.89,
+   "carb": 13.67,
+   "sug": 5.0,
+   "asug": 0.0,
+   "fat": 1.5,
+   "sfat": 0.89
+  },
+  "our_note_on_source": "pack image (brand site)",
+  "known_links": []
+ },
+ {
+  "id": "a817",
+  "brand": "Horlicks Protein",
+  "name": "Milkshake - - 20g Protein - 4 Flavours (build your own)",
+  "variant": "Mix of Vanilla, Chocolate, Proffee, Peanut Butter",
+  "unit": "ml",
+  "serving": 240.0,
+  "ours_per100": {
+   "pro": 8.33,
+   "kcal": 71.25,
+   "asug": 0.0,
+   "fib": 1.46
+  },
+  "our_note_on_source": "brand page text",
+  "known_links": [
+   "https://protein.horlicks.in/products/horlicks-protein-milkshake-box-of-12",
+   "https://protein.horlicks.in/products/horlicks-protein-milkshake-box-of-12"
+  ]
+ },
+ {
+  "id": "a821",
+  "brand": "Horlicks Protein",
+  "name": "Milkshake Peanut Butter (20g protein)",
+  "variant": null,
+  "unit": "ml",
+  "serving": 240.0,
+  "ours_per100": {
+   "pro": 8.33,
+   "kcal": 71.25,
+   "carb": 7.08,
+   "sug": 3.33,
+   "asug": 0.0,
+   "fat": 1.5,
+   "sfat": 1.0,
+   "fib": 1.46
+  },
+  "our_note_on_source": "pack image (brand site)",
+  "known_links": []
+ },
+ {
+  "id": "a830",
+  "brand": "HRX",
+  "name": "25g Protein Shake (Oat Milk Protein Shake)",
+  "variant": null,
+  "unit": "ml",
+  "serving": 200.0,
+  "ours_per100": {
+   "pro": 12.5,
+   "kcal": 114.6,
+   "carb": 10.5,
+   "sug": 4.8,
+   "asug": 3.0,
+   "fat": 2.5,
+   "fib": 0.2
+  },
+  "our_note_on_source": "pack image (retailer listing)",
+  "known_links": [
+   "https://www.amazon.in/s?k=HRX+HRX+25g+Protein+Shake+%28Oat+Milk+Protein+Shake%29",
+   "https://www.tripurastarnews.com/hrx-expands-fitness-offerings-with-launch-of-oat-milk-protein-shakes/"
+  ]
+ },
+ {
+  "id": "a837",
+  "brand": "MuscleBlaze",
+  "name": "18g Protein Shake (No Added Sugar)",
+  "variant": "Cafe Mocha",
+  "unit": "ml",
+  "serving": 200.0,
+  "ours_per100": {
+   "pro": 9.0,
+   "kcal": 67.64,
+   "carb": 7.0,
+   "sug": 1.45,
+   "asug": 0.0,
+   "fat": 0.41,
+   "sfat": 0.3
+  },
+  "our_note_on_source": "pack image (retailer listing)",
+  "known_links": [
+   "https://1mg.com/otc/muscleblaze-mb-18g-protein-shake-200ml-each-cafe-mocha-otc780147"
+  ]
+ }
+]

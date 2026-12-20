@@ -1,0 +1,289 @@
+{
+ "a230": {
+  "verdict": "ok",
+  "label_per100": {
+   "pro": 32.94,
+   "kcal": 400.88,
+   "carb": 51.76,
+   "sug": 6.47,
+   "fat": 6.76,
+   "sfat": 6.47,
+   "fib": 10.0
+  },
+  "label_serving_g": 34,
+  "fields_wrong": [],
+  "confident": true,
+  "cause": "",
+  "image": "verify/data/img/827ff2985eecbca49077.png",
+  "notes": "Label is per 34 g bar only (136.3 kcal, 11.2 P, 17.6 C, 2.2 sugar, <1 added sugar, 3.4 fibre, 2.3 fat, 2.2 sat fat); converted to per 100. Added sugar printed only as '<1' per serve, so it is left out."
+ },
+ "a231": {
+  "verdict": "ok",
+  "label_per100": {
+   "pro": 33.33,
+   "kcal": 401.0,
+   "carb": 52.0,
+   "sug": 6.5,
+   "fat": 6.75,
+   "sfat": 6.68,
+   "fib": 10.0
+  },
+  "label_serving_g": 60,
+  "fields_wrong": [],
+  "confident": true,
+  "cause": "",
+  "image": "verify/data/img/5656cb158f3e15bcded6.png",
+  "notes": "Label per 60 g bar (240.6 kcal, 20.0 P, 31.2 C, 3.9 sugar, <1 added, 6.0 fibre, 4.05 fat, 4.01 sat fat). The label also says 'Serving size per pack (67g)', which looks like a label typo; the 60 g per-bar column was used."
+ },
+ "a234": {
+  "verdict": "ok",
+  "label_per100": {
+   "pro": 33.33,
+   "kcal": 401.0,
+   "carb": 52.0,
+   "sug": 6.5,
+   "fat": 6.75,
+   "sfat": 6.68,
+   "fib": 10.0
+  },
+  "label_serving_g": 60,
+  "fields_wrong": [],
+  "confident": true,
+  "cause": "",
+  "image": "verify/data/img/6065769b52da70d0e539.png",
+  "notes": "Same Choco Berry 60 g label as a231 (240.6 kcal per 60 g). Label also says 'per pack (67g)', which looks like a typo."
+ },
+ "a257": {
+  "verdict": "wrong",
+  "label_per100": {
+   "pro": 29.85,
+   "kcal": 370.15,
+   "carb": 47.76,
+   "sug": 3.28,
+   "fat": 14.63,
+   "sfat": 5.37,
+   "fib": 11.49
+  },
+  "label_serving_g": 67,
+  "fields_wrong": [
+   "asug"
+  ],
+  "confident": true,
+  "cause": "The label prints no added sugar, so our added sugar of 7.46 has no source on the label and is higher than total sugar (3.28), which is impossible.",
+  "image": "verify/data/img/41485383a2fcf000b374.png",
+  "notes": "Choco Slim label per 67 g: 248 kcal, 20.0 P, 32.0 C, 7.7 fibre, 2.2 sugar '(From other ingredients)', 13.1 polyol, 9.8 fat, 3.6 sat fat. All other fields match. 'From other ingredients' means no added sugar, so asug should probably be 0 or blank. Other bbassets images (6_1, 7_1) show only the manufacturer's details."
+ },
+ "a269": {
+  "verdict": "ok",
+  "label_per100": {
+   "pro": 20.0,
+   "kcal": 506.0,
+   "carb": 53.8,
+   "sug": 18.2,
+   "fat": 14.6,
+   "sfat": 2.0,
+   "fib": 10.0
+  },
+  "label_serving_g": 50,
+  "fields_wrong": [],
+  "confident": true,
+  "cause": "",
+  "image": "verify/data/img/4abb53840e7229559e4f.png",
+  "notes": "Label per 50 g: 253 kcal, 10.0 P, 26.9 C, 5.0 fibre, 9.1 sugar, 7.3 fat, 1 sat fat. The label's own 253 kcal is high next to its macros (about 213 kcal), but our value copies the label correctly."
+ },
+ "a279": {
+  "verdict": "ok",
+  "label_per100": {
+   "pro": 20.0,
+   "kcal": 506.0,
+   "carb": 53.8,
+   "sug": 18.2,
+   "fat": 14.6,
+   "sfat": 2.0,
+   "fib": 10.0
+  },
+  "label_serving_g": 50,
+  "fields_wrong": [],
+  "confident": true,
+  "cause": "",
+  "image": "verify/data/img/4abb53840e7229559e4f.png",
+  "notes": "Same product and label as a269 (duplicate entry). The label's 253 kcal per bar is high next to its macros, but our value copies it correctly."
+ },
+ "a288": {
+  "verdict": "wrong",
+  "label_per100": {
+   "pro": 30.0,
+   "kcal": 336.0,
+   "carb": 46.6,
+   "sug": 2.8,
+   "fat": 10.6,
+   "sfat": 2.8,
+   "fib": 10.0
+  },
+  "label_serving_g": 100,
+  "fields_wrong": [
+   "asug"
+  ],
+  "confident": true,
+  "cause": "The label prints no added sugar, so our added sugar of 10.0 has no source on the label (it may be copied from fibre, which is 10.0) and is higher than total sugar (2.8), which is impossible.",
+  "image": "verify/data/img/7c3e858cb2c6c50ed0e3.png",
+  "notes": "Choco Berry 30 g protein label per 100 g bar: 336 kcal, 30.0 P, 46.6 C, 10.0 fibre, 2.8 sugar '(From other ingredients)', 18.6 polyol, 10.6 fat, 2.8 sat fat. All other fields match exactly. asug should probably be 0 or blank."
+ },
+ "a303": {
+  "verdict": "ok",
+  "label_per100": {
+   "pro": 22.53,
+   "kcal": 447.0,
+   "carb": 41.49,
+   "sug": 21.82,
+   "asug": 0.0,
+   "fat": 9.22,
+   "sfat": 5.0,
+   "fib": 6.2
+  },
+  "label_serving_g": 45,
+  "fields_wrong": [],
+  "confident": true,
+  "cause": "",
+  "image": "verify/data/img/3297c1a706f4c3cd5f49.png",
+  "notes": "Label per 45 g: 201.15 kcal, 10.14 P, 18.67 C, 2.79 fibre, 9.82 natural sugar, 0.00 added sugar, 4.15 fat, 2.25 sat fat."
+ },
+ "a304": {
+  "verdict": "ok",
+  "label_per100": {
+   "pro": 22.78,
+   "kcal": 399.18,
+   "carb": 45.33,
+   "sug": 21.11,
+   "asug": 0.0,
+   "fat": 12.53,
+   "sfat": 12.49,
+   "fib": 7.31
+  },
+  "label_serving_g": 45,
+  "fields_wrong": [],
+  "confident": true,
+  "cause": "",
+  "image": "verify/data/img/c9853d480dee8e960dbf.png",
+  "notes": "Label per 45 g: 179.63 kcal, 10.25 P, 20.40 C, 3.29 fibre, 9.50 natural sugar, 0 added sugar, 5.64 fat, 5.62 sat fat. On the label itself, sat fat is almost equal to total fat, which is unusual, but our values copy it correctly. The image does not name the flavour, but it is the bbassets image for this listing."
+ },
+ "a310": {
+  "verdict": "ok",
+  "label_per100": {
+   "pro": 22.33,
+   "kcal": 424.44,
+   "carb": 55.16,
+   "sug": 20.56,
+   "asug": 0.0,
+   "fat": 5.0,
+   "sfat": 2.22,
+   "fib": 7.0
+  },
+  "label_serving_g": 45,
+  "fields_wrong": [],
+  "confident": true,
+  "cause": "",
+  "image": "verify/data/img/5fd4c22a23076df7b2b1.png",
+  "notes": "Coffee Almond Fix label per 45 g: 191 kcal, 10.05 P, 24.82 C, 3.15 fibre, 9.25 natural sugar, 0 added sugar, 2.25 fat, 1.00 sat fat."
+ },
+ "a1095": {
+  "verdict": "ok",
+  "label_per100": {
+   "pro": 8.33,
+   "kcal": 208.33,
+   "carb": 21.53,
+   "sug": 3.18,
+   "asug": 0.0,
+   "fat": 13.65,
+   "sfat": 10.33,
+   "fib": 4.08
+  },
+  "label_serving_g": 60,
+  "fields_wrong": [],
+  "confident": true,
+  "cause": "",
+  "image": "verify/data/img/6e781d404d97fb38448c.png",
+  "notes": "Label per 60 ml bar: 125 kcal, 8.19 fat, 6.20 sat fat, 12.92 C, 2.45 fibre, 1.91 sugar, 0 added sugar, 5.00 P. The image does not name the flavour; it is the bbassets image for the Chocolate Hazelnut listing. Its values differ from the Cookies & Cream label (a1097)."
+ },
+ "a1097": {
+  "verdict": "ok",
+  "label_per100": {
+   "pro": 8.53,
+   "kcal": 208.33,
+   "carb": 22.18,
+   "sug": 3.48,
+   "asug": 0.0,
+   "fat": 13.23,
+   "sfat": 10.78,
+   "fib": 3.35
+  },
+  "label_serving_g": 60,
+  "fields_wrong": [],
+  "confident": true,
+  "cause": "",
+  "image": "verify/data/img/bbfc40b4549d586c8ee5.png",
+  "notes": "Label per 60 ml bar: 125 kcal, 7.94 fat, 6.47 sat fat, 13.31 C, 2.01 fibre, 2.09 sugar, 0 added sugar, 5.12 P. The image does not name the flavour; it is the bbassets image for the Cookies & Cream listing."
+ },
+ "a1291": {
+  "verdict": "ok",
+  "label_per100": {
+   "pro": 20,
+   "kcal": 546,
+   "carb": 39,
+   "sug": 13,
+   "fat": 45,
+   "sfat": 5,
+   "fib": 3
+  },
+  "label_serving_g": 30,
+  "fields_wrong": [],
+  "confident": true,
+  "cause": "",
+  "image": "verify/data/img/a163e1456eeb799f0a3d.png",
+  "notes": "The label prints per-100 g values directly (Peanut Butter Mango Creamy). The label's serving size is 30 g, but our site uses 15 g."
+ },
+ "b101": {
+  "verdict": "wrong",
+  "label_per100": {
+   "pro": 7.67,
+   "kcal": 508.53,
+   "carb": 67.24,
+   "sug": 6.14,
+   "asug": 0,
+   "fat": 23.21,
+   "sfat": 2.62,
+   "fib": 0.87
+  },
+  "label_serving_g": 28,
+  "fields_wrong": [
+   "pro",
+   "sug",
+   "fat",
+   "fib"
+  ],
+  "confident": true,
+  "cause": "Our protein, fat, fibre and sugar do not match the Cream & Onion label. They are probably from another Khari flavour or source: our own numbers add up to only about 356 kcal against our 512 kcal.",
+  "image": "verify/data/img/789673672fc85d99efc1.png",
+  "notes": "Label is Khari Foods 'Cream & Onion Makhana', which matches the listing URL (makhana-pops-cream-onion). Per 100 g: 508.53 kcal, 7.67 P, 67.24 C, 6.14 sugar, 0 added sugar, 0.87 fibre, 23.21 fat, 2.62 sat fat. Per 28 g: 142.3 kcal. Our kcal and carb agree. Our product has no variant set; if it is meant to be a different Makhana Pops flavour, this label may not apply."
+ },
+ "b117": {
+  "verdict": "wrong",
+  "label_per100": {
+   "pro": 20.1,
+   "kcal": 139,
+   "carb": 2.75,
+   "fat": 6.0,
+   "sfat": 4.2,
+   "fib": 2.11
+  },
+  "label_serving_g": 100,
+  "fields_wrong": [
+   "sug",
+   "asug"
+  ],
+  "confident": true,
+  "cause": "The label prints no sugar or added sugar. Our sug 20.2 and asug 15.0 are invented or misplaced (20.2 is close to protein 20.1) and are impossible with 2.75 g total carbs.",
+  "image": "verify/data/img/76c36861f5dfd8ba207b.png",
+  "notes": "Classic Soft Tofu label per 100 g: 139 kcal, 20.1 P, 6.0 fat, 4.20 sat fat, 2.75 C, 2.11 fibre. Sugar should be about 0 or blank. Our data has no sfat; the label gives 4.2."
+ }
+}

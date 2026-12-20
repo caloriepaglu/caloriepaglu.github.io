@@ -1,0 +1,399 @@
+[
+ {
+  "id": "a230",
+  "brand": "Pro.Fitness",
+  "name": "Choco Berry Protein Bar",
+  "variant": null,
+  "unit": "g",
+  "serving": 34.0,
+  "ours_per100": {
+   "pro": 32.94,
+   "kcal": 400.88,
+   "carb": 51.76,
+   "sug": 6.47,
+   "fat": 6.76,
+   "sfat": 6.47,
+   "fib": 10.0
+  },
+  "label_image_files": [
+   "verify/data/img/827ff2985eecbca49077.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40341345-4_1-x.jpg"
+  ],
+  "page_text": null,
+  "listing": "https://www.bigbasket.com/pd/40341345/profitness-choco-berry-protein-bar-34-g/",
+  "ocr_disagrees_on": []
+ },
+ {
+  "id": "a231",
+  "brand": "Pro.Fitness",
+  "name": "Choco Berry Protein Bar",
+  "variant": null,
+  "unit": "g",
+  "serving": 60.0,
+  "ours_per100": {
+   "pro": 33.33,
+   "kcal": 401.0,
+   "carb": 52.0,
+   "sug": 6.5,
+   "fat": 6.75,
+   "sfat": 6.68,
+   "fib": 10.0
+  },
+  "label_image_files": [
+   "verify/data/img/5656cb158f3e15bcded6.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40346000-4_1-x.jpg"
+  ],
+  "page_text": null,
+  "listing": "https://www.bigbasket.com/pd/40346000/profitness-choco-berry-protein-bar-60-g/",
+  "ocr_disagrees_on": []
+ },
+ {
+  "id": "a234",
+  "brand": "Pro.Fitness",
+  "name": "Protein Bar (20g Protein), 6 bars, Choco Berry",
+  "variant": null,
+  "unit": "g",
+  "serving": 60.0,
+  "ours_per100": {
+   "pro": 33.33,
+   "kcal": 401.0,
+   "carb": 52.0,
+   "sug": 6.5,
+   "fat": 6.75,
+   "sfat": 6.68,
+   "fib": 10.0
+  },
+  "label_image_files": [
+   "verify/data/img/6065769b52da70d0e539.png"
+  ],
+  "label_image_urls": [
+   "https://img10.hkrtcdn.com/39984/prd_3998389-Pro.Fitness-Protein-Bar-20g-Protein-6-bars-Choco-Berry_o.jpg"
+  ],
+  "page_text": null,
+  "listing": "https://www.healthkart.com/sv/prodotfitness-protein-bar-20g-protein/SP-136027",
+  "ocr_disagrees_on": []
+ },
+ {
+  "id": "a257",
+  "brand": "RiteBite",
+  "name": "Max Protein Active Choco Slim 20g Protein Bar",
+  "variant": null,
+  "unit": "g",
+  "serving": 67.0,
+  "ours_per100": {
+   "pro": 29.85,
+   "kcal": 370.15,
+   "carb": 47.76,
+   "sug": 3.28,
+   "asug": 7.46,
+   "fat": 14.63,
+   "sfat": 5.37,
+   "fib": 11.49
+  },
+  "label_image_files": [
+   "verify/data/img/41485383a2fcf000b374.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/20002291-5_4-x.jpg"
+  ],
+  "page_text": null,
+  "listing": "https://www.bigbasket.com/pd/20002291/ritebite-max-protein-bar-choco-slim-67-g/",
+  "ocr_disagrees_on": []
+ },
+ {
+  "id": "a269",
+  "brand": "RiteBite",
+  "name": "Max Protein Bar - Daily Fruit & Nut",
+  "variant": null,
+  "unit": "g",
+  "serving": 50.0,
+  "ours_per100": {
+   "pro": 20.0,
+   "kcal": 506.0,
+   "carb": 53.8,
+   "sug": 18.2,
+   "fat": 14.6,
+   "sfat": 2.0,
+   "fib": 10.0
+  },
+  "label_image_files": [
+   "verify/data/img/4abb53840e7229559e4f.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40211099-6_1-x.jpg"
+  ],
+  "page_text": null,
+  "listing": "https://www.bigbasket.com/pd/40211099/ritebite-max-protein-daily-fruit-nut-bar-with-10-g-protein-50-g/",
+  "ocr_disagrees_on": []
+ },
+ {
+  "id": "a279",
+  "brand": "RiteBite",
+  "name": "Max Protein Daily Fruit & Nut 10g Protein Bar",
+  "variant": null,
+  "unit": "g",
+  "serving": 50.0,
+  "ours_per100": {
+   "pro": 20.0,
+   "kcal": 506.0,
+   "carb": 53.8,
+   "sug": 18.2,
+   "fat": 14.6,
+   "sfat": 2.0,
+   "fib": 10.0
+  },
+  "label_image_files": [
+   "verify/data/img/4abb53840e7229559e4f.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40211099-6_1-x.jpg"
+  ],
+  "page_text": null,
+  "listing": "https://www.bigbasket.com/pd/40211099/ritebite-max-protein-daily-fruit-nut-bar-with-10-g-protein-50-g/",
+  "ocr_disagrees_on": []
+ },
+ {
+  "id": "a288",
+  "brand": "RiteBite",
+  "name": "Max Protein Ultimate Choco Berry 30g Protein Bar",
+  "variant": null,
+  "unit": "g",
+  "serving": 100.0,
+  "ours_per100": {
+   "pro": 30.0,
+   "kcal": 336.0,
+   "carb": 46.6,
+   "sug": 2.8,
+   "asug": 10.0,
+   "fat": 10.6,
+   "sfat": 2.8,
+   "fib": 10.0
+  },
+  "label_image_files": [
+   "verify/data/img/7c3e858cb2c6c50ed0e3.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40122060-5_4-x.jpg"
+  ],
+  "page_text": null,
+  "listing": "https://www.bigbasket.com/pd/40122060/ritebite-max-protein-ultimate-choco-berry-100-g/",
+  "ocr_disagrees_on": []
+ },
+ {
+  "id": "a303",
+  "brand": "Stroom",
+  "name": "Berry White Chocolate 10g Protein Bar",
+  "variant": null,
+  "unit": "g",
+  "serving": 45.0,
+  "ours_per100": {
+   "pro": 22.53,
+   "kcal": 447.0,
+   "carb": 41.49,
+   "sug": 21.82,
+   "asug": 0.0,
+   "fat": 9.22,
+   "sfat": 5.0,
+   "fib": 6.2
+  },
+  "label_image_files": [
+   "verify/data/img/3297c1a706f4c3cd5f49.png"
+  ],
+  "label_image_urls": [
+   "https://cdn.zeptonow.com/production/ik-seo/cms/product_variant/c998ce80-031d-4443-a040-8a049a49f663/Stroom-Berry-White-Chocolate-10G-Protein-Bar.png"
+  ],
+  "page_text": null,
+  "listing": "https://www.zepto.com/pn/stroom-berry-white-chocolate-10g-protein-bar/pvid/445ec731-a7e8-440c-a0a4-6f8296b9eddb",
+  "ocr_disagrees_on": []
+ },
+ {
+  "id": "a304",
+  "brand": "Stroom",
+  "name": "Choco Almond Bliss 10g Protein Bar",
+  "variant": null,
+  "unit": "g",
+  "serving": 45.0,
+  "ours_per100": {
+   "pro": 22.78,
+   "kcal": 399.18,
+   "carb": 45.33,
+   "sug": 21.11,
+   "asug": 0.0,
+   "fat": 12.53,
+   "sfat": 12.49,
+   "fib": 7.31
+  },
+  "label_image_files": [
+   "verify/data/img/c9853d480dee8e960dbf.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40352707-4_1-x.jpg"
+  ],
+  "page_text": null,
+  "listing": "https://www.bigbasket.com/pd/40352707/stroom-choco-almond-bliss-10g-protein-bar-45-g/",
+  "ocr_disagrees_on": []
+ },
+ {
+  "id": "a310",
+  "brand": "Stroom",
+  "name": "Coffee Almond Fix 10g Protein Bar",
+  "variant": null,
+  "unit": "g",
+  "serving": 45.0,
+  "ours_per100": {
+   "pro": 22.33,
+   "kcal": 424.44,
+   "carb": 55.16,
+   "sug": 20.56,
+   "asug": 0.0,
+   "fat": 5.0,
+   "sfat": 2.22,
+   "fib": 7.0
+  },
+  "label_image_files": [
+   "verify/data/img/5fd4c22a23076df7b2b1.png"
+  ],
+  "label_image_urls": [
+   "https://cdn.shopify.com/s/files/1/0661/5013/8092/files/3_501e6d71-e6c2-4172-808e-f71967a5f703.png?v=1787336077"
+  ],
+  "page_text": null,
+  "listing": "https://stroom.in/products/coffee-almond-fix",
+  "ocr_disagrees_on": []
+ },
+ {
+  "id": "a1095",
+  "brand": "The Brooklyn Creamery",
+  "name": "Protein Ice Cream Minis (stickless protein ice cream bar multipack)",
+  "variant": "Chocolate Hazelnut",
+  "unit": "ml",
+  "serving": 60.0,
+  "ours_per100": {
+   "pro": 8.33,
+   "kcal": 208.33,
+   "carb": 21.53,
+   "sug": 3.18,
+   "asug": 0.0,
+   "fat": 13.65,
+   "sfat": 10.33,
+   "fib": 4.08
+  },
+  "label_image_files": [
+   "verify/data/img/6e781d404d97fb38448c.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40323936-3_1-x.jpg"
+  ],
+  "page_text": null,
+  "listing": "https://www.bigbasket.com/pd/40323936/the-brooklyn-creamery-protein-ice-cream-minis-chocolate-hazelnut-4-pcs/",
+  "ocr_disagrees_on": []
+ },
+ {
+  "id": "a1097",
+  "brand": "The Brooklyn Creamery",
+  "name": "Protein Ice Cream Minis (stickless protein ice cream bar multipack)",
+  "variant": "Cookies & Cream",
+  "unit": "ml",
+  "serving": 60.0,
+  "ours_per100": {
+   "pro": 8.53,
+   "kcal": 208.33,
+   "carb": 22.18,
+   "sug": 3.48,
+   "asug": 0.0,
+   "fat": 13.23,
+   "sfat": 10.78,
+   "fib": 3.35
+  },
+  "label_image_files": [
+   "verify/data/img/bbfc40b4549d586c8ee5.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40323938-3_1-x.jpg"
+  ],
+  "page_text": null,
+  "listing": "https://www.bigbasket.com/pd/40323938/the-brooklyn-creamery-protein-ice-cream-minis-cookies-cream-4-pcs/",
+  "ocr_disagrees_on": []
+ },
+ {
+  "id": "a1291",
+  "brand": "The Butternut Co.",
+  "name": "Mango Peanut Butter (Creamy), 20 g Protein",
+  "variant": "Mango Creamy",
+  "unit": "g",
+  "serving": 15.0,
+  "ours_per100": {
+   "pro": 20.0,
+   "kcal": 546.0,
+   "carb": 39.0,
+   "sug": 13.0,
+   "fat": 45.0,
+   "sfat": 5.0,
+   "fib": 3.0
+  },
+  "label_image_files": [
+   "verify/data/img/a163e1456eeb799f0a3d.png"
+  ],
+  "label_image_urls": [
+   "https://cdn.shopify.com/s/files/1/0646/1551/4330/files/61_OFYVJx7L.jpg?v=1739121899"
+  ],
+  "page_text": null,
+  "listing": "https://shop.globalbees.com/products/the-butternut-co-mango-peanut-butter-creamy-340g-1000000049130",
+  "ocr_disagrees_on": []
+ },
+ {
+  "id": "b101",
+  "brand": "Khari Foods",
+  "name": "Makhana Pops",
+  "variant": null,
+  "unit": "g",
+  "serving": 30,
+  "ours_per100": {
+   "pro": 2.74,
+   "kcal": 511.91,
+   "carb": 66.09,
+   "sug": 5.43,
+   "asug": 0.0,
+   "fat": 9.0,
+   "fib": 4.69
+  },
+  "label_image_files": [
+   "verify/data/img/789673672fc85d99efc1.png"
+  ],
+  "label_image_urls": [
+   "https://cdn.zeptonow.com/production/ik-seo/cms/product_variant/0a18c2a5-2cdc-4ba5-8fd0-81ccccc166ab/Khari-Foods-Roasted-Cream-Onion-Makhana.png"
+  ],
+  "page_text": null,
+  "listing": "https://www.zepto.com/pn/khari-foods-makhana-pops-cream-onion-foxnuts-healthy-snacks/pvid/d004bb1d-81f0-465a-98ec-31cd731b544a",
+  "ocr_disagrees_on": []
+ },
+ {
+  "id": "b117",
+  "brand": "Health On Plants",
+  "name": "Classic Tofu",
+  "variant": null,
+  "unit": "g",
+  "serving": 100.0,
+  "ours_per100": {
+   "pro": 20.1,
+   "kcal": 139.0,
+   "carb": 2.75,
+   "sug": 20.2,
+   "asug": 15.0,
+   "fat": 6.0,
+   "fib": 2.11
+  },
+  "label_image_files": [
+   "verify/data/img/76c36861f5dfd8ba207b.png"
+  ],
+  "label_image_urls": [
+   "https://cdn.zeptonow.com/production/ik-seo/cms/product_variant/562c22d4-1515-465d-9ceb-8977d1c80189/Health-On-Plants-Classic-Tofu.png"
+  ],
+  "page_text": null,
+  "listing": "https://www.zepto.com/pn/health-on-plants-classic-tofu/pvid/9925a261-7160-44f0-b693-af7978e73f18",
+  "ocr_disagrees_on": []
+ }
+]
