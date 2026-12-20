@@ -19,12 +19,6 @@ a30,CaliBar,20g Protein Bar - Almond Choco Crispy Bar,P3_size_vs_url,warn,offs,I
 a31,CaliBar,20g Protein Bar - Banana Binge Crispy Bar,L1_flavour_vs_url,warn,w,"Instamart URL mentions ['choco', 'almond'] not in product name",link points at another flavour/variant
 a32,CaliBar,20g Protein Bar - Cookie Crunch Crispy Bar,L1_flavour_vs_url,warn,w,"Instamart URL mentions ['choco', 'almond'] not in product name",link points at another flavour/variant
 a36,Calopro,Whey Isolate Protein Bar n Bites,P3_size_vs_url,warn,offs,1mg: stored size 270 but URL says [45.0],pack size mismatch (multipack vs single)
-a53,Chase Protein,Choco Peanut Butter 12g Protein Bars /18?),L2_shared_url,info,offs,Brand site URL also used by ['a54'],one listing reused for several variants (check flavour/size)
-a54,Chase Protein,Choco Peanut Butter 12g Protein Bars,L2_shared_url,info,offs,Brand site URL also used by ['a53'],one listing reused for several variants (check flavour/size)
-a54,Chase Protein,Choco Peanut Butter 12g Protein Bars,L2_shared_url,info,offs,Brand site URL also used by ['a53'],one listing reused for several variants (check flavour/size)
-a54,Chase Protein,Choco Peanut Butter 12g Protein Bars,L2_shared_url,info,offs,Brand site URL also used by ['a53'],one listing reused for several variants (check flavour/size)
-a54,Chase Protein,Choco Peanut Butter 12g Protein Bars,L2_shared_url,info,offs,Brand site URL also used by ['a53'],one listing reused for several variants (check flavour/size)
-a54,Chase Protein,Choco Peanut Butter 12g Protein Bars,L2_shared_url,info,offs,Brand site URL also used by ['a53'],one listing reused for several variants (check flavour/size)
 a72,Chase Protein,Millionaire Brownie 20g Protein Bars,N6_claim,warn,pro,name claims 20 g protein; per serving (50) = 12.0; per pack options [],"serving size wrong, values from another pack/flavour, or claim is per multi-serve pack"
 a108,eatyumm,Dry Fruits & Seeds Laddu Protein Bars,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a109,Endura,Protein Bar,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
@@ -257,8 +251,6 @@ a653,RiteBite,Max Protein Cream & Onion 25g Protein Chips,P3_size_vs_url,warn,of
 a658,RiteBite,Max Protein Peri Peri 25g Protein Chips,P3_size_vs_url,warn,offs,BigBasket: stored size 120 but URL says [150.0],pack size mismatch (multipack vs single)
 a659,RiteBite,Max Protein Peri Peri 7 Grain Protein Snack,P3_size_vs_url,warn,offs,BigBasket: stored size 32 but URL says [30.0],pack size mismatch (multipack vs single)
 a663,RiteBite,"Max Protein Spanish Tomato Protein Chips (120 g, BigBasket listing)",P3_size_vs_url,warn,offs,BigBasket: stored size 120 but URL says [150.0],pack size mismatch (multipack vs single)
-a665,RiteBite,Max Protein Chips Desi Masala,L2_shared_url,info,offs,Zepto URL also used by ['a668'],one listing reused for several variants (check flavour/size)
-a668,RiteBite,Max Protein Snacks Desi Masala,L2_shared_url,info,offs,Zepto URL also used by ['a665'],one listing reused for several variants (check flavour/size)
 a691,SuperYou,Power Puffs - Cheesy Cheese,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a692,SuperYou,Power Puffs - Chilli Masala,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a693,SuperYou,Power Puffs - Maaad Achari,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added

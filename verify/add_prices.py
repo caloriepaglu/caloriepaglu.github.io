@@ -25,7 +25,7 @@ import labels
 TODAY = date.today().isoformat()
 COUNT_RE = re.compile(r'(?:pack|box|combo|set)\s*of\s*(\d+)|(\d+)\s*(?:bars?|pcs|pieces|cookies|units|sachets|packs|bottles|cans|cups)\b|(\d+)\s*bar\(s\)', re.I)
 SINGLE_SERVE = {'Bars', 'Wafers & cookies', 'Protein water', 'Shakes', 'Milk, lassi & curd', 'Yogurt & skyr', 'Ice cream & desserts'}
-SIBS = {}
+SIBS, PRICED = {}, {}
 ASSORTED = re.compile(r'assorted|variety|mixed flavou?rs?|combo of (?:different|assorted)|trial pack|sampler', re.I)
 
 
@@ -108,6 +108,9 @@ def decide(x, w, r, med):
             hit = sum(1 for t in vw if t in live) / len(vw)
             if hit < 0.5:
                 why.append(f"variant '{x['v']}' not on listing"); continue
+        priced = [y for y in PRICED.get(w['url'], []) if y != x['id']]
+        if priced:
+            why.append('listing already priced on ' + ','.join(priced) + ' (possible duplicate product)'); continue
         others = [y for y in SIBS.get(w['url'], []) if y != x['id']]
         if others:
             why.append('same listing linked from ' + ','.join(others) + ' (possible duplicate products)'); continue
@@ -138,8 +141,11 @@ def decide(x, w, r, med):
 def main(apply=False):
     d = lib.load()
     L = labels.latest_listings()
-    global SIBS
-    SIBS = {}
+    global SIBS, PRICED
+    SIBS, PRICED = {}, {}
+    for x in d:
+        for o in x.get('offs') or []:
+            PRICED.setdefault(o['url'], []).append(x['id'])
     for x in d:
         if x.get('ok') and not x.get('c10'):
             for w in x.get('w') or []:

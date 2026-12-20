@@ -295,3 +295,5 @@ b34,price_missing,Instamart: out of stock,https://instamart.in/p/yumasana-nutrit
 b60,price_missing,Instamart: variant 'Plain' not on listing,https://instamart.in/p/country-delight-22g-low-fat-high-protein-milk-YJH2FFWJ1F
 b63,price_missing,Instamart: out of stock,https://instamart.in/p/country-delight-10g-protein-blueberry-lassi-Z9XHTVERQY
 b64,price_missing,Instamart: variant 'Plain' not on listing,https://instamart.in/p/akshayakalpa-organic-high-protein-milk-4SZG48D198
+a53,possible_duplicate,"same product and listing as a54 (name has stray ""/18?)""); kept unpriced so it does not show twice",https://chaseprotein.com/products/choco-peanut-butter-12g-protein-bars
+a665,possible_duplicate,same Zepto listing as a668 (RiteBite Max Protein Desi Masala chips); labels differ slightly (16.7 vs 17.7 g protein/100 g); kept unpriced,https://www.zepto.com/pn/ritebite-max-protein-desi-masala-10g-multigrain-protein-chips-healthy-snacks-munchies
