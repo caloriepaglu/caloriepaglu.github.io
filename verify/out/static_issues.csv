@@ -17,6 +17,12 @@ a30,CaliBar,20g Protein Bar - Almond Choco Crispy Bar,P1_price_gt_mrp,error,offs
 a30,CaliBar,20g Protein Bar - Almond Choco Crispy Bar,P3_size_vs_url,warn,offs,Instamart: stored size 65 but URL says [20.0],pack size mismatch (multipack vs single)
 a31,CaliBar,20g Protein Bar - Banana Binge Crispy Bar,L1_flavour_vs_url,warn,w,"Instamart URL mentions ['choco', 'almond'] not in product name",link points at another flavour/variant
 a32,CaliBar,20g Protein Bar - Cookie Crunch Crispy Bar,L1_flavour_vs_url,warn,w,"Instamart URL mentions ['choco', 'almond'] not in product name",link points at another flavour/variant
+a53,Chase Protein,Choco Peanut Butter 12g Protein Bars /18?),L2_shared_url,info,offs,Brand site URL also used by ['a54'],one listing reused for several variants (check flavour/size)
+a54,Chase Protein,Choco Peanut Butter 12g Protein Bars,L2_shared_url,info,offs,Brand site URL also used by ['a53'],one listing reused for several variants (check flavour/size)
+a54,Chase Protein,Choco Peanut Butter 12g Protein Bars,L2_shared_url,info,offs,Brand site URL also used by ['a53'],one listing reused for several variants (check flavour/size)
+a54,Chase Protein,Choco Peanut Butter 12g Protein Bars,L2_shared_url,info,offs,Brand site URL also used by ['a53'],one listing reused for several variants (check flavour/size)
+a54,Chase Protein,Choco Peanut Butter 12g Protein Bars,L2_shared_url,info,offs,Brand site URL also used by ['a53'],one listing reused for several variants (check flavour/size)
+a54,Chase Protein,Choco Peanut Butter 12g Protein Bars,L2_shared_url,info,offs,Brand site URL also used by ['a53'],one listing reused for several variants (check flavour/size)
 a72,Chase Protein,Millionaire Brownie 20g Protein Bars,N6_claim,warn,pro,name claims 20 g protein; per serving (50) = 12.0; per pack options [],"serving size wrong, values from another pack/flavour, or claim is per multi-serve pack"
 a108,eatyumm,Dry Fruits & Seeds Laddu Protein Bars,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a109,Endura,Protein Bar,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
@@ -44,7 +50,7 @@ a162,Mettle,60 Grams Protein Bar | Single Piece,L2_shared_url,info,offs,"Brand s
 a163,Mettle,60 Grams Protein Bar | Single Piece,L2_shared_url,info,offs,"Brand site URL also used by ['a161', 'a162', 'a164', 'a165']",one listing reused for several variants (check flavour/size)
 a164,Mettle,60 Grams Protein Bar | Single Piece,L2_shared_url,info,offs,"Brand site URL also used by ['a161', 'a162', 'a163', 'a165']",one listing reused for several variants (check flavour/size)
 a165,Mettle,60 Grams Protein Bar | Single Piece,L2_shared_url,info,offs,"Brand site URL also used by ['a161', 'a162', 'a163', 'a164']",one listing reused for several variants (check flavour/size)
-a167,Millimo,Healthy Choco Almond Nutribar,L1_flavour_vs_url,warn,w,Flipkart URL mentions ['dates'] not in product name,link points at another flavour/variant
+a167,Millimo,Healthy Choco Almond Nutribar,L1_flavour_vs_url,warn,offs,Flipkart URL mentions ['dates'] not in product name,link points at another flavour/variant
 a168,Millwize,Nutri Bar (7.2g protein),P3_size_vs_url,warn,offs,Flipkart: stored size 105 but URL says [35.0],pack size mismatch (multipack vs single)
 a175,MuscleBlaze,"Protein Bar (10 gm Protein), 1 bar",L2_shared_url,info,offs,"Brand site URL also used by ['a176', 'a177']",one listing reused for several variants (check flavour/size)
 a176,MuscleBlaze,"Protein Bar (10 gm Protein), 6 bars",L2_shared_url,info,offs,"Brand site URL also used by ['a175', 'a177']",one listing reused for several variants (check flavour/size)
@@ -247,6 +253,8 @@ a653,RiteBite,Max Protein Cream & Onion 25g Protein Chips,P3_size_vs_url,warn,of
 a658,RiteBite,Max Protein Peri Peri 25g Protein Chips,P3_size_vs_url,warn,offs,BigBasket: stored size 120 but URL says [150.0],pack size mismatch (multipack vs single)
 a659,RiteBite,Max Protein Peri Peri 7 Grain Protein Snack,P3_size_vs_url,warn,offs,BigBasket: stored size 32 but URL says [30.0],pack size mismatch (multipack vs single)
 a663,RiteBite,"Max Protein Spanish Tomato Protein Chips (120 g, BigBasket listing)",P3_size_vs_url,warn,offs,BigBasket: stored size 120 but URL says [150.0],pack size mismatch (multipack vs single)
+a665,RiteBite,Max Protein Chips Desi Masala,L2_shared_url,info,offs,Zepto URL also used by ['a668'],one listing reused for several variants (check flavour/size)
+a668,RiteBite,Max Protein Snacks Desi Masala,L2_shared_url,info,offs,Zepto URL also used by ['a665'],one listing reused for several variants (check flavour/size)
 a691,SuperYou,Power Puffs - Cheesy Cheese,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a692,SuperYou,Power Puffs - Chilli Masala,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a693,SuperYou,Power Puffs - Maaad Achari,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
@@ -376,8 +384,8 @@ a1101,Darkins,65% Dark Chocolate (7.6g Protein),M1_no_nutrition,info,n,no usable
 a1102,Darkins,85% Dark Chocolate (8.9g Protein),M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a1103,Eat Better Co,Chocolate Fudge - Protein Laddoos (10g protein per 40 g pack),M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a1106,Eat Better Co,Coffee Chocolate - Protein Laddoos (10g protein per 40 g pack),M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
-a1109,Eat Better Co,Hazelnut Chocolate Laddoos - No Added Sugar - High Protein (Zepto listing title),M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
-a1110,Eat Better Co,Vanilla Chocolate Laddoos - No Added Sugar - High Protein (Zepto listing title),M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
+a1109,Eat Better Co,Hazelnut Chocolate Laddoos - No Added Sugar - High Protein,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
+a1110,Eat Better Co,Vanilla Chocolate Laddoos - No Added Sugar - High Protein,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a1111,Eat Better Co,Orange Cranberry - Protein Laddoos (10g protein per 40 g pack),M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a1111,Eat Better Co,Orange Cranberry - Protein Laddoos (10g protein per 40 g pack),L1_flavour_vs_url,warn,offs,Brand site URL mentions ['peanut'] not in product name,link points at another flavour/variant
 a1111,Eat Better Co,Orange Cranberry - Protein Laddoos (10g protein per 40 g pack),L1_flavour_vs_url,warn,offs,Brand site URL mentions ['peanut'] not in product name,link points at another flavour/variant
@@ -439,16 +447,18 @@ a1322,Bagrry's,Jumbo Rolled Oats (High Fibre & Protein),P3_size_vs_url,warn,offs
 a1324,Bagrry's,"Steel Cut Oats (High Fibre, Protein)",P3_size_vs_url,warn,offs,BigBasket: stored size 1500 but URL says [15000.0],pack size mismatch (multipack vs single)
 a1325,Bodywise,Sattu-Enriched Protein Oats,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a1326,Fast&Up,Instant Protein Masala Oats,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
-a1330,MuscleBlaze,High Protein Oats,L2_shared_url,info,offs,"Brand site URL also used by ['a1331', 'a1332', 'a1334', 'a1339', 'a1340']",one listing reused for several variants (check flavour/size)
-a1330,MuscleBlaze,High Protein Oats,L2_shared_url,info,offs,"Brand site URL also used by ['a1331', 'a1332', 'a1334', 'a1339', 'a1340']",one listing reused for several variants (check flavour/size)
-a1331,MuscleBlaze,High Protein Oats,L2_shared_url,info,offs,"Brand site URL also used by ['a1330', 'a1332', 'a1334', 'a1339', 'a1340']",one listing reused for several variants (check flavour/size)
-a1332,MuscleBlaze,High Protein Oats,L2_shared_url,info,offs,"Brand site URL also used by ['a1330', 'a1331', 'a1334', 'a1339', 'a1340']",one listing reused for several variants (check flavour/size)
-a1332,MuscleBlaze,High Protein Oats,L2_shared_url,info,offs,"Brand site URL also used by ['a1330', 'a1331', 'a1334', 'a1339', 'a1340']",one listing reused for several variants (check flavour/size)
-a1332,MuscleBlaze,High Protein Oats,L2_shared_url,info,offs,"Brand site URL also used by ['a1330', 'a1331', 'a1334', 'a1339', 'a1340']",one listing reused for several variants (check flavour/size)
-a1334,MuscleBlaze,High Protein Oats,L2_shared_url,info,offs,"Brand site URL also used by ['a1330', 'a1331', 'a1332', 'a1339', 'a1340']",one listing reused for several variants (check flavour/size)
+a1327,MuscleBlaze,Fit High Protein Oats,L2_shared_url,info,offs,"Brand site URL also used by ['a1330', 'a1331', 'a1332', 'a1334', 'a1339', 'a1340', 'a1341']",one listing reused for several variants (check flavour/size)
+a1330,MuscleBlaze,High Protein Oats,L2_shared_url,info,offs,"Brand site URL also used by ['a1327', 'a1331', 'a1332', 'a1334', 'a1339', 'a1340', 'a1341']",one listing reused for several variants (check flavour/size)
+a1330,MuscleBlaze,High Protein Oats,L2_shared_url,info,offs,"Brand site URL also used by ['a1327', 'a1331', 'a1332', 'a1334', 'a1339', 'a1340', 'a1341']",one listing reused for several variants (check flavour/size)
+a1331,MuscleBlaze,High Protein Oats,L2_shared_url,info,offs,"Brand site URL also used by ['a1327', 'a1330', 'a1332', 'a1334', 'a1339', 'a1340', 'a1341']",one listing reused for several variants (check flavour/size)
+a1332,MuscleBlaze,High Protein Oats,L2_shared_url,info,offs,"Brand site URL also used by ['a1327', 'a1330', 'a1331', 'a1334', 'a1339', 'a1340', 'a1341']",one listing reused for several variants (check flavour/size)
+a1332,MuscleBlaze,High Protein Oats,L2_shared_url,info,offs,"Brand site URL also used by ['a1327', 'a1330', 'a1331', 'a1334', 'a1339', 'a1340', 'a1341']",one listing reused for several variants (check flavour/size)
+a1332,MuscleBlaze,High Protein Oats,L2_shared_url,info,offs,"Brand site URL also used by ['a1327', 'a1330', 'a1331', 'a1334', 'a1339', 'a1340', 'a1341']",one listing reused for several variants (check flavour/size)
+a1334,MuscleBlaze,High Protein Oats,L2_shared_url,info,offs,"Brand site URL also used by ['a1327', 'a1330', 'a1331', 'a1332', 'a1339', 'a1340', 'a1341']",one listing reused for several variants (check flavour/size)
 a1338,MuscleBlaze,High Protein Oats Masala Max,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
-a1339,MuscleBlaze,High Protein Oats Ready To Eat,L2_shared_url,info,offs,"Brand site URL also used by ['a1330', 'a1331', 'a1332', 'a1334', 'a1340']",one listing reused for several variants (check flavour/size)
-a1340,MuscleBlaze,High Protein Oats Ready To Eat,L2_shared_url,info,offs,"Brand site URL also used by ['a1330', 'a1331', 'a1332', 'a1334', 'a1339']",one listing reused for several variants (check flavour/size)
+a1339,MuscleBlaze,High Protein Oats Ready To Eat,L2_shared_url,info,offs,"Brand site URL also used by ['a1327', 'a1330', 'a1331', 'a1332', 'a1334', 'a1340', 'a1341']",one listing reused for several variants (check flavour/size)
+a1340,MuscleBlaze,High Protein Oats Ready To Eat,L2_shared_url,info,offs,"Brand site URL also used by ['a1327', 'a1330', 'a1331', 'a1332', 'a1334', 'a1339', 'a1341']",one listing reused for several variants (check flavour/size)
+a1341,MuscleBlaze,High Protein Oats Special Naruto Edition,L2_shared_url,info,offs,"Brand site URL also used by ['a1327', 'a1330', 'a1331', 'a1332', 'a1334', 'a1339', 'a1340']",one listing reused for several variants (check flavour/size)
 a1348,Pintola,High Protein Dark Chocolate Oats,L1_flavour_vs_url,warn,offs,Zepto URL mentions ['raisin'] not in product name,link points at another flavour/variant
 a1348,Pintola,High Protein Dark Chocolate Oats,L1_flavour_vs_url,warn,w,Instamart URL mentions ['raisin'] not in product name,link points at another flavour/variant
 a1348,Pintola,High Protein Dark Chocolate Oats,L1_flavour_vs_url,warn,w,Zepto URL mentions ['raisin'] not in product name,link points at another flavour/variant
@@ -466,10 +476,11 @@ a1391,Yoga Bar,High Protein Oats+ (20g Protein),N6_claim,warn,pro,name claims 20
 a1392,Yoga Bar,High Protein Oats+ (20g Protein),M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a1393,Yoga Bar,Instant Oats+ (Rich in Fibre & Protein),P3_size_vs_url,warn,offs,BigBasket: stored size 1000 but URL says [900.0],pack size mismatch (multipack vs single)
 a1402,Kellogg's,Pro Muesli with 100% Plant Protein,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
-a1404,MuscleBlaze,High Protein Muesli,L2_shared_url,info,offs,Brand site URL also used by ['a1405'],one listing reused for several variants (check flavour/size)
-a1404,MuscleBlaze,High Protein Muesli,L2_shared_url,info,offs,Brand site URL also used by ['a1405'],one listing reused for several variants (check flavour/size)
-a1405,MuscleBlaze,High Protein Muesli,L2_shared_url,info,offs,Brand site URL also used by ['a1404'],one listing reused for several variants (check flavour/size)
-a1405,MuscleBlaze,High Protein Muesli,L2_shared_url,info,offs,Brand site URL also used by ['a1404'],one listing reused for several variants (check flavour/size)
+a1404,MuscleBlaze,High Protein Muesli,L2_shared_url,info,offs,"Brand site URL also used by ['a1405', 'a1406']",one listing reused for several variants (check flavour/size)
+a1404,MuscleBlaze,High Protein Muesli,L2_shared_url,info,offs,"Brand site URL also used by ['a1405', 'a1406']",one listing reused for several variants (check flavour/size)
+a1405,MuscleBlaze,High Protein Muesli,L2_shared_url,info,offs,"Brand site URL also used by ['a1404', 'a1406']",one listing reused for several variants (check flavour/size)
+a1405,MuscleBlaze,High Protein Muesli,L2_shared_url,info,offs,"Brand site URL also used by ['a1404', 'a1406']",one listing reused for several variants (check flavour/size)
+a1406,MuscleBlaze,High Protein Muesli,L2_shared_url,info,offs,"Brand site URL also used by ['a1404', 'a1405']",one listing reused for several variants (check flavour/size)
 a1410,Pintola,24g High Protein Muesli,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a1410,Pintola,24g High Protein Muesli,L1_flavour_vs_url,warn,offs,Zepto URL mentions ['sweetened'] not in product name,link points at another flavour/variant
 a1410,Pintola,24g High Protein Muesli,L1_flavour_vs_url,warn,w,Zepto URL mentions ['sweetened'] not in product name,link points at another flavour/variant
