@@ -1,0 +1,211 @@
+[
+ {
+  "id": "a114",
+  "urls": [
+   {
+    "platform": "Netmeds",
+    "url": "https://www.netmeds.com/product/fitspire-protein-bar-protein-no-artificial-sweetener-and-flavor-blueberry-flavor-60-gm-lui6fl-8324102",
+    "why": "title shows Fitspire Protein Bar Blueberry 60 gm"
+   }
+  ],
+  "note": "Netmeds is not in the platform list; seen in search snippet only"
+ },
+ {
+  "id": "a119",
+  "urls": [],
+  "note": "Our product has no flavour given; 1mg lists only Fudge Brownie [dropped: flavour unknown, only Fudge Brownie page found, which is a122]"
+ },
+ {
+  "id": "a129",
+  "urls": [],
+  "note": "HealthifyMe store has a Berry bar (30g serving) but could not confirm it matches the 50g Mixed Berry bar; store page returned 429"
+ },
+ {
+  "id": "a130",
+  "urls": [],
+  "note": "nothing found"
+ },
+ {
+  "id": "a131",
+  "urls": [],
+  "note": "nothing found beyond known HealthKart link"
+ },
+ {
+  "id": "a132",
+  "urls": [],
+  "note": "nothing found"
+ },
+ {
+  "id": "a139",
+  "urls": [
+   {
+    "platform": "1mg",
+    "url": "https://1mg.com/otc/hyp-zero-sugar-high-protein-snack-bar-40gm-each-espresso-otc569504",
+    "why": "HYP 40g espresso bar box of 6; shown sold out"
+   },
+   {
+    "platform": "Other (Smytten)",
+    "url": "https://smytten.com/shop/product/energy-bars/sugarfree-protein-bar-espresso-box-of-6-bars-/HYP0004A",
+    "why": "HYP Sugarfree Protein Bar Espresso box of 6; stock unknown"
+   }
+  ],
+  "note": "Most listings sold out"
+ },
+ {
+  "id": "a140",
+  "urls": [
+   {
+    "platform": "1mg",
+    "url": "https://www.1mg.com/otc/hyp-zero-sugar-high-protein-snack-bar-40gm-each-oats-brownie-otc569496",
+    "why": "HYP 40g oats brownie box of 6; shown sold out"
+   },
+   {
+    "platform": "Other (Smytten)",
+    "url": "https://smytten.com/shop/product/energy-bars/sugarfree-protein-bar-oats-brownie-box-of-6-bars-/HYP0003A",
+    "why": "HYP Sugarfree Protein Bar Oats Brownie box of 6; stock unknown"
+   },
+   {
+    "platform": "Other (PharmEasy)",
+    "url": "https://pharmeasy.in/health-care/products/hyp-lean-sugarfree-protein-bar-pack-of-6-oats-brownie-3100056",
+    "why": "HYP Lean Sugarfree Oats Brownie pack of 6; shown out of stock"
+   }
+  ],
+  "note": "Most listings sold out"
+ },
+ {
+  "id": "a147",
+  "urls": [],
+  "note": "nothing new found"
+ },
+ {
+  "id": "a166",
+  "urls": [],
+  "note": "nothing found"
+ },
+ {
+  "id": "a171",
+  "urls": [],
+  "note": "only the known Smytten page; variety pack is mixed flavours"
+ },
+ {
+  "id": "a178",
+  "urls": [
+   {
+    "platform": "Other (Truemeds)",
+    "url": "https://www.truemeds.in/otc/muscleblaze-10gm-protein-choco-cranberry-flavour-bar-pack-of-6-tm-heca1-003200",
+    "why": "title: MuscleBlaze 10G Choco Cranberry 45g pack of 6"
+   }
+  ],
+  "note": "seen in search snippet only"
+ },
+ {
+  "id": "a184",
+  "urls": [],
+  "note": "nothing new found"
+ },
+ {
+  "id": "a188",
+  "urls": [
+   {
+    "platform": "Brand site",
+    "url": "https://www.myprotein.co.in/p/sports-nutrition/layered-protein-bar/12589806",
+    "why": "Myprotein India Layered Protein Bar product page"
+   }
+  ],
+  "note": "flavour options not checked; samples out of stock per search"
+ },
+ {
+  "id": "a190",
+  "urls": [],
+  "note": "nothing found"
+ },
+ {
+  "id": "a191",
+  "urls": [],
+  "note": "only BigBasket found"
+ },
+ {
+  "id": "a208",
+  "urls": [
+   {
+    "platform": "Zepto",
+    "url": "https://www.zepto.com/pn/phab-11g-protein-bar-chocolate-brownie/pvid/27cee336-c444-4d95-a41c-e43f4d95358b",
+    "why": "Phab 11g Protein Bar Chocolate Brownie, 35g single"
+   },
+   {
+    "platform": "Other (Nykaa Man)",
+    "url": "https://www.nykaaman.com/phab-chocolate-brownie-11g-protein-bars-pack-of-6/p/16706299",
+    "why": "Phab Chocolate Brownie 11g pack of 6"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "a213",
+  "urls": [],
+  "note": "not found"
+ },
+ {
+  "id": "a226",
+  "urls": [],
+  "note": "only known HealthKart page found"
+ },
+ {
+  "id": "a228",
+  "urls": [
+   {
+    "platform": "1mg",
+    "url": "https://csc.1mg.com/otc/plant-power-10gm-protein-bar-50gm-each-sweet-nut-otc602570",
+    "why": "Plant Power 10gm protein bar 50gm Sweet Nut"
+   }
+  ],
+  "note": "stock unknown"
+ },
+ {
+  "id": "a230",
+  "urls": [
+   {
+    "platform": "Zepto",
+    "url": "https://www.zepto.com/pn/profitness-11g-protein-bar-choco-berry-from-makers-of-myfitness-peanut-butter/pvid/064795d2-5de3-45f6-8b8a-9031d6e1a3ea",
+    "why": "ProFitness 11g Protein Bar Choco Berry (34g)"
+   }
+  ],
+  "note": "may be sold out"
+ },
+ {
+  "id": "a235",
+  "urls": [
+   {
+    "platform": "Zepto",
+    "url": "https://www.zepto.com/pn/profitness-20g-protein-bar-choco-peanut-butterfrom-makers-of-myfitness-peanut-butter/pvid/b803aedd-dd50-4b25-8c84-77d6d77c1eb1",
+    "why": "ProFitness 20g Protein Bar Choco Peanut Butter"
+   }
+  ],
+  "note": "pack size not checked"
+ },
+ {
+  "id": "a238",
+  "urls": [],
+  "note": "only a combo with another flavour found"
+ },
+ {
+  "id": "a243",
+  "urls": [],
+  "note": "no match found; known Flipkart link is Double Chocolate Chunk"
+ },
+ {
+  "id": "a244",
+  "urls": [],
+  "note": "no match found"
+ },
+ {
+  "id": "a245",
+  "urls": [],
+  "note": "no match found"
+ },
+ {
+  "id": "a246",
+  "urls": [],
+  "note": "no match found"
+ }
+]

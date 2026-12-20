@@ -1,0 +1,44 @@
+[
+{"id":"b30","urls":[],"note":"No YumAsana listings found; brand not indexed"},
+{"id":"b31","urls":[],"note":"No YumAsana listings found"},
+{"id":"b32","urls":[],"note":"No YumAsana listings found"},
+{"id":"b33","urls":[],"note":"No YumAsana listings found"},
+{"id":"b34","urls":[],"note":"No YumAsana listings found"},
+{"id":"b60","urls":[],"note":"Only sold on Country Delight app/Instamart; no other page found"},
+{"id":"b63","urls":[],"note":"No lassi listing found"},
+{"id":"b64","urls":[
+{"platform":"Brand site","url":"https://akshayakalpa.org/products/high-protein-milk","why":"Akshayakalpa high protein milk product page, 25g protein/250ml"},
+{"platform":"Zepto","url":"https://www.zepto.com/pn/akshayakalpa-organic-high-protein-cow-fresh-milk-25g-protein-gable-top-pack/pvid/691c5bc0-1333-4821-b3f7-cbb0a5777fde","why":"title shows Akshayakalpa organic high protein milk 25g"}]},
+{"id":"b66","urls":[],"note":"Only Instamart found, not a new link"},
+{"id":"b67","urls":[],"note":"Only Instamart found, not a new link"},
+{"id":"b68","urls":[
+{"platform":"Zepto","url":"https://www.zepto.com/pn/disano-peanut-butter-creamy-26-protein-no-trans-fat-preservatives/pvid/d9cf9282-fa8e-47de-9bfe-f3f5e96e3e9e","why":"DiSano creamy peanut butter; protein claim 26% may differ slightly from 25% classic"},
+{"platform":"Instamart","url":"https://www.swiggy.com/instamart/p/disano-classic-creamy-peanut-butter-350-gm-25-protein-IFU2T6C0PH","why":"title: DiSano Classic Creamy Peanut Butter 350 gm 25% Protein"}]},
+{"id":"b69","urls":[
+{"platform":"BigBasket","url":"https://www.bigbasket.com/pd/40238511/health-on-plants-classic-tofu-handcrafted-non-gmo-vegan-keto-friendly-200-g","why":"Health On Plants Classic Tofu 200g"}],"note":"Organic Mandya also sells it (organicmandya.com/products/classic-tofu-200g) but is a retailer not in the list; not included. 'Organic' in name unconfirmed."},
+{"id":"b74","urls":[
+{"platform":"Instamart","url":"https://www.swiggy.com/instamart/p/pillsbury-multigrain-atta-7-grain-blend-high-fibre-6-hour-softness-high-protein-aata-N9SCOI6B9R","why":"title shows Pillsbury Multigrain Atta 7 Grain Blend"},
+{"platform":"BigBasket","url":"https://www.bigbasket.com/pd/255505/pillsbury-atta-multigrain-5-kg-pouch","why":"Pillsbury multigrain atta 5kg"}]},
+{"id":"b77","urls":[
+{"platform":"Flipkart","url":"https://www.flipkart.com/pintola-high-protein-peanut-butter-dark-chocolate-crunchy/p/itm49e08f43688f0","why":"Pintola High Protein PB Dark Chocolate (Creamy) title; URL slug says crunchy, verify"},
+{"platform":"1mg","url":"https://1mg.com/otc/pintola-high-protein-peanut-butter-creamy-dark-chocolate-otc720898","why":"Pintola High Protein PB Creamy Dark Chocolate"}]},
+{"id":"b78","urls":[
+{"platform":"Brand site","url":"https://lofoods.fit/products/protein-chef-5-super-foods-multigrain-protein-brown-bread-zero-maida","why":"Protein Chef 42g Protein Multigrain Bread (No Maida), redirects to partner"},
+{"platform":"Zepto","url":"https://www.zepto.com/pn/protein-chef-50g-protein-bread-multigrain-bread-no-maida/pvid/eaf7638a-e858-4ce3-a360-af42716640f9","why":"Protein Chef multigrain no-maida bread; label says 50g protein, may be newer version"}]},
+{"id":"b79","urls":[
+{"platform":"Brand site","url":"https://lofoods.fit/products/gluten-free-butter-millet-cookies","why":"Lo Foods (Protein Chef parent) Butter Millet Cookies, jowar+jaggery"}],"note":"Brand naming Lo Foods vs Protein Chef"},
+{"id":"b80","urls":[],"note":"Nothing confirmed"},
+{"id":"b84","urls":[],"note":"Nothing found"},
+{"id":"b85","urls":[
+{"platform":"Zepto","url":"https://www.zepto.com/pn/the-health-factory-zero-maida-protein-bread-clean-label-not-brown/pvid/c0bf40ad-fdb9-4d88-89b2-c8d690e024c3","why":"Health Factory Zero Maida Protein Bread"},
+{"platform":"Instamart","url":"https://www.swiggy.com/instamart/p/the-health-factory-protein-bread-zero-maida-08WY2FO1T0","why":"title: The Health Factory Protein Bread (Zero Maida)"}]},
+{"id":"b86","urls":[
+{"platform":"Instamart","url":"https://www.swiggy.com/instamart/p/wonderland-foods-phool-makhana-foxt-nuts-0PU9134BCA","why":"Wonderland Foods Phool Makhana"},
+{"platform":"BigBasket","url":"https://www.bigbasket.com/pd/40338029/wonderland-foods-phool-makhana-fox-nuts-100-natural-100-g","why":"Wonderland Foods Phool Makhana Fox Nuts 100g"}]},
+{"id":"b88","urls":[
+{"platform":"Zepto","url":"https://www.zepto.com/pn/cookieman-sugar-free-multigrain-cookies/pvid/592aa291-13a0-4e78-a2a2-6411b4278cf4","why":"Cookieman sugar free multigrain cookies, maida free"},
+{"platform":"Flipkart","url":"https://www.flipkart.com/cookieman-sugarless-multigrain-protein-cookies-200g/p/itm6e54ad4330c8a","why":"Cookieman sugarless multigrain protein cookies"}]},
+{"id":"c29","urls":[],"note":"Amul info page exists but no buy page found"},
+{"id":"c63","urls":[],"note":"Search returned nothing for Twiddles"},
+{"id":"c64","urls":[],"note":"Search returned nothing for Twiddles"}
+]

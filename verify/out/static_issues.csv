@@ -67,6 +67,7 @@ a204,Phab,Cheat Bar - Chocolate Hazelnut,M1_no_nutrition,info,n,no usable nutrit
 a205,Phab,Cheat Bar - Chocolate Peanut Butter,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a206,Phab,Choco Fudge & Peanut Butter 5g Protein Energy Bars,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a207,Phab,Choco Fudge 5g Protein Energy Bars,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
+a208,Phab,Chocolate Brownie 11g Protein Bars,P0_platform_domain,warn,offs,platform 'Nykaa' but URL is www.nykaaman.com,label copied from another offer
 a211,Phab,Fruit & Nut & Chocolate Almond 5g Protein Energy Bars,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a212,Phab,Fruit & Nut 5g Protein Energy Bars,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a217,Phab,Peanut Butter 5g Protein Energy Bars,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
@@ -186,7 +187,9 @@ a498,GNC,Pro Performance Protein Wafer Bar,L1_flavour_vs_url,warn,w,1mg URL ment
 a506,RiteBite,Millet Wafer Protein Bar - Choco Temptation,P3_size_vs_url,warn,offs,Brand site: stored size 20 but URL says [5.0],pack size mismatch (multipack vs single)
 a510,RiteBite,Millet Wafer Protein Bar - Coffee Mousse,P3_size_vs_url,warn,offs,Brand site: stored size 20 but URL says [5.0],pack size mismatch (multipack vs single)
 a512,RiteBite,Millet Wafer Protein Bar - Strawberry Truffle,P3_size_vs_url,warn,offs,Brand site: stored size 20 but URL says [5.0],pack size mismatch (multipack vs single)
+a513,Snactivate,Protein Wafer Bar - Cookies & Creme,P3_size_vs_url,warn,offs,1mg: stored size 240 but URL says [40.0],pack size mismatch (multipack vs single)
 a513,Snactivate,Protein Wafer Bar - Cookies & Creme,L1_flavour_vs_url,warn,w,Flipkart URL mentions ['chocolate'] not in product name,link points at another flavour/variant
+a516,Snactivate,Protein Wafer Bar - French Vanilla,P3_size_vs_url,warn,offs,1mg: stored size 240 but URL says [40.0],pack size mismatch (multipack vs single)
 a516,Snactivate,Protein Wafer Bar - French Vanilla,L1_flavour_vs_url,warn,w,1mg URL mentions ['chocolate'] not in product name,link points at another flavour/variant
 a516,Snactivate,Protein Wafer Bar - French Vanilla,L1_flavour_vs_url,warn,w,Flipkart URL mentions ['chocolate'] not in product name,link points at another flavour/variant
 a517,Snactivate,Protein Wafer Bar - Mixed Berries,P3_size_vs_url,warn,offs,1mg: stored size 240 but URL says [40.0],pack size mismatch (multipack vs single)
@@ -258,8 +261,6 @@ a699,Taali,Protein Puffs - Cream & Onion,L1_flavour_vs_url,warn,w,Instamart URL 
 a700,Taali,Protein Puffs - Korean Style,L1_flavour_vs_url,warn,w,1mg URL mentions ['masala'] not in product name,link points at another flavour/variant
 a700,Taali,Protein Puffs - Korean Style,L1_flavour_vs_url,warn,w,Instamart URL mentions ['masala'] not in product name,link points at another flavour/variant
 a701,Taali,Protein Puffs - Masala Mania,P3_size_vs_url,warn,offs,BigBasket: stored size 22 but URL says [25.0],pack size mismatch (multipack vs single)
-a703,Taali,Protein Puffs - Pudina Punch,L1_flavour_vs_url,warn,w,1mg URL mentions ['masala'] not in product name,link points at another flavour/variant
-a703,Taali,Protein Puffs - Pudina Punch,L1_flavour_vs_url,warn,w,Instamart URL mentions ['masala'] not in product name,link points at another flavour/variant
 a704,Taali,Protein Puffs - Pudina Punch,L1_flavour_vs_url,warn,w,1mg URL mentions ['masala'] not in product name,link points at another flavour/variant
 a704,Taali,Protein Puffs - Pudina Punch,L1_flavour_vs_url,warn,w,Instamart URL mentions ['masala'] not in product name,link points at another flavour/variant
 a705,Taali,Protein Puffs - Smoky Barbeque,P3_size_vs_url,warn,offs,BigBasket: stored size 22 but URL says [25.0],pack size mismatch (multipack vs single)
@@ -463,6 +464,7 @@ a1446,Gladful,Protein Mini Cookies for Kids,L1_flavour_vs_url,warn,w,1mg URL men
 a1447,Gladful,Protein Mini Cookies for Kids,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a1451,Happilo,"Essentials Raw Peanut 500g, Plant-based Protein, Healthy Snacks",M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a1464,HYP,Soft Baked Double Chocolate Protein Cookie,N1_atwater,info,kcal,kcal 421.43 vs 4P+4C+9F 496 (-18%); sweeteners/fibre counted in carbs explain this,label counts polyols/fibre inside carbs (usually not a mistake)
+a1464,HYP,Soft Baked Double Chocolate Protein Cookie,P3_size_vs_url,warn,offs,1mg: stored size 252 but URL says [42.0],pack size mismatch (multipack vs single)
 a1467,Lo! Foods,High Protein Atta (8 g protein per roti),N6_claim,warn,pro,name claims 8 g protein; per serving (15) = 5.4; per pack options [],"serving size wrong, values from another pack/flavour, or claim is per multi-serve pack"
 a1468,Lo! Foods,Keto Jeera Cookies (High Protein Healthy Snacks),M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a1469,Lo! Foods,Low Carb High Protein Atta,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
