@@ -118,7 +118,7 @@ header{will-change:transform}
     </div>
     <div class="dt" id="diet" role="group" aria-label="Veg or non-veg"><button data-d="" aria-pressed="true">All</button><button data-d="veg" aria-pressed="false" aria-label="Veg only" title="Veg only"><i class="vm"></i></button><button data-d="nv" aria-pressed="false" aria-label="Non-veg only" title="Non-veg only"><i class="vm nv"></i></button></div>
   </div>
-  <nav class="tabs" aria-label="Sections"><a href="#top" data-s="top">Map</a><a href="#rank" data-s="rank">Rankings</a><a href="#aisles" data-s="aisles">Categories</a><a href="#browse" data-s="browse">All products</a><a href="#method" data-s="method">How it's scored</a></nav>
+  <nav class="tabs" aria-label="Sections"><a href="#aisles" data-s="aisles">Categories</a><a href="#rank" data-s="rank">Rankings</a><a href="#map-sec" data-s="map-sec">Map</a><a href="#browse" data-s="browse">All products</a><a href="#method" data-s="method">How it's scored</a></nav>
 </div></header>
 
 <style>
@@ -170,7 +170,7 @@ header{will-change:transform}
 </style>
 
 <style>
-#top .sechead{margin-bottom:12px}
+#map-sec .sechead{margin-bottom:12px}
 .mapchips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 12px;scrollbar-width:none}
 .mapchips::-webkit-scrollbar{display:none}
 .mapchips .chip{height:38px;font-size:14.5px;padding:0 13px}
@@ -202,17 +202,43 @@ header{will-change:transform}
 .mc .s{font-size:13.5px;margin-top:2px}
 .mc button{height:40px;padding:0 16px;border-radius:999px;border:0;background:var(--ink);color:var(--bg);font-size:14px;font-weight:600;cursor:pointer}
 </style>
-<section class="band sec" id="top"><div class="wrap">
-  <div class="sechead"><div><h1 class="maph">Every protein snack, on one map</h1><p>Each dot is a product. Higher up, more of its calories are protein. Further left, its protein costs less.</p></div></div>
-  <div class="mapchips" id="mapcats" role="group" aria-label="Highlight a category"></div>
-  <div class="mapbox">
-    <div class="mcap"><span>↑ More of the calories are protein</span><button class="fsbtn" id="fsbtn" type="button" aria-label="Open the map full screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>Full screen</button></div>
-    <div class="plot"><svg id="map" role="img" aria-label="Scatter map of products: protein share of calories against rupees per 10 g of protein"></svg><div id="corners"></div><div id="tip"></div></div>
-    <div class="mcap mcapb"><span>← Cheaper</span><span>Price per 10 g of protein</span><span>Pricier →</span></div>
-    <div class="loading" id="loading">Loading products…</div>
+
+<style>
+.hero{padding-block:clamp(28px,4vw,56px);background:var(--acc);color:var(--on-acc)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px 56px;align-items:center}
+.hero h1{font-size:clamp(34px,4.6vw,54px)}
+.hero p{font-size:clamp(16px,1.5vw,18px);max-width:52ch;margin:18px 0 0}
+.vs{background:#fff;color:#0c0c0c;border-radius:20px;padding:clamp(16px,2.4vw,26px);box-shadow:0 2px 0 #0c0c0c}
+.vs h2{font-size:15px;font-weight:700;letter-spacing:0;font-stretch:100%;margin-bottom:6px;color:#55554f}
+.vrow{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;align-items:center;padding:12px 0;cursor:pointer;border:0;background:none;width:100%;text-align:left;color:inherit;font:inherit}
+.vrow+.vrow{border-top:1px solid #e6e5df}
+.vrow .art{position:relative;overflow:hidden;height:72px;border-radius:12px;display:grid;place-items:center;background:#f2f1ec;color:#0c0c0c}
+.vrow .art img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:6px;box-sizing:border-box}
+.vrow .nm{font-size:14px;color:#55554f;line-height:1.3}
+.vrow .big{font-size:clamp(28px,3vw,38px);font-weight:800;font-stretch:106%;line-height:1}
+.vrow .big small{font-size:15px;font-weight:600}
+.kbar{display:flex;height:16px;border-radius:4px;overflow:hidden;margin:8px 0 4px;background:#eee}
+.kbar i{display:block;height:100%}
+.kbar .p{background:#0c0c0c}.kbar .o{background:#d9d8d2}
+.vleg{font-size:13px;color:#55554f;margin-top:10px}
+.vleg b{display:inline-block;width:10px;height:10px;background:#0c0c0c;border-radius:2px;margin-right:4px;vertical-align:-1px}
+.vleg b.o{background:#d9d8d2;margin-left:12px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band hero" id="top"><div class="wrap">
+  <div>
+    <h1>Two bars, both 20 g of protein. One is 175 calories. The other is 348.</h1>
+    <p>Front-of-pack claims only tell you the protein. Calorie Paglu shows what it costs you in calories and in rupees, for <b id="f-n">1,400</b> high-protein foods sold in India.</p>
   </div>
-  <div class="mapfoot"><span id="mapnote"></span><span id="maphint">Tap a dot to see it. Tap a corner label to list everything in that corner.</span></div>
-  <div id="mapcard"></div>
+  <div class="vs" id="vs"><h2>Same protein, per bar</h2><div id="vsrows" style="min-height:200px"></div><div class="vleg"><b></b>calories from protein<b class="o"></b>everything else</div></div>
+</div></section>
+
+<section class="band sec" id="aisles"><div class="wrap">
+  <div class="sechead">
+    <div><h2>Browse by category</h2><p>Comparisons are fair within a category: bars against bars, curd against curd.</p></div>
+    <div class="mode" id="mode1" role="group" aria-label="Food type"></div>
+  </div>
+  <div class="tiles" id="tiles"></div>
 </div></section>
 
 <section class="band sec" id="rank"><div class="wrap">
@@ -229,17 +255,10 @@ header{will-change:transform}
   </div>
 </div></section>
 
-<section class="band sec" id="aisles"><div class="wrap">
-  <div class="sechead">
-    <div><h2>Browse by category</h2><p>Comparisons are fair within a category: bars against bars, curd against curd.</p></div>
-    <div class="mode" id="mode1" role="group" aria-label="Food type"></div>
-  </div>
-  <div class="tiles" id="tiles"></div>
-</div></section>
 
 <style>
 .maph{font-size:clamp(30px,3.8vw,46px)}
-#top{padding-top:clamp(22px,3vw,44px)}
+
 #corners button{position:absolute;z-index:2;border:1px solid light-dark(rgb(0 0 0/.08),rgb(255 255 255/.12));border-radius:8px;background:light-dark(rgb(255 255 255/.88),rgb(20 20 19/.86));-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);color:var(--ink);padding:2px 7px;font-size:11.5px;font-weight:700;line-height:1.4;white-space:nowrap;cursor:pointer;transition:opacity .2s}
 #corners .z-lc{background:rgb(255 225 77/.94);color:#0c0c0c;border-color:transparent}
 #corners .z-pc{background:light-dark(#fbe3dd,#3a1f19);color:var(--warn);border-color:transparent}
@@ -346,6 +365,19 @@ header{will-change:transform}
 .linkb{border:0;background:none;text-decoration:underline;cursor:pointer;font-size:14px;color:var(--ink);padding:0;min-height:32px}
 .more{display:block;margin:24px auto 0;height:48px;padding:0 22px;border-radius:999px;border:1.5px solid var(--ink);background:var(--bg);font-size:15px;cursor:pointer}
 </style>
+<section class="band sec" id="map-sec"><div class="wrap">
+  <div class="sechead"><div><h2 class="maph">Every protein snack, on one map</h2><p>Each dot is a product. Higher up, more of its calories are protein. Further left, its protein costs less.</p></div></div>
+  <div class="mapchips" id="mapcats" role="group" aria-label="Highlight a category"></div>
+  <div class="mapbox">
+    <div class="mcap"><span>↑ More of the calories are protein</span><button class="fsbtn" id="fsbtn" type="button" aria-label="Open the map full screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>Full screen</button></div>
+    <div class="plot"><svg id="map" role="img" aria-label="Scatter map of products: protein share of calories against rupees per 10 g of protein"></svg><div id="corners"></div><div id="tip"></div></div>
+    <div class="mcap mcapb"><span>← Cheaper</span><span>Price per 10 g of protein</span><span>Pricier →</span></div>
+    <div class="loading" id="loading">Loading products…</div>
+  </div>
+  <div class="mapfoot"><span id="mapnote"></span><span id="maphint">Tap a dot to see it. Tap a corner label to list everything in that corner.</span></div>
+  <div id="mapcard"></div>
+</div></section>
+
 <section class="band sec" id="browse"><div class="wrap">
   <div class="sechead" style="margin-bottom:14px"><div><h2>All products</h2></div></div>
   <div class="tbar">
@@ -809,6 +841,16 @@ function apply(keep) {
   renderList(); renderCount(); drawDots(); save();
 }
 
+/* ---------- hero: same protein, very different calories ---------- */
+function renderVs() {
+  const a = byId.a42, b = byId.a400;
+  if ($('#f-n')) $('#f-n').textContent = P.filter(r => r.ok).length.toLocaleString('en-IN');
+  if (!a || !b || !a.ok || !b.ok) return;
+  const mx = Math.max(a.ks, b.ks);
+  $('#vsrows').innerHTML = [a, b].map(r => `<button class="vrow" data-pid="${esc(r.id)}" type="button"><span class="art">${art(r)}${photo(r)}</span><span><span class="big" style="display:block">${Math.round(r.ks)} <small>kcal for ${f1(r.ps)} g protein</small></span>
+    <span class="kbar" style="width:${(r.ks / mx * 100).toFixed(1)}%"><i class="p" style="width:${(r.ps * 4 / r.ks * 100).toFixed(1)}%"></i><i class="o" style="flex:1"></i></span>
+    <span class="nm" style="display:block">${esc(r.b)} · ${esc(r.nm)} · ${Math.round(r.pct)}% protein</span></span></button>`).join('');
+}
 /* ---------- cards ---------- */
 const II = `<svg class="ii" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v5.5M12 7.6v.01"/></svg>`;
 const pserv = r => r.ok && r.ppu ? r.ppu * r.sv / 100 : null;
@@ -858,7 +900,7 @@ function renderControls() {
   $('#plat').value = S.plat;
   document.querySelectorAll('#diet [data-d]').forEach(b => b.setAttribute('aria-pressed', (S.diet || '') === b.dataset.d));
   $('#quick').innerHTML = QUICK.map(([v, l]) => `<button class="chip" data-k="${v}" aria-pressed="${S.quick.includes(v)}">${l}</button>`).join('');
-  renderTiles(); renderMapCats(); renderRank();
+  renderTiles(); renderMapCats(); renderRank(); renderVs();
 }
 function renderTiles() {
   const counts = {}; P.forEach(r => { if (r.ok && dietOk(r) && (S.mode === 'all' || r.pr === S.mode)) counts[r.c] = (counts[r.c] || 0) + 1; });
@@ -1380,7 +1422,7 @@ const pInfo = r => r ? {product_id: r.id, brand: r.b, product_name: r.nm, catego
 let lastSrc = '', lastSrcAt = 0, lastPos = null, viewing = null;
 function endView() { if (viewing) { T('product_view_ended', {product_id: viewing.id, seconds: Math.round((Date.now() - viewing.t) / 1000)}); viewing = null; } }
 const srcOf = el => el.closest('#drop') ? 'search_dropdown' : el.closest('#sres') ? 'search_results' : el.closest('#swbody') ? 'swap'
-  : el.closest('#dbody .alts') ? 'alternatives' : el.closest('#mapcard,#fsmap,#top') ? 'map' : el.closest('#rank') ? 'rankings'
+  : el.closest('#dbody .alts') ? 'alternatives' : el.closest('#mapcard,#fsmap,#map-sec') ? 'map' : el.closest('#rank') ? 'rankings'
   : el.closest('#browse') ? 'browse_grid' : el.closest('#aisles') ? 'categories' : el.closest('header') ? 'header' : 'other';
 function trackSheet(v, opt) {
   const src = opt.noPush ? 'shared_link' : Date.now() - lastSrcAt < 2000 ? lastSrc : 'keyboard';
