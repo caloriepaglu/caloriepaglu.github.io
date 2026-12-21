@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en" data-v="v5">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>What's really in your protein snack? · Calorie Paglu</title>
+<meta name="description" content="Search any high-protein snack sold in India and get an instant verdict: how much of it is really protein, what that protein costs, and a leaner swap.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://caloriepaglu.github.io/">
+<meta property="og:title" content="What's really in your protein snack?">
+<meta property="og:description" content="Search any protein snack and get an instant verdict.">
+<meta property="og:image" content="https://caloriepaglu.github.io/og.png">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../lab/lab.css">
+<script src="../lab/ph.js"></script>
+<style>
+.hd{justify-content:center}
+.col{max-width:680px}
+.top{padding-top:24px;text-align:center}
+h1{font-size:clamp(31px,8vw,56px);line-height:1.05;font-weight:900;letter-spacing:-.03em}
+.sf{position:relative;margin-top:22px;text-align:left}
+.sf input{width:100%;height:60px;padding:0 60px 0 20px;border-radius:18px;border:1.5px solid var(--ink);background:#fff;font-size:17px;box-shadow:0 4px 0 var(--ink);transition:box-shadow .15s,transform .15s}
+.sf input:focus{outline:none;transform:translateY(2px);box-shadow:0 2px 0 var(--ink)}
+.sf .go{position:absolute;right:8px;top:8px;width:44px;height:44px;border-radius:12px;border:0;background:var(--acc);display:grid;place-items:center}
+.sf:focus-within .go{top:10px}
+.sf .go svg{width:20px;height:20px;fill:none;stroke:var(--ink);stroke-width:2.4;stroke-linecap:round}
+.sf .drop{position:static;margin-top:12px;box-shadow:none;max-height:none;padding:4px}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:16px}
+.chips button{border:0;background:var(--soft);border-radius:999px;padding:9px 15px;font-size:14px;font-weight:600}
+.chips button:hover{background:#ecebe5}
+body.typing .below{display:none}
+.sec{padding-top:34px}
+.eyb{margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.ex{border:1px solid var(--line);border-radius:22px;padding:16px}
+.exm{display:grid;grid-template-columns:112px minmax(0,1fr);gap:16px;align-items:center;width:100%;padding:0;border:0;background:none;text-align:left}
+.exm .ph{height:112px}
+.exm small{font-size:13px;color:var(--mute)}
+.exm b{display:block;margin-top:4px;font-size:38px;font-weight:900;line-height:1;letter-spacing:-.02em}
+.exm b span{font-size:15px;font-weight:600;color:var(--mute);letter-spacing:0}
+.exm .vd{margin-top:8px}
+.ex .bar{margin-top:14px}
+.exs{margin:8px 0 0;font-size:14px}
+.swp{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:12px;align-items:center;width:100%;margin-top:14px;padding:10px;border:0;border-radius:16px;background:#eaf6ee;text-align:left}
+.swp .ph{width:52px;height:52px;border-radius:12px;background:#fff}
+.swp .ph img{mix-blend-mode:normal}
+.swp small{display:block;font-size:12px;font-weight:800;color:var(--g);text-transform:uppercase;letter-spacing:.06em}
+.swp strong{display:block;font-size:14px}
+.swp svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.sec h2{margin-bottom:4px}
+.li{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:12px;align-items:center;width:100%;padding:10px 0;border:0;border-bottom:1px solid var(--line);background:none;text-align:left}
+.li:last-child{border-bottom:0}
+.li .ph{width:56px;height:56px;border-radius:12px}
+.li span.n{font-size:15px;font-weight:700}
+.li span.n small{display:block;font-size:12px;font-weight:500;color:var(--mute)}
+.li:hover span.n{text-decoration:underline;text-underline-offset:3px}
+</style>
+</head>
+<body>
+<header class="wrap hd">
+  <a class="logo" href="./"><i></i>Calorie Paglu</a>
+</header>
+<main class="wrap col">
+  <section class="top">
+    <h1>What’s really in your protein snack?</h1>
+    <form class="sf" id="sf" role="search">
+      <label class="sr" for="q">Search products</label>
+      <input id="q" type="search" placeholder="Search 1,289 products">
+      <button class="go" type="submit" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
+      <div class="drop" hidden></div>
+    </form>
+    <div class="chips below" id="chips">
+      <button type="button" data-cat="Bars">Protein bars</button>
+      <button type="button" data-cat="Yogurt &amp; skyr">Greek yogurt</button>
+      <button type="button" data-cat="Chips &amp; puffs">Chips</button>
+      <button type="button" data-cat="Milk, lassi &amp; curd">Lassi</button>
+      <button type="button" data-cat="Makhana &amp; roasted">Makhana</button>
+      <button type="button" data-cat="Shakes">Shakes</button>
+    </div>
+  </section>
+
+  <section class="sec below">
+    <p class="eyb">For example</p>
+    <div class="ex" id="ex"></div>
+  </section>
+
+  <section class="sec below">
+    <h2>People also check</h2>
+    <div id="pop"></div>
+    <button class="li" type="button" data-list style="justify-content:center;display:block;text-align:center;font-weight:700;text-decoration:underline;text-underline-offset:4px;min-height:48px">See all <span data-okn>1,289</span> products →</button>
+  </section>
+  <p id="loadfail" hidden>Couldn’t load the product list. Reload to try again.</p>
+</main>
+<footer id="ft"></footer>
+
+<script src="../lab/seed.js"></script>
+<script src="../lab/engine.js"></script>
+<script src="../lab/lab.js"></script>
+<script>
+{
+const $ = s => document.querySelector(s);
+const {esc, img, vd, badge, short, tone, f1, inr0} = CP;
+const POP = ['a967', 'a1034', 'a126', 'a42', 'c1'];
+
+function example() {
+  const r = CP.get('a400'); if (!r) return;
+  const sw = CP.all().length ? CP.swapFor(r) : CP.get('a42');
+  $('#ex').innerHTML = `<button class="exm" type="button" data-pid="${esc(r.id)}">${img(r, '', '', true)}<span><small>${esc(r.b)} · ${esc(r.nm.replace(/\s*\(.*?\)\s*/g, ' ').trim())}</small>
+      <b class="t-${tone(r.pct)}">${Math.round(r.pct)}%<span> protein</span></b>${vd(r)}</span></button>
+    <div class="bar"><i style="width:${Math.min(100, r.pct).toFixed(0)}%"></i></div>
+    <p class="exs"><b>${f1(r.ps)} g</b> protein · <b>${Math.round(r.ks)}</b> kcal · <b>${r.c10 ? inr0(r.c10) : '–'}</b> per 10 g protein</p>
+    ${sw ? `<button class="swp" type="button" data-pid="${esc(sw.id)}" data-from="swap">${img(sw)}<span><small>Leaner swap</small><strong>${esc(short(sw))} · ${Math.round(sw.pct)}% protein</strong></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>` : ''}`;
+}
+function popular() {
+  $('#pop').innerHTML = CP.pickIds(POP).map(r => `<button class="li" type="button" data-pid="${esc(r.id)}">${img(r)}<span class="n"><small>${esc(r.b)}</small>${esc(short(r))}</span>${badge(r, '')}</button>`).join('');
+}
+
+example(); popular();
+CP.ready.then(() => { example(); popular(); });
+/* results appear right under the box; the rest of the page steps aside while typing */
+const s = CP.attachSearch($('#sf'), {inline: true, limit: 8});
+s.input.addEventListener('input', () => document.body.classList.toggle('typing', !!s.input.value.trim()));
+s.input.addEventListener('search', () => document.body.classList.toggle('typing', !!s.input.value.trim()));
+}
+</script>
+</body>
+</html>

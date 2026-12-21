@@ -1,0 +1,300 @@
+/* Calorie Paglu design lab: data, search, product sheet and product list shared by the test homepages /v3 to /v6.
+   Load lab/engine.js (the homepage's search engine) before this file. */
+const CP = (() => {
+'use strict';
+const ROOT = '../';
+const VER = document.documentElement.dataset.v || '';
+const $ = (s, el = document) => el.querySelector(s);
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+const inr0 = v => '₹' + Math.round(v).toLocaleString('en-IN');
+const inr = v => '₹' + (v >= 100 ? Math.round(v).toLocaleString('en-IN') : (Math.round(v * 10) / 10).toLocaleString('en-IN'));
+const f1 = v => (Math.round(v * 10) / 10).toLocaleString('en-IN');
+const nf = v => v.toLocaleString('en-IN');
+
+/* verdicts: same cut-offs as the live site */
+const grade = p => p >= 35 ? 'High protein' : p >= 20 ? 'Mid protein' : 'Low protein';
+const tone = p => p >= 35 ? 'g' : p >= 20 ? 'a' : 'r';
+const cword = r => !r.c10 ? null : r.c10 <= 30 ? 'Cheap' : r.c10 <= 60 ? 'Mid-price' : 'Costly';
+const CT = {Cheap: 'g', 'Mid-price': 'a', Costly: 'r'};
+const CAT_LABEL = {'Milk, lassi & curd': 'Milk & lassi', 'Peanut butter & spreads': 'Peanut butter', 'Oats, muesli & cereal': 'Oats & muesli', 'Bread, atta & staples': 'Bread & atta', 'Soya & ready-to-cook': 'Soya', 'Ice cream & desserts': 'Ice cream', 'Makhana & roasted': 'Makhana'};
+const catLabel = c => CAT_LABEL[c] || c;
+const NOUN = {'Bars': 'bar', 'Shakes': 'shake', 'Milk, lassi & curd': 'drink', 'Yogurt & skyr': 'cup', 'Protein water': 'bottle', 'Ice cream & desserts': 'tub', 'Peanut butter & spreads': 'jar'};
+const noun = r => NOUN[r.c] || 'pack';
+const claim = r => { const m = r.nm.match(/(\d+(?:\.\d+)?)\s*g(?:m|rams?)?\s*(?:of\s*)?protein/i); return m ? `${m[1]}g protein` : /rich in protein/i.test(r.nm) ? 'rich in protein' : /high protein/i.test(r.nm) && r.ps < 8 ? 'high protein' : `${Math.round(r.ps)}g protein`; };
+const SHORT = {a400: 'The Whole Truth bar', a42: 'Chase bar', a279: 'RiteBite Max', a126: 'Happilo bar', a330: 'The Drill bar', a967: 'Amul protein lassi', a618: 'Fabbox chips', a1034: 'Milky Mist Skyr', c1: 'Miracle Pops'};
+const short = r => SHORT[r.id] || r.b;
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* count a number up from 0 (skipped for people who turn motion off) */
+function count(el, to, suffix = '%', ms = 650) {
+  cancelAnimationFrame(el._raf);
+  if (reduce || !ms) { el.textContent = Math.round(to) + suffix; return; }
+  const t0 = performance.now();
+  const step = t => { const k = Math.min(1, (t - t0) / ms), e = 1 - Math.pow(1 - k, 3); el.textContent = Math.round(to * e) + suffix; if (k < 1) el._raf = requestAnimationFrame(step); };
+  el._raf = requestAnimationFrame(step);
+}
+const per10 = r => r.c10 ? `${inr0(r.c10)} per 10 g protein` : 'Price not found';
+
+const track = (ev, props) => { try { if (window.posthog && posthog.capture) posthog.capture(ev, {site_version: VER, ...(props || {})}); } catch (e) {} };
+
+const I = {
+  x: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>',
+  back: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>',
+  chev: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>',
+};
+
+let P = [], byId = {}, okN = 0, cats = [];
+
+/* ---------- small renderers ---------- */
+const img = (r, cls = '', extra = '', eager = false) => `<span class="ph ${cls}${r.im ? '' : ' noimg'}" data-b="${esc(r.b)}">${r.im ? `<img src="${ROOT}${esc(r.im)}" alt="" ${eager ? '' : 'loading="lazy" '}decoding="async">` : ''}${extra}</span>`;
+const badge = (r, word = ' protein') => r.ok ? `<span class="bd b-${tone(r.pct)}">${Math.round(r.pct)}%${word}</span>` : '<span class="bd" style="background:#fff;color:var(--mute)">No label yet</span>';
+const vd = r => { if (!r.ok) return ''; const g = grade(r.pct), c = cword(r); return `<span class="vd"><i class="b-${tone(r.pct)}">${g}</i>${c ? `<i class="b-${CT[c]}">${c}</i>` : ''}</span>`; };
+const card = r => `<button class="pc" type="button" data-pid="${esc(r.id)}">${img(r, '', badge(r))}<span class="tx"><small>${esc(r.b)}</small><span class="nm">${esc(r.nm)}</span>${r.ok
+  ? `<span class="mt">${f1(r.ps)} g protein · ${Math.round(r.ks)} kcal</span><span class="pr"><b>${r.c10 ? inr0(r.c10) : '–'}</b> per 10 g protein</span>`
+  : '<span class="mt">No readable label yet</span>'}</span></button>`;
+document.addEventListener('error', e => { const t = e.target; if (t.tagName === 'IMG' && t.parentNode && t.parentNode.classList.contains('ph')) { t.parentNode.classList.add('noimg'); t.remove(); } }, true);
+
+/* ---------- search (same engine and filters as the live site) ---------- */
+const REL = (a, b) => ((b._rel || 0) + (b.ok ? 0 : -50) + (b.sc || 0) / 60) - ((a._rel || 0) + (a.ok ? 0 : -50) + (a.sc || 0) / 60);
+const SORTS = {
+  dens: (a, b) => (b.dens ?? -1) - (a.dens ?? -1),
+  c10: (a, b) => (a.c10 ?? 1e9) - (b.c10 ?? 1e9),
+  ks: (a, b) => (a.ks ?? 1e9) - (b.ks ?? 1e9),
+  rel: REL,
+};
+function search(q) {
+  const Q = parseQuery(q || ''), C = Q.C;
+  if (!Q.concepts.length && !Object.keys(C).length) return [];
+  const out = P.filter(r => {
+    if (C.diet === 'veg' && r.nv) return false;
+    if (C.diet === 'nv' && !r.nv) return false;
+    if (C.kmax != null && !(r.ks <= C.kmax)) return false;
+    if (C.pmax != null && !(r.offs && r.offs[0] && r.offs[0].pr <= C.pmax)) return false;
+    if (C.pmin != null && !(r.ps >= C.pmin)) return false;
+    if (C.tag && !(r.tg || []).includes(C.tag)) return false;
+    if (C.sugar && !(r.tg || []).some(t => t === 'no added sugar' || t === 'sugar-free')) return false;
+    if (Q.concepts.length) { r._rel = scoreProduct(r, Q); if (!r._rel) return false; }
+    else { r._rel = 1; if (!r.ok) return false; }
+    return true;
+  });
+  return out.sort(C.sort ? SORTS[C.sort] : REL);
+}
+
+/* a leaner product from the same shelf: clearly more protein per calorie, similar protein, not much pricier */
+function swapFor(r) {
+  if (!r || !r.ok) return null;
+  const c = P.filter(x => x.ok && x.im && x.c === r.c && x.id !== r.id && x.b !== r.b && (r.nv || !x.nv)
+    && x.pct >= r.pct + 8 && x.ps >= r.ps * .75 && x.ks <= r.ks * 1.05 && (!r.c10 || !x.c10 || x.c10 <= r.c10 * 1.25));
+  c.sort((a, b) => (b.sc ?? 0) - (a.sc ?? 0) || b.pct - a.pct);
+  return c[0] || null;
+}
+
+/* ---------- layers (product sheet, product list) with real back-button support ---------- */
+const stack = [];
+let focusBack = {};
+function pushLayer(name, hash) {
+  focusBack[name] = document.activeElement;
+  stack.push(name);
+  document.body.classList.add('cp-' + name, 'cp-lock');
+  history.pushState({cp: stack.length}, '', hash);
+}
+function hideLayer(name) {
+  document.body.classList.remove('cp-' + name);
+  if (!stack.length) document.body.classList.remove('cp-lock');
+  const f = focusBack[name]; if (f && f.focus && document.contains(f)) f.focus({preventScroll: true});
+}
+addEventListener('popstate', () => {
+  const d = (history.state && history.state.cp) || 0;
+  while (stack.length > d) hideLayer(stack.pop());
+});
+const closeTop = () => { if (stack.length) history.back(); };
+addEventListener('keydown', e => { if (e.key === 'Escape' && stack.length && !e.defaultPrevented) closeTop(); });
+
+/* ---------- product sheet ---------- */
+function labelRows(r) {
+  const n = r.n, k = r.sv / 100;
+  const L = [['Energy', 'kcal', n.kcal, 0], ['Protein', 'g', n.pro, 0], ['Carbohydrate', 'g', n.carb, 0], ['of which sugars', 'g', n.sug, 1], ['added sugars', 'g', n.asug, 1], ['Fat', 'g', n.fat, 0], ['saturated', 'g', n.sfat, 1], ['Fibre', 'g', n.fib, 0]];
+  return L.filter(x => x[2] != null).map(([l, u, v, ind]) => `<tr class="${ind ? 'ind' : ''}"><td>${l}</td><td>${f1(v)} ${u}</td><td>${f1(v * k)} ${u}</td></tr>`).join('');
+}
+function sheetHTML(r) {
+  const sw = swapFor(r), offs = r.offs || [], seen = new Set(offs.map(o => o.p));
+  const buy = offs.slice(0, 5).map(o => `<div class="sbuy"><div><b>${esc(o.p)}</b><small>${inr(o.pr)} for ${f1(o.sz)} ${esc(r.u)}${o.mrp && o.mrp > o.pr ? ` · MRP ${inr(o.mrp)}` : ''}</small></div>${o.url ? `<a href="${esc(o.url)}" target="_blank" rel="noopener" data-shop="${esc(o.p)}">Open</a>` : ''}</div>`).join('')
+    + (r.w || []).filter(w => !seen.has(w.p) && w.url).slice(0, 3).map(w => `<div class="sbuy"><div><b>${esc(w.p)}</b><small>Price not captured</small></div><a href="${esc(w.url)}" target="_blank" rel="noopener" data-shop="${esc(w.p)}">Open</a></div>`).join('');
+  const per = `${r.c === 'Bars' ? 'per bar' : 'per serving'} (${f1(r.sv)} ${esc(r.u)})`;
+  return `${img(r, 'sp', '', true)}
+    <p class="sbr">${esc(r.b)}</p><h2 class="sh2" id="cp-st">${esc(r.nm)}</h2>
+    ${r.ok ? `<div class="sbig"><b class="t-${tone(r.pct)}">${Math.round(r.pct)}%</b><span>of its calories<br>come from protein</span></div>
+    <div class="bar sbar"><i style="width:${Math.min(100, r.pct).toFixed(0)}%"></i></div>
+    <div class="svd">${vd(r)}</div>
+    <div class="sst"><div><b>${f1(r.ps)} g</b><span>protein</span></div><div><b>${Math.round(r.ks)}</b><span>kcal</span></div><div><b>${r.c10 ? inr0(r.c10) : '–'}</b><span>per 10 g protein</span></div></div>
+    <p class="sper">Protein and calories ${per}.</p>`
+    : '<div class="snote">We haven’t found a readable nutrition label for this one yet, so it has no verdict.</div>'}
+    ${sw ? `<button class="sswap" type="button" data-swap="${esc(sw.id)}">${img(sw)}<span><small>Leaner swap</small><strong>${esc(sw.b)} · ${Math.round(sw.pct)}% protein</strong></span>${I.chev}</button>` : ''}
+    ${buy ? `<h3 class="sh3">Where to buy</h3>${buy}` : ''}
+    ${r.ok ? `<details class="slab"><summary>Nutrition label</summary><table><thead><tr><th></th><th>per 100 ${esc(r.u)}</th><th>${per}</th></tr></thead><tbody>${labelRows(r)}</tbody></table></details>` : ''}
+    <a class="sfull" href="${ROOT}#p-${esc(r.id)}">Full details on Calorie Paglu</a>
+    <p class="sfoot">Label checked ${esc(r.dt)}. Prices change often; confirm on the shop before buying.</p>`;
+}
+function openSheet(id, opt = {}) {
+  const r = byId[id]; if (!r) return;
+  $('#cp-sb').innerHTML = sheetHTML(r);
+  $('#cp-sheet').scrollTop = 0;
+  if (stack[stack.length - 1] === 'sheet') history.replaceState(history.state, '', '#p-' + id);
+  else pushLayer('sheet', '#p-' + id);
+  setTimeout(() => $('#cp-sheet .cp-x').focus({preventScroll: true}), 40);
+  track('product_viewed', {product_id: id, brand: r.b, category: r.c, from: opt.from || ''});
+}
+
+/* ---------- product list ---------- */
+const L = {cat: 'All', q: '', sort: 'dens', shown: 24};
+const SORT_LBL = [['rel', 'Best match'], ['dens', 'Most protein'], ['c10', 'Cheapest protein'], ['ks', 'Fewest kcal']];
+function listRows() {
+  let a = L.q ? search(L.q) : P.filter(r => r.ok);
+  if (L.cat !== 'All') a = a.filter(r => r.c === L.cat);
+  return L.sort === 'rel' ? a : a.slice().sort(SORTS[L.sort]);
+}
+function renderList() {
+  const a = listRows();
+  $('#cp-lh').textContent = L.q ? `“${L.q}”` : L.cat === 'All' ? 'All products' : catLabel(L.cat);
+  $('#cp-ln').textContent = `${nf(a.length)} product${a.length === 1 ? '' : 's'}`;
+  $('#cp-lc').innerHTML = [{c: 'All'}, ...cats].map(x => `<button type="button" data-lcat="${esc(x.c)}" aria-pressed="${L.cat === x.c}">${esc(catLabel(x.c))}</button>`).join('');
+  $('#cp-ls').innerHTML = SORT_LBL.filter(([k]) => k !== 'rel' || L.q).map(([k, l]) => `<button type="button" data-lsort="${k}" aria-pressed="${L.sort === k}">${l}</button>`).join('');
+  $('#cp-lg').innerHTML = a.length ? a.slice(0, L.shown).map(card).join('') : `<p class="lnone" style="grid-column:1/-1">Nothing matches${L.q ? ` “${esc(L.q)}”` : ''}. Try a brand or a food, like “lassi”.</p>`;
+  $('#cp-lm').hidden = a.length <= L.shown;
+}
+function openList(opt = {}) {
+  Object.assign(L, {cat: 'All', q: '', sort: 'dens'}, opt, {shown: 24});
+  if (L.q && !opt.sort) L.sort = 'rel';
+  $('#cp-lq').value = L.q;
+  renderList();
+  $('#cp-list').scrollTop = 0;
+  if (!stack.includes('list')) pushLayer('list', '#all');
+  track('list_opened', {category: L.cat, q: L.q});
+}
+
+/* ---------- live search box with instant verdicts ---------- */
+const TRY = ['Yoga Bar', 'Amul lassi', 'protein chips', 'skyr', 'peanut butter'];
+let sid = 0;
+function attachSearch(form, opt = {}) {
+  const input = form.querySelector('input'), box = form.querySelector('.drop');
+  const limit = opt.limit || 6, uid = 'cps' + (++sid);
+  let rows = [], all = [], on = -1, tq;
+  box.id = uid; box.setAttribute('role', 'listbox');
+  input.setAttribute('role', 'combobox'); input.setAttribute('aria-autocomplete', 'list'); input.setAttribute('aria-controls', uid); input.setAttribute('aria-expanded', 'false');
+  input.autocomplete = 'off'; input.setAttribute('enterkeyhint', 'search');
+  const show = () => { box.hidden = false; input.setAttribute('aria-expanded', 'true'); };
+  const close = () => { box.hidden = true; on = -1; input.setAttribute('aria-expanded', 'false'); input.removeAttribute('aria-activedescendant'); };
+  const pick = r => { if (!opt.inline) close(); input.blur(); track('search_pick', {q: input.value, product_id: r.id}); (opt.onPick || (x => openSheet(x.id, {from: 'search'})))(r); };
+  function render() {
+    const q = input.value.trim();
+    if (!q) {
+      rows = []; all = [];
+      if (opt.inline) { close(); return; }
+      box.innerHTML = `<div class="dsug">Try</div><div class="dchips">${TRY.map(t => `<button type="button" data-try="${esc(t)}">${esc(t)}</button>`).join('')}</div>`;
+      show(); return;
+    }
+    if (!P.length) { rows = []; all = []; box.innerHTML = '<p class="dnone">Loading products…</p>'; show(); ready.then(render); return; }
+    all = search(q); rows = all.slice(0, limit); on = -1;
+    box.innerHTML = rows.length
+      ? rows.map((r, i) => `<button type="button" class="dr" role="option" id="${uid}-${i}" data-i="${i}">${img(r)}<span class="nm"><small>${esc(r.b)}</small>${esc(r.nm)}</span><span class="pv">${r.ok ? `<b class="t-${tone(r.pct)}">${Math.round(r.pct)}%</b><span>protein</span>` : '<span>No label yet</span>'}</span></button>`).join('')
+        + (all.length > limit ? `<button type="button" class="dall" data-allq>See all ${nf(all.length)} results</button>` : '')
+      : `<p class="dnone">Nothing found for “${esc(q)}”. Try a brand or a food, like “lassi”.</p>`;
+    show();
+    clearTimeout(tq); tq = setTimeout(() => track('search', {q, results: all.length}), 1200);
+  }
+  const hi = () => { box.querySelectorAll('.dr').forEach((b, i) => b.classList.toggle('on', i === on)); if (on >= 0) { input.setAttribute('aria-activedescendant', `${uid}-${on}`); box.querySelector(`#${uid}-${on}`).scrollIntoView({block: 'nearest'}); } };
+  input.addEventListener('input', render);
+  input.addEventListener('focus', () => { if (!opt.inline || input.value.trim()) render(); });
+  input.addEventListener('keydown', e => {
+    if (e.key === 'ArrowDown' && rows.length) { e.preventDefault(); on = (on + 1) % rows.length; hi(); }
+    else if (e.key === 'ArrowUp' && rows.length) { e.preventDefault(); on = on <= 0 ? rows.length - 1 : on - 1; hi(); }
+    else if (e.key === 'Enter' && on >= 0) { e.preventDefault(); pick(rows[on]); }
+    else if (e.key === 'Escape' && !box.hidden) { e.preventDefault(); close(); }
+  });
+  box.addEventListener('mousedown', e => { if (e.target.closest('button')) e.preventDefault(); });
+  box.addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    if (b.dataset.i != null) pick(rows[+b.dataset.i]);
+    else if (b.dataset.try) { input.value = b.dataset.try; render(); input.focus(); }
+    else if (b.hasAttribute('data-allq')) { const q = input.value.trim(); close(); openList({q}); }
+  });
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const q = input.value.trim();
+    if (!q) { input.focus(); return; }
+    if (opt.onSubmit) { opt.onSubmit(q, all); return; }
+    if (rows.length === 1) { pick(rows[0]); return; }
+    close(); input.blur(); openList({q});
+  });
+  if (!opt.inline) document.addEventListener('click', e => { if (!form.contains(e.target)) close(); });
+  return {render, close, input};
+}
+
+/* ---------- page chrome built once the data is in ---------- */
+function footer() {
+  const el = document.getElementById('ft'); if (!el) return;
+  el.className = 'ft';
+  el.innerHTML = `<div class="wrap"><p>Calorie Paglu compares ${nf(okN)} high-protein packaged foods sold in India by how much of their calories come from protein, and what that protein costs.</p>
+    <nav><a href="${ROOT}#method">How we score</a><a href="${ROOT}">Full site</a><a href="https://www.instagram.com/caloriepaglu/" target="_blank" rel="noopener">Instagram</a></nav>
+    <p class="lab">Test designs:${['v3', 'v4', 'v5', 'v6'].map(v => `<a href="${ROOT}${v}/"${v === VER ? ' aria-current="page"' : ''}>${v}</a>`).join('')}</p></div>`;
+}
+function build() {
+  document.body.insertAdjacentHTML('beforeend', `<div id="cp-scrim"></div>
+  <aside id="cp-sheet" role="dialog" aria-modal="true" aria-labelledby="cp-st"><div class="cp-grab"><button class="cp-x" type="button" aria-label="Close">${I.x}</button></div><div id="cp-sb"></div></aside>
+  <section id="cp-list" role="dialog" aria-modal="true" aria-label="Products">
+    <div class="lt"><div class="wrap ltr"><button class="ib lback" type="button" aria-label="Back">${I.back}</button><form id="cp-lf" role="search"><label class="sr" for="cp-lq">Search products</label><input id="cp-lq" type="search" placeholder="Search ${nf(okN)} products" autocomplete="off" enterkeyhint="search"></form></div>
+    <div class="lcats" id="cp-lc"></div></div>
+    <div class="wrap"><div class="lhd"><div><h2 id="cp-lh"></h2><p id="cp-ln"></p></div><div class="lsort" id="cp-ls" role="group" aria-label="Sort"></div></div><div class="lgrid" id="cp-lg"></div><button class="lmore" id="cp-lm" type="button">Show more</button></div>
+  </section>`);
+  $('#cp-scrim').addEventListener('click', closeTop);
+  $('#cp-sheet .cp-x').addEventListener('click', closeTop);
+  $('#cp-list .lback').addEventListener('click', closeTop);
+  $('#cp-lm').addEventListener('click', () => { L.shown += 24; renderList(); });
+  let lt;
+  $('#cp-lq').addEventListener('input', e => { clearTimeout(lt); lt = setTimeout(() => { const q = e.target.value.trim(); L.q = q; L.sort = q ? 'rel' : (L.sort === 'rel' ? 'dens' : L.sort); L.shown = 24; renderList(); }, 200); });
+  $('#cp-lf').addEventListener('submit', e => { e.preventDefault(); $('#cp-lq').blur(); });
+  $('#cp-lc').addEventListener('click', e => { const b = e.target.closest('[data-lcat]'); if (b) { L.cat = b.dataset.lcat; L.shown = 24; renderList(); $('#cp-list').scrollTop = 0; } });
+  $('#cp-ls').addEventListener('click', e => { const b = e.target.closest('[data-lsort]'); if (b) { L.sort = b.dataset.lsort; L.shown = 24; renderList(); } });
+  $('#cp-sb').addEventListener('click', e => {
+    const s = e.target.closest('[data-swap]'); if (s) { track('swap_clicked', {product_id: s.dataset.swap}); openSheet(s.dataset.swap, {from: 'swap'}); return; }
+    const a = e.target.closest('[data-shop]'); if (a) track('shop_clicked', {shop: a.dataset.shop});
+  });
+  /* anywhere on the page: product tiles, shelf buttons, "see all" */
+  document.addEventListener('click', e => {
+    if (e.target.closest('.drop, #cp-sb')) return;
+    const p = e.target.closest('[data-pid]'); if (p) { openSheet(p.dataset.pid, {from: p.dataset.from || 'tile'}); return; }
+    const c = e.target.closest('[data-cat]'); if (c) { openList({cat: c.dataset.cat}); return; }
+    const l = e.target.closest('[data-list]'); if (l) openList({});
+  });
+  footer();
+}
+
+const ready = (async () => {
+  const res = await fetch(ROOT + 'products.json', {cache: 'no-cache'});
+  P = await res.json();
+  P.forEach(r => {
+    r.ps_src = r.ps;
+    r.pct = r.ok ? r.dens * 4 : null;
+    r.ps = r.ok ? r.n.pro * r.sv / 100 : null;
+    r.ks = r.ok ? r.n.kcal * r.sv / 100 : null;
+    byId[r.id] = r;
+  });
+  P.forEach(indexProduct);
+  okN = P.filter(r => r.ok).length;
+  const cnt = {};
+  P.forEach(r => { if (r.ok) cnt[r.c] = (cnt[r.c] || 0) + 1; });
+  cats = CAT_ORDER.filter(c => c !== 'Other' && cnt[c] >= 5).map(c => ({c, n: cnt[c]}));
+  document.querySelectorAll('[data-okn]').forEach(el => { el.textContent = nf(okN); });
+  build();
+  const h = location.hash;
+  if (h.startsWith('#p-') && byId[h.slice(3)]) { history.replaceState(null, '', location.pathname + location.search); openSheet(h.slice(3), {from: 'link'}); }
+  else if (h === '#all') { history.replaceState(null, '', location.pathname + location.search); openList({}); }
+})();
+ready.catch(err => { track('catalog_load_failed', {error: String(err).slice(0, 200)}); const m = document.getElementById('loadfail'); if (m) m.hidden = false; });
+
+/* product by id, only if it has a scored label (curated picks fall back gracefully if one is missing) */
+const get = id => { const r = byId[id] || (P.length ? null : (typeof CP_SEED !== 'undefined' ? CP_SEED : {})[id]); return r && r.ok ? r : null; };
+const pickIds = ids => ids.map(get).filter(Boolean);
+
+return {ready, get, pickIds, all: () => P, okN: () => okN, cats: () => cats, search, swapFor, openSheet, openList, attachSearch,
+  img, badge, vd, card, short, count, reduce, tone, grade, cword, per10, claim, noun, catLabel, esc, f1, nf, inr0, track};
+})();

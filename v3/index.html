@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en" data-v="v3">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Is your protein bar lying? · Calorie Paglu</title>
+<meta name="description" content="Big protein numbers on the front, mostly sugar and fat inside. Check how much of any protein snack's calories is really protein.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://caloriepaglu.github.io/">
+<meta property="og:title" content="Is your protein bar lying?">
+<meta property="og:description" content="Check how much of any protein snack is really protein.">
+<meta property="og:image" content="https://caloriepaglu.github.io/og.png">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../lab/lab.css">
+<script src="../lab/ph.js"></script>
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:"t" "c" "s";gap:20px;padding-top:4px}
+.ht{grid-area:t}
+.eyb{margin:0 0 8px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+h1{font-size:clamp(38px,10vw,72px);line-height:1;font-weight:900;letter-spacing:-.03em}
+.sub{display:none;margin:18px 0 0;font-size:18px;color:var(--ink2);max-width:30ch}
+.truth{grid-area:c;background:var(--soft);border-radius:26px;padding:18px}
+.tc-ph{display:block;width:100%;padding:0;border:0;background:none}
+.tc-ph .ph{height:172px;background:#fff;border-radius:18px}
+.tc-ph .ph img{mix-blend-mode:normal;width:80%;height:80%;transition:transform .3s}
+.tc-ph:hover .ph img{transform:scale(1.04) rotate(-2deg)}
+.tc-ph .vd{position:absolute;left:10px;bottom:10px}
+.tc-n{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}
+.tc-n small{display:block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--mute)}
+.tc-n b{display:block;margin-top:6px;font-size:38px;font-weight:900;line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.tc-n span{font-size:16px;font-weight:700}
+.truth .bar{margin-top:14px;height:10px}
+.truth .bar i{transition:width .6s cubic-bezier(.2,.8,.2,1)}
+.tc-l{margin:10px 0 0;font-size:15px;color:var(--ink2)}
+.tc-f{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:14px}
+.tc-who{border:0;background:none;padding:0;text-align:left;font-size:13px;color:var(--mute);text-decoration:underline;text-underline-offset:3px}
+.next{flex:0 0 auto;display:flex;align-items:center;gap:4px;min-height:42px;padding:0 14px 0 16px;border-radius:999px;border:0;background:var(--ink);color:#fff;font-size:14px;font-weight:700}
+.next svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.sw{grid-area:s}
+.sf{position:relative;display:flex;gap:8px}
+.sf input{flex:1;min-width:0;height:54px;padding:0 18px;border-radius:999px;border:1.5px solid var(--ink);background:#fff;font-size:16px}
+.sf input::placeholder{color:#8a8a83}
+.sf>button{height:54px;padding:0 22px;border-radius:999px;border:0;background:var(--ink);color:#fff;font-weight:700}
+.sec{padding-top:40px}
+.shd{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:12px}
+.shd p{margin:0;font-size:13px;color:var(--mute)}
+.row{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:0 20px 4px;scrollbar-width:none}
+.row::-webkit-scrollbar{display:none}
+.cc{flex:0 0 156px;scroll-snap-align:start;display:flex;flex-direction:column;padding:0;border:1px solid var(--line);border-radius:18px;background:#fff;text-align:left;overflow:hidden;transition:transform .15s,box-shadow .15s}
+.cc:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgb(0 0 0/.08)}
+.cc .ph{height:118px;border-radius:0}
+.ct{display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:10px 12px 12px}
+.ct b{font-size:14px;line-height:1.2}
+.ct small{font-size:13px;color:var(--mute);margin-bottom:6px}
+.g4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.g4 .cc{flex:auto}
+.all{display:block;margin:22px auto 0;border:0;background:none;font-size:15px;font-weight:700;text-decoration:underline;text-underline-offset:4px;min-height:44px}
+@media (min-width:760px){
+  .row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));overflow:visible;margin:0;padding:0}
+  .row .cc:nth-child(n+5){display:none}
+  .g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .cc .ph{height:150px}
+}
+@media (min-width:900px){
+  .hero{grid-template-columns:minmax(0,1fr) 440px;grid-template-areas:"t c" "s c";column-gap:56px;row-gap:28px;align-items:end;padding-top:36px}
+  .sw{align-self:start}
+  .sub{display:block}
+  .sec{padding-top:64px}
+}
+</style>
+</head>
+<body>
+<header class="wrap hd">
+  <a class="logo" href="./"><i></i>Calorie Paglu</a>
+  <button class="ib" id="sbtn" type="button" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
+</header>
+<main>
+  <section class="wrap hero">
+    <div class="ht">
+      <p class="eyb">Label check</p>
+      <h1>Is your protein bar lying?</h1>
+      <p class="sub">Big protein numbers on the front. We check how much of the calories is actually protein.</p>
+    </div>
+    <div class="truth" id="truth" aria-live="polite"></div>
+    <div class="sw">
+      <form class="sf" id="sf" role="search">
+        <label class="sr" for="q">Product name</label>
+        <input id="q" type="search" placeholder="Check any product you eat">
+        <button type="submit">Check</button>
+        <div class="drop" hidden></div>
+      </form>
+    </div>
+  </section>
+
+  <section class="wrap sec">
+    <div class="shd"><h2>Caught</h2><p>Big claim, little protein</p></div>
+    <div class="row" id="caught"></div>
+  </section>
+
+  <section class="wrap sec">
+    <div class="shd"><h2>The real deal</h2><p>Mostly protein</p></div>
+    <div class="g4" id="real"></div>
+    <button class="all" type="button" data-list>See all <span data-okn>1,289</span> products →</button>
+  </section>
+  <p class="wrap" id="loadfail" hidden>Couldn’t load the product list. Reload to try again.</p>
+</main>
+<footer id="ft"></footer>
+
+<script src="../lab/seed.js"></script>
+<script src="../lab/engine.js"></script>
+<script src="../lab/lab.js"></script>
+<script>
+{
+const $ = s => document.querySelector(s);
+const {esc, img, vd, badge, short, claim, tone, f1, count} = CP;
+const EX = ['a400', 'a279', 'a126', 'a330'];          // bars that shout protein on the front
+const CAUGHT = ['a279', 'a126', 'a330', 'a618'];
+const REAL = ['a967', 'a42', 'c1', 'a1034'];
+let ex = 0;
+
+function truth(anim) {
+  const list = CP.pickIds(EX); if (!list.length) return;
+  const r = list[ex % list.length], t = tone(r.pct);
+  $('#truth').innerHTML = `<button class="tc-ph" type="button" data-pid="${esc(r.id)}" aria-label="${esc(r.b + ' ' + r.nm)}: details">${img(r, '', vd(r), true)}</button>
+    <div class="tc-n"><div><small>Pack says</small><b>${esc(claim(r).replace(' protein', ''))}</b><span>protein</span></div>
+    <div><small>Truth</small><b class="t-${t}" id="tpct">${Math.round(r.pct)}%</b><span class="t-${t}">protein</span></div></div>
+    <div class="bar"><i style="width:0"></i></div>
+    <p class="tc-l">Only ${Math.round(r.ps * 4)} of its ${Math.round(r.ks)} kcal come from protein.</p>
+    <div class="tc-f"><button class="tc-who" type="button" data-pid="${esc(r.id)}">${esc(r.b)} · ${esc(r.nm.replace(/\s*\(.*?\)\s*/g, ' ').trim())}</button>
+    <button class="next" id="next" type="button" aria-label="Next example">Next<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button></div>`;
+  count($('#tpct'), r.pct, '%', anim ? 650 : 0);
+  requestAnimationFrame(() => requestAnimationFrame(() => { $('#truth .bar i').style.width = Math.min(100, r.pct).toFixed(0) + '%'; }));
+}
+const tile = (r, line) => `<button class="cc" type="button" data-pid="${esc(r.id)}">${img(r)}<span class="ct"><b>${esc(short(r))}</b><small>${line}</small>${badge(r)}</span></button>`;
+function lists() {
+  let caught = CP.pickIds(CAUGHT);
+  // a few more from the live data: big protein number per serving, under 20% of calories from protein
+  if (CP.all().length) {
+    const used = new Set(caught.map(r => r.b));
+    CP.all().filter(r => r.ok && r.im && r.pr === 'ready' && r.ps >= 10 && r.pct < 20).sort((a, b) => b.ps - a.ps)
+      .forEach(r => { if (caught.length < 8 && !used.has(r.b)) { used.add(r.b); caught.push(r); } });
+  }
+  $('#caught').innerHTML = caught.map(r => tile(r, `Says ${esc(claim(r))}`)).join('');
+  $('#real').innerHTML = CP.pickIds(REAL).map(r => tile(r, `${f1(r.ps)}g in ${Math.round(r.ks)} kcal`)).join('');
+}
+
+truth(true); lists();
+CP.ready.then(() => { truth(false); lists(); });
+document.addEventListener('click', e => {
+  if (e.target.closest('#next')) { ex++; truth(true); CP.track('example_next', {i: ex}); }
+});
+CP.attachSearch($('#sf'));
+$('#sbtn').addEventListener('click', () => { $('#q').scrollIntoView({block: 'center', behavior: CP.reduce ? 'auto' : 'smooth'}); $('#q').focus({preventScroll: true}); });
+}
+</script>
+</body>
+</html>

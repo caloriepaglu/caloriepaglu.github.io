@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en" data-v="v4">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The real protein number · Calorie Paglu</title>
+<meta name="description" content="A '20 g protein' bar can be only 24% protein. See the one number that matters for any protein snack sold in India.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://caloriepaglu.github.io/">
+<meta property="og:title" content="What's your bar's real number?">
+<meta property="og:description" content="See how much of any protein snack is really protein.">
+<meta property="og:image" content="https://caloriepaglu.github.io/og.png">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../lab/lab.css">
+<script src="../lab/ph.js"></script>
+<style>
+.top{display:grid;gap:24px}
+.stage{position:relative;margin:0 -8px;padding:24px 20px 22px;border-radius:30px;background:var(--soft);text-align:center;touch-action:pan-y;user-select:none;-webkit-user-select:none;overflow:hidden}
+.mine{position:absolute;top:14px;left:50%;transform:translateX(-50%);padding:4px 10px;border-radius:999px;background:var(--acc);font-size:12px;font-weight:800}
+.say{margin:0;min-height:44px;display:grid;place-items:center;font-size:15px;font-weight:600;color:var(--ink2)}
+.say b{color:var(--ink)}
+.sph{display:grid;place-items:center;width:100%;height:190px;margin-top:6px;padding:0;border:0;background:none}
+.sph .ph{width:100%;height:100%;background:none}
+.sph .ph img{width:86%;height:96%;transform:rotate(-6deg);transition:transform .35s cubic-bezier(.2,.8,.2,1),opacity .25s}
+.sph:hover .ph img{transform:rotate(-2deg) scale(1.05)}
+.num{margin:6px 0 0;font-size:clamp(104px,34vw,190px);line-height:.88;font-weight:900;letter-spacing:-.055em;font-variant-numeric:tabular-nums;font-stretch:96%}
+.is{margin:12px 0 0;font-size:21px;font-weight:800}
+.rest{margin:6px 0 0;font-size:14px;color:var(--mute);min-height:20px}
+.nav{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:20px}
+.nav button{width:46px;height:46px;border-radius:999px;display:grid;place-items:center;border:1.5px solid var(--ink);background:#fff}
+.nav .nx{background:var(--ink);color:#fff;border-color:var(--ink)}
+.nav svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.dots{display:flex;gap:6px}
+.dots i{width:8px;height:8px;border-radius:99px;background:#cfcec7;transition:width .2s,background .2s}
+.dots i.on{width:22px;background:var(--ink)}
+.slide-in .ph img{animation:pop .45s cubic-bezier(.2,.8,.2,1)}
+@keyframes pop{from{opacity:0;transform:translateY(14px) rotate(-12deg) scale(.92)}}
+.ask label{display:block;margin-bottom:8px;font-size:17px;font-weight:800}
+.ask form{position:relative}
+.ask .in{position:relative}
+.ask .in svg{position:absolute;left:16px;top:17px;width:20px;height:20px;fill:none;stroke:var(--mute);stroke-width:2.2;stroke-linecap:round;pointer-events:none}
+.ask input{width:100%;height:56px;padding:0 18px 0 46px;border-radius:16px;border:1.5px solid transparent;background:var(--soft);font-size:16px}
+.ask input:focus{background:#fff;border-color:var(--ink);outline:none}
+.sec{padding-top:40px}
+.sec h2{margin-bottom:14px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.nt{display:block;padding:0;border:0;background:none;text-align:center}
+.nt .ph{height:100px;border-radius:16px}
+.nt b{display:block;margin-top:8px;font-size:32px;font-weight:900;line-height:1;letter-spacing:-.02em}
+.nt span{display:block;margin-top:4px;font-size:12px;color:var(--mute)}
+.nt:hover .ph{background:#efeee8}
+.cta{display:flex;align-items:center;gap:14px;margin-top:40px;padding:18px 20px;border-radius:20px;border:1.5px solid var(--ink)}
+.cta p{margin:0;flex:1;font-size:16px;font-weight:700;line-height:1.3}
+.cta button{flex:0 0 auto;min-height:46px;padding:0 20px;border-radius:999px;border:0;background:var(--acc);font-weight:800}
+@media (min-width:900px){
+  .top{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:56px;padding-top:24px}
+  .stage{margin:0;padding:34px 28px 26px}
+  .sph{height:250px}
+  .ask label{font-size:30px;line-height:1.1;margin-bottom:16px;font-weight:900;letter-spacing:-.02em}
+  .ask .sub{display:block}
+  .g3{gap:16px}
+  .nt .ph{height:150px}
+  .nt b{font-size:44px}
+  .sec{padding-top:56px}
+}
+.ask .sub{display:none;margin:0 0 18px;font-size:17px;color:var(--ink2);max-width:34ch}
+</style>
+</head>
+<body>
+<header class="wrap hd">
+  <a class="logo" href="./"><i></i>Calorie Paglu</a>
+  <button class="ib" id="sbtn" type="button" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
+</header>
+<main>
+  <div class="wrap top">
+    <section class="stage" id="stage" aria-roledescription="carousel" aria-label="Real protein numbers">
+      <div id="slide" aria-live="polite"></div>
+      <div class="nav">
+        <button class="pv" id="prev" type="button" aria-label="Previous product"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+        <span class="dots" id="dots"></span>
+        <button class="nx" id="nxt" type="button" aria-label="Next product"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+      </div>
+    </section>
+    <section class="ask">
+      <form id="sf" role="search">
+        <label for="q">What’s your bar’s real number?</label>
+        <p class="sub">Type any protein snack. We show how much of it is actually protein.</p>
+        <div class="in"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="q" type="search" placeholder="Type a product, e.g. Yoga Bar"></div>
+        <div class="drop" hidden></div>
+      </form>
+    </section>
+  </div>
+
+  <section class="wrap sec">
+    <h2>Numbers that surprised people</h2>
+    <div class="g3" id="sur"></div>
+    <div class="cta"><p><span data-okn>1,289</span> labels read. Ranked by what you really get.</p><button type="button" data-list>See all</button></div>
+  </section>
+  <p class="wrap" id="loadfail" hidden>Couldn’t load the product list. Reload to try again.</p>
+</main>
+<footer id="ft"></footer>
+
+<script src="../lab/seed.js"></script>
+<script src="../lab/engine.js"></script>
+<script src="../lab/lab.js"></script>
+<script>
+{
+const $ = s => document.querySelector(s);
+const {esc, img, short, claim, noun, tone, count} = CP;
+const IDS = ['a400', 'a279', 'a618', 'a967', 'a42'];
+const SUR = ['a967', 'c1', 'a618'];
+const NOUNS = {a967: 'lassi', a618: 'chips pack'};
+let slides = [], i = 0, mine = null;
+
+function slideHTML(r, isMine) {
+  const t = tone(r.pct), n = NOUNS[r.id] || noun(r);
+  const rest = r.pct >= 35 ? `That’s a lean one: ${Math.round(r.ps)} g protein in ${Math.round(r.ks)} kcal.` : `The rest of its ${Math.round(r.ks)} kcal is carbs and fat.`;
+  return `${isMine ? '<span class="mine">Your pick</span>' : ''}<p class="say"><span>This ${esc(n)} says <b>${esc(claim(r))}</b> on the front.</span></p>
+    <button class="sph" type="button" data-pid="${esc(r.id)}" aria-label="${esc(r.b + ' ' + r.nm)}: details">${img(r, '', '', true)}</button>
+    <p class="num t-${t === 'a' ? 'x' : t}" id="num">${Math.round(r.pct)}%</p>
+    <p class="is">is actually protein.</p>
+    <p class="rest">${rest}</p>`;
+}
+function show(anim) {
+  slides = CP.pickIds(IDS);
+  if (mine) slides = [mine, ...slides.filter(r => r.id !== mine.id)];
+  if (!slides.length) return;
+  i = (i + slides.length) % slides.length;
+  const r = slides[i];
+  $('#slide').innerHTML = slideHTML(r, mine && r.id === mine.id);
+  $('#slide').classList.remove('slide-in'); if (anim) { void $('#slide').offsetWidth; $('#slide').classList.add('slide-in'); }
+  count($('#num'), r.pct, '%', anim ? 700 : 0);
+  $('#dots').innerHTML = slides.map((_, k) => `<i class="${k === i ? 'on' : ''}"></i>`).join('');
+  $('#dots').setAttribute('aria-label', `Product ${i + 1} of ${slides.length}`);
+}
+const go = d => { i += d; show(true); CP.track('slide', {i, dir: d}); };
+$('#prev').addEventListener('click', () => go(-1));
+$('#nxt').addEventListener('click', () => go(1));
+/* swipe left/right on the stage */
+let sx = null, sy = 0, swiped = false;
+$('#stage').addEventListener('pointerdown', e => { sx = e.clientX; sy = e.clientY; swiped = false; });
+$('#stage').addEventListener('pointerup', e => {
+  if (sx == null) return; const dx = e.clientX - sx, dy = e.clientY - sy; sx = null;
+  if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.4) { swiped = true; go(dx < 0 ? 1 : -1); }
+});
+/* a swipe that ends on the photo shouldn't also open the product */
+$('#stage').addEventListener('click', e => { if (swiped) { swiped = false; e.preventDefault(); e.stopPropagation(); } }, true);
+$('#stage').addEventListener('keydown', e => { if (e.key === 'ArrowRight') go(1); else if (e.key === 'ArrowLeft') go(-1); });
+
+function surprises() {
+  $('#sur').innerHTML = CP.pickIds(SUR).map(r => `<button class="nt" type="button" data-pid="${esc(r.id)}">${img(r)}<b class="t-${tone(r.pct)}">${Math.round(r.pct)}%</b><span>${esc(short(r))}</span></button>`).join('');
+}
+
+show(true); surprises();
+CP.ready.then(() => { show(false); surprises(); });
+/* picking a search result puts it on the big stage */
+CP.attachSearch($('#sf'), {onPick: r => {
+  if (!r.ok) { CP.openSheet(r.id, {from: 'search'}); return; }
+  mine = r; i = 0; show(true);
+  $('#stage').scrollIntoView({block: 'nearest', behavior: CP.reduce ? 'auto' : 'smooth'});
+}});
+$('#sbtn').addEventListener('click', () => { $('#q').scrollIntoView({block: 'center', behavior: CP.reduce ? 'auto' : 'smooth'}); $('#q').focus({preventScroll: true}); });
+}
+</script>
+</body>
+</html>

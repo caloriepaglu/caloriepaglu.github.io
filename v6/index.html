@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en" data-v="v6">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>We read the label so you don't have to · Calorie Paglu</title>
+<meta name="description" content="Every high-protein snack sold in India, stamped with how much of it is really protein.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://caloriepaglu.github.io/">
+<meta property="og:title" content="We read the label so you don't have to.">
+<meta property="og:description" content="Every protein snack, stamped with how much of it is really protein.">
+<meta property="og:image" content="https://caloriepaglu.github.io/og.png">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="theme-color" content="#fbfaf6">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../lab/lab.css">
+<script src="../lab/ph.js"></script>
+<style>
+body{background:#fbfaf6}
+.hd a.how{font-size:14px;font-weight:700;min-height:44px;display:grid;place-items:center}
+.hero{padding-top:8px}
+h1{font-size:clamp(36px,9.4vw,70px);line-height:1.03;font-weight:900;letter-spacing:-.03em;max-width:13ch}
+.hero p{margin:12px 0 0;font-size:16px;color:var(--ink2)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:24px}
+.grid .st:nth-child(n+5){display:none}
+.st{position:relative;display:block;height:200px;padding:0;border:1px solid #ebeae4;border-radius:20px;background:#fff;text-align:left;overflow:hidden;transition:transform .15s,box-shadow .15s}
+.st:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgb(0 0 0/.07)}
+.st .ph{position:absolute;left:10%;right:10%;top:16px;height:122px;background:none}
+.st .ph img{mix-blend-mode:normal;width:100%;height:100%}
+.st .nm{position:absolute;left:12px;right:12px;bottom:10px;font-size:13px;font-weight:700;line-height:1.2}
+.stamp{position:absolute;right:10px;top:70px;padding:4px 10px;border:3px solid currentColor;border-radius:10px;font-size:26px;font-weight:900;line-height:1;background:rgb(255 255 255/.88);transform:rotate(var(--rot,-10deg));font-variant-numeric:tabular-nums;letter-spacing:-.01em;box-shadow:inset 0 0 0 2px rgb(255 255 255/.6)}
+.stamp.t-a{color:#b45309}
+.st:nth-child(even) .stamp{--rot:9deg}
+.st:nth-child(3n) .stamp{--rot:-7deg}
+.grid.go .stamp{animation:thunk .42s cubic-bezier(.3,1.6,.5,1) both}
+.grid.go .st:nth-child(2) .stamp{animation-delay:.12s}.grid.go .st:nth-child(3) .stamp{animation-delay:.24s}.grid.go .st:nth-child(4) .stamp{animation-delay:.36s}
+.grid.go .st:nth-child(5) .stamp{animation-delay:.48s}.grid.go .st:nth-child(6) .stamp{animation-delay:.6s}.grid.go .st:nth-child(7) .stamp{animation-delay:.72s}.grid.go .st:nth-child(8) .stamp{animation-delay:.84s}
+.grid.wait .stamp{opacity:0}
+@keyframes thunk{0%{opacity:0;transform:rotate(var(--rot,-10deg)) scale(2.2)}60%{opacity:1}100%{opacity:1;transform:rotate(var(--rot,-10deg)) scale(1)}}
+.leg{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px;margin-top:14px;font-size:13px;color:var(--mute)}
+.leg span{display:flex;align-items:center;gap:6px}
+.leg i{width:10px;height:10px;border-radius:3px}
+.yb{position:relative;margin-top:30px;padding:18px;border-radius:22px;background:var(--acc)}
+.yb label{display:block;margin-bottom:10px;font-size:19px;font-weight:800}
+.yb .in{display:flex;gap:8px}
+.yb input{flex:1;min-width:0;height:52px;padding:0 16px;border-radius:14px;border:0;background:#fff;font-size:16px}
+.yb .in button{height:52px;padding:0 18px;border-radius:14px;border:0;background:var(--ink);color:#fff;font-weight:700}
+.yb .drop{left:12px;right:12px;top:calc(100% - 6px)}
+.mine{margin-top:14px}
+.mine[hidden]{display:none}
+.mc{display:grid;grid-template-columns:132px minmax(0,1fr);gap:16px;align-items:center;padding:14px;border-radius:22px;background:#fff;border:1px solid #ebeae4}
+.mc .pw{position:relative;height:132px}
+.mc .ph{height:100%;border-radius:16px}
+.mc .stamp{top:auto;bottom:-6px;right:-10px;font-size:30px}
+.mc .stamp.go{animation:thunk .45s cubic-bezier(.3,1.6,.5,1) both}
+.mc small{display:block;font-size:13px;color:var(--mute)}
+.mc strong{display:block;font-size:16px;line-height:1.25;margin-top:2px}
+.mc p{margin:6px 0 10px;font-size:14px;color:var(--ink2)}
+.mc button.more{min-height:40px;padding:0 16px;border-radius:999px;border:1.5px solid var(--ink);background:#fff;font-size:14px;font-weight:700}
+.sec{padding-top:36px}
+.sec h2{margin-bottom:12px}
+.shelves{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.shelves button{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:58px;padding:0 16px;border-radius:16px;border:1px solid #ebeae4;background:#fff;font-size:15px;font-weight:700;text-align:left}
+.shelves button:hover{border-color:var(--ink)}
+.shelves small{font-size:12px;font-weight:600;color:var(--mute)}
+@media (min-width:760px){
+  .grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+  .grid .st:nth-child(n+5){display:block}
+  .st{height:240px}
+  .st .ph{height:150px}
+  .stamp{top:96px;font-size:30px}
+  .shelves{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .yb{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:20px;padding:22px 24px}
+  .yb label{margin:0;font-size:24px}
+  .yb .drop{top:calc(100% + 6px)}
+}
+@media (min-width:900px){.hero{padding-top:30px}.hero p{font-size:18px}.sec{padding-top:56px}}
+</style>
+</head>
+<body>
+<header class="wrap hd">
+  <a class="logo" href="./"><i></i>Calorie Paglu</a>
+  <a class="how" href="../#method">How we check</a>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <h1>We read the label so you don’t have to.</h1>
+    <p>One stamp per product: how much of it is really protein.</p>
+    <div class="grid wait" id="grid"></div>
+    <div class="leg"><span><i style="background:var(--g)"></i>35%+ is great</span><span><i style="background:var(--a)"></i>20–34% is so-so</span><span><i style="background:var(--r)"></i>under 20% is mostly not protein</span></div>
+  </section>
+
+  <form class="yb" id="sf" role="search">
+    <label for="q">Stamp your snack</label>
+    <div class="in"><input id="q" type="search" placeholder="Search a product"><button type="submit">Check</button></div>
+    <div class="drop" hidden></div>
+  </form>
+  <div class="mine" id="mine" hidden aria-live="polite"></div>
+
+  <section class="sec">
+    <h2>Browse by shelf</h2>
+    <div class="shelves" id="shelves">
+      <button type="button" data-cat="Bars">Protein bars</button>
+      <button type="button" data-cat="Yogurt &amp; skyr">Yogurt &amp; skyr</button>
+      <button type="button" data-cat="Chips &amp; puffs">Chips</button>
+      <button type="button" data-cat="Shakes">Shakes</button>
+    </div>
+  </section>
+  <p id="loadfail" hidden>Couldn’t load the product list. Reload to try again.</p>
+</main>
+<footer id="ft"></footer>
+
+<script src="../lab/seed.js"></script>
+<script src="../lab/engine.js"></script>
+<script src="../lab/lab.js"></script>
+<script>
+{
+const $ = s => document.querySelector(s);
+const {esc, img, short, tone, f1, catLabel, nf} = CP;
+const IDS = ['a400', 'a42', 'a618', 'a967', 'a279', 'c1', 'a126', 'a1034'];
+const SHELVES = ['Bars', 'Yogurt & skyr', 'Chips & puffs', 'Shakes', 'Milk, lassi & curd', 'Makhana & roasted', 'Peanut butter & spreads', 'Wafers & cookies'];
+const stamp = (r, cls = '') => `<span class="stamp t-${tone(r.pct)} ${cls}">${Math.round(r.pct)}%</span>`;
+
+function grid() {
+  $('#grid').innerHTML = CP.pickIds(IDS).map(r => `<button class="st" type="button" data-pid="${esc(r.id)}" aria-label="${esc(short(r))}: ${Math.round(r.pct)}% protein">${img(r, '', '', true)}${stamp(r)}<span class="nm">${esc(short(r))}</span></button>`).join('');
+}
+function shelves() {
+  const have = new Map(CP.cats().map(x => [x.c, x.n]));
+  if (!have.size) return;
+  $('#shelves').innerHTML = SHELVES.filter(c => have.has(c)).map(c => `<button type="button" data-cat="${esc(c)}"><span>${esc(c === 'Bars' ? 'Protein bars' : catLabel(c))}</span><small>${nf(have.get(c))}</small></button>`).join('');
+}
+function mine(r) {
+  $('#mine').hidden = false;
+  $('#mine').innerHTML = `<div class="mc"><span class="pw">${img(r, '', '', true)}${stamp(r, 'go')}</span><span><small>${esc(r.b)}</small><strong>${esc(r.nm)}</strong>
+    <p>${f1(r.ps)} g protein in ${Math.round(r.ks)} kcal</p><button class="more" type="button" data-pid="${esc(r.id)}">See details</button></span></div>`;
+  $('#mine').scrollIntoView({block: 'nearest', behavior: CP.reduce ? 'auto' : 'smooth'});
+}
+
+grid();
+/* stamps land when the grid comes into view */
+const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { $('#grid').classList.remove('wait'); $('#grid').classList.add('go'); io.disconnect(); } }, {threshold: .25});
+io.observe($('#grid'));
+/* live data: refresh the stamps in place so they don't land twice */
+CP.ready.then(() => {
+  document.querySelectorAll('#grid .st').forEach(b => { const r = CP.get(b.dataset.pid); if (r) { const s = b.querySelector('.stamp'); s.textContent = Math.round(r.pct) + '%'; s.className = `stamp t-${tone(r.pct)}`; } });
+  shelves();
+});
+CP.attachSearch($('#sf'), {onPick: r => { if (r.ok) mine(r); else CP.openSheet(r.id, {from: 'search'}); }});
+}
+</script>
+</body>
+</html>
