@@ -1,0 +1,416 @@
+[
+{
+"id": "d20",
+"b": "Farmley",
+"nm": "Chia Seeds",
+"c": "Makhana & roasted",
+"u": "g",
+"sv": 20.0,
+"n": {
+"pro": 16.9,
+"kcal": 574.0,
+"carb": 38.8,
+"sug": 0.0,
+"asug": 0.0,
+"fat": 31.5,
+"sfat": 3.9,
+"fib": 34.0
+},
+"ok": true,
+"src": [
+"D"
+],
+"dt": "2026-12-21",
+"ns": "pack label (image)",
+"fl2": "plain",
+"fm": "bag",
+"pr": "ready",
+"ps": "chia seeds",
+"sw": "none listed",
+"cl": "Single ingredient: chia seeds; high fibre (34 g/100 g)",
+"w": [
+{
+"p": "Zepto",
+"url": "https://www.zepto.com/pn/farmley-premium-natural-chia-seeds-rich-in-protein-fiber/pvid/9c08efe4-18d1-4d8d-bb62-15ceec5433cb",
+"k": "link"
+}
+],
+"notes": [
+"Added 2026-12-21 from shop search (n84); label: https://cdn.zeptonow.com/production/ik-seo/cms/product_variant/acfd4c8b-4400-4794-bc93-c446e07fd30c/Farmley-Premium-Natural-Chia-Seeds-Rich-in-Protein-Fiber.png"
+],
+"im": "img/d20.webp",
+"dens": 2.94,
+"sc": 14
+},
+{
+"id": "d25",
+"b": "Sattviko",
+"nm": "High Protein Power Fries",
+"v": "Butter Garlic",
+"c": "Chips & puffs",
+"u": "g",
+"sv": 40.0,
+"n": {
+"pro": 25.0,
+"kcal": 492.0,
+"carb": 49.3,
+"sug": 3.8,
+"asug": 2.3,
+"fat": 21.7,
+"sfat": 5.2,
+"fib": 5.0
+},
+"ok": true,
+"src": [
+"D"
+],
+"dt": "2026-12-21",
+"ns": "pack label (image)",
+"fl2": "masala",
+"fm": "bag",
+"pr": "ready",
+"ps": "pea protein isolate, whey protein, chickpea, corn, makhana",
+"sw": "sugar, maltodextrin",
+"cl": "Baked not fried; corn-chickpea base with makhana; 10 g protein per 40 g pack; no added colours or preservatives",
+"w": [
+{
+"p": "Blinkit",
+"url": "https://blinkit.com/prn/p/prid/1448085",
+"k": "link"
+}
+],
+"notes": [
+"Added 2026-12-21 from shop search (n107); label: https://cdn.grofers.com/da/cms-assets/cms/product/dd406658-34ea-411e-bfb5-d926e61cf6e2.jpg"
+],
+"tg": [
+"whey",
+"not fried"
+],
+"im": "img/d25.webp",
+"dens": 5.08,
+"sc": 24
+},
+{
+"id": "d26",
+"b": "Artinci",
+"nm": "Seeds & Nuts Protein Laddu",
+"c": "Ice cream & desserts",
+"u": "g",
+"sv": 32.0,
+"n": {
+"pro": 17.19,
+"kcal": 486.6,
+"carb": 42.19,
+"sug": 5.31,
+"asug": 0.0,
+"fat": 38.13,
+"sfat": 17.5,
+"fib": 21.88
+},
+"ok": true,
+"src": [
+"D"
+],
+"dt": "2026-12-21",
+"ns": "pack label (image)",
+"fl2": "nut",
+"fm": "box",
+"pr": "ready",
+"ps": "almond, seed flours (sunflower, melon, flax, pumpkin), groundnut, wheat protein, soy flour",
+"sw": "erythritol, FOS, stevia",
+"cl": "Sugar-free laddu with ghee; 5.5 g protein and 7 g fibre per 32 g laddu; contains wheat; 6 laddus per box",
+"w": [
+{
+"p": "Blinkit",
+"url": "https://blinkit.com/prn/p/prid/597486",
+"k": "link"
+}
+],
+"notes": [
+"Added 2026-12-21 from shop search (n110); label: https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1784107555917-546.jpg"
+],
+"tg": [
+"sugar-free",
+"no added sugar",
+"keto"
+],
+"im": "img/d26.webp",
+"dens": 3.53,
+"sc": 17
+},
+{
+"id": "d28",
+"b": "Prasuma",
+"nm": "Chicken Cheese & Chilli Sausage",
+"c": "Meat snacks",
+"u": "g",
+"sv": 70.0,
+"n": {
+"pro": 14.4,
+"kcal": 196.5,
+"carb": 7.8,
+"sug": 0.8,
+"asug": 0.0,
+"fat": 12.0,
+"sfat": 1.9,
+"fib": null
+},
+"ok": true,
+"src": [
+"D"
+],
+"dt": "2026-12-21",
+"ns": "pack label (image)",
+"fl2": "masala",
+"fm": "bag",
+"pr": "cook",
+"ps": "chicken (60%), cheese (9%), textured & isolated soy protein",
+"sw": "none listed",
+"cl": "Frozen chicken sausage with cheese & green chilli; keep at -18 C; pan fry 2-3 min; 36 g protein per 250 g pack",
+"w": [
+{
+"p": "Amazon",
+"url": "https://www.amazon.in/Prasuma-Chicken-Cheese-Chilli-Sausage/dp/B0BQYYWZN8",
+"k": "link"
+}
+],
+"notes": [
+"Added 2026-12-21 from shop search (n118); label: https://m.media-amazon.com/images/I/61L9q9i+jML._SL1000_.jpg"
+],
+"im": "img/d28.webp",
+"dens": 7.33,
+"sc": 35
+},
+{
+"id": "d30",
+"b": "Epigamia",
+"nm": "Turbo 25g Protein Milk",
+"c": "Milk, lassi & curd",
+"u": "ml",
+"sv": 250.0,
+"n": {
+"pro": 10.0,
+"kcal": 54.8,
+"carb": 3.0,
+"sug": 3.0,
+"asug": 0.0,
+"fat": 0.32,
+"sfat": 0.08,
+"fib": null
+},
+"ok": true,
+"src": [
+"D"
+],
+"dt": "2026-12-21",
+"ns": "pack label (image)",
+"fl2": "plain",
+"fm": "bottle",
+"pr": "ready",
+"ps": "ultrafiltered skimmed milk",
+"sw": "none listed",
+"cl": "Only ingredient is ultrafiltered skimmed milk; zero fat; 3x protein of skimmed milk; no preservatives; lactose free per listing title",
+"w": [
+{
+"p": "Amazon",
+"url": "https://www.amazon.in/Epigamia-High-Protein-Milk-Lactose/dp/B0GX1GN9T9",
+"k": "link"
+}
+],
+"notes": [
+"Added 2026-12-21 from shop search (n121); label: https://m.media-amazon.com/images/I/71V+DReY8yL._SL1500_.jpg"
+],
+"im": "img/d30.webp",
+"dens": 18.25,
+"sc": 60
+},
+{
+"id": "d32",
+"b": "Purnian",
+"nm": "High Protein Oats",
+"v": "Chocolate",
+"c": "Oats, muesli & cereal",
+"u": "g",
+"sv": 50.0,
+"n": {
+"pro": 27.01,
+"kcal": 449.47,
+"carb": 60.83,
+"sug": 16.77,
+"asug": 15.93,
+"fat": 8.15,
+"sfat": 1.68,
+"fib": 12.38
+},
+"ok": true,
+"src": [
+"D"
+],
+"dt": "2026-12-21",
+"ns": "shop listing image (Blinkit gallery)",
+"fl2": "chocolate",
+"fm": "bag",
+"pr": "cook",
+"ps": "texturised soy protein, soy protein isolate, whey protein concentrate, oats",
+"sw": "jaggery",
+"cl": "Oats 43%, protein blend 27%; fruit, nuts & seeds 12%; sweetened with jaggery, no refined sugar; 12.4 g fibre/100 g",
+"w": [
+{
+"p": "Blinkit",
+"url": "https://blinkit.com/prn/p/prid/1423109",
+"k": "link"
+}
+],
+"notes": [
+"Added 2026-12-21 from shop search (n145); label: https://cdn.grofers.com/da/cms-assets/cms/product/5b102047-9ff6-436e-a179-1b6e48e387e6.jpg"
+],
+"tg": [
+"whey"
+],
+"im": "img/d32.webp",
+"dens": 6.01,
+"sc": 29
+},
+{
+"id": "d33",
+"b": "Saffola",
+"nm": "Muesli with Flavour Pops",
+"v": "Berry Crunch 0% Added Sugar",
+"c": "Oats, muesli & cereal",
+"u": "g",
+"sv": 50.0,
+"n": {
+"pro": 11.25,
+"kcal": 405.0,
+"carb": 67.86,
+"sug": 10.81,
+"asug": 0.0,
+"fat": 12.36,
+"sfat": 1.9,
+"fib": 11.25
+},
+"ok": true,
+"src": [
+"D"
+],
+"dt": "2026-12-21",
+"ns": "pack label (image)",
+"fl2": "berry",
+"fm": "bag",
+"pr": "ready",
+"ps": "jowar, whole wheat, defatted soy flour, oats, nuts & seeds",
+"sw": "raisins, malt extract, fructo-oligosaccharide (no added sugar)",
+"cl": "0% added sugar; 15-in-1 multigrain with millet flavour pops; 3.5% FOS prebiotic fibre; no artificial colours or preservatives",
+"w": [
+{
+"p": "Amazon",
+"url": "https://www.amazon.in/Saffola-Muesli-Crunch-Protein-Flavour/dp/B0DS2GCTKG",
+"k": "link"
+}
+],
+"notes": [
+"Added 2026-12-21 from shop search (n154); label: https://m.media-amazon.com/images/I/8113EzmWu8L._SL1500_.jpg"
+],
+"tg": [
+"no added sugar"
+],
+"im": "img/d33.webp",
+"dens": 2.78,
+"sc": 13
+},
+{
+"id": "d35",
+"b": "Yu",
+"nm": "High Protein Super Oats",
+"v": "Plain Rolled",
+"c": "Oats, muesli & cereal",
+"u": "g",
+"sv": 40.0,
+"n": {
+"pro": 25.2,
+"kcal": 404.0,
+"carb": 57.0,
+"sug": 1.4,
+"asug": 0.0,
+"fat": 7.6,
+"sfat": 1.6,
+"fib": 11.5
+},
+"ok": true,
+"src": [
+"D"
+],
+"dt": "2026-12-21",
+"ns": "pack label (image)",
+"fl2": "plain",
+"fm": "bag",
+"pr": "cook",
+"ps": "rolled oats (70%), cut soy granules, pumpkin/sunflower/chia/flax seeds",
+"sw": "none listed",
+"cl": "Oats + soy granules + 4 seeds; no whey or isolates; no added sugar, zero preservatives",
+"w": [
+{
+"p": "Amazon",
+"url": "https://www.amazon.in/Yu-High-Protein-Plain-Rolled/dp/B0GPRMQTL5",
+"k": "link"
+}
+],
+"notes": [
+"Added 2026-12-21 from shop search (n169); label: https://m.media-amazon.com/images/I/71C9wc91wrL._SL1500_.jpg"
+],
+"tg": [
+"no added sugar"
+],
+"im": "img/d35.webp",
+"dens": 6.24,
+"sc": 30
+},
+{
+"id": "d39",
+"b": "Epigamia",
+"nm": "Greek Yogurt Smoothie",
+"v": "Blueberry",
+"c": "Shakes",
+"u": "ml",
+"sv": 200.0,
+"n": {
+"pro": 5.0,
+"kcal": 58.0,
+"carb": 5.5,
+"sug": 5.5,
+"asug": 0.0,
+"fat": 1.8,
+"sfat": 1.05,
+"fib": null
+},
+"ok": true,
+"src": [
+"D"
+],
+"dt": "2026-12-21",
+"ns": "pack label (image)",
+"fl2": "berry",
+"fm": "bottle",
+"pr": "ready",
+"ps": "yogurt (lactose-free toned milk, milk solids)",
+"sw": "grape concentrate, blueberry juice concentrate, fructo-oligosaccharides",
+"cl": "Lactose free; zero added sugar; no preservatives; 10 g protein per 200 ml bottle",
+"w": [
+{
+"p": "Amazon",
+"url": "https://www.amazon.in/Epigamia-Blueberry-Protein-Smoothie-Preservatives/dp/B0GX15BC1X",
+"k": "link"
+}
+],
+"notes": [
+"Added 2026-12-21 from shop search (n189); label: https://m.media-amazon.com/images/I/717hrH4kCkL._SL1500_.jpg"
+],
+"tg": [
+"whey",
+"no added sugar"
+],
+"im": "img/d39.webp",
+"dens": 8.62,
+"sc": 41
+}
+]

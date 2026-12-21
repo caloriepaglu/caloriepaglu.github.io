@@ -1,0 +1,52 @@
+key,brand,name,why
+n2,Chase Protein,20g Protein Bar,status not_found
+n11,Kite,Protein Bar,status not_found
+n15,Phab,Millet Wafer Bar,energy 382.6 vs computed 481; confidence medium
+n21,Wonderland Foods,Protein Bite,status not_found
+n30,Chef's Basket,Macaroni Pasta,confidence low; no serving
+n33,Manna,Multi Millet Atta,status unclear
+n44,Troovy,Millet Pasta,no listing confirmed as this product
+n45,True Elements,Quinoa Flour,status not_found
+n46,WickedGud,Nourishing Instant Noodles,confidence medium
+n47,WickedGud,Hakka Noodles,confidence low; no serving
+n49,Bliss by Anju,Amaranth Protein Bites,confidence medium
+n60,Open Secret,Un-Junked Veggie Chips,status not_protein
+n62,Prot,Popcorn Bites,status not_found
+n64,Right Shift,Dry Fruit Bites,status not_found
+n65,Right Shift,High Protein Roasted Mixture,confidence medium
+n67,Right Shift,High Protein Roasted Mixture,already in catalogue as d16 (score 100); same as new n66
+n69,Svasthyaa,High Fibre Millet Mix,confidence medium
+n70,Taali,Protein Puffs,already in catalogue as a700 (score 100)
+n71,Taali,Protein Puffs,label may be another product/flavour; confidence low; no listing confirmed as this product
+n77,Troovy,The Good Protein Puff,already in catalogue as a724 (score 100)
+n78,Troovy,The Good Protein Puff,status not_found
+n81,UNIFIT,Whey Protein Brownie,energy 466.0 vs computed 547; confidence medium
+n82,Bolas,Roasted Seeds Mix,status not_found
+n85,Farmley,Power Up Seed Mix,status not_found
+n86,Farmley,Basil Seeds,energy 426.9 vs computed 370
+n92,Khari Foods,Pumpkin Seeds,confidence medium
+n93,Khari Foods,Watermelon Seeds,confidence medium
+n97,Let's Try,Masala Peanuts with Rock Salt,confidence medium
+n112,SFT,Premium 7-in-1 Seeds Mix,confidence medium
+n113,Tata Sampann,Protein 7-in-1 Seed & Nut Mix,confidence medium
+n115,Unifit,Roasted Pumpkin Seeds,confidence low
+n119,Amul,Calci+ Milk,status not_protein
+n124,Bagrry's,Whey Protein Muesli,already in catalogue as a1399 (score 100)
+n133,GOAT Life,Overnight Oats,confidence medium
+n138,Kwality,25g Protein Oats,confidence medium
+n140,Nature Valley,Crunchy Granola Bars,status not_found
+n141,Nature Valley,Crunchy Granola Bars,label may be another product/flavour; confidence low
+n148,Rosier,High Protein Oats,confidence medium
+n152,Saffola,Hi-Protein Oats,confidence medium
+n153,Saffola,High Protein Muesli,status not_found
+n160,Tata Soulfull,Ragi Bites,status not_found
+n161,Tata Soulfull,Millet Muesli,already in catalogue as a1417 (score 94)
+n163,Unifit,Protein Muesli,confidence medium
+n164,Unifit,Rolled Oats,confidence medium
+n173,Country Delight,High Protein Taaza Paneer,already in catalogue as a1047 (score 100)
+n176,Doctor's Choice,High Protein Peanut Butter,status unclear
+n188,Ayuvya,Clean Protein Drink,status not_found
+n190,Only Earth,Plant Protein Shake,status not_found
+n191,Nuttoz,Soya Sticks,status not_protein
+n200,RiteBite,Max Protein 7 Grain Breakfast Cookie,confidence medium
+n202,The Baker's Dozen,Choco Chip Cookies,confidence medium

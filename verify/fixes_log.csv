@@ -1599,3 +1599,42 @@ date,id,brand,name,field,problem,ours,found,source,likely_cause,action
 2026-12-21,a1500,Prolicious,Durum Wheat Pasta High Protein High Fiber No Maida,offs+,,Amazon ₹588.0 for 1000.0g,https://www.amazon.in/dp/B0F3NK1TY5,price added: link had no captured price
 2026-12-21,a1501,Prolicious,Durum Wheat Pasta High Protein High Fiber No Maida,offs+,,Amazon ₹225.0 for 400.0g,https://www.amazon.in/dp/B0CRF46R9J,price added: link had no captured price
 2026-12-21,b80,Protein Chef,Gluten Free Cashew Millet Cookies,offs+,,Blinkit ₹99.0 for 75.0g,https://blinkit.com/prn/p/prid/561628,price added: link had no captured price
+2026-12-21,d1,4 Degrees of U,Protein Bar,offs+,,Blinkit ₹141.0 for 54.0g,https://blinkit.com/prn/p/prid/1371448,price added: link had no captured price
+2026-12-21,d1,4 Degrees of U,Protein Bar,offs+,,Amazon ₹715.0 for 324.0g,https://www.amazon.in/Degrees-Wellness-Protein-Chocolate-Calcium/dp/B0GW92M58P,price added: link had no captured price
+2026-12-21,d2,Eat Better Co,Dry Fruit Laddoos,offs+,,Amazon ₹284.0 for 200.0g,https://www.amazon.in/EAT-BETTER-CO-Sugar-Free-Replacement/dp/B0B6RNXX82,price added: link had no captured price
+2026-12-21,d3,Green Protein,Crave Protein Snack Bar,offs+,,Amazon ₹710.0 for 200.0g,https://www.amazon.in/Green-Protein-Sugar-Free-Vegetarian-Gluten-Free/dp/B0F7R1CMFJ,price added: link had no captured price
+2026-12-21,d4,Stroom,Protein Wafer,offs+,,Zepto ₹49.0 for 40.0g,https://www.zepto.com/pn/stroom-peanut-butter-protein-wafer-bar/pvid/be3af809-a518-4858-a702-e9d9b9b1a5c5,price added: link had no captured price
+2026-12-21,d5,Supply6,Protein Wafer,offs+,,Amazon ₹536.0 for 400.0g,https://www.amazon.in/SUPPLY6-Protein-Multigrain-Crunchy-Vegetarian/dp/B0H5JQ3LYW,price added: link had no captured price
+2026-12-21,d6,Anveshan,High Protein Atta,offs+,,Blinkit ₹332.0 for 1000.0g,https://blinkit.com/prn/p/prid/1466669,price added: link had no captured price
+2026-12-21,d6,Anveshan,High Protein Atta,offs+,,Amazon ₹329.0 for 1000.0g,https://www.amazon.in/Anveshan-Protein-Ancient-Khapli-Complete/dp/B0H4W4JSFM,price added: link had no captured price
+2026-12-21,d7,DiSano,Macaroni Pasta,offs+,,Amazon ₹69.0 for 850.0g,https://www.amazon.in/Macaroni-Healthy-Semolina-Protein-Non-Sticky/dp/B0C68ZSXZ9,price added: link had no captured price
+2026-12-21,d8,Fortune,Atta with Multigrains,offs+,,Zepto ₹302.0 for 5000.0g,https://www.zepto.com/pn/fortune-atta-with-multigrains-high-in-protein-fibre-iron-with-8-supergrains/pvid/63285fe8-22f9-4aa8-85ab-3e8fc9fce6ab,price added: link had no captured price
+2026-12-21,d9,Slurrp Farm,Millet Dosa Mix,offs+,,Amazon ₹270.0 for 450.0g,https://www.amazon.in/Slurrp-Farm-Protein-Instant-Supergrains/dp/B07D4J8442,price added: link had no captured price
+2026-12-21,d10,Bikano,Navratan Mixture,offs+,,Amazon ₹270.0 for 1000.0g,https://www.amazon.in/Bikano-Navratan-Mixture-1kg/dp/B016DXNVF8,price added: link had no captured price
+2026-12-21,d11,BRB,High Protein Rice Popped Chips,offs+,,Amazon ₹24.0 for 48.0g,https://www.amazon.in/BRB-Popped-Flavour-Protein-Gluten-Free/dp/B0C7QVLMHC,price added: link had no captured price
+2026-12-21,d12,BRB,High Protein Rice Popped Chips,offs+,,Amazon ₹180.0 for 240.0g,https://www.amazon.in/BRB-Flavour-Veggies-Protein-Gluten-Free/dp/B0CJRRXHMH,price added: link had no captured price
+2026-12-21,d13,Crax,Ragi Masala Mixture,offs+,,Amazon ₹49.0 for 120.0g,https://www.amazon.in/Crax-Ragi-Masala-Mixture-Namkeen/dp/B0HDP2DF87,price added: link had no captured price
+2026-12-21,d14,Open Secret,Un-Junked Veggie Chips,offs+,,Blinkit ₹53.0 for 40.0g,https://blinkit.com/prn/p/prid/745114,price added: link had no captured price
+2026-12-21,d15,Right Shift,Dry Fruit Bites,offs+,,Amazon ₹200.0 for 160.0g,https://www.amazon.in/Right-Shift-Protein-Refined-Lactose/dp/B0H45R54L9,price added: link had no captured price
+2026-12-21,d16,Right Shift,High Protein Roasted Mixture,offs+,,Blinkit ₹144.0 for 250.0g,https://blinkit.com/prn/p/prid/600731,price added: link had no captured price
+2026-12-21,d17,Svasthyaa,High Protein Moong Jor,offs+,,Amazon ₹221.0 for 220.0g,https://www.amazon.in/Svasthyaa-Protein-Vegetarian-Breakfast-Friendly/dp/B0DXFQW8DF,price added: link had no captured price
+2026-12-21,d18,Too Yumm!,Protein Chips,offs+,,Blinkit ₹49.0 for 60.0g,https://blinkit.com/prn/p/prid/766974,price added: link had no captured price
+2026-12-21,d19,Total Snacc,Super Bhujia,offs+,,Amazon ₹279.0 for 250.0g,https://www.amazon.in/TOTAL-SNACC-Roasted-Diabetic-Friendly/dp/B0FP2JGPHL,price added: link had no captured price
+2026-12-21,d21,Farmley,Watermelon Seeds,offs+,,Blinkit ₹109.0 for 100.0g,https://blinkit.com/prn/p/prid/741227,price added: link had no captured price
+2026-12-21,d21,Farmley,Watermelon Seeds,offs+,,Amazon ₹109.0 for 100.0g,https://www.amazon.in/Farmley-Watermelon-Protein-Potassium-Magnesium/dp/B0G216LFZ3,price added: link had no captured price
+2026-12-21,d21,Farmley,Watermelon Seeds,offs+,,Zepto ₹109.0 for 100.0g,https://www.zepto.com/pn/farmley-watermelon-seeds/pvid/4c6408d0-d9e4-4344-ba05-c41f80a0aea3,price added: link had no captured price
+2026-12-21,d22,Happilo,Premium Chia Seeds,offs+,,Blinkit ₹120.0 for 200.0g,https://blinkit.com/prn/p/prid/671277,price added: link had no captured price
+2026-12-21,d23,MevaBite,Jumbo Makhana (Raw),offs+,,Blinkit ₹298.0 for 150.0g,https://blinkit.com/prn/p/prid/803130,price added: link had no captured price
+2026-12-21,d24,Protein Chef,Roasted Peanuts,offs+,,Blinkit ₹59.0 for 90.0g,https://blinkit.com/prn/p/prid/807896,price added: link had no captured price
+2026-12-21,d27,True Elements,Flax Raw Seeds,offs+,,Amazon ₹92.0 for 250.0g,https://www.amazon.in/True-Elements-Flax-Seeds-250gm/dp/B06XW7BSFV,price added: link had no captured price
+2026-12-21,d29,Arokya,Protein Milk,offs+,,Zepto ₹50.0 for 500.0ml,https://www.zepto.com/pn/arokya-protein-milk/pvid/ec36766e-8250-4409-a3db-806bb36debe4,price added: link had no captured price
+2026-12-21,d31,Kellogg's,Muesli 0% Added Sugar,offs+,,Blinkit ₹249.0 for 500.0g,https://blinkit.com/prn/p/prid/415766,price added: link had no captured price
+2026-12-21,d31,Kellogg's,Muesli 0% Added Sugar,offs+,,Amazon ₹236.0 for 500.0g,https://www.amazon.in/Kelloggs-Muesli-Added-Sugar-Pouch/dp/B083JNSV13,price added: link had no captured price
+2026-12-21,d34,Yoga Bar,Premium Golden Rolled Oats,offs+,,Blinkit ₹199.0 for 400.0g,https://blinkit.com/prn/p/prid/446211,price added: link had no captured price
+2026-12-21,d34,Yoga Bar,Premium Golden Rolled Oats,offs+,,Amazon ₹246.0 for 1000.0g,https://www.amazon.in/Yogabar-Rolled-Premium-Golden-Healthy/dp/B0914XMQJ6,price added: link had no captured price
+2026-12-21,d36,Epigamia,Turbo Protein Paneer,offs+,,Blinkit ₹149.0 for 200.0g,https://blinkit.com/prn/p/prid/1370484,price added: link had no captured price
+2026-12-21,d37,Kissan,Peanut Butter,offs+,,Amazon ₹119.0 for 350.0g,https://www.amazon.in/Kissan-Peanut-Butter-350g/dp/B08L8HR5FD,price added: link had no captured price
+2026-12-21,d37,Kissan,Peanut Butter,offs+,,Zepto ₹119.0 for 350.0g,https://www.zepto.com/pn/kissan-creamy-peanut-butter-made-with-indias-best-quality-peanuts-high-protein/pvid/a85d633b-b490-4c33-9679-2101624ceb3b,price added: link had no captured price
+2026-12-21,d38,Nutralite,Activ Natural Peanut Butter,offs+,,Amazon ₹256.0 for 1000.0g,https://www.amazon.in/Nutralite-Natural-Trans-Fat-Hydrogenated-Preservatives/dp/B0FP5QQHVD,price added: link had no captured price
+2026-12-21,d40,Bliss by Anju,Almond Biscotti,offs+,,Amazon ₹611.0 for 200.0g,https://www.amazon.in/Bliss-Anju-Almond-Biscotti-Based/dp/B0DTV7XQMG,price added: link had no captured price
+2026-12-21,d41,Crax,Ragi Nut Cracker,offs+,,Zepto ₹56.0 for 120.0g,https://www.zepto.com/pn/crax-ragi-nut-cracker-peanuts-namkeen-high-protein-snacks-with-no-palm-oil/pvid/d994bf5d-c686-41c5-b6d3-1f8fb0a9bb1b,price added: link had no captured price

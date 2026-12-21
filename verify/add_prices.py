@@ -129,13 +129,16 @@ def decide(x, w, r, med):
             why.append('out of stock' if stock is False else 'stock unknown'); continue
         if mrp and price < 0.5 * mrp:
             why.append(f'deep discount {price:g} vs MRP {mrp:g}'); continue
-        if med and not (med / 3 <= per <= med * 3):
+        if med and not (med / 3 <= per <= med * 3) and x['id'] not in PRICE_OK:  # PRICE_OK: pack size + price checked by hand
             why.append(f'per 100 {per:.0f} vs category median {med:.0f}'); continue
         cand = {'p': w['p'], 'pr': round(price, 2), 'mrp': round(mrp, 2) if mrp else None, 'sz': round(sz, 1), 'per': round(per, 2),
                 'url': w['url'], '_ev': ev, '_variant': vt}
         if not best or cand['per'] < best['per']:
             best = cand
     return best, '; '.join(dict.fromkeys(why)) or 'no option'
+
+
+PRICE_OK = json.load(open(os.path.join(lib.ROOT, 'verify', 'data', 'fill', 'price_ok.json'))) if os.path.exists(os.path.join(lib.ROOT, 'verify', 'data', 'fill', 'price_ok.json')) else {}
 
 
 def main(apply=False):

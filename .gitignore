@@ -13,3 +13,10 @@ verify/data/fill/*
 verify/data/links/*
 !verify/data/links/result*.json
 !verify/data/fill/accepted.json
+!verify/data/fill/price_ok.json
+!verify/data/newprod/
+verify/data/newprod/*
+!verify/data/newprod/result*.json
+!verify/data/newprod/held.csv
+!verify/data/newprod/added.json
+!verify/data/newprod/unpriced.json

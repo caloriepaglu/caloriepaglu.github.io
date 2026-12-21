@@ -374,10 +374,8 @@ a213,price_missing,Flipkart: out of stock,https://www.flipkart.com/phab-mocha-nu
 a226,price_missing,HealthKart: listing already priced on a227 (possible duplicate product),https://www.healthkart.com/sv/plant-power-10g-protein-bar/SP-74775?navKey=VRNT-141713
 a228,price_missing,HealthKart: listing already priced on a227 (possible duplicate product),https://www.healthkart.com/sv/plant-power-10g-protein-bar/SP-74775?navKey=VRNT-141713
 a238,price_missing,HealthKart: listing already priced on a239 (possible duplicate product),https://www.healthkart.com/sv/prolicious-protein-bar/SP-138851?navKey=VRNT-279153
-a243,price_missing,Flipkart: per 100 818 vs category median 178,https://www.flipkart.com/quest-nutrition-protein-bar-chocolate-brownie-4-bars-60-gm-each-bars/p/itmfba6847cef0fc?pid=PSLH6YJYAFFBUPCN
 a443,price_missing,Zepto: pack size unclear,https://www.zepto.com/pn/upside-health-protein-bar-peanut-blueberry-fudge/pvid/a99c6400-f35f-426c-a30f-09047458878d
 a447,price_missing,"Flipkart: several sizes [5.5, 20.0]",https://www.flipkart.com/voll-sante-plant-protein-bar-daily-greens-50g-protein-20g-fiber-5-5g-0g-sugar-bars/p/itm73ccf8b6b32e9?pid=PSLHDJFJ9KZMHBKH
-a549,price_missing,Blinkit: out of stock,https://blinkit.com/prn/p/prid/743758
 a581,price_missing,"Brand site: listing already priced on a562,a562,a562,a562,a562,a562 (possible duplicate product)",https://chaseprotein.com/products/black-truffle
 a582,price_missing,1mg: listing already priced on a580 (possible duplicate product),https://www.1mg.com/otc/chase-protein-20g-protein-chips-mint-masala-otc1120257
 a615,price_missing,1mg: variant 'Masala' not on listing,https://www.1mg.com/otc/fabbox-high-protein-soya-chips-otc837874
@@ -391,9 +389,6 @@ a932,price_missing,1mg: variant 'Orange Mango' not on listing,https://www.1mg.co
 a933,price_missing,1mg: variant 'Berry Blast' not on listing,https://www.1mg.com/otc/supr-water-24gm-of-protein-grape-otc1092414
 a934,price_missing,"Zepto: variant 'Plain, gable top pack' not on listing",https://www.zepto.com/pn/akshayakalpa-organic-high-protein-cow-fresh-milk-25g-protein-gable-top-pack/pvid/691c5bc0-1333-4821-b3f7-cbb0a5777fde
 a944,price_missing,"Zepto: variant 'Plain, pouch' not on listing",https://www.zepto.com/pn/mother-dairy-promilk-protein-fresh-milk-20g-protein-pouch/pvid/853b68c7-9043-4ecb-baca-6dedc18632e8
-a1023,price_missing,Flipkart: out of stock,https://www.flipkart.com/milky-mist-greek-yogurt-plain-flavored/p/itmb8105fc76b87d?pid=CUYHNMGCGP2Y3HAD
-a1033,price_missing,Flipkart: out of stock,https://www.flipkart.com/milky-mist-skyr-77g-protein-plain-yogurt/p/itmea33af4272239?pid=CUYHDETZZXNDDFRT
-a1059,price_missing,Blinkit: out of stock,https://blinkit.com/prn/p/prid/659450
 a1233,price_missing,Brand site: listing already priced on a1234 (possible duplicate product),https://pintola.in/collections/all/products/american-recipe-performance-series-peanut-butter
 a1261,price_missing,HealthKart: variant 'Choco' not on listing,https://www.healthkart.com/sv/ripped-up-nutrition-hi-protein-peanut-butter/SP-50169?navKey=VRNT-91461
 a1262,price_missing,HealthKart: variant 'Crunchy' not on listing,https://www.healthkart.com/sv/ripped-up-nutrition-hi-protein-peanut-butter/SP-50169?navKey=VRNT-91461
@@ -414,7 +409,6 @@ a1443,price_missing,1mg: pack size unclear,https://www.1mg.com/otc/gladful-prote
 a1453,price_missing,Brand site: pack size unclear,https://hellotempayy.com/products/hello-tempayy-achari-protein-bhara-parathas
 a1454,price_missing,Brand site: pack size unclear,https://hellotempayy.com/products/hello-tempayy-classic-high-protein-veg-momos
 a1455,price_missing,Brand site: pack size unclear,https://hellotempayy.com/products/hello-tempayy-mighty-masala-high-protein-veg-momos
-a1455,price_missing,Blinkit: pack size unclear,https://blinkit.com/prn/p/prid/794675
 a1457,price_missing,Brand site: pack size unclear,https://hellotempayy.com/products/hello-tempayy-peri-peri-high-protein-veg-momos
 a1459,price_missing,Brand site: pack size unclear,https://hellotempayy.com/products/hello-tempayy-punjabi-protein-bhara-parathas
 a1463,price_missing,Brand site: pack size unclear,https://hellotempayy.com/products/hello-tempayy-veg-protein-bhara-kebabs
@@ -425,10 +419,10 @@ b31,price_missing,Instamart: out of stock,https://instamart.in/p/yumasana-hazeln
 b32,price_missing,Instamart: out of stock,https://instamart.in/p/yumasana-nutrition-bar-apple-cinnamon-PC8CGB8UGQ
 b33,price_missing,Instamart: out of stock,https://instamart.in/p/yumasana-nutrition-bar-blueberry-981IIB0BU4
 b34,price_missing,Instamart: out of stock,https://instamart.in/p/yumasana-nutrition-bar-cranberry-almonds-FW94AGYG8I
-b54,price_missing,Amazon: per 100 498 vs category median 44,https://www.amazon.in/dp/B0HMY8BPTG
-b55,price_missing,Amazon: per 100 498 vs category median 44,https://www.amazon.in/dp/B0HMYBVSR4
 b60,price_missing,Instamart: variant 'Plain' not on listing,https://instamart.in/p/country-delight-22g-low-fat-high-protein-milk-YJH2FFWJ1F
 b63,price_missing,Instamart: out of stock,https://instamart.in/p/country-delight-10g-protein-blueberry-lassi-Z9XHTVERQY
 b64,price_missing,Instamart: variant 'Plain' not on listing,https://instamart.in/p/akshayakalpa-organic-high-protein-milk-4SZG48D198
 c63,price_missing,Brand site: pack size unclear,https://twiddles.in/products/choco-melt
 c64,price_missing,Brand site: pack size unclear,https://twiddles.in/products/choco-berry
+d20,price_missing,Zepto: deep discount 138 vs MRP 299,https://www.zepto.com/pn/farmley-premium-natural-chia-seeds-rich-in-protein-fiber/pvid/9c08efe4-18d1-4d8d-bb62-15ceec5433cb
+d26,price_missing,Blinkit: out of stock,https://blinkit.com/prn/p/prid/597486

@@ -1,0 +1,450 @@
+[
+ {
+  "key": "n152",
+  "status": "ok",
+  "same_product": true,
+  "confidence": "medium",
+  "product": {
+   "b": "Saffola",
+   "nm": "Hi-Protein Oats",
+   "v": "Chocolate",
+   "c": "Oats, muesli & cereal",
+   "u": "g",
+   "sv": 50,
+   "fl2": "chocolate",
+   "fm": "bag",
+   "pr": "cook",
+   "tg": [],
+   "ps": "rolled oats, peanut protein, almonds, seeds",
+   "sw": "jaggery (per third-party listing)",
+   "cl": "25 g protein & 14 g fibre per 100 g; with almonds, super seeds & raisins; no refined sugar claimed"
+  },
+  "per100": {
+   "pro": 25,
+   "kcal": 368,
+   "carb": 51.5,
+   "sug": 16.4,
+   "asug": 9.3,
+   "fat": 10,
+   "sfat": 2.2,
+   "fib": 14
+  },
+  "serving_g": 50,
+  "source_label": "shop listing text",
+  "source_url": "https://www.pricebefore.com/saffola-hi-protein-oats-25g-high-qg3kw6ztvfcm-m1336241.html",
+  "front_image": "https://cdn.grofers.com/da/cms-assets/cms/product/313c08d2f36b492ca31d86252fdfeb6c.jpeg",
+  "listings": [
+   {
+    "url": "https://blinkit.com/prn/p/prid/751654",
+    "same": true,
+    "why": "Blinkit image is Saffola Hi-Protein Oats Chocolate Flavour pack"
+   }
+  ],
+  "note": "No label image in batch (Blinkit image is a promo banner: 25 g protein / 14 g fibre). Per-100 g values come from a price-tracker copy of the Flipkart listing (chocolate, 800 g pack of 2), not a label image. They match the pack claim (25 g protein, 14 g fibre) and FatSecret's 184 kcal per 50 g. Sanity check 396 vs 368 kcal (+7.6%), OK. Serving size 50 g comes from FatSecret and is not seen on a pack. Ingredients are only a short third-party list. A human should confirm from a real back-of-pack."
+ },
+ {
+  "key": "n153",
+  "status": "not_found",
+  "same_product": false,
+  "confidence": "low",
+  "product": {
+   "b": "Saffola",
+   "nm": "High Protein Muesli",
+   "v": "Choco Crunch",
+   "c": "Oats, muesli & cereal",
+   "u": "g",
+   "sv": null,
+   "fl2": "chocolate",
+   "fm": "bag",
+   "pr": "ready",
+   "tg": [],
+   "ps": "",
+   "sw": "",
+   "cl": ""
+  },
+  "per100": {
+   "pro": null,
+   "kcal": null,
+   "carb": null,
+   "sug": null,
+   "asug": null,
+   "fat": null,
+   "sfat": null,
+   "fib": null
+  },
+  "serving_g": null,
+  "source_label": "",
+  "source_url": "",
+  "front_image": "https://m.media-amazon.com/images/I/71IxOA0nPuL._SL1500_.jpg",
+  "listings": [
+   {
+    "url": "https://www.amazon.in/Saffola-Flavour-Cereals-breakfast-wholegrain/dp/B0CWLLWGR8",
+    "same": false,
+    "why": "This is the regular Saffola Muesli Choco Crunch with Flavour Pops 700 g (label: 6.5 g protein/100 g), not the '26 g protein' High Protein Muesli 350 g"
+   }
+  ],
+  "note": "name_seen is 'Saffola High Protein Muesli Choco Crunch, 26 g protein per 100 g, 350 g', but the only listing and its labels are the regular Choco Crunch with Flavour Pops (per 100 g: 413 kcal, 6.5 g protein, 68.3 g carb, 14.2 g fat; that product would be not_protein). Web search found no label for a 26 g-protein Saffola muesli. Needs a real listing for the high-protein SKU."
+ },
+ {
+  "key": "n154",
+  "status": "ok",
+  "same_product": true,
+  "confidence": "high",
+  "product": {
+   "b": "Saffola",
+   "nm": "Muesli with Flavour Pops",
+   "v": "Berry Crunch 0% Added Sugar",
+   "c": "Oats, muesli & cereal",
+   "u": "g",
+   "sv": 50,
+   "fl2": "berry",
+   "fm": "bag",
+   "pr": "ready",
+   "tg": [
+    "no added sugar"
+   ],
+   "ps": "jowar, whole wheat, defatted soy flour, oats, nuts & seeds",
+   "sw": "raisins, malt extract, fructo-oligosaccharide (no added sugar)",
+   "cl": "0% added sugar; 15-in-1 multigrain with millet flavour pops; 3.5% FOS prebiotic fibre; no artificial colours or preservatives"
+  },
+  "per100": {
+   "pro": 11.25,
+   "kcal": 405,
+   "carb": 67.86,
+   "sug": 10.81,
+   "asug": 0,
+   "fat": 12.36,
+   "sfat": 1.9,
+   "fib": 11.25
+  },
+  "serving_g": 50,
+  "source_label": "pack label (image)",
+  "source_url": "https://m.media-amazon.com/images/I/8113EzmWu8L._SL1500_.jpg",
+  "front_image": "https://m.media-amazon.com/images/I/71c6n4NhtPL._SL1500_.jpg",
+  "listings": [
+   {
+    "url": "https://www.amazon.in/Saffola-Muesli-Crunch-Protein-Flavour/dp/B0DS2GCTKG",
+    "same": true,
+    "why": "Berry Crunch 0% Added Sugar 700 g, new pack (25% protein RDA)"
+   }
+  ],
+  "note": "Read from the printed 'Per 100 g' line under the back-of-pack table (new 700 g pack, 50 g serve). It matches 2x the per-serve column (203 kcal, 5.6 g protein). Sanity check 428 vs 405 kcal (+5.6%), OK given the fibre. One listing image (71Y9aWUzRFL) is an unrelated Pintola pack and was ignored. Listing is out of stock."
+ },
+ {
+  "key": "n160",
+  "status": "not_found",
+  "same_product": true,
+  "confidence": "low",
+  "product": {
+   "b": "Tata Soulfull",
+   "nm": "Ragi Bites",
+   "v": "No Maida Choco",
+   "c": "Oats, muesli & cereal",
+   "u": "g",
+   "sv": null,
+   "fl2": "chocolate",
+   "fm": "bag",
+   "pr": "ready",
+   "tg": [],
+   "ps": "ragi, rice, whole wheat atta, maize, bengal gram dal",
+   "sw": "refined sugar, malt extract",
+   "cl": "No maida; 7 grains, ragi 25%; contains palmolein oil"
+  },
+  "per100": {
+   "pro": null,
+   "kcal": null,
+   "carb": null,
+   "sug": null,
+   "asug": null,
+   "fat": null,
+   "sfat": null,
+   "fib": null
+  },
+  "serving_g": null,
+  "source_label": "",
+  "source_url": "",
+  "front_image": "https://cdn.grofers.com/da/cms-assets/cms/product_videos_thumbnails/92cadfaf-5386-4438-b5bb-240855a13e96.jpg",
+  "listings": [
+   {
+    "url": "https://blinkit.com/prn/p/prid/480924",
+    "same": true,
+    "why": "Ragi Bites No Maida Choco 7 Grains, matches front image"
+   }
+  ],
+  "note": "No label image, and the listing has no text. 1mg (otc1086252) gives the ingredients and 392 kcal/100 g but no protein. One aggregator claims 10.8 g protein/100 g, which is unverified and not used. Do not confuse with Ragi Bites Choco Fills (5.1 g protein). Needs a back-of-pack image."
+ },
+ {
+  "key": "n161",
+  "status": "ok",
+  "same_product": true,
+  "confidence": "high",
+  "product": {
+   "b": "Tata Soulfull",
+   "nm": "Millet Muesli",
+   "v": "Fruit & Nut",
+   "c": "Oats, muesli & cereal",
+   "u": "g",
+   "sv": 50,
+   "fl2": "nut",
+   "fm": "bag",
+   "pr": "ready",
+   "tg": [],
+   "ps": "millets (jowar, ragi, bajra), rolled oats, wheat flakes",
+   "sw": "refined sugar, invert sugar syrup, honey, malt extract",
+   "cl": "25% millets (jowar, ragi, bajra); 90% whole grains, fruits & nut; contains palmolein"
+  },
+  "per100": {
+   "pro": 9.3,
+   "kcal": 400,
+   "carb": 76.3,
+   "sug": 19.7,
+   "asug": 8.5,
+   "fat": 6.4,
+   "sfat": 1,
+   "fib": 10.8
+  },
+  "serving_g": 50,
+  "source_label": "pack label (image)",
+  "source_url": "https://m.media-amazon.com/images/I/61vofkpQOWL._SL1000_.jpg",
+  "front_image": "https://m.media-amazon.com/images/I/718zuYJ1yWL._SL1322_.jpg",
+  "listings": [
+   {
+    "url": "https://www.amazon.in/Soulfull-Crunchy-Millets-Protein-Contains/dp/B0H5RFLY1W",
+    "same": true,
+    "why": "Fruit & Nut Millet Muesli 700 g, pack of 2"
+   }
+  ],
+  "note": "Per 100 g column, the same on 3 label images including the back of pack. Sanity check 400 vs 400 kcal. Listing is a 2 x 700 g multipack."
+ },
+ {
+  "key": "n163",
+  "status": "ok",
+  "same_product": true,
+  "confidence": "medium",
+  "product": {
+   "b": "Unifit",
+   "nm": "Protein Muesli",
+   "v": "Choco Cranberry",
+   "c": "Oats, muesli & cereal",
+   "u": "g",
+   "sv": 55,
+   "fl2": "chocolate",
+   "fm": "bag",
+   "pr": "ready",
+   "tg": [],
+   "ps": "texturised soy protein, rolled oats, nuts & seeds",
+   "sw": "sugar, dark chocolate, date syrup, jaggery powder",
+   "cl": "18 g protein/100 g without milk; textured soy, oats, barley, quinoa puffs; dark chocolate 10.5%"
+  },
+  "per100": {
+   "pro": 18.7,
+   "kcal": 418,
+   "carb": 61.1,
+   "sug": 16.7,
+   "asug": 12.8,
+   "fat": 9.7,
+   "sfat": 9.6,
+   "fib": 10.9
+  },
+  "serving_g": 55,
+  "source_label": "pack label (image)",
+  "source_url": "https://cdn.zeptonow.com/production/ik-seo/cms/product_variant/ea093e1b-911e-44b8-9708-7d87951f535e/Unifit-Protein-Muesli.png",
+  "front_image": "https://cdn.zeptonow.com/production/ik-seo/cms/product_variant/fe5b579a-c250-4c0b-9117-93c0bff06c98/Unifit-Protein-Muesli.jpeg",
+  "listings": [
+   {
+    "url": "https://www.zepto.com/pn/unifit-protein-muesli-high-protein-and-fiber-crunchy-and-nutritious/pvid/c783f0e4-2148-4164-8a85-95fc44fc4e67",
+    "same": true,
+    "why": "Unifit Protein Muesli Choco + Cranberry 375 g"
+   }
+  ],
+  "note": "Per 100 g column; the label image, back-of-pack and Zepto text all agree. Sanity check 407 vs 418 kcal, OK. Medium because the printed saturated fat (9.6 g of 9.7 g total fat) is implausible for an oats/soy/nut muesli; reported as printed."
+ },
+ {
+  "key": "n164",
+  "status": "ok",
+  "same_product": true,
+  "confidence": "medium",
+  "product": {
+   "b": "Unifit",
+   "nm": "Rolled Oats",
+   "v": null,
+   "c": "Oats, muesli & cereal",
+   "u": "g",
+   "sv": 40,
+   "fl2": "plain",
+   "fm": "jar",
+   "pr": "cook",
+   "tg": [],
+   "ps": "rolled oats",
+   "sw": "none listed",
+   "cl": "100% rolled oats; no preservatives, added flavour or colour; 5-10 min cook"
+  },
+  "per100": {
+   "pro": 18,
+   "kcal": 389,
+   "carb": 66.2,
+   "sug": 0.9,
+   "asug": null,
+   "fat": 6.9,
+   "sfat": 1.2,
+   "fib": 10.6
+  },
+  "serving_g": 40,
+  "source_label": "pack label (image)",
+  "source_url": "https://cdn.zeptonow.com/production/ik-seo/cms/product_variant/0b2f23e0-0e2d-46b1-9b44-087484063d45/Unifit-Rolled-Oats.jpg",
+  "front_image": "https://cdn.zeptonow.com/production/ik-seo/cms/product_variant/d284cf59-838b-475a-ae15-a37fc685c33d/Unifit-Rolled-Oats.jpg",
+  "listings": [
+   {
+    "url": "https://www.zepto.com/pn/unifit-rolled-oats-pure-wholegrain-high-fiber-and-protein-healthy-breakfast-cereal/pvid/474bb0ab-928a-4943-a1c6-20183e3b8c83",
+    "same": true,
+    "why": "Unifit Rolled Oats jar, same label as Zepto text"
+   }
+  ],
+  "note": "Per 100 g column on the jar label; it matches the Zepto text. Sugar is printed as 'Natural Sugar 0.9 g'; no added-sugar row, so asug is null. Label is inconsistent: the per-40 g protein is 6.72 g, which implies 16.8 g/100 g, not the 18 g printed. 18 g is also high for plain oats (usually 12-13 g). Reported as printed. Sanity check 399 vs 389 kcal, OK."
+ },
+ {
+  "key": "n167",
+  "status": "ok",
+  "same_product": true,
+  "confidence": "high",
+  "product": {
+   "b": "Yoga Bar",
+   "nm": "Premium Golden Rolled Oats",
+   "v": null,
+   "c": "Oats, muesli & cereal",
+   "u": "g",
+   "sv": 40,
+   "fl2": "plain",
+   "fm": "jar",
+   "pr": "cook",
+   "tg": [
+    "gluten-free",
+    "vegan",
+    "no added sugar"
+   ],
+   "ps": "rolled oats",
+   "sw": "none listed",
+   "cl": "100% golden rolled oats; certified gluten-free, non-GMO, single-origin Australian oats"
+  },
+  "per100": {
+   "pro": 12.6,
+   "kcal": 387,
+   "carb": 66.5,
+   "sug": 1.7,
+   "asug": 0,
+   "fat": 8.4,
+   "sfat": 1.7,
+   "fib": 10
+  },
+  "serving_g": 40,
+  "source_label": "pack label (image)",
+  "source_url": "https://m.media-amazon.com/images/I/712lW5lnV9L._SL1500_.jpg",
+  "front_image": "https://m.media-amazon.com/images/I/81rN6ovMMPL._SL1500_.jpg",
+  "listings": [
+   {
+    "url": "https://blinkit.com/prn/p/prid/446211",
+    "same": true,
+    "why": "Yoga Bar 100% rolled oats (gluten-free) pouch, same product"
+   },
+   {
+    "url": "https://www.amazon.in/Yogabar-Rolled-Premium-Golden-Healthy/dp/B0914XMQJ6",
+    "same": true,
+    "why": "Same oats, 1 kg jar"
+   }
+  ],
+  "note": "Per 100 g column; the same on the jar back label (81SKWR2lWtL). Ingredient: 100% golden rolled oats. Sanity check 392 vs 387 kcal. The Blinkit 'label' image (rc-upload-1780372030572-386) is a Quaker Oats pack and was ignored. Vegan and gluten-free are from the listing and pack."
+ },
+ {
+  "key": "n169",
+  "status": "ok",
+  "same_product": true,
+  "confidence": "high",
+  "product": {
+   "b": "Yu",
+   "nm": "High Protein Super Oats",
+   "v": "Plain Rolled",
+   "c": "Oats, muesli & cereal",
+   "u": "g",
+   "sv": 40,
+   "fl2": "plain",
+   "fm": "bag",
+   "pr": "cook",
+   "tg": [
+    "no added sugar"
+   ],
+   "ps": "rolled oats (70%), cut soy granules, pumpkin/sunflower/chia/flax seeds",
+   "sw": "none listed",
+   "cl": "Oats + soy granules + 4 seeds; no whey or isolates; no added sugar, zero preservatives"
+  },
+  "per100": {
+   "pro": 25.2,
+   "kcal": 404,
+   "carb": 57,
+   "sug": 1.4,
+   "asug": 0,
+   "fat": 7.6,
+   "sfat": 1.6,
+   "fib": 11.5
+  },
+  "serving_g": 40,
+  "source_label": "pack label (image)",
+  "source_url": "https://m.media-amazon.com/images/I/71C9wc91wrL._SL1500_.jpg",
+  "front_image": "https://m.media-amazon.com/images/I/71YRL9qcz6L._SL1500_.jpg",
+  "listings": [
+   {
+    "url": "https://www.amazon.in/Yu-High-Protein-Plain-Rolled/dp/B0GPRMQTL5",
+    "same": true,
+    "why": "Yu High Protein Super Oats Plain Rolled 400 g"
+   }
+  ],
+  "note": "Per 100 g column (not the 40 g oats + 300 ml milk column); it matches the back-of-pack table. Sanity check 397 vs 404 kcal. The Amazon title says gluten-free but the pack does not, so the tag is omitted. Listing is out of stock."
+ },
+ {
+  "key": "n170",
+  "status": "ok",
+  "same_product": true,
+  "confidence": "high",
+  "product": {
+   "b": "Epigamia",
+   "nm": "Turbo Protein Paneer",
+   "v": null,
+   "c": "Paneer & tofu",
+   "u": "g",
+   "sv": 100,
+   "fl2": "plain",
+   "fm": "block",
+   "pr": "cook",
+   "tg": [],
+   "ps": "milk",
+   "sw": "none listed",
+   "cl": "Medium-fat paneer, 50 g protein per 200 g pack; just milk and citric acid; zero preservatives, high calcium"
+  },
+  "per100": {
+   "pro": 25,
+   "kcal": 229,
+   "carb": 3,
+   "sug": 2,
+   "asug": 0,
+   "fat": 13,
+   "sfat": 8.4,
+   "fib": null
+  },
+  "serving_g": 100,
+  "source_label": "pack label (image)",
+  "source_url": "https://m.media-amazon.com/images/I/71c3VDif6HL._SL1500_.jpg",
+  "front_image": "https://cdn.grofers.com/da/cms-assets/cms/product/f6aef3a4edb648ff9a8014af9cbc4576.jpg",
+  "listings": [
+   {
+    "url": "https://blinkit.com/prn/p/prid/1370484",
+    "same": true,
+    "why": "Epigamia Turbo 50 g Protein Paneer (front image matches)"
+   },
+   {
+    "url": "https://www.amazon.in/Epigamia-High-Protein-Paneer-200/dp/B0GWRRSQ5C",
+    "same": true,
+    "why": "Same 200 g Turbo protein paneer"
+   }
+  ],
+  "note": "'Amt. per 100 g' table (serve 100 g, 2 serves per 200 g pack). Sanity check 229 vs 229 kcal. Pack branding is 'epigamia TURBO 50g Protein Paneer'; shop title is 'High Protein Paneer'. Trans fat 0.4 g. 'whey' tag means milk protein. | reviewer: aligned with catalogue conventions {\"pr\": \"cook\", \"tg_drop\": [\"whey\"]}"
+ }
+]

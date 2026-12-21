@@ -1,0 +1,461 @@
+[
+ {
+  "key": "n81",
+  "status": "ok",
+  "same_product": true,
+  "confidence": "medium",
+  "product": {
+   "b": "UNIFIT",
+   "nm": "Whey Protein Brownie",
+   "v": "Chocolate",
+   "c": "Wafers & cookies",
+   "u": "g",
+   "sv": 75,
+   "fl2": "chocolate",
+   "fm": "bag",
+   "pr": "ready",
+   "tg": [
+    "whey"
+   ],
+   "ps": "whey protein concentrate, whole wheat flour",
+   "sw": "maltitol (INS 965(i)), sorbitol (INS 420(i)); label also shows 7.9 g added sugar",
+   "cl": "No maida (whole wheat atta); no palm oil; no soy protein; polyols may have laxative effects"
+  },
+  "per100": {
+   "pro": 11.5,
+   "kcal": 466,
+   "carb": 59.6,
+   "sug": 8.6,
+   "asug": 7.9,
+   "fat": 29.2,
+   "sfat": 9.5,
+   "fib": null
+  },
+  "serving_g": 75,
+  "source_label": "pack label (image)",
+  "source_url": "https://m.media-amazon.com/images/I/71VylGo6IgL._SL1254_.jpg",
+  "front_image": "https://m.media-amazon.com/images/I/714SJ64pbFL._SL1500_.jpg",
+  "listings": [
+   {
+    "url": "https://www.amazon.in/UNIFIT-Chocolate-Brownie-Protein-Packed-Nutritious/dp/B0FHQD2H6B",
+    "same": true,
+    "why": "UNIFIT Whey Protein Chocolate Brownie 75 g, same pack"
+   }
+  ],
+  "note": "Per-100g column, read from both the label image and the back-of-pack image; they match. The printed label is inconsistent: 4p+4c+9f = 547 kcal vs 466 printed (+17%). Polyols in the carbs explain only part of the gap. Protein claims also conflict: the front says 10 g per piece, the Amazon text says 12.8 g, and the label works out to 8.6 g per 75 g. The listing says 'No Added Sugar' but the label prints 7.9 g added sugar, and no sugar appears in the ingredient list. Category is a judgement call (cakes & cookies / dessert); fibre is not printed."
+ },
+ {
+  "key": "n82",
+  "status": "not_found",
+  "same_product": false,
+  "confidence": "low",
+  "product": {
+   "b": "Bolas",
+   "nm": "Roasted Seeds Mix",
+   "v": null,
+   "c": "Makhana & roasted",
+   "u": "g",
+   "sv": 30,
+   "fl2": "nut",
+   "fm": "bag",
+   "pr": "ready",
+   "tg": [],
+   "ps": "pumpkin, sunflower, watermelon, flax, chia seeds",
+   "sw": "",
+   "cl": ""
+  },
+  "per100": {
+   "pro": null,
+   "kcal": null,
+   "carb": null,
+   "sug": null,
+   "asug": null,
+   "fat": null,
+   "sfat": null,
+   "fib": null
+  },
+  "serving_g": null,
+  "source_label": "",
+  "source_url": "",
+  "front_image": "https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1781250417959-796.jpg",
+  "listings": [
+   {
+    "url": "https://blinkit.com/prn/p/prid/771859",
+    "same": true,
+    "why": "Bolas Roasted Seeds Mix 30 g sachets (box of 5 shown)"
+   }
+  ],
+  "note": "No nutrition table in the images (only a box/sachet render) and the listing text is empty. The box side shows a tiny per-pack callout (about 8.7 g protein, 6.3 g fibre, 180 kcal?) that is too small to read reliably. The web had only FatSecret (user data: 29 g protein, 599 kcal) and 1mg (534.75 kcal only); neither is a label, so I did not use them."
+ },
+ {
+  "key": "n84",
+  "status": "ok",
+  "same_product": true,
+  "confidence": "high",
+  "product": {
+   "b": "Farmley",
+   "nm": "Chia Seeds",
+   "v": null,
+   "c": "Makhana & roasted",
+   "u": "g",
+   "sv": 20,
+   "fl2": "plain",
+   "fm": "bag",
+   "pr": "ready",
+   "tg": [],
+   "ps": "chia seeds",
+   "sw": "none listed",
+   "cl": "Single ingredient: chia seeds; high fibre (34 g/100 g)"
+  },
+  "per100": {
+   "pro": 16.9,
+   "kcal": 574,
+   "carb": 38.8,
+   "sug": 0,
+   "asug": 0,
+   "fat": 31.5,
+   "sfat": 3.9,
+   "fib": 34.0
+  },
+  "serving_g": 20,
+  "source_label": "pack label (image)",
+  "source_url": "https://cdn.zeptonow.com/production/ik-seo/cms/product_variant/acfd4c8b-4400-4794-bc93-c446e07fd30c/Farmley-Premium-Natural-Chia-Seeds-Rich-in-Protein-Fiber.png",
+  "front_image": "https://cdn.zeptonow.com/production/ik-seo/cms/product_variant/09608007-c09d-4bb6-a55f-bd1c9402d3e0/Farmley-Premium-Natural-Chia-Seeds-Rich-in-Protein-Fiber.png",
+  "listings": [
+   {
+    "url": "https://www.zepto.com/pn/farmley-premium-natural-chia-seeds-rich-in-protein-fiber/pvid/9c08efe4-18d1-4d8d-bb62-15ceec5433cb",
+    "same": true,
+    "why": "Farmley Chia Seeds 250 g pouch"
+   }
+  ],
+  "note": "Per-100g label; the two label images agree. 4p+4c+9f = 506 vs 574 printed; adding fibre at 2 kcal/g gives 574, so carbs appear to exclude fibre. The Zepto listing text has older or different values (490 kcal, 16.5 g protein, 44 g carbs, 31 g fat); I used the pack image. pr=cook because the pack's suggested uses are pudding, overnight oats or stirring into water. | reviewer: aligned with catalogue conventions {\"pr\": \"ready\"}"
+ },
+ {
+  "key": "n85",
+  "status": "not_found",
+  "same_product": false,
+  "confidence": "low",
+  "product": {
+   "b": "Farmley",
+   "nm": "Power Up Seed Mix",
+   "v": null,
+   "c": "Makhana & roasted",
+   "u": "g",
+   "sv": null,
+   "fl2": "nut",
+   "fm": "bag",
+   "pr": "ready",
+   "tg": [],
+   "ps": "pumpkin, sunflower, flax, chia seeds (5 seeds)",
+   "sw": "",
+   "cl": ""
+  },
+  "per100": {
+   "pro": null,
+   "kcal": null,
+   "carb": null,
+   "sug": null,
+   "asug": null,
+   "fat": null,
+   "sfat": null,
+   "fib": null
+  },
+  "serving_g": null,
+  "source_label": "",
+  "source_url": "",
+  "front_image": "https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1781523242743-290.jpg",
+  "listings": [
+   {
+    "url": "https://blinkit.com/prn/p/prid/490818",
+    "same": true,
+    "why": "Farmley Power Up Seed Mix (front shows '30% protein content', five seeds)"
+   }
+  ],
+  "note": "No label images and empty listing text. The front only claims '30% protein content'. The web had only FatSecret user entries (615 kcal, no gram values), which are not a label. Needs the back-of-pack image."
+ },
+ {
+  "key": "n86",
+  "status": "ok",
+  "same_product": true,
+  "confidence": "high",
+  "product": {
+   "b": "Farmley",
+   "nm": "Basil Seeds",
+   "v": null,
+   "c": "Makhana & roasted",
+   "u": "g",
+   "sv": 10,
+   "fl2": "plain",
+   "fm": "bag",
+   "pr": "cook",
+   "tg": [],
+   "ps": "basil (sabja) seeds",
+   "sw": "none listed",
+   "cl": "Single ingredient: raw basil (sabja) seeds; 28% dietary fibre"
+  },
+  "per100": {
+   "pro": 17.8,
+   "kcal": 426.9,
+   "carb": 64.7,
+   "sug": 2.5,
+   "asug": 0,
+   "fat": 4.5,
+   "sfat": 0.5,
+   "fib": 28.1
+  },
+  "serving_g": 10,
+  "source_label": "pack label (image)",
+  "source_url": "https://m.media-amazon.com/images/I/71eI1mKVsiL._SL1500_.jpg",
+  "front_image": "https://m.media-amazon.com/images/I/61RKJoV511L._SL1500_.jpg",
+  "listings": [
+   {
+    "url": "https://www.amazon.in/Farmley-Eating-Weight-Management-Omega-3/dp/B0DBHYYMCS",
+    "same": true,
+    "why": "Farmley Basil Seeds 300 g, same pack and barcode 8906163832712"
+   },
+   {
+    "url": "https://www.zepto.com/pn/farmley-raw-basil-seeds-rich-in-protein-fiber-diet-sabja-seeds-tukmaria-basil-seeds/pvid/b90d71a6-3a76-4bcd-a5f1-38290e06a2c8",
+    "same": true,
+    "why": "Farmley Raw Basil Seeds, same pack and label"
+   }
+  ],
+  "note": "Per-100g label; the Amazon and Zepto label images are identical. 4p+4c+9f = 370 vs 427 printed; adding fibre at 2 kcal/g gives 427, so carbs appear to exclude fibre. The Zepto listing text has different values (350 kcal, 17.3 g protein); I used the pack image. pr=cook because basil seeds must be soaked."
+ },
+ {
+  "key": "n88",
+  "status": "ok",
+  "same_product": true,
+  "confidence": "high",
+  "product": {
+   "b": "Farmley",
+   "nm": "Watermelon Seeds",
+   "v": null,
+   "c": "Makhana & roasted",
+   "u": "g",
+   "sv": 20,
+   "fl2": "plain",
+   "fm": "bag",
+   "pr": "ready",
+   "tg": [
+    "vegan"
+   ],
+   "ps": "watermelon (magaj) seeds",
+   "sw": "none listed",
+   "cl": "Single ingredient: raw watermelon (magaj) seeds; 32% plant protein"
+  },
+  "per100": {
+   "pro": 32.2,
+   "kcal": 591.2,
+   "carb": 17.1,
+   "sug": 0,
+   "asug": 0,
+   "fat": 41.3,
+   "sfat": 9.8,
+   "fib": 11.4
+  },
+  "serving_g": 20,
+  "source_label": "pack label (image)",
+  "source_url": "https://m.media-amazon.com/images/I/61Ep6oBmHeL._SL1080_.jpg",
+  "front_image": "https://m.media-amazon.com/images/I/71-vt-naccL._SL1500_.jpg",
+  "listings": [
+   {
+    "url": "https://blinkit.com/prn/p/prid/741227",
+    "same": true,
+    "why": "Farmley Watermelon Seeds, same pack"
+   },
+   {
+    "url": "https://www.amazon.in/Farmley-Watermelon-Protein-Potassium-Magnesium/dp/B0G216LFZ3",
+    "same": true,
+    "why": "Farmley Watermelon Seeds 100 g, barcode 8906163834068"
+   },
+   {
+    "url": "https://www.zepto.com/pn/farmley-watermelon-seeds/pvid/4c6408d0-d9e4-4344-ba05-c41f80a0aea3",
+    "same": true,
+    "why": "Same product; Zepto label image identical"
+   }
+  ],
+  "note": "Per-100g label; Amazon and Zepto label images match. Sanity: 569 vs 591 kcal (-4%); fibre explains the gap. Pack images say 100 g net, while the shop card name said 500 g. The 'vegan' tag comes only from the Amazon generic-name field."
+ },
+ {
+  "key": "n90",
+  "status": "ok",
+  "same_product": true,
+  "confidence": "high",
+  "product": {
+   "b": "Happilo",
+   "nm": "Premium Chia Seeds",
+   "v": null,
+   "c": "Makhana & roasted",
+   "u": "g",
+   "sv": 20,
+   "fl2": "plain",
+   "fm": "bag",
+   "pr": "ready",
+   "tg": [],
+   "ps": "chia seeds",
+   "sw": "none listed",
+   "cl": "Single ingredient: chia seeds; high fibre (34 g/100 g); rich in magnesium and phosphorus"
+  },
+  "per100": {
+   "pro": 20.0,
+   "kcal": 521.7,
+   "carb": 40.0,
+   "sug": 1.3,
+   "asug": 0,
+   "fat": 31.3,
+   "sfat": 1.3,
+   "fib": 34.0
+  },
+  "serving_g": 20,
+  "source_label": "pack label (image)",
+  "source_url": "https://m.media-amazon.com/images/I/61uc7SILSwL._SL1500_.jpg",
+  "front_image": "https://cdn.grofers.com/da/cms-assets/cms/product/49f0d48c-b115-4fea-98eb-49263745e139.jpg",
+  "listings": [
+   {
+    "url": "https://blinkit.com/prn/p/prid/671277",
+    "same": true,
+    "why": "Happilo Premium chia seeds 200 g (newer front design)"
+   },
+   {
+    "url": "https://www.amazon.in/Happilo-Premium-Organic-Authentic-Seeds/dp/B07Q7KN5S5",
+    "same": true,
+    "why": "Happilo Premium Raw Chia Seeds 200 g, barcode 8906081122421; out of stock"
+   }
+  ],
+  "note": "Per-100g column, cross-checked against the per-serve (20 g) column. 4p+4c+9f = 521.7, an exact match. Small print but legible. The label comes from the Amazon listing; the Blinkit front has a newer design (Premium 100% Pure Chia Seeds, 20% protein), which fits. pr=cook because chia is usually soaked or mixed. | reviewer: aligned with catalogue conventions {\"pr\": \"ready\"}"
+ },
+ {
+  "key": "n92",
+  "status": "ok",
+  "same_product": true,
+  "confidence": "medium",
+  "product": {
+   "b": "Khari Foods",
+   "nm": "Pumpkin Seeds",
+   "v": null,
+   "c": "Makhana & roasted",
+   "u": "g",
+   "sv": 20,
+   "fl2": "plain",
+   "fm": "bag",
+   "pr": "ready",
+   "tg": [
+    "vegan",
+    "gluten-free"
+   ],
+   "ps": "raw pumpkin seeds (pepitas)",
+   "sw": "none listed",
+   "cl": "Single ingredient: raw pumpkin seeds (pepitas); no preservatives"
+  },
+  "per100": {
+   "pro": 19,
+   "kcal": 446,
+   "carb": 54,
+   "sug": null,
+   "asug": null,
+   "fat": 19,
+   "sfat": 3.7,
+   "fib": 18
+  },
+  "serving_g": 20,
+  "source_label": "pack label (image)",
+  "source_url": "https://m.media-amazon.com/images/I/81o5yJeyRKL._SL1500_.jpg",
+  "front_image": "https://m.media-amazon.com/images/I/71sShz2c74L._SL1500_.jpg",
+  "listings": [
+   {
+    "url": "https://www.amazon.in/Khari-Foods-Immunity-Superfoods-Snacking/dp/B0CSPHDV5B",
+    "same": true,
+    "why": "Khari Foods Pumpkin Seeds 400 g (2 x 200 g of the same item)"
+   }
+  ],
+  "note": "Values as printed in the label column headed 'Per Serve 100g'. The label conflicts with the front of pack, which claims 30 g protein per 100 g. The printed values (446 kcal, 19 g protein, 19 g fat, 54 g carbs, 18 g fibre) look like whole in-shell pumpkin-seed data, not shelled pepitas. Arithmetic passes (463 vs 446). No real serving size is printed; sv 20 is a typical serve. The vegan and gluten-free tags come from the listing text."
+ },
+ {
+  "key": "n93",
+  "status": "ok",
+  "same_product": true,
+  "confidence": "medium",
+  "product": {
+   "b": "Khari Foods",
+   "nm": "Watermelon Seeds",
+   "v": null,
+   "c": "Makhana & roasted",
+   "u": "g",
+   "sv": 20,
+   "fl2": "plain",
+   "fm": "bag",
+   "pr": "ready",
+   "tg": [
+    "gluten-free"
+   ],
+   "ps": "raw watermelon seeds",
+   "sw": "none listed",
+   "cl": "Single ingredient: raw watermelon seeds; no preservatives or artificial flavours"
+  },
+  "per100": {
+   "pro": 32.2,
+   "kcal": 591.2,
+   "carb": 17.1,
+   "sug": 0,
+   "asug": 0,
+   "fat": 41.3,
+   "sfat": 9.8,
+   "fib": 11.4
+  },
+  "serving_g": 20,
+  "source_label": "pack label (image)",
+  "source_url": "https://m.media-amazon.com/images/I/81uQHUggIHL._SL1500_.jpg",
+  "front_image": "https://m.media-amazon.com/images/I/71dLq9K12PL._SL1500_.jpg",
+  "listings": [
+   {
+    "url": "https://www.amazon.in/Khari-Foods-Watermelon-Essential-Minerals/dp/B0H6SVM866",
+    "same": true,
+    "why": "Khari Foods Watermelon Seeds 200 g"
+   }
+  ],
+  "note": "Per-100g column ('Per Serve 100g'); printed serving is 20 g. The table matches the sanity check, but the front claims 28 g protein per 100 g against 32.2 g printed. The table is digit-for-digit identical to Farmley's watermelon-seed label, so it may be copied rather than tested. Confidence is medium for that reason."
+ },
+ {
+  "key": "n97",
+  "status": "ok",
+  "same_product": true,
+  "confidence": "medium",
+  "product": {
+   "b": "Let's Try",
+   "nm": "Masala Peanuts with Rock Salt",
+   "v": "Masala",
+   "c": "Makhana & roasted",
+   "u": "g",
+   "sv": 10,
+   "fl2": "masala",
+   "fm": "bag",
+   "pr": "ready",
+   "tg": [],
+   "ps": "peanuts (85%)",
+   "sw": "none listed",
+   "cl": "Fried in refined groundnut oil; no palm oil; rock salt; high sodium (851 mg/100 g)"
+  },
+  "per100": {
+   "pro": 27.45,
+   "kcal": 625.77,
+   "carb": 20.43,
+   "sug": 6.21,
+   "asug": 0,
+   "fat": 48.25,
+   "sfat": 4.21,
+   "fib": 5.21
+  },
+  "serving_g": 10,
+  "source_label": "pack label (image)",
+  "source_url": "https://cdn.zeptonow.com/production/ik-seo/cms/product_variant/b923e842-ee2a-4ad2-9a9f-b99dbb3a1ee9/Let-s-Try-Masala-Peanuts-with-Rock-Salt.jpg",
+  "front_image": "https://cdn.zeptonow.com/production/ik-seo/cms/product_variant/28ed60e6-9978-48bc-989d-1137f5cad8b1/Let-s-Try-Masala-Peanuts-with-Rock-Salt.jpg",
+  "listings": [
+   {
+    "url": "https://www.zepto.com/pn/lets-try-masala-peanuts-with-rock-salt-100-groundnut-oil-high-protein-no-palm-oil/pvid/3a82ff05-c5e6-4238-b946-b8552c6bd867",
+    "same": true,
+    "why": "Let's Try Masala Peanuts with Rock Salt"
+   }
+  ],
+  "note": "The listing shows two pack versions ('PACK MAY VARY'). The new pack (refined groundnut oil, peanuts 85%) has 27.45 g protein and 625.77 kcal; its sanity check is exact. The old pack (cottonseed oil, peanuts 89%, 153 g) has 18.41 g protein, 612.67 kcal, 25.7 g carbs, 49.55 g fat, 7.1 g sat fat and 790 mg sodium; the Zepto listing text uses these old values. I chose the new pack because the listing title says '100% Groundnut Oil' and 138 g. The 18.41 vs 27.45 protein gap changes price per protein a lot, so a human should confirm which pack ships."
+ }
+]

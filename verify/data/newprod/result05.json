@@ -1,0 +1,447 @@
+[
+ {
+  "key": "n99",
+  "status": "ok",
+  "same_product": true,
+  "confidence": "high",
+  "product": {
+   "b": "MevaBite",
+   "nm": "Jumbo Makhana (Raw)",
+   "v": null,
+   "c": "Makhana & roasted",
+   "u": "g",
+   "sv": 30,
+   "fl2": "nut",
+   "fm": "bag",
+   "pr": "ready",
+   "tg": [
+    "gluten-free"
+   ],
+   "ps": "makhana (fox nuts)",
+   "sw": "none listed",
+   "cl": "Plain raw jumbo makhana (17 mm+), single ingredient; no seasoning or oil"
+  },
+  "per100": {
+   "pro": 9.7,
+   "kcal": 347,
+   "carb": 76.9,
+   "sug": 0.0,
+   "asug": 0,
+   "fat": 0.1,
+   "sfat": 0.0,
+   "fib": 7.6
+  },
+  "serving_g": 30,
+  "source_label": "pack label (image)",
+  "source_url": "https://cdn.grofers.com/da/cms-assets/cms/product/e41856f6-0e41-4d04-b9b6-0aa7e512ecee.jpg",
+  "front_image": "https://cdn.grofers.com/da/cms-assets/cms/product/46046221-064f-4821-b739-9e0f0a200e9a.jpg",
+  "listings": [
+   {
+    "url": "https://blinkit.com/prn/p/prid/803130",
+    "same": true,
+    "why": "MevaBite Jumbo Makhana 150 g, label in this listing's gallery"
+   }
+  ],
+  "note": "Back label from the Blinkit gallery; the table is per 100 g, and the label's printed serving size is 100 g, so sv=100. Blinkit listing text matches. 'Gluten free' is claimed on a gallery infographic. Sanity: 347 vs 347 computed. | reviewer: aligned with catalogue conventions {\"sv\": 30}"
+ },
+ {
+  "key": "n105",
+  "status": "ok",
+  "same_product": true,
+  "confidence": "high",
+  "product": {
+   "b": "Protein Chef",
+   "nm": "Roasted Peanuts",
+   "v": "Pudina",
+   "c": "Makhana & roasted",
+   "u": "g",
+   "sv": 30,
+   "fl2": "peanut",
+   "fm": "bag",
+   "pr": "ready",
+   "tg": [
+    "not fried"
+   ],
+   "ps": "peanuts (92%), peanut protein isolate",
+   "sw": "sugar",
+   "cl": "Peanuts 92%; roasted not fried; no palm oil (rice bran oil); 26 g protein per 90 g pack; added sugar 3.5 g/100 g"
+  },
+  "per100": {
+   "pro": 28.9,
+   "kcal": 617,
+   "carb": 14.6,
+   "sug": 4.1,
+   "asug": 3.5,
+   "fat": 51.9,
+   "sfat": 8.6,
+   "fib": 12.3
+  },
+  "serving_g": 30,
+  "source_label": "pack label (image)",
+  "source_url": "https://cdn.grofers.com/da/cms-assets/cms/product/77675a63-dc47-49de-a48e-651550e1f91d.jpg",
+  "front_image": "https://cdn.grofers.com/da/cms-assets/cms/product/4ee1c111-8415-4e94-8de8-396f001c9c2d.jpg",
+  "listings": [
+   {
+    "url": "https://blinkit.com/prn/p/prid/807896",
+    "same": true,
+    "why": "Protein Chef Pudina Roasted Peanuts 90 g"
+   }
+  ],
+  "note": "Per-100 g column of the Blinkit gallery label image. The ingredients image lists dried pudina powder, so the table is for this flavour. 28.9 x 0.9 = 26 g matches the '26 g protein per pack' claim. Sanity: 641 computed vs 617 printed (+4%)."
+ },
+ {
+  "key": "n107",
+  "status": "ok",
+  "same_product": true,
+  "confidence": "high",
+  "product": {
+   "b": "Sattviko",
+   "nm": "High Protein Power Fries",
+   "v": "Butter Garlic",
+   "c": "Chips & puffs",
+   "u": "g",
+   "sv": 40,
+   "fl2": "masala",
+   "fm": "bag",
+   "pr": "ready",
+   "tg": [
+    "whey",
+    "not fried"
+   ],
+   "ps": "pea protein isolate, whey protein, chickpea, corn, makhana",
+   "sw": "sugar, maltodextrin",
+   "cl": "Baked not fried; corn-chickpea base with makhana; 10 g protein per 40 g pack; no added colours or preservatives"
+  },
+  "per100": {
+   "pro": 25.0,
+   "kcal": 492,
+   "carb": 49.3,
+   "sug": 3.8,
+   "asug": 2.3,
+   "fat": 21.7,
+   "sfat": 5.2,
+   "fib": 5.0
+  },
+  "serving_g": 40,
+  "source_label": "pack label (image)",
+  "source_url": "https://cdn.grofers.com/da/cms-assets/cms/product/dd406658-34ea-411e-bfb5-d926e61cf6e2.jpg",
+  "front_image": "https://cdn.grofers.com/da/cms-assets/cms/product/49b58e67-2c55-458f-88f8-b428a407bf2c.jpg",
+  "listings": [
+   {
+    "url": "https://blinkit.com/prn/p/prid/1448085",
+    "same": true,
+    "why": "Sattviko Power Fries Butter Garlic 40 g (currently out of stock)"
+   }
+  ],
+  "note": "Per-100 g column. The full back-of-pack image in the same gallery names 'Power Fries Butter Garlic' and shows the same table. Makhana is only the 7th ingredient, so I put it under Chips & puffs, not Makhana. Sanity: 492.5 computed vs 492 printed."
+ },
+ {
+  "key": "n110",
+  "status": "ok",
+  "same_product": true,
+  "confidence": "high",
+  "product": {
+   "b": "Artinci",
+   "nm": "Seeds & Nuts Protein Laddu",
+   "v": null,
+   "c": "Ice cream & desserts",
+   "u": "g",
+   "sv": 32,
+   "fl2": "nut",
+   "fm": "box",
+   "pr": "ready",
+   "tg": [
+    "sugar-free",
+    "no added sugar",
+    "keto"
+   ],
+   "ps": "almond, seed flours (sunflower, melon, flax, pumpkin), groundnut, wheat protein, soy flour",
+   "sw": "erythritol, FOS, stevia",
+   "cl": "Sugar-free laddu with ghee; 5.5 g protein and 7 g fibre per 32 g laddu; contains wheat; 6 laddus per box"
+  },
+  "per100": {
+   "pro": 17.19,
+   "kcal": 486.6,
+   "carb": 42.19,
+   "sug": 5.31,
+   "asug": 0.0,
+   "fat": 38.13,
+   "sfat": 17.5,
+   "fib": 21.88
+  },
+  "serving_g": 32,
+  "source_label": "pack label (image)",
+  "source_url": "https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1784107555917-546.jpg",
+  "front_image": "https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1776238823132-898.jpg",
+  "listings": [
+   {
+    "url": "https://blinkit.com/prn/p/prid/597486",
+    "same": true,
+    "why": "Artinci Sugar Free Seeds & Nuts Protein Laddu 190 g (out of stock)"
+   }
+  ],
+  "note": "The label is per 32 g serving only; I divided by 0.32. Blinkit text gives the same numbers. Sanity with total carbs is 19% over printed kcal, but it fits exactly with net carbs (6.4 g/serve): fibre 7 g plus erythritol explain the gap. POSSIBLE DUPLICATE of catalogue a1098 (Artinci Sugar-Free Protein Laddu, brand site): same ingredients. a1098 has 35 g serve and a 'whey' tag; there is no whey in these ingredients."
+ },
+ {
+  "key": "n112",
+  "status": "ok",
+  "same_product": true,
+  "confidence": "medium",
+  "product": {
+   "b": "SFT",
+   "nm": "Premium 7-in-1 Seeds Mix",
+   "v": null,
+   "c": "Makhana & roasted",
+   "u": "g",
+   "sv": 28,
+   "fl2": "nut",
+   "fm": "bag",
+   "pr": "ready",
+   "tg": [],
+   "ps": "sunflower, pumpkin, watermelon seeds, flax, soy nut, sesame, chia",
+   "sw": "none listed",
+   "cl": "7-seed blend: seeds 48.9%, flax 16%, soy nut 15%, sesame 10%, chia 10%; natural flavouring"
+  },
+  "per100": {
+   "pro": 32.7,
+   "kcal": 556,
+   "carb": 17,
+   "sug": 1.8,
+   "asug": 0,
+   "fat": 43,
+   "sfat": 7.1,
+   "fib": 14.8
+  },
+  "serving_g": 28,
+  "source_label": "pack label (image)",
+  "source_url": "https://m.media-amazon.com/images/I/71fuVnLxIgL._SL1500_.jpg",
+  "front_image": "https://m.media-amazon.com/images/I/71GZP7fRymL._SL1500_.jpg",
+  "listings": [
+   {
+    "url": "https://www.amazon.in/SFT-Shelled-Chilgoza-Whole-Quality/dp/B078LQ4BWQ",
+    "same": true,
+    "why": "SFT Premium 7 in 1 Seeds Mix 200 g; label ingredients match the 7 seeds"
+   }
+  ],
+  "note": "Values from the per-100 g footnote on the Amazon label image (per 28 g serve: 9.0 g protein, consistent). Sanity: 586 computed vs 556 printed (+5%). Medium because: (1) the Amazon title claims '24g protein & 16g fibre', which does not match 32.7 g/14.8 g on the label; (2) name_seen is a 500 g 'Protein Rich Seeds Mix', but the only listing is the 200 g 7-in-1 mix on a reused ASIN (URL slug and generic name say Chilgoza). Confirm the 500 g item is the same blend."
+ },
+ {
+  "key": "n113",
+  "status": "ok",
+  "same_product": true,
+  "confidence": "medium",
+  "product": {
+   "b": "Tata Sampann",
+   "nm": "Protein 7-in-1 Seed & Nut Mix",
+   "v": null,
+   "c": "Makhana & roasted",
+   "u": "g",
+   "sv": 25,
+   "fl2": "nut",
+   "fm": "bag",
+   "pr": "ready",
+   "tg": [
+    "not fried"
+   ],
+   "ps": "pumpkin, watermelon, sunflower, flax, sesame, chia seeds, soya nuts",
+   "sw": "none listed",
+   "cl": "Roasted seeds 89% (pumpkin 20%, watermelon 19%, sunflower 18%, flax 13%, sesame 10%, chia 9%) + roasted salted soya nuts 10%"
+  },
+  "per100": {
+   "pro": 27.4,
+   "kcal": 536,
+   "carb": 32.1,
+   "sug": null,
+   "asug": null,
+   "fat": 34.5,
+   "sfat": 5.8,
+   "fib": 13.3
+  },
+  "serving_g": 25,
+  "source_label": "shop listing text",
+  "source_url": "https://blinkit.com/prn/p/prid/532961",
+  "front_image": "https://cdn.grofers.com/da/cms-assets/cms/product_videos_thumbnails/0bc9c61b-56a5-4467-9609-aeecf4b81a6f.jpg",
+  "listings": [
+   {
+    "url": "https://blinkit.com/prn/p/prid/532961",
+    "same": true,
+    "why": "Tata Sampann Protein 7-in-1 Seed & Nut Mix 200 g"
+   }
+  ],
+  "note": "No nutrition image in the Blinkit gallery or the batch (only marketing and address images). Values come from the Blinkit 'Nutrition Information' text (per 100 g, serve 25 g); FatSecret and Swiggy give the same 536 kcal / 27.4 g. The text is garbled for sugars ('Total Sugars: 19, Added Sugars: 9' with no units; the ingredients have no sugar), so sug and asug are null. Sanity: 548 computed vs 536 (+2%). Check against a pack photo if possible."
+ },
+ {
+  "key": "n114",
+  "status": "ok",
+  "same_product": true,
+  "confidence": "high",
+  "product": {
+   "b": "True Elements",
+   "nm": "Flax Raw Seeds",
+   "v": null,
+   "c": "Makhana & roasted",
+   "u": "g",
+   "sv": 28,
+   "fl2": "nut",
+   "fm": "bag",
+   "pr": "ready",
+   "tg": [],
+   "ps": "flax seeds",
+   "sw": "none listed",
+   "cl": "Single ingredient: raw flax seeds; high in fibre (23.9 g/100 g); no added preservatives"
+  },
+  "per100": {
+   "pro": 22.2,
+   "kcal": 533,
+   "carb": 27.9,
+   "sug": 1.5,
+   "asug": 0,
+   "fat": 42.3,
+   "sfat": 13.6,
+   "fib": 23.9
+  },
+  "serving_g": 28,
+  "source_label": "pack label (image)",
+  "source_url": "https://m.media-amazon.com/images/I/81EjLlF6UlL._SL1500_.jpg",
+  "front_image": "https://m.media-amazon.com/images/I/61ncmjQk0cL._SL1080_.jpg",
+  "listings": [
+   {
+    "url": "https://www.amazon.in/True-Elements-Flax-Seeds-250gm/dp/B06XW7BSFV",
+    "same": true,
+    "why": "True Elements Flax Seeds 250 g"
+   }
+  ],
+  "note": "Per-100 g footnote on the back-of-pack image (per 28 g serve: 6.2 g protein, matching the front claim). Sanity: 581 computed vs 533 (+9%); fibre is inside carbs. Saturated fat 13.6 g is high for flax, but it is printed as shown and the fat split adds up (13.6+18.1+10.6=42.3)."
+ },
+ {
+  "key": "n115",
+  "status": "ok",
+  "same_product": true,
+  "confidence": "low",
+  "product": {
+   "b": "Unifit",
+   "nm": "Roasted Pumpkin Seeds",
+   "v": "Peri Peri",
+   "c": "Makhana & roasted",
+   "u": "g",
+   "sv": 30,
+   "fl2": "masala",
+   "fm": "bag",
+   "pr": "ready",
+   "tg": [
+    "not fried"
+   ],
+   "ps": "pumpkin seeds",
+   "sw": "sugar",
+   "cl": "Roasted pumpkin seeds with peri peri spice mix (garlic, onion, pepper, chilli, oregano); 0 g trans fat"
+  },
+  "per100": {
+   "pro": 18.33,
+   "kcal": 533.7,
+   "carb": 28.67,
+   "sug": 4.67,
+   "asug": 0,
+   "fat": 37.33,
+   "sfat": 11.67,
+   "fib": 3.67
+  },
+  "serving_g": 30,
+  "source_label": "pack label (image)",
+  "source_url": "https://m.media-amazon.com/images/I/613shj0V1iL._SL1500_.jpg",
+  "front_image": "https://m.media-amazon.com/images/I/61Itc8C+aOL._SL1500_.jpg",
+  "listings": [
+   {
+    "url": "https://www.amazon.in/Pumpkin-Premium-Antioxidants-Guilt-Free-Munching/dp/B0G2C8MQ1F",
+    "same": true,
+    "why": "Unifit Peri Peri Roasted Pumpkin Seeds (30 g pack; name_seen says 40 g)"
+   }
+  ],
+  "note": "LABEL INCONSISTENT. The table is headed 'Per 100g', but its values (160.1 kcal, 5.5 g protein, 11.2 g fat) can only be per 30 g serve: %RDA energy 8.1% = 162 kcal, and 11.2 g fat cannot be 100 g of seeds. I treated the values as per 30 g and multiplied by 100/30. Protein 18.3 g/100 g is low for pumpkin seeds (~30 g). The ingredient list omits the pumpkin seeds themselves and lists sugar while added sugar is printed as 0. Read as printed, it would be 5.5 g protein/100 g (not_protein). Needs a human check or a better source."
+ },
+ {
+  "key": "n118",
+  "status": "ok",
+  "same_product": true,
+  "confidence": "high",
+  "product": {
+   "b": "Prasuma",
+   "nm": "Chicken Cheese & Chilli Sausage",
+   "v": null,
+   "c": "Meat snacks",
+   "u": "g",
+   "sv": 70,
+   "fl2": "masala",
+   "fm": "bag",
+   "pr": "cook",
+   "tg": [],
+   "ps": "chicken (60%), cheese (9%), textured & isolated soy protein",
+   "sw": "none listed",
+   "cl": "Frozen chicken sausage with cheese & green chilli; keep at -18 C; pan fry 2-3 min; 36 g protein per 250 g pack"
+  },
+  "per100": {
+   "pro": 14.4,
+   "kcal": 196.5,
+   "carb": 7.8,
+   "sug": 0.8,
+   "asug": 0,
+   "fat": 12.0,
+   "sfat": 1.9,
+   "fib": null
+  },
+  "serving_g": 70,
+  "source_label": "pack label (image)",
+  "source_url": "https://m.media-amazon.com/images/I/61L9q9i+jML._SL1000_.jpg",
+  "front_image": "https://m.media-amazon.com/images/I/613yYUws9EL._SL1000_.jpg",
+  "listings": [
+   {
+    "url": "https://www.amazon.in/Prasuma-Chicken-Cheese-Chilli-Sausage/dp/B0BQYYWZN8",
+    "same": true,
+    "why": "Prasuma Chicken Cheese & Chilli Sausage 250 g (out of stock)"
+   }
+  ],
+  "note": "Per-100 g column; the same table is on the back-of-pack image. Sanity: 196.8 computed vs 196.5. Fibre not printed. Frozen ready-to-cook, so pr=cook; 'Soya & ready-to-cook' is an alternative category. Contains cheese (milk); I did not add a whey tag."
+ },
+ {
+  "key": "n119",
+  "status": "not_protein",
+  "same_product": true,
+  "confidence": "high",
+  "product": {
+   "b": "Amul",
+   "nm": "Calci+ Milk",
+   "v": null,
+   "c": "Milk, lassi & curd",
+   "u": "ml",
+   "sv": 250,
+   "fl2": "plain",
+   "fm": "carton",
+   "pr": "ready",
+   "tg": [],
+   "ps": "double toned milk, milk solids",
+   "sw": "none listed",
+   "cl": "UHT double toned milk, fat 1.5% min, SNF 12% min; 11.2 g protein and 520 mg calcium per 250 ml"
+  },
+  "per100": {
+   "pro": 4.48,
+   "kcal": 58,
+   "carb": 6.48,
+   "sug": 6.48,
+   "asug": 0,
+   "fat": 1.48,
+   "sfat": 1.0,
+   "fib": null
+  },
+  "serving_g": 250,
+  "source_label": "pack label (image)",
+  "source_url": "https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778241971296-39.jpg",
+  "front_image": "https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778241971296-34.jpg",
+  "listings": [
+   {
+    "url": "https://blinkit.com/prn/p/prid/547189",
+    "same": true,
+    "why": "Amul Calci+ Milk 250 ml tetra"
+   }
+  ],
+  "note": "The label is per 250 ml pack only; I divided by 2.5. Protein 4.48 g/100 ml is under the 5 g cut-off, hence not_protein, even though the shop card says 'High Protein'. Amul's shop page also says 11.25 g/250 ml. Sanity: 57.2 computed vs 58."
+ }
+]
