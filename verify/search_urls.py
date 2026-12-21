@@ -49,6 +49,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('queries'); ap.add_argument('--sites', default='zepto,blinkit,amazon,flipkart'); ap.add_argument('--out', default='hits'); ap.add_argument('--profile', default=PROFILE)
     ap.add_argument('--gap', type=float, default=1.5, help='minimum seconds between searches (random up to 2x)')
+    ap.add_argument('--scroll', type=int, default=1, help='scroll steps per results page (brand searches need more)')
+    ap.add_argument('--max-cards', type=int, default=24)
     a = ap.parse_args()
     qs = json.load(open(a.queries))
     os.makedirs(OUTDIR, exist_ok=True)
@@ -87,12 +89,19 @@ def main():
                         if any(b.lower() in head.lower() for b in BLOCK):
                             print(f'  {s}: still blocked, stopping this site', flush=True); blocked.add(s); continue
                     strikes[s] = 0
-                    cards = pg.evaluate(JS, s)
+                    cards, seenh = [], set()
+                    for _ in range(a.scroll):  # lists load more as you scroll and may drop earlier cards: merge
+                        for c in pg.evaluate(JS, s):
+                            if c['href'] not in seenh:
+                                seenh.add(c['href']); cards.append(c)
+                        if a.scroll == 1:
+                            break
+                        pg.mouse.wheel(0, 2200); pg.wait_for_timeout(900)
                 except Exception as e:
                     print(f'  {s} "{q["q"]}": {type(e).__name__}'); cards = None
                 if cards is not None:
                     with open(path, 'a') as fh:
-                        fh.write(json.dumps({'key': q['key'], 'q': q['q'], 'site': s, 'cards': cards[:24]}, ensure_ascii=False) + '\n')
+                        fh.write(json.dumps({'key': q['key'], 'q': q['q'], 'site': s, 'cards': cards[:a.max_cards]}, ensure_ascii=False) + '\n')
                 time.sleep(random.uniform(a.gap, 2 * a.gap))
             if i % 10 == 0:
                 print(f'{i}/{len(qs)} queries done', flush=True)

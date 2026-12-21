@@ -156,10 +156,9 @@ SYN = {'chilli': 'chili', 'berries': 'berry', 'strawberries': 'strawberry', 'blu
 def flavour_conflict(ours, live):
     a = {SYN.get(w, w) for w in lib.norm(ours).split()}
     b = {SYN.get(w, w) for w in lib.norm(live).split()}
-    if 'choco' in a: a.add('chocolate')
-    if 'chocolate' in a: a.add('choco')
-    if 'choco' in b: b.add('chocolate')
-    if 'chocolate' in b: b.add('choco')
+    for s_ in (a, b):  # choco / chocolate / cocoa name one flavour
+        if s_ & {'choco', 'chocolate', 'cocoa'}:
+            s_ |= {'choco', 'chocolate', 'cocoa'}
     extra = sorted((b & FLAV) - a)
     missing = sorted((a & FLAV) - b)
     return extra, missing

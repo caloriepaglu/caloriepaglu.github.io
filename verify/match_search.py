@@ -73,7 +73,13 @@ def best_cards(rows, target, brand, variant=None, name=None, cover=0.85, drop=()
             if not brand_ok(brand, nm):
                 continue
             sc = fuzz.token_set_ratio(lib.norm(target), lib.norm(nm))
-            extra, missing = flavour_conflict(target, nm)
+            # flavour words only from the product-name part of the title: shop titles append claims
+            # like "| With Dark Chocolate | Sweetened with Stevia" that are not the flavour
+            head = re.split(r'\||\(|,', nm)[0]
+            if len(head.split()) < 4:
+                head = nm.split('|')[0]
+            extra, _ = flavour_conflict(target, head)
+            _, missing = flavour_conflict(target, nm)
             if sc < 85 or extra or missing:
                 continue
             if vw and not vw <= set(lib.norm(nm).split()):  # every flavour word must be on the card
