@@ -14,6 +14,7 @@ verify/data/links/*
 !verify/data/links/result*.json
 !verify/data/fill/accepted.json
 !verify/data/fill/price_ok.json
+!verify/data/fill/tag_ok.json
 !verify/data/newprod/
 verify/data/newprod/*
 !verify/data/newprod/result*.json

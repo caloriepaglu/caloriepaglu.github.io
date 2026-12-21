@@ -41,12 +41,14 @@ JS = r"""(site) => {
   }
   return out;
 }"""
-BLOCK = ('Access Denied', 'are you a robot', 'captcha', 'unusual traffic', 'Request blocked')
+BLOCK = ('Access Denied', 'are you a robot', 'captcha', 'unusual traffic', 'Request blocked',
+         'HTTP ERROR 429', 'Too Many Requests', 'This page isn’t working', "This page isn't working")
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('queries'); ap.add_argument('--sites', default='zepto,blinkit,amazon,flipkart'); ap.add_argument('--out', default='hits'); ap.add_argument('--profile', default=PROFILE)
+    ap.add_argument('--gap', type=float, default=1.5, help='minimum seconds between searches (random up to 2x)')
     a = ap.parse_args()
     qs = json.load(open(a.queries))
     os.makedirs(OUTDIR, exist_ok=True)
@@ -60,7 +62,7 @@ def main():
     pw = sync_playwright().start()
     ctx = pw.chromium.launch_persistent_context(a.profile, channel='chrome', headless=False, viewport={'width': 1366, 'height': 900}, locale='en-IN')
     pg = ctx.new_page()
-    blocked = set()
+    blocked, strikes = set(), {}
     try:
         for i, q in enumerate(qs, 1):
             for s in sites:
@@ -75,14 +77,23 @@ def main():
                     pg.mouse.wheel(0, 1800); pg.wait_for_timeout(500)
                     head = pg.evaluate("() => document.body ? document.body.innerText.slice(0, 600) : ''")
                     if any(b.lower() in head.lower() for b in BLOCK):
-                        print(f'  {s}: block page, skipping this site for the rest of the run'); blocked.add(s); continue
+                        # a rate-limit or block page is not "no results": wait once, then give up on this site
+                        if strikes.get(s):
+                            print(f'  {s}: block page again, stopping this site for the rest of the run', flush=True); blocked.add(s); continue
+                        strikes[s] = 1
+                        print(f'  {s}: block page, waiting 3 min before one retry', flush=True); time.sleep(180)
+                        pg.goto(SITES[s].format(q=quote_plus(q['q'])), wait_until='domcontentloaded', timeout=45000); pg.wait_for_timeout(4000)
+                        head = pg.evaluate("() => document.body ? document.body.innerText.slice(0, 600) : ''")
+                        if any(b.lower() in head.lower() for b in BLOCK):
+                            print(f'  {s}: still blocked, stopping this site', flush=True); blocked.add(s); continue
+                    strikes[s] = 0
                     cards = pg.evaluate(JS, s)
                 except Exception as e:
                     print(f'  {s} "{q["q"]}": {type(e).__name__}'); cards = None
                 if cards is not None:
                     with open(path, 'a') as fh:
                         fh.write(json.dumps({'key': q['key'], 'q': q['q'], 'site': s, 'cards': cards[:24]}, ensure_ascii=False) + '\n')
-                time.sleep(random.uniform(1.5, 3))
+                time.sleep(random.uniform(a.gap, 2 * a.gap))
             if i % 10 == 0:
                 print(f'{i}/{len(qs)} queries done', flush=True)
     finally:
