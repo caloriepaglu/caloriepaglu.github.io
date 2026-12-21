@@ -1586,3 +1586,16 @@ date,id,brand,name,field,problem,ours,found,source,likely_cause,action
 2026-12-21,b41,Nuvie,Protein Chocolate Bar,offs,Instamart ₹74.9 50.0,removed,https://quickcommercedata.com/products/swiggy-instamart--nuvie--protein-chocolate-bar-peanut-caramel--9VGQO4WM5T,"price came from a price-tracker site, not a shop; cannot be re-verified"
 2026-12-21,b54,Nuvie,20g Protein Milkshake,offs,Blinkit ₹108.2 250.0,removed,https://quickcommercedata.com/products/blinkit--nuvie--chocolate-protein-milkshake--628798,"price came from a price-tracker site, not a shop; cannot be re-verified"
 2026-12-21,b55,Nuvie,20g Protein Milkshake,offs,Instamart ₹108.2 250.0,removed,https://quickcommercedata.com/products/swiggy-instamart--nuvie--vanilla-20gm-protein-milkshake-lactose-free--H56P2PNSZZ,"price came from a price-tracker site, not a shop; cannot be re-verified"
+2026-12-21,a473,Yoga Bar,Power Up Choco Peanut Butter Bar 20 g Protein - 350 g,offs+,,Amazon ₹799.0 for 700.0g,https://www.amazon.in/dp/B0DWXTGF8R,price added: link had no captured price
+2026-12-21,a703,Taali,Protein Puffs - Pudina Punch,offs+,,Amazon ₹60.0 for 60.0g,https://www.amazon.in/dp/B0FM42JRLT,price added: link had no captured price
+2026-12-21,a719,Troovy,High Protein Mix Veggie Chips,offs+,,Amazon ₹189.0 for 210.0g,https://www.amazon.in/dp/B0F94C5Y5F,price added: link had no captured price
+2026-12-21,a719,Troovy,High Protein Mix Veggie Chips,offs+,,Flipkart ₹208.0 for 280.0g,https://www.flipkart.com/troovy-high-protein-mix-veggie-chips/p/itm43cf978ce604b?pid=CHPHMD3MGZG2QEQH,price added: link had no captured price
+2026-12-21,a720,Troovy,High Protein Moong Dal Chips,offs+,,Flipkart ₹197.0 for 280.0g,https://www.flipkart.com/troovy-high-protein-moong-dal-chips/p/itm7010628d5d039?pid=CHPHMD3SEYU5XYCD,price added: link had no captured price
+2026-12-21,a1032,Milky Mist,Mist Skyr,offs+,,Blinkit ₹65.0 for 100.0g,https://blinkit.com/prn/p/prid/524384,price added: link had no captured price
+2026-12-21,a1114,FitFeast,Protein Dessert Bar,offs+,,HealthKart ₹589.0 for 270.0g,https://www.healthkart.com/sv/fitfeast-protein-dessert-bar/SP-143455?navKey=VRNT-291657,price added: link had no captured price
+2026-12-21,a1114,FitFeast,Protein Dessert Bar,offs+,,Flipkart ₹551.0 for 300.0g,https://www.flipkart.com/fitfeast-mocha-boost-protein-dessert-bar-bars/p/itm16829ddb9a3f1?pid=PSLH9V6ZEDVVGSV9,price added: link had no captured price
+2026-12-21,a1379,WellMonk,High Protein Chocolate Oats,offs+,,Amazon ₹750.0 for 1000.0g,https://www.amazon.in/dp/B0DS6GXCD8,price added: link had no captured price
+2026-12-21,a1379,WellMonk,High Protein Chocolate Oats,offs+,,Flipkart ₹689.0 for 1000.0g,https://www.flipkart.com/wellmonk-high-protein-chocolate-oats-1kg-jar/p/itm3d247432dd0f4?pid=CAFHBK39UWFXZZ8H,price added: link had no captured price
+2026-12-21,a1500,Prolicious,Durum Wheat Pasta High Protein High Fiber No Maida,offs+,,Amazon ₹588.0 for 1000.0g,https://www.amazon.in/dp/B0F3NK1TY5,price added: link had no captured price
+2026-12-21,a1501,Prolicious,Durum Wheat Pasta High Protein High Fiber No Maida,offs+,,Amazon ₹225.0 for 400.0g,https://www.amazon.in/dp/B0CRF46R9J,price added: link had no captured price
+2026-12-21,b80,Protein Chef,Gluten Free Cashew Millet Cookies,offs+,,Blinkit ₹99.0 for 75.0g,https://blinkit.com/prn/p/prid/561628,price added: link had no captured price

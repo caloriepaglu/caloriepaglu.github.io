@@ -113,6 +113,17 @@ def page_net_qty(r):
         m = re.search(r'(\d+(?:\.\d+)?\s*(?:kg|g|ml|l)\b)', t, re.I)
         if m and not re.search(r'count|piece|unit', t, re.I):
             return m.group(1)
+    if 'blinkit.com' in (r.get('url') or '') and r.get('variant'):  # Blinkit: the pack size is the line right under the title
+        ls = [l.strip() for l in (r.get('text_head') or '').split('\n')]
+        SZ = r'(\d+\s*x\s*)?\d+(\.\d+)?\s*(g|kg|ml|l)'
+        if r.get('price') is not None:  # 'Select Unit' pages: the chosen unit is the size line right above '₹<price>' + 'MRP ₹..'
+            pr = '₹' + ('%g' % r['price'])
+            for i in range(len(ls) - 2):
+                if re.fullmatch(SZ, ls[i], re.I) and ls[i + 1] == pr and ls[i + 2].startswith('MRP'):
+                    return ls[i]
+        for i, l in enumerate(ls[:-1]):
+            if l == r['variant'].strip() and re.fullmatch(r'(\d+\s*x\s*)?\d+(\.\d+)?\s*(g|kg|ml|l)', ls[i + 1], re.I):
+                return ls[i + 1]
     m = NETQ.search((r.get('text_head') or '')[:3500])
     return m.group(1) if m else ''
 

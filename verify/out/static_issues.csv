@@ -23,6 +23,7 @@ a72,Chase Protein,Millionaire Brownie 20g Protein Bars,N6_claim,warn,pro,name cl
 a108,eatyumm,Dry Fruits & Seeds Laddu Protein Bars,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a109,Endura,Protein Bar,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a110,Endura,Protein Bar,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
+a113,FitFeast,Protein Dessert Bar,L2_shared_url,info,offs,HealthKart URL also used by ['a1114'],one listing reused for several variants (check flavour/size)
 a116,Fitsport Nutrition,"20g Protein Bar - Energy Booster, No Preservatives",M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a117,Fitsport Nutrition,"Happy Sport Protein Bar - Energy Booster, No Preservatives",M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a118,Flat Tummies,Protein Bars - Cocoa,P3_size_vs_url,warn,offs,BigBasket: stored size 210 but URL says [35.0],pack size mismatch (multipack vs single)
@@ -349,6 +350,7 @@ a1111,Eat Better Co,Orange Cranberry - Protein Laddoos (10g protein per 40 g pac
 a1111,Eat Better Co,Orange Cranberry - Protein Laddoos (10g protein per 40 g pack),L1_flavour_vs_url,warn,offs,Brand site URL mentions ['peanut'] not in product name,link points at another flavour/variant
 a1111,Eat Better Co,Orange Cranberry - Protein Laddoos (10g protein per 40 g pack),L1_flavour_vs_url,warn,offs,Brand site URL mentions ['peanut'] not in product name,link points at another flavour/variant
 a1111,Eat Better Co,Orange Cranberry - Protein Laddoos (10g protein per 40 g pack),L1_flavour_vs_url,warn,w,Brand site URL mentions ['peanut'] not in product name,link points at another flavour/variant
+a1114,FitFeast,Protein Dessert Bar,L2_shared_url,info,offs,HealthKart URL also used by ['a113'],one listing reused for several variants (check flavour/size)
 a1118,Progen Weight Management,Pudding (instant pudding mix) - 15 g protein per meal,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a1119,Progen Weight Management,Pudding (instant pudding mix) - 15 g protein per meal,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a1120,Progen Weight Management,Pudding (instant pudding mix) - 15 g protein per meal,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added

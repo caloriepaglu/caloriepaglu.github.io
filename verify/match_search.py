@@ -25,14 +25,48 @@ def card_name(t):
     return ' '.join(NOISE.sub(' ', t).split())[:220]
 
 
+PREFIX = re.compile(r"^(amazon'?s choice|best ?seller|currently unavailable|limited time deal|top rated|hot deal|new launch|\s)+", re.I)
+PG = re.compile(r'(\d+(?:\.\d+)?)\s*g(?:m|ms)?\s*(?:of\s*)?protein', re.I)
+STOPN = {'and', 'with', 'of', 'the', 'n', 'in', 'high', 'rich', 'pack', 'g', 'gm'}
+
+
 def brand_ok(brand, text):
+    """the brand must open the card title (shop titles start with the brand)"""
     b = lib.norm(re.sub(r'\(.*?\)', '', brand)).replace(' ', '')
-    t = lib.norm(text).replace(' ', '')
-    return b[:6] in t if len(b) >= 4 else lib.norm(brand) in lib.norm(text).split()
+    head = ''.join(lib.norm(PREFIX.sub('', text)).split()[:4])
+    return b in head or (len(b) > 8 and b[:8] in head)
 
 
-def best_cards(rows, target, brand):
+MARKET = {'no', 'zero', 'truly', 'natural', 'premium', 'healthy', 'protein', 'bar', 'bars', 'grams', 'blend',
+          'sweetened', 'raw', 'cold', 'pressed', 'fiber', 'fibre', 'millets', 'omega', 'a', 'whey', 'date'}
+
+
+def short_name(q):
+    """a shop listing name minus its marketing tail: text before the first , | or ' - ', no brackets"""
+    q = re.split(r',|\||\s[-–]\s', re.sub(r'\(.*?\)', '', q))[0]
+    return q
+
+
+def name_ok(name, card, cover=0.85, drop=()):
+    """most of our product-name words are on the card, and protein grams in both names agree"""
+    nw = {w for w in lib.norm(re.sub(r'\(.*?\)', '', name)).split() if w not in STOPN and w not in drop and not w.isdigit()}
+    cw = set(lib.norm(card).split())
+    cw |= {w.rstrip('s') for w in cw}
+    flat = ''.join(lib.norm(card).split())
+    hit = {w for w in nw if w in cw or w.rstrip('s') in cw or (len(w) >= 4 and w in flat)}
+    if nw and len(hit) / len(nw) < cover:
+        return False
+    a, b = {float(x) for x in PG.findall(name)}, {float(x) for x in PG.findall(card)}
+    return not (a and b and not a & b)
+
+
+STOPV = {'and', 'with', 'flavour', 'flavor', 'flavoured', 'the', 'of', 'n', 'in'}
+
+
+def best_cards(rows, target, brand, variant=None, name=None, cover=0.85, drop=()):
     out = {}
+    vw = {w for w in lib.norm(variant or '').split() if w not in STOPV and not w.isdigit()}
+    name = name or target
     for r in rows:
         for c in r['cards']:
             nm = card_name(c['text'])
@@ -41,6 +75,10 @@ def best_cards(rows, target, brand):
             sc = fuzz.token_set_ratio(lib.norm(target), lib.norm(nm))
             extra, missing = flavour_conflict(target, nm)
             if sc < 85 or extra or missing:
+                continue
+            if vw and not vw <= set(lib.norm(nm).split()):  # every flavour word must be on the card
+                continue
+            if not name_ok(name, nm, cover, drop) or re.search(r'assorted|variety|combo|mixed pack|pack of \d+ flavours', nm, re.I):
                 continue
             k = r['site']
             if k not in out or sc > out[k]['score']:
@@ -68,7 +106,7 @@ def catalog():
         if not x or x.get('c10'):
             continue
         target = f"{x['nm']} {x.get('v') or ''}"
-        hits = best_cards(rs, target, x['b'])
+        hits = best_cards(rs, target, x['b'], x.get('v'), x['nm'])
         if hits:
             n += 1
             res.append({'id': pid, 'urls': [{'platform': PLAT[h['site']], 'url': h['url'], 'why': f"search card '{h['card'][:90]}' score {h['score']:.0f}"} for h in hits]})
@@ -83,7 +121,8 @@ def new():
     urls, matches = [], {}
     for k, rs in rows.items():
         q = Q[k]
-        hits = best_cards(rs, q['q'], q['brand'])
+        sn = short_name(q['q'])  # new-product queries carry long marketing tails; identity is checked again by label reading
+        hits = best_cards(rs, sn, q['brand'], name=sn, cover=0.8, drop=MARKET)
         if hits:
             matches[k] = hits
             for h in hits:

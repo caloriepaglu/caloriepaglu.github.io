@@ -90,6 +90,7 @@ async () => {
                        '#corePrice_desktop .a-price:not(.a-text-price) .a-offscreen']);
     out.mrp = first(['#corePriceDisplay_desktop_feature_div .basisPrice .a-offscreen', '#apex_desktop .basisPrice .a-offscreen',
                      '#corePrice_feature_div .a-text-price .a-offscreen', '#corePrice_desktop .a-text-price .a-offscreen']);
+    if (out.mrp != null && out.price != null && out.mrp < out.price) out.mrp = null;  // a per-unit M.R.P., not the pack's
     const av = ((q('#availability') || {}).textContent || '').trim();
     out.stock_text = av.slice(0, 80);
     out.in_stock = out.price != null && !/unavailable|out of stock/i.test(av) && !q('#outOfStock');
