@@ -719,6 +719,8 @@ function parseQuery(q) {
       terms.set('#' + c.key, 1);
       const g = SYN.find(x => x.k === c.key); g.rel.forEach(rk => terms.set('#' + rk, .55));
       if (FLAVK.has(c.key)) c.lit.forEach(t => terms.set(t, 1.6));
+      // products named with the exact words typed rank above synonyms ("skyr" before curd and lassi)
+      else c.boost = c.lit;
     } else {
       terms.set(c.tok, 1);
       if (c.tok.length >= 4 && !VOCAB.has(c.tok)) { const mx = c.tok.length >= 7 ? 2 : 1; for (const v of VOCAB) if (v[0] === c.tok[0] && lev(c.tok, v, mx) <= mx) terms.set(v, .8); }
@@ -737,6 +739,7 @@ function scoreProduct(r, Q) {
       if (iw) best = Math.max(best, iw * w);
       else if (t[0] !== '#' && t.length >= 4) { for (const [it, iw2] of r.idx) if (it[0] !== '#' && it.length > t.length && it.startsWith(t)) { best = Math.max(best, iw2 * w * .7); break; } }
     }
+    if (best > 0 && c.boost && c.boost.length && c.boost.every(t => (r.idx.get(t) || 0) >= 2.5)) best = Math.max(best, Math.min(...c.boost.map(t => r.idx.get(t))) * 1.3);
     if (best > 0) hit++; s += best;
   }
   if (!hit) return 0;
