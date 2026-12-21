@@ -1,0 +1,412 @@
+[
+ {
+  "id": "a1347",
+  "brand": "Pintola",
+  "name": "25g High Protein Oats",
+  "variant": "Caffe Mocha (with almonds & raisins)",
+  "category": "Oats, muesli & cereal",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/5454b1b5a5d53b3b98f9.png",
+   "verify/data/img/da83bbdee0d6b4a3ee98.png",
+   "verify/data/img/47e0209d7634432b1ffa.png",
+   "verify/data/img/92bff0d02e7e99efd014.png"
+  ],
+  "label_image_urls": [
+   "https://cdn.zeptonow.com/production/ik-seo/cms/product_variant/b0a8b7c1-adf0-458c-b973-7c55481cc146/Pintola-26g-High-Protein-Oats.jpg",
+   "https://cdn.zeptonow.com/production/ik-seo/cms/product_variant/130b8ac1-90af-4142-b9bb-5b70f9f07fb7/Pintola-26g-High-Protein-Oats.jpg",
+   "https://cdn.zeptonow.com/production/ik-seo/cms/product_variant/1e672fc3-e4e9-46f4-91c3-13976e5471d0/Pintola-26g-High-Protein-Oats.jpg",
+   "https://cdn.zeptonow.com/production/ik-seo/cms/product_variant/e646ae0c-c785-49c7-9fb1-031d87ff3d92/Pintola-26g-High-Protein-Oats.jpg"
+  ],
+  "listing_pages": [
+   "https://www.zepto.com/pn/pintola-25g-high-protein-oats-caffe-mocha-no-refined-sugar-with-almonds-raisins/pvid/4b357e89-51f4-402d-a266-e0defe6a041a",
+   "https://www.healthkart.com/sv/pintola-high-protein-oats/SP-126177?navKey=VRNT-295519"
+  ],
+  "why": "sample"
+ },
+ {
+  "id": "a1377",
+  "brand": "True Elements",
+  "name": "Spicy Korean High Protein Oats",
+  "variant": null,
+  "category": "Oats, muesli & cereal",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/e49303422beb51db2fad.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40358311-5_1-x.jpg"
+  ],
+  "listing_pages": [
+   "https://www.bigbasket.com/pd/40358311/true-elements-spicy-korean-high-protein-oats-66-g/",
+   "https://www.bigbasket.com/pd/40358311/true-elements-spicy-korean-high-protein-oats-66-g/"
+  ],
+  "why": "sample"
+ },
+ {
+  "id": "a1077",
+  "brand": "Go Zero",
+  "name": "Guilt Free Ice Cream Cup (medium fat ice cream)",
+  "variant": "Mocha Fudge Brownie",
+  "category": "Ice cream & desserts",
+  "unit": "ml",
+  "label_image_files": [
+   "verify/data/img/3b09d989c02dc89b2c6f.png",
+   "verify/data/img/4856139651f39c6ea26c.png",
+   "verify/data/img/b0ffb7a12e517501d23d.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40300607-4_5-x.jpg",
+   "https://www.bbassets.com/media/uploads/p/xl/40300607-2_5-x.jpg",
+   "https://www.bbassets.com/media/uploads/p/xl/40300607-6_5-x.jpg"
+  ],
+  "listing_pages": [
+   "https://www.bigbasket.com/pd/40300607/gozero-medium-fat-ice-cream-mocha-brownie-fudge-2x-protein-100-ml/",
+   "https://www.bigbasket.com/pd/40300607/gozero-medium-fat-ice-cream-mocha-brownie-fudge-2x-protein-100-ml/",
+   "https://www.swiggy.com/instamart/p/go-zero-mocha-brownie-fudge-high-protein-icecream-CVRC7GN4BZ"
+  ],
+  "why": "sample"
+ },
+ {
+  "id": "a1106",
+  "brand": "Eat Better Co",
+  "name": "Coffee Chocolate - Protein Laddoos (10g protein per 40 g pack)",
+  "variant": null,
+  "category": "Ice cream & desserts",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/7ccb2697aa511f0622c4.png"
+  ],
+  "label_image_urls": [
+   "https://cdn.shopify.com/s/files/1/0272/5606/2025/files/Artboard8_21a13d42-603b-43bb-9fc6-ce75765c620b.jpg?v=1784184856"
+  ],
+  "listing_pages": [
+   "https://eatbetterco.com/products/coffee-chocolate-protein-laddoos-migrated",
+   "https://eatbetterco.com/products/coffee-chocolate-protein-laddoos-migrated",
+   "https://eatbetterco.com/products/coffee-chocolate-protein-laddoos-migrated",
+   "https://eatbetterco.com/products/coffee-chocolate-protein-laddoos-migrated"
+  ],
+  "why": "sample"
+ },
+ {
+  "id": "a1547",
+  "brand": "RiteBite",
+  "name": "Max Protein Cookies",
+  "variant": "Chili Brownie",
+  "category": "Wafers & cookies",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/40765b2b64cec703b657.png",
+   "verify/data/img/4ec79cf7c185f3b8146d.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40237543-3_1-x.jpg",
+   "https://www.bbassets.com/media/uploads/p/xl/40237543-5_1-x.jpg"
+  ],
+  "listing_pages": [
+   "https://bigbasket.com/pd/40237543/ritebite-max-protein-cookies-chili-brownie-rich-in-fibre-calcium-soft-no-maida-55-g-box",
+   "https://www.healthkart.com/sv/ritebite-max-protein-cookies/SP-80499?navKey=VRNT-173169"
+  ],
+  "why": "sample"
+ },
+ {
+  "id": "a478",
+  "brand": "Yoga Bar",
+  "name": "Protein Minis, 4g Choco Peanut Butter Protein Bar",
+  "variant": null,
+  "category": "Bars",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/675c95feea5bf527bfc6.png",
+   "verify/data/img/c6ae3c58447342d9a21d.png"
+  ],
+  "label_image_urls": [
+   "https://cdn.shopify.com/s/files/1/0267/5245/files/yogabar-protein-minis-nutrition-chart.jpg?v=1781611803",
+   "https://cdn.shopify.com/s/files/1/0267/5245/files/yogabar-protein-minis-nutritional-facts.png?v=1781611762"
+  ],
+  "listing_pages": [
+   "https://www.yogabars.in/products/yogabar-protein-minis-4g-protein-bar-24-bars-choco-peanut-butter",
+   "https://www.yogabars.in/products/yogabar-protein-minis-4g-protein-bar-24-bars-choco-peanut-butter"
+  ],
+  "why": "sample"
+ },
+ {
+  "id": "a1301",
+  "brand": "The Butternut Co.",
+  "name": "Tahini Sesame Seed Spread Creamy, High Protein",
+  "variant": "Tahini Creamy",
+  "category": "Peanut butter & spreads",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/b0679e937e40a3e15e46.png",
+   "verify/data/img/ade2b796ab3a74fd8950.png"
+  ],
+  "label_image_urls": [
+   "https://cdn.shopify.com/s/files/1/0646/1551/4330/files/jtvxwhw0vk3urkh8pcip.jpg?v=1743037957",
+   "https://shop.globalbees.com/cdn/shop/files/jtvxwhw0vk3urkh8pcip.jpg?v=1743037957"
+  ],
+  "listing_pages": [
+   "https://shop.globalbees.com/products/the-butternut-co-tahini-sesame-seed-spread-creamy-tbctahini340g",
+   "https://shop.globalbees.com/products/the-butternut-co-tahini-sesame-seed-spread-creamy-tbctahini340g"
+  ],
+  "why": "sample"
+ },
+ {
+  "id": "a219",
+  "brand": "Phab",
+  "name": "Strawberries & Greek Yogurt 21g Protein Bars",
+  "variant": null,
+  "category": "Bars",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/7aa53b4b9520cdca57e6.png",
+   "verify/data/img/0268d2ba7c36c7460824.png",
+   "verify/data/img/487ce512f2f38786115a.png"
+  ],
+  "label_image_urls": [
+   "https://images-static.nykaa.com/media/catalog/product/e/1/e1d91cbPHABX00000007_4.jpg",
+   "https://www.bbassets.com/media/uploads/p/xl/40200787-7_1-x.jpg",
+   "https://www.bbassets.com/media/uploads/p/xxl/40200787-7_1-phab-protein-bar-mocha-nut-fudge.jpg"
+  ],
+  "listing_pages": [
+   "https://www.nykaa.com/phab-strawberries-greek-yogurt-21g-protein-bars-pack-of-12/p/16706277",
+   "https://www.nykaa.com/phab-strawberries-greek-yogurt-21g-protein-bars-pack-of-12/p/16706277"
+  ],
+  "why": "sample"
+ },
+ {
+  "id": "a313",
+  "brand": "Stroom",
+  "name": "Cookie Crunch Delight 20g Protein Bar",
+  "variant": null,
+  "category": "Bars",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/c424b0d52d82cd4bd1de.png",
+   "verify/data/img/4c501ae84e2c608d19b2.png",
+   "verify/data/img/be6030e43a735afe2151.png",
+   "verify/data/img/c07fbe04a58b25ce867d.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40352713-4_1-x.jpg",
+   "https://www.bbassets.com/media/uploads/p/xl/40352713-7_1-x.jpg",
+   "https://cdn.shopify.com/s/files/1/0661/5013/8092/files/2_dfa9bd98-65a1-4974-b822-08bc544e448a.png?v=1787336080",
+   "https://www.stroom.in/cdn/shop/files/1_6baeb999-0595-4fda-ae0d-2ce1c5a79f83.png?v=1774523906&width=827"
+  ],
+  "listing_pages": [
+   "https://www.bigbasket.com/pd/40352713/stroom-cookie-crunch-delight-20g-protein-bar-63-g/",
+   "https://stroom.in/products/cookie-crunch-delight-20g-protein-bar-pack-of-6",
+   "https://www.bigbasket.com/pd/40352713/stroom-cookie-crunch-delight-20g-protein-bar-63-g/",
+   "https://stroom.in/products/cookie-crunch-delight-20g-protein-bar-pack-of-6"
+  ],
+  "why": "sample"
+ },
+ {
+  "id": "a1086",
+  "brand": "NOTO",
+  "name": "Ice Cream - Belgian Chocolate, High Protein",
+  "variant": null,
+  "category": "Ice cream & desserts",
+  "unit": "ml",
+  "label_image_files": [
+   "verify/data/img/3aa37ca98d2dfb2436ba.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40295842-4_1-x.jpg"
+  ],
+  "listing_pages": [
+   "https://www.bigbasket.com/pd/40295842/noto-ice-cream-belgian-chocolate-high-protein-125-ml/",
+   "https://www.bigbasket.com/pd/40295842/noto-ice-cream-belgian-chocolate-high-protein-125-ml/"
+  ],
+  "why": "sample"
+ },
+ {
+  "id": "a958",
+  "brand": "Provilac",
+  "name": "High Protein Ube",
+  "variant": null,
+  "category": "Milk, lassi & curd",
+  "unit": "ml",
+  "label_image_files": [
+   "verify/data/img/3176890d7af8f5bc608c.png",
+   "verify/data/img/0d0e8a1cc7c2836306b5.png"
+  ],
+  "label_image_urls": [
+   "https://cdn.shopify.com/s/files/1/0688/6961/9887/files/1000_px_Back_abd62f98-efce-4ada-8fd4-bf10f66694de.png?v=1793011794",
+   "https://provilac.in/cdn/shop/files/1000_px_Back_abd62f98-efce-4ada-8fd4-bf10f66694de.png?v=1793011794"
+  ],
+  "listing_pages": [
+   "https://provilac.in/products.json?limit=250",
+   "https://provilac.in/products/high-protein-ube"
+  ],
+  "why": "sample"
+ },
+ {
+  "id": "a54",
+  "brand": "Chase Protein",
+  "name": "Choco Peanut Butter 12g Protein Bars",
+  "variant": null,
+  "category": "Bars",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/4bde17880bd039d0102c.png"
+  ],
+  "label_image_urls": [
+   "https://cdn.shopify.com/s/files/1/0743/2634/3818/files/6_e3425f92-fe2e-4b85-a2c4-7cdb89ff1bbe.png?v=1792651019"
+  ],
+  "listing_pages": [
+   "https://chaseprotein.com/products/choco-peanut-butter-12g-protein-bars",
+   "https://chaseprotein.com/products/choco-peanut-butter-12g-protein-bars",
+   "https://chaseprotein.com/products/choco-peanut-butter-12g-protein-bars",
+   "https://chaseprotein.com/products/choco-peanut-butter-12g-protein-bars"
+  ],
+  "why": "sample"
+ },
+ {
+  "id": "a1318",
+  "brand": "Alpino",
+  "name": "Masala Oats Hot Mexicana (Buy 2 Get 1)",
+  "variant": null,
+  "category": "Oats, muesli & cereal",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/4e6ca22934f57abc7761.png",
+   "verify/data/img/e2e83e0f877b5e0a98a2.png"
+  ],
+  "label_image_urls": [
+   "https://cdn.shopify.com/s/files/1/0520/1572/6762/files/03_converted_27042ae6-dea2-4b5f-937a-6c830a3c5954.webp?v=1796891900",
+   "https://cdn.shopify.com/s/files/1/0520/1572/6762/files/05_converted_5ea2cdae-ee48-40bb-adea-5464523563ea.webp?v=1796891899"
+  ],
+  "listing_pages": [
+   "https://alpino.store/products/masala-oats-hot-mexicana-b2g1",
+   "https://alpino.store/products/masala-oats-hot-mexicana-b2g1"
+  ],
+  "why": "sample"
+ },
+ {
+  "id": "a869",
+  "brand": "Phab",
+  "name": "10g Protein Milkshake",
+  "variant": "Pista Power",
+  "category": "Shakes",
+  "unit": "ml",
+  "label_image_files": [
+   "verify/data/img/482f8d9cc8c889f2fe1d.png",
+   "verify/data/img/bb599e6df68bdd8e8897.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40343329-4_1-x.jpg",
+   "https://www.bbassets.com/media/uploads/p/xl/40343329-7_1-x.jpg"
+  ],
+  "listing_pages": [
+   "https://www.bigbasket.com/pd/40343329/phab-pista-power-10g-protein-milkshake-200-ml/",
+   "https://www.bigbasket.com/pd/40343329/phab-pista-power-10g-protein-milkshake-200-ml/"
+  ],
+  "why": "sample"
+ },
+ {
+  "id": "a1084",
+  "brand": "NOTO",
+  "name": "Ice Cream (cup)",
+  "variant": "Dark Chocolate",
+  "category": "Ice cream & desserts",
+  "unit": "ml",
+  "label_image_files": [
+   "verify/data/img/f1bab60b498104a28524.png",
+   "verify/data/img/d9572acd1f76d27fb39a.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40182803-5_5-x.jpg",
+   "https://www.bbassets.com/media/uploads/p/xl/40182803-3_5-x.jpg"
+  ],
+  "listing_pages": [
+   "https://www.bigbasket.com/pd/40182803/noto-dark-chocolate-ice-cream-125-ml/",
+   "https://www.bigbasket.com/pd/40182803/noto-dark-chocolate-ice-cream-125-ml/",
+   "https://www.swiggy.com/instamart/item/ZPYYK8UYMT"
+  ],
+  "why": "sample"
+ },
+ {
+  "id": "a620",
+  "brand": "Fabbox",
+  "name": "Ragi Chaat Chips - High Protein (Vacuum Fried)",
+  "variant": null,
+  "category": "Chips & puffs",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/82347e9f5bfc16ff0a07.png",
+   "verify/data/img/786cea77fccf0ff29f08.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40246127-4_4-x.jpg",
+   "https://www.bbassets.com/media/uploads/p/xl/40246127-2_4-x.jpg"
+  ],
+  "listing_pages": [
+   "https://www.bigbasket.com/pd/40246127/fabbox-ragi-chaat-chips-high-protein-gluten-free-transfat-210-g/",
+   "https://www.bigbasket.com/pd/40246127/fabbox-ragi-chaat-chips-high-protein-gluten-free-transfat-210-g/"
+  ],
+  "why": "sample"
+ },
+ {
+  "id": "a408",
+  "brand": "The Whole Truth",
+  "name": "Peanut Millet Cocoa Protein Bars",
+  "variant": null,
+  "category": "Bars",
+  "unit": "g",
+  "label_image_files": [],
+  "label_image_urls": [],
+  "listing_pages": [
+   "https://thewholetruthfoods.com/products/peanut-millet-cocoa-pack-of-8-millet-bars?sku_id=variant_01M8HJZ5CK3GMF5FAQMN5ST4GY",
+   "https://thewholetruthfoods.com/products/peanut-millet-cocoa-pack-of-8-millet-bars?sku_id=variant_01M8HJKZYVQHG6149AZ734308F",
+   "https://thewholetruthfoods.com/products/peanut-millet-cocoa-pack-of-8-millet-bars?sku_id=variant_01M8HJ05N4RHYC3YSNKJHYVFD8",
+   "https://thewholetruthfoods.com/products/peanut-millet-cocoa-pack-of-8-millet-bars"
+  ],
+  "why": "sample"
+ },
+ {
+  "id": "a1397",
+  "brand": "Bagrry's",
+  "name": "On The Go Fruit & Nut Muesli With Milk Inside - 12g Protein",
+  "variant": null,
+  "category": "Oats, muesli & cereal",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/a10fd092c61ededde9c9.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40369886-4_2-x.jpg"
+  ],
+  "listing_pages": [
+   "https://www.bigbasket.com/pd/40369886/bagrrys-on-the-go-fruit-nut-muesli-12-g-protein-70-g/",
+   "https://www.bigbasket.com/pd/40369886/bagrrys-on-the-go-fruit-nut-muesli-12-g-protein-70-g/"
+  ],
+  "why": "sample"
+ },
+ {
+  "id": "a163",
+  "brand": "Mettle",
+  "name": "60 Grams Protein Bar | Single Piece",
+  "variant": "Blueberry Muffin",
+  "category": "Bars",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/bf3b1ee73873083d277e.png",
+   "verify/data/img/9d305ceacb708e753130.png",
+   "verify/data/img/5a76f55eb3b1440a8212.png",
+   "verify/data/img/baeda2212c3cbc29dc20.png"
+  ],
+  "label_image_urls": [
+   "https://cdn.shopify.com/s/files/1/0580/5450/8730/files/NI_8a468711-dd9d-4e67-8de9-30fac99b5512.webp?v=1787209445",
+   "https://cdn.shopify.com/s/files/1/0580/5450/8730/files/NI_39d04ce4-1bb7-4b3c-9d2c-0b0adb96e3d8.webp?v=1787209450",
+   "https://cdn.shopify.com/s/files/1/0580/5450/8730/files/NI_a5773021-4a69-40b6-bffc-47a39d61beca.webp?v=1787209453",
+   "https://cdn.shopify.com/s/files/1/0580/5450/8730/files/NI_1a9f7c84-f927-4788-99a7-373e56216024.webp?v=1787209526"
+  ],
+  "listing_pages": [
+   "https://getmymettle.com/products/getmymettle-60gram-protein-bar-pack-of-1",
+   "https://getmymettle.com/products/getmymettle-60gram-protein-bar-pack-of-1",
+   "https://www.flipkart.com/mettle-cookies-cream-protein-bars-each-60g-bar/p/itmb19faef76538a"
+  ],
+  "why": "sample"
+ }
+]

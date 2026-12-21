@@ -1,0 +1,599 @@
+[
+ {
+  "id": "a1097",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/bbfc40b4549d586c8ee5.png",
+  "flavour_on_panel": null,
+  "per100": null,
+  "per_serving": {
+   "size_g": 60,
+   "kcal": 125,
+   "pro": 5.12,
+   "carb": 13.31,
+   "sug": 2.09,
+   "asug": 0.0,
+   "fat": 7.94,
+   "sfat": 6.47,
+   "fib": 2.01
+  },
+  "serving_on_pack": "1 Bar (60 ml); 4 servings per pack",
+  "net_qty": "4 x 60 ml (240 ml) - box front, BigBasket gallery 40323938-2_1",
+  "mrp": null,
+  "animal_ingredients": "not visible",
+  "added_sugars": "not visible",
+  "confidence": "medium",
+  "notes": "Panel itself names no flavour; BigBasket gallery box images (40323938_1/-2_1) show Cookies & Cream, 125 kcal per bar, 5g protein, 'no added sugar', 4x60ml, matching the panel. Serving is 60 ml, panel gives no per-100 column and no gram weight. Also lists 'Plant Based Sweetener 8.11 g'. Atwater 5.12/13.31/7.94 -> ~145 kcal vs 125 printed (sweetener/fibre may explain). Sat fat 6.47 of 7.94 total. Ingredient list on box side is unreadable in all images; dairy (cholesterol 14.5 mg) is likely but not confirmed."
+ },
+ {
+  "id": "a72",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/a4ec91511fa4c85a9fb9.png",
+  "flavour_on_panel": "Millionaire Brownie (on wrapper in same image)",
+  "per100": null,
+  "per_serving": {
+   "size_g": 50,
+   "kcal": 187,
+   "pro": 12,
+   "carb": 16.2,
+   "sug": null,
+   "asug": 0,
+   "fat": 8,
+   "sfat": 3.9,
+   "fib": 5.4
+  },
+  "serving_on_pack": "per 50g serve",
+  "net_qty": "50 g bar",
+  "mrp": null,
+  "animal_ingredients": [
+   "whey protein isolate"
+  ],
+  "added_sugars": [
+   "date syrup",
+   "date paste"
+  ],
+  "confidence": "low",
+  "notes": "CONTRADICTION: the Millionaire Brownie panel says 187 kcal / 12 g protein per 50 g, but the wrapper in the same image (and box images on chaseprotein.com) say 20G PROTEIN / 175 CALORIES / 40% protein. The multi-flavour panel image (dfccc7...) lists 10 other flavours at 175 kcal/20 g protein/18.7 carb/2.5 fat/1.7 sat/1.6 fibre per 50 g but NOT Millionaire Brownie. Two FARE Labs reports (b046fa..., f828de...) are for generic 'Protein Bars, sample A' (no flavour): 40.3 g protein, 37.46 carb, 5.1 fat, 3.2 fibre, ~351-352 kcal per 100 g, added sugars 0; they disagree with each other on sodium (160 vs 16 mg/100g). Total sugars not printed. Added sugar printed 0 g, yet ingredients include date syrup/date paste ('sugar free' dark chocolate and butterscotch). Ingredients also: yeast/pea/whey protein isolates, soy crispies, coconut oil. Shop price Pack of 8 Rs 899 (compare-at 1280); no MRP on pack."
+ },
+ {
+  "id": "a230",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/e9adf7d86789fee8993e.png",
+  "flavour_on_panel": "Choco Berry (header of same image)",
+  "per100": null,
+  "per_serving": {
+   "size_g": 34,
+   "kcal": 136.3,
+   "pro": 11.2,
+   "carb": 17.6,
+   "sug": 2.2,
+   "asug": "<1",
+   "fat": 2.3,
+   "sfat": 2.2,
+   "fib": 3.4
+  },
+  "serving_on_pack": "Serving size 1 bar; serving size per pack (34g)",
+  "net_qty": null,
+  "mrp": null,
+  "animal_ingredients": [
+   "whey protein concentrate",
+   "milk solids"
+  ],
+  "added_sugars": [],
+  "confidence": "high",
+  "notes": "Per 34 g only, no per-100 column. Added sugar printed as '<1' g. Saturated fat 2.2 g of 2.3 g total fat (96%), MUFA+PUFA 0.0 - odd but as printed. Sweetened with maltitol 20%; dark compound chocolate 19% and dates paste present (compound composition not given, may contain sugar). Atwater ~136 OK. Net weight not visible in images (listing says 34 g)."
+ },
+ {
+  "id": "a231",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/db5358f14030efa5dffa.png",
+  "flavour_on_panel": "Choco Berry (header of same image)",
+  "per100": null,
+  "per_serving": {
+   "size_g": 60,
+   "kcal": 240.6,
+   "pro": 20.0,
+   "carb": 31.2,
+   "sug": 3.9,
+   "asug": "<1",
+   "fat": 4.05,
+   "sfat": 4.01,
+   "fib": 6.0
+  },
+  "serving_on_pack": "Serving size 1 bar; 'Serving size per pack (67g)'",
+  "net_qty": null,
+  "mrp": null,
+  "animal_ingredients": [
+   "whey protein concentrate",
+   "milk solids"
+  ],
+  "added_sugars": [],
+  "confidence": "high",
+  "notes": "Column is 'Per 60g' but panel also says 'Serving size per pack (67g)' - inconsistent. Added sugar printed '<1'. Saturated fat 4.01 of 4.05 g total fat (99%), MUFA+PUFA 0.0. Maltitol 20%; dark compound chocolate 19% and dates paste (composition not given). Atwater ~241 OK. Same ingredient list as 34 g bar."
+ },
+ {
+  "id": "a234",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/6065769b52da70d0e539.png",
+  "flavour_on_panel": "Choco Berry",
+  "per100": null,
+  "per_serving": {
+   "size_g": 60,
+   "kcal": 240.6,
+   "pro": 20.0,
+   "carb": 31.2,
+   "sug": 3.9,
+   "asug": "<1",
+   "fat": 4.05,
+   "sfat": 4.01,
+   "fib": 6.0
+  },
+  "serving_on_pack": "Serving size 1 bar; 'Serving size per pack (67g)'",
+  "net_qty": "60 g bar (small print on wrapper)",
+  "mrp": null,
+  "animal_ingredients": [
+   "whey protein concentrate",
+   "milk solids"
+  ],
+  "added_sugars": [],
+  "confidence": "high",
+  "notes": "HealthKart image identical to BigBasket 60 g Choco Berry panel. Per 60 g only. 'Serving size per pack (67g)' conflicts with per-60g column. Sat fat 4.01 of 4.05 g. Added sugar '<1'. Maltitol-sweetened; dark compound chocolate and dates paste present."
+ },
+ {
+  "id": "a269",
+  "panel_found": "yes",
+  "panel_source": "https://cdn.shopify.com/s/files/1/0512/8827/7146/files/Fruit_Nut-3_a4a26194-033b-46c7-90b3-667ef5be01db.jpg (maxprotein.in gallery)",
+  "flavour_on_panel": null,
+  "per100": null,
+  "per_serving": {
+   "size_g": 50,
+   "kcal": 206,
+   "pro": 10.0,
+   "carb": 26.8,
+   "sug": 7.9,
+   "asug": 1.5,
+   "fat": 7.9,
+   "sfat": 2.9,
+   "fib": 4.0
+  },
+  "serving_on_pack": "Serving size 1 bar (50g)",
+  "net_qty": "50 g (wrapper front)",
+  "mrp": null,
+  "animal_ingredients": [
+   "whey protein concentrate",
+   "calcium caseinate",
+   "milk solids"
+  ],
+  "added_sugars": [
+   "brown rice syrup (liquid glucose)",
+   "sugar (in white compound)"
+  ],
+  "confidence": "medium",
+  "notes": "TWO DIFFERENT PANELS. Brand site (maxprotein.in, newer gallery image Fruit_Nut-3, pink Fruit & Nut styling, no flavour text in panel) per 50 g: 206 kcal, 10 P, 26.8 C, 4.0 fibre, 7.9 sugars, 1.5 added, 7.9 fat, 2.9 sat. Local BigBasket panel (4abb53..., headed FRUIT & NUT BAR) per 50 g: 253 kcal, 10.0 P, 26.9 C, 5.0 fibre, 9.1 sugar (from other ingredients), 7.3 fat, 1 sat, no added-sugar line; the BigBasket wrapper back (cee59e...) agrees with 9.1/7.3/1. Old panel does not add up (Atwater ~213 vs 253); new one roughly does (~210-218 vs 206). Ingredients from maxprotein.in image Fruit_Nut-4 (whey, caseinate, brown rice syrup, white compound with sugar + hydrogenated veg fat + milk solids, FOS, peanut). Pack box says 'no artificial sweetener'."
+ },
+ {
+  "id": "a279",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/4abb53840e7229559e4f.png",
+  "flavour_on_panel": "FRUIT & NUT BAR (10g PROTEIN), Max Protein Daily",
+  "per100": null,
+  "per_serving": {
+   "size_g": 50,
+   "kcal": 253,
+   "pro": 10.0,
+   "carb": 26.9,
+   "sug": 9.1,
+   "asug": null,
+   "fat": 7.3,
+   "sfat": 1,
+   "fib": 5.0
+  },
+  "serving_on_pack": "Serving size 1 bar (50 g); serving size per pack 1 bar",
+  "net_qty": "50 g (wrapper back, cee59e...)",
+  "mrp": null,
+  "animal_ingredients": [
+   "whey protein concentrate",
+   "calcium caseinate",
+   "milk solids"
+  ],
+  "added_sugars": [
+   "brown rice syrup (liquid glucose)",
+   "sugar (in white compound)"
+  ],
+  "confidence": "medium",
+  "notes": "BigBasket panel per 50 g only; sugar printed as 'Suger (from other ingredients) 9.1 g', added sugar not printed. Wrapper back image confirms 9.1 sugar / 7.3 fat / 1 sat fat. Calories do not add up: Atwater ~213 vs 253 printed. Brand site (maxprotein.in) now shows a DIFFERENT panel: 206 kcal, 10 P, 26.8 C, 4.0 fibre, 7.9 sugars, 1.5 added, 7.9 fat, 2.9 sat per 50 g. Ingredient list not legible in BigBasket images; taken from maxprotein.in image (Fruit_Nut-4), whose tail matches the visible wrapper text. Wrapper MRP field blank."
+ },
+ {
+  "id": "a303",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/df1a7f3aabed5c812fc4.png",
+  "flavour_on_panel": "Berry White Chocolate (on wrapper beside panel)",
+  "per100": null,
+  "per_serving": {
+   "size_g": 45,
+   "kcal": 201.15,
+   "pro": 10.14,
+   "carb": 18.67,
+   "sug": 9.82,
+   "asug": 0.0,
+   "fat": 4.15,
+   "sfat": 2.25,
+   "fib": 2.79
+  },
+  "serving_on_pack": "Serving size 45g",
+  "net_qty": null,
+  "mrp": null,
+  "animal_ingredients": [
+   "milk protein concentrate",
+   "milk powder",
+   "honey",
+   "white chocolate (milk not itemised)"
+  ],
+  "added_sugars": [
+   "honey"
+  ],
+  "confidence": "high",
+  "notes": "All 4 images same numbers (a893ac... has no flavour name). Sugar line is 'Natural sugar 9.82 g'; added sugar printed 0.00 although wrapper says 'HONEY SWEETENED' and ingredients list honey and white chocolate. Calories do not add up: Atwater ~153 kcal vs 201.15 printed. Fat breakdown exceeds total (sat 2.25 + PUFA 0.83 + MUFA 2.70 = 5.78 > 4.15). Ingredients from stroom.in image Ingredientstable_3. Shop price pack of 6 Rs 480."
+ },
+ {
+  "id": "a304",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/d884b19cbe99e44f0a9e.png",
+  "flavour_on_panel": "Choco Almond Bliss (on wrapper beside panel)",
+  "per100": null,
+  "per_serving": {
+   "size_g": 45,
+   "kcal": 179.63,
+   "pro": 10.25,
+   "carb": 20.4,
+   "sug": 9.5,
+   "asug": 0.0,
+   "fat": 5.64,
+   "sfat": 5.62,
+   "fib": 3.29
+  },
+  "serving_on_pack": "45g per serving",
+  "net_qty": null,
+  "mrp": null,
+  "animal_ingredients": [
+   "milk protein concentrate",
+   "milk powder",
+   "honey"
+  ],
+  "added_sugars": [
+   "honey"
+  ],
+  "confidence": "high",
+  "notes": "Saturated fat 5.62 g of 5.64 g total fat (99.6%) and sat+PUFA+MUFA = 7.75 > total fat - implausible for a peanut/almond-butter bar; likely a panel error. Added sugar printed 0.00 though 'Honey sweetened' and honey + dark chocolate compound in ingredients. Atwater ~173 vs 179.63 OK. Ingredients from BigBasket image a87a15... (also contains peanut butter, almond butter, oats flour). %RDA protein 18% vs 19% differs between images."
+ },
+ {
+  "id": "a310",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/5fd4c22a23076df7b2b1.png",
+  "flavour_on_panel": "Coffee Almond Fix (on wrapper beside panel)",
+  "per100": null,
+  "per_serving": {
+   "size_g": 45,
+   "kcal": 191.0,
+   "pro": 10.05,
+   "carb": 24.82,
+   "sug": 9.25,
+   "asug": 0.0,
+   "fat": 2.25,
+   "sfat": 1.0,
+   "fib": 3.15
+  },
+  "serving_on_pack": "45g per serving",
+  "net_qty": null,
+  "mrp": null,
+  "animal_ingredients": [
+   "milk protein concentrate",
+   "milk powder",
+   "honey",
+   "white chocolate (milk not itemised)"
+  ],
+  "added_sugars": [
+   "honey"
+  ],
+  "confidence": "high",
+  "notes": "Calories do not add up: Atwater ~160 kcal vs 191 printed. Fat breakdown exceeds total (1.00+1.00+1.10 = 3.10 > 2.25). Added sugar 0.00 despite 'Honey sweetened' and honey/white & dark chocolate in ingredients. Ingredients from stroom.in image Ingredientstable. Shop price pack of 6 Rs 600 (compare 570)."
+ },
+ {
+  "id": "a601",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/a6793d90594442957814.png",
+  "flavour_on_panel": null,
+  "per100": {
+   "kcal": 430.0,
+   "pro": 26.2,
+   "carb": 51.0,
+   "sug": 5.8,
+   "asug": 0.0,
+   "fat": 13.8,
+   "sfat": 1.2,
+   "fib": 5.2
+  },
+  "per_serving": {
+   "size_g": 37.5,
+   "kcal": 161.25,
+   "pro": 9.83,
+   "carb": 19.13,
+   "sug": 2.18,
+   "asug": 0.0,
+   "fat": 5.18,
+   "sfat": 0.45,
+   "fib": 1.95
+  },
+  "serving_on_pack": "Serving size 37.5g; 4 servings per package",
+  "net_qty": "4 x 37.5 g (150 g)",
+  "mrp": null,
+  "animal_ingredients": [
+   "milk solids"
+  ],
+  "added_sugars": [],
+  "confidence": "high",
+  "notes": "Panel image has no flavour name; matched to this flavour via the brand's own back-of-pack image (Cream___Onion_Protein_Chips_08.png) which shows the same numbers beside the Cream & Onion ingredient list. Per 37.5 g, 4 servings per package (150 g pack; 4x9.83 g = ~39 g protein, consistent with '40 g per pack' claim). Atwater ~OK. Product page calls the protein blend vegan, but ingredients include milk solids (allergen: contains milk, peanut). Maltodextrin present. Shop price Rs 195 per pack (compare 399)."
+ },
+ {
+  "id": "a604",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/246214da97e54a5e2af4.png",
+  "flavour_on_panel": null,
+  "per100": {
+   "kcal": 428.0,
+   "pro": 26.4,
+   "carb": 50.5,
+   "sug": 6.2,
+   "asug": 0.0,
+   "fat": 13.5,
+   "sfat": 1.1,
+   "fib": 5.4
+  },
+  "per_serving": {
+   "size_g": 37.5,
+   "kcal": 160.5,
+   "pro": 9.9,
+   "carb": 18.94,
+   "sug": 2.33,
+   "asug": 0.0,
+   "fat": 5.06,
+   "sfat": 0.41,
+   "fib": 2.03
+  },
+  "serving_on_pack": "Serving size 37.5g; 4 servings per package",
+  "net_qty": "4 x 37.5 g (150 g)",
+  "mrp": null,
+  "animal_ingredients": [],
+  "added_sugars": [],
+  "confidence": "high",
+  "notes": "Panel image has no flavour name; matched to this flavour via the brand's own back-of-pack image (Indian_Twist_Protein_Chips_08.png) which shows the same numbers beside the Mint (Indian Twist) ingredient list. Per 37.5 g, 4 servings per package (150 g pack; 4x9.83 g = ~39 g protein, consistent with '40 g per pack' claim). Atwater ~OK. No milk in this list (allergen: contains peanut; facility handles milk)."
+ },
+ {
+  "id": "a607",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/dba08ebb78f863327aff.png",
+  "flavour_on_panel": null,
+  "per100": {
+   "kcal": 424.0,
+   "pro": 26.5,
+   "carb": 49.5,
+   "sug": 4.8,
+   "asug": 0.0,
+   "fat": 13.0,
+   "sfat": 0.9,
+   "fib": 5.3
+  },
+  "per_serving": {
+   "size_g": 37.5,
+   "kcal": 159.0,
+   "pro": 9.94,
+   "carb": 18.56,
+   "sug": 1.8,
+   "asug": 0.0,
+   "fat": 4.88,
+   "sfat": 0.34,
+   "fib": 1.99
+  },
+  "serving_on_pack": "Serving size 37.5g; 4 servings per package",
+  "net_qty": "4 x 37.5 g (150 g)",
+  "mrp": null,
+  "animal_ingredients": [],
+  "added_sugars": [],
+  "confidence": "high",
+  "notes": "Panel image has no flavour name; matched to this flavour via the brand's own back-of-pack image (Peri_Peri_Protein_Chips_08.png) which shows the same numbers beside the Peri-Peri ingredient list. Per 37.5 g, 4 servings per package (150 g pack; 4x9.83 g = ~39 g protein, consistent with '40 g per pack' claim). Atwater ~OK. Maltodextrin present; no milk in list."
+ },
+ {
+  "id": "a610",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/bef7fafc886cde25f86a.png",
+  "flavour_on_panel": null,
+  "per100": {
+   "kcal": 426.0,
+   "pro": 26.6,
+   "carb": 50.0,
+   "sug": 6.6,
+   "asug": 0.0,
+   "fat": 13.3,
+   "sfat": 1.0,
+   "fib": 5.0
+  },
+  "per_serving": {
+   "size_g": 37.5,
+   "kcal": 159.75,
+   "pro": 9.98,
+   "carb": 18.75,
+   "sug": 2.48,
+   "asug": 0.0,
+   "fat": 4.99,
+   "sfat": 0.38,
+   "fib": 1.88
+  },
+  "serving_on_pack": "Serving size 37.5g; 4 servings per package",
+  "net_qty": "4 x 37.5 g (150 g)",
+  "mrp": null,
+  "animal_ingredients": [],
+  "added_sugars": [],
+  "confidence": "high",
+  "notes": "Panel image has no flavour name; matched to this flavour via the brand's own back-of-pack image (TangyTamotoProteinChips_08.png) which shows the same numbers beside the Tomato ingredient list. Per 37.5 g, 4 servings per package (150 g pack; 4x9.83 g = ~39 g protein, consistent with '40 g per pack' claim). Atwater ~OK. Maltodextrin present; no milk in list."
+ },
+ {
+  "id": "a940",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/1c6fd40a63788dd68142.png",
+  "flavour_on_panel": null,
+  "per100": {
+   "kcal": 88.0,
+   "pro": 3.2,
+   "carb": 5.3,
+   "sug": 5.3,
+   "asug": 0.0,
+   "fat": 6.0,
+   "sfat": 4.1,
+   "fib": null
+  },
+  "per_serving": null,
+  "serving_on_pack": "50 ml per serve",
+  "net_qty": null,
+  "mrp": null,
+  "animal_ingredients": [
+   "milk solids"
+  ],
+  "added_sugars": [],
+  "confidence": "high",
+  "notes": "Per 100 ml. Panel confirmed on the pouch back (BigBasket gallery 40147595-2_6): 'Pasteurized Full Cream Milk', ingredients milk solids + vitamin A & D2, 6.0% fat / 9.0% SNF; front says Godrej Jersey Rich Full Cream Milk. Fibre not printed. Atwater ~88 OK. The '14g protein' in the product name is not printed on the pack (3.2 g/100 ml = 16 g per 500 ml). Net qty/MRP not readable on pack images (listing title says 500 ml)."
+ },
+ {
+  "id": "a1059",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/91ce35a2735f28bf9dd1.png",
+  "flavour_on_panel": null,
+  "per100": null,
+  "per_serving": {
+   "size_g": 60,
+   "kcal": 57,
+   "pro": 10.0,
+   "carb": 9.0,
+   "sug": 1.8,
+   "asug": 0.0,
+   "fat": 0.6,
+   "sfat": 0.4,
+   "fib": null
+  },
+  "serving_on_pack": "Serving size 60 mL (60 g); 4 servings per container",
+  "net_qty": null,
+  "mrp": null,
+  "animal_ingredients": [
+   "milk solids"
+  ],
+  "added_sugars": [],
+  "confidence": "medium",
+  "notes": "Per serving only. Panel does not name the flavour; Open Food Facts photos of the same barcode 8901262301862 show front 'Amul Protein Kulfi, MANGO FLAVOUR, 10g protein, zero sugar added, lactose free' and ingredients (water, milk solids, FOS, polydextrose, beta-galactosidase, stabilisers, artificial mango flavour, colours 102/110, sweetener 960). Sugars break-down printed (lactose <0.1, glucose 0.8, galactose 0.8). Fibre not printed although FOS/polydextrose present. Atwater 10/9.0/0.6 -> ~81 kcal vs 57 printed (carbs likely mostly FOS/polydextrose)."
+ },
+ {
+  "id": "a1241",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/5b9dcace73e3c00a86cf.png",
+  "flavour_on_panel": "Dark Chocolate (Crunchy on jar)",
+  "per100": {
+   "kcal": 587,
+   "pro": 24,
+   "carb": 27,
+   "sug": 15.6,
+   "asug": 13,
+   "fat": 43.3,
+   "sfat": 7.1,
+   "fib": 7.9
+  },
+  "per_serving": {
+   "size_g": 32,
+   "kcal": 187.8,
+   "pro": 7.7,
+   "carb": 8.6,
+   "sug": 5,
+   "asug": 4.2,
+   "fat": 13.8,
+   "sfat": 2.3,
+   "fib": 2.5
+  },
+  "serving_on_pack": "Serving size 32g (2 Tbsp); no. of serves 31",
+  "net_qty": "1kg",
+  "mrp": null,
+  "animal_ingredients": [],
+  "added_sugars": [
+   "jaggery powder (14%)"
+  ],
+  "confidence": "high",
+  "notes": "Jar back label: per 100 g and per 32 g. The gallery panel image (3b2df8...) heads the serving column 'Per 40g' but its numbers equal the 32 g values, and gives total sugar per serve 4 vs 5 on the jar. Added sugar 'from organic jaggery'. Ingredients: peanut butter 93%, jaggery powder 14%, stabilizer INS471, salt, dark chocolate 7% (cocoa powder, cocoa butter, natural flavour); 'may contain milk & soy'. Name claims 18.6 g protein but panel prints 24 g/100 g and 7.7 g/serve. MRP field blank."
+ },
+ {
+  "id": "a1259",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/14b10c1862a8bcbb2eab.png",
+  "flavour_on_panel": "Organic Crunchy (jar in same image)",
+  "per100": {
+   "kcal": 639,
+   "pro": 30,
+   "carb": 18,
+   "sug": 3,
+   "asug": 0,
+   "fat": 49,
+   "sfat": 7,
+   "fib": 9
+  },
+  "per_serving": {
+   "size_g": 40,
+   "kcal": 204.5,
+   "pro": 9.6,
+   "carb": 5.8,
+   "sug": 1,
+   "asug": 0,
+   "fat": 15.7,
+   "sfat": 2.2,
+   "fib": 2.9
+  },
+  "serving_on_pack": "'Per 40g' column header",
+  "net_qty": null,
+  "mrp": null,
+  "animal_ingredients": [],
+  "added_sugars": [],
+  "confidence": "high",
+  "notes": "Ingredients: 100% organic peanuts. Serving column is headed 'Per 40g' but values are 32% of per-100 (i.e. 32 g), so the 40 g header looks wrong. The other local image (3065d3...) is a DIFFERENT product: Pintola HIGH PROTEIN Peanut Butter Crunchy Unsweetened (37% protein), per 100 g 610 kcal, 37 P, 16.3 C, 8 fibre, 3 sugar, 43 fat, 6 sat, and oddly cholesterol 19 mg - do not use it for the organic jar. Atwater for organic panel ~633 vs 639 OK."
+ },
+ {
+  "id": "a1291",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/83b88069a2b2fc94f4d1.png",
+  "flavour_on_panel": "Peanut Butter ~ Mango (Creamy on gallery panel)",
+  "per100": {
+   "kcal": 546,
+   "pro": 20,
+   "carb": 39,
+   "sug": 13,
+   "asug": null,
+   "fat": 45,
+   "sfat": 5,
+   "fib": 3
+  },
+  "per_serving": {
+   "size_g": 15,
+   "kcal": 82,
+   "pro": 3,
+   "carb": 6,
+   "sug": 2,
+   "asug": null,
+   "fat": 7,
+   "sfat": 1,
+   "fib": 0
+  },
+  "serving_on_pack": "Serving size: 15 g (1tbsp) on jar; gallery panel says 'Serving Size 30g' with the same numbers",
+  "net_qty": "340g",
+  "mrp": null,
+  "animal_ingredients": [
+   "milk solids"
+  ],
+  "added_sugars": [
+   "jaggery"
+  ],
+  "confidence": "high",
+  "notes": "Serving size conflict: jar back says 15 g (values fit 15 g), gallery panel (a163e1...) labels the same column 'Per 30g'. Added sugar not printed despite jaggery in ingredients. Calories do not add up: Atwater 20/39/45 -> ~641 kcal vs 546 printed. Gallery panel says 'With 100% real peanuts!' but ingredients: peanuts, jaggery, milk solids, natural mango powder, sunflower oil, citric acid, salt, INS 471. MRP field blank."
+ }
+]

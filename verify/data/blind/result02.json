@@ -1,0 +1,540 @@
+[
+ {
+  "id": "a1389",
+  "panel_found": "yes",
+  "panel_source": "https://cdn.shopify.com/s/files/1/0267/5245/files/yogabar-fruit-nut-seeds-oats-nutrition-label.jpg (yogabars.in product page 26g-high-protein-oats-fruit-nut); the 3 local images are Green Habit steel-cut oats / little millet flakes / horse gram flakes (other products)",
+  "flavour_on_panel": "Fruits, Nuts and Seeds (on pack front of same product page; panel itself does not name flavour)",
+  "per100": {
+   "kcal": 375,
+   "pro": 26.0,
+   "carb": 55.2,
+   "sug": 25.2,
+   "asug": 0.0,
+   "fat": 7.8,
+   "sfat": 1.6,
+   "fib": 9.8
+  },
+  "per_serving": {
+   "size_g": 50,
+   "kcal": 188,
+   "pro": 13.0,
+   "carb": 27.6,
+   "sug": 12.6,
+   "asug": 0.0,
+   "fat": 3.9,
+   "sfat": 0.8,
+   "fib": 4.9
+  },
+  "serving_on_pack": "Serving Size: 50g; No. of Servings Per Pack: 20",
+  "net_qty": "1 kg (20 x 50 g servings)",
+  "mrp": null,
+  "animal_ingredients": [
+   "whey powder",
+   "skimmed milk powder"
+  ],
+  "added_sugars": [],
+  "confidence": "medium",
+  "notes": "All 3 local Flipkart images are Green Habit products, not Yoga Bar. Brand site now sells this as '26% High Protein Oats Fruits, Nuts and Seeds' (no '20g' on front); panel also has per-50g-with-250ml-milk column: 370 kcal, 21.2 g protein (likely source of '20g protein' claim). Sweetener steviol glycosides; contains raisins (fruit sugar). Atwater ok after fibre (395 gross, 375 net of fibre)."
+ },
+ {
+  "id": "a1391",
+  "panel_found": "yes",
+  "panel_source": "https://www.bbassets.com/media/uploads/p/xl/40329058-3_1-x.jpg (BigBasket gallery; matches the panel on the pack-back photo 40329058-2_1 titled '20g Protein Oats+')",
+  "flavour_on_panel": null,
+  "per100": {
+   "kcal": 423,
+   "pro": 21.8,
+   "carb": 57.9,
+   "sug": 16.0,
+   "asug": 0.0,
+   "fat": 11.5,
+   "sfat": 2.6,
+   "fib": 10.5
+  },
+  "per_serving": {
+   "size_g": 50,
+   "kcal": 211,
+   "pro": 10.9,
+   "carb": 28.9,
+   "sug": 8.0,
+   "asug": 0.0,
+   "fat": 5.8,
+   "sfat": 1.3,
+   "fib": 5.3
+  },
+  "serving_on_pack": "50 g serving; No of servings: 7",
+  "net_qty": "350 g",
+  "mrp": null,
+  "animal_ingredients": [
+   "whey protein isolate (WPI)"
+  ],
+  "added_sugars": [],
+  "confidence": "medium",
+  "notes": "No panel names the flavour; Choco Almond inferred from listing + ingredients (cocoa powders 10.7%, almonds). THREE different panels exist for this listing: (1) pack-back '20g Protein Oats+' / 1mg 'Premium Protein Mix' panel 423 kcal, 21.8 P, 11.5 fat (used here; whole grain oats 40%, fruits/seeds/nuts 31% incl dates, WPI+soy 15%); (2) BigBasket 4_2 / local 5dfe617c: 354 kcal, 26.0 P, 52.0 C, 12.30 sug, 0 added, 7.2 F, 1.80 SF, 11.2 fib (newer formula, ingredients instant oats 46%, TVP+whey, cocoa 7%, almonds 0.5%); (3) Zepto local 04ab/a439: 323 kcal, 23.5 P, 48.0 C, 14.7 sug, 0 added, 7.2 F, 1.7 SF, 14.0 fib, soy-only, no whey (Zepto title '23 g High Protein Oats Choco Almond'). Per-50g-with-milk column on (1): 439 kcal, 21.1 g protein. Atwater of (1) adds up (422)."
+ },
+ {
+  "id": "a1435",
+  "panel_found": "yes",
+  "panel_source": "https://www.bbassets.com/media/uploads/p/xl/40253574-4_1-x.jpg (also on pack back 40253574-2_1)",
+  "flavour_on_panel": "Fruit Kaju Cookies (contents line on pack)",
+  "per100": {
+   "kcal": 540,
+   "pro": 7,
+   "carb": 65,
+   "sug": 18,
+   "asug": null,
+   "fat": 24,
+   "sfat": 23,
+   "fib": 5
+  },
+  "per_serving": null,
+  "serving_on_pack": null,
+  "net_qty": null,
+  "mrp": null,
+  "animal_ingredients": [],
+  "added_sugars": [
+   "sugar",
+   "glucose powder",
+   "candied fruits"
+  ],
+  "confidence": "high",
+  "notes": "No local image; read from BigBasket gallery. Panel says saturated fat 23 g out of 24 g total fat (odd, possible misprint). Calories don't add up: 7*4+65*4+24*9=504 vs 540 printed; 'calories from fat 212'. Protein only 7 g/100 g despite 'rich in protein' name. Hydrogenated vegetable fat; custard powder; 'may contain traces of milk, soya and nuts'; eggless. Net weight blank in image (listing says 350 g)."
+ },
+ {
+  "id": "a1467",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/9f9ea9dfb44da4b74fdb.png (Flipkart graphic 'LO! Low Carb High Protein Atta')",
+  "flavour_on_panel": null,
+  "per100": null,
+  "per_serving": {
+   "size_g": 15,
+   "kcal": 74.5,
+   "pro": 5.4,
+   "carb": 6.7,
+   "sug": null,
+   "asug": null,
+   "fat": 2.9,
+   "sfat": null,
+   "fib": 2.0
+  },
+  "serving_on_pack": "Amount per serving 15 G",
+  "net_qty": null,
+  "mrp": null,
+  "animal_ingredients": "not visible",
+  "added_sugars": "not visible",
+  "confidence": "low",
+  "notes": "Local image is a marketing graphic, not a pack panel; per serving only (net carb 4.7). 5.4 g protein per 15 g does not match the '8 g protein per roti' claim unless a roti is ~22 g. Brand site lofoods.fit now sells 'Protein Chef Keto Lo Carb High Protein Flour' 1 kg (possibly the renamed product, not confirmed): per 100 g 361 kcal, 44.1 P, 39 total C, 3.2 sug, 0 added, 15 fib, 6.5 F, 2.5 SF; per 20 g roti 72 kcal, 8.8 P; ingredients whole wheat flour, defatted peanut flour, defatted soya flour, vital wheat gluten, seed mix flour 8%, defatted coconut flour (no animal, no added sugar). Graphic: 5.4*4+6.7*4+2.9*9=74.5, consistent."
+ },
+ {
+  "id": "a1516",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/b72cba360a55577ed11c.png (1 kg) and verify/data/img/774175d5fae18bec3b12.png (500 g), identical values",
+  "flavour_on_panel": null,
+  "per100": {
+   "kcal": 362,
+   "pro": 45.1,
+   "carb": 43.0,
+   "sug": 0.0,
+   "asug": 0.0,
+   "fat": 5.2,
+   "sfat": 1.0,
+   "fib": 18.3
+  },
+  "per_serving": {
+   "size_g": 15,
+   "kcal": 54,
+   "pro": 6.8,
+   "carb": 6.4,
+   "sug": 0.0,
+   "asug": 0.0,
+   "fat": 0.8,
+   "sfat": 0.2,
+   "fib": 2.7
+  },
+  "serving_on_pack": "Serving size 15g, 1 scoop=15g",
+  "net_qty": "1 kg (approx. 66 servings) / 500 g (approx. 33 servings); 500 g printed on brand-site back-of-pack",
+  "mrp": null,
+  "animal_ingredients": [],
+  "added_sugars": [],
+  "confidence": "high",
+  "notes": "Panel does not name a flavour (product is plain). Ingredients from prolicious.com back-of-pack image (UPIT_BOP.webp): whole moong flour, expeller pressed edible groundnut flour. 3 scoops = 45 g = 20.3 g protein, 8.1 g fibre, matching the '20g protein, 8 g fibre' claim. Atwater ok after fibre."
+ },
+ {
+  "id": "b66",
+  "panel_found": "no_panel",
+  "panel_source": "instamart.in listing (blocked/error page); no brand page or other shop listing with a panel found",
+  "flavour_on_panel": null,
+  "per100": null,
+  "per_serving": null,
+  "serving_on_pack": null,
+  "net_qty": null,
+  "mrp": null,
+  "animal_ingredients": "not visible",
+  "added_sugars": "not visible",
+  "confidence": "low",
+  "notes": "Instamart pages return an error to automated fetches; countrydelight.in has no product page for it; search found only a crowdsourced database (not used)."
+ },
+ {
+  "id": "b67",
+  "panel_found": "no_panel",
+  "panel_source": "instamart.in listing (blocked/error page); no brand page or other shop listing with a panel found",
+  "flavour_on_panel": null,
+  "per100": null,
+  "per_serving": null,
+  "serving_on_pack": null,
+  "net_qty": null,
+  "mrp": null,
+  "animal_ingredients": "not visible",
+  "added_sugars": "not visible",
+  "confidence": "low",
+  "notes": "Same as b66: Instamart blocked, no Country Delight product page; only a crowdsourced database entry found (not used)."
+ },
+ {
+  "id": "b78",
+  "panel_found": "yes",
+  "panel_source": "https://cdn.shopify.com/s/files/1/0060/2551/1012/files/bop_21218fc9-21af-4f90-a81d-42ecb9b25986.png (lofoods.fit product protein-chef-5-super-foods-multigrain-protein-brown-bread-zero-maida; same values in nivalues_a8a03543... image)",
+  "flavour_on_panel": "5 Superfoods Bread (front of pack: '42 G protein per loaf', 'No maida')",
+  "per100": {
+   "kcal": 245,
+   "pro": 15.6,
+   "carb": 46.4,
+   "sug": 3.8,
+   "asug": 0.6,
+   "fat": 1.6,
+   "sfat": 0.2,
+   "fib": 8.6
+  },
+  "per_serving": {
+   "size_g": 54,
+   "kcal": 133,
+   "pro": 8.4,
+   "carb": 25.1,
+   "sug": 2,
+   "asug": 0.3,
+   "fat": 0.9,
+   "sfat": 0.1,
+   "fib": 4.7
+  },
+  "serving_on_pack": "Serving Size: Two Slices (Approx. 54 g); No. of Servings Per Pack: About 5",
+  "net_qty": "270 g",
+  "mrp": null,
+  "animal_ingredients": [],
+  "added_sugars": [
+   "sugar",
+   "fermented glucose (in bread premix)"
+  ],
+  "confidence": "high",
+  "notes": "Instamart listing blocked; used Lo! Foods (brand owner Bajo Foods) shop page. 15.6 g x 2.7 = 42 g per 270 g loaf, matches claim. Atwater ok after fibre (262 gross, 245 net). 'Processed in a facility that may contain milk'."
+ },
+ {
+  "id": "b104",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/28eed0d65357b35c693b.png (Zepto)",
+  "flavour_on_panel": null,
+  "per100": null,
+  "per_serving": {
+   "size_g": 94,
+   "kcal": 440,
+   "pro": 18,
+   "carb": 52,
+   "sug": 0,
+   "asug": null,
+   "fat": 17,
+   "sfat": 7,
+   "fib": 17
+  },
+  "serving_on_pack": "Serving size : 94g, Serving Per Container : 2",
+  "net_qty": null,
+  "mrp": null,
+  "animal_ingredients": "not visible",
+  "added_sugars": "not visible",
+  "confidence": "low",
+  "notes": "Generic US-style panel with no brand or product name on it, so cannot confirm it is Chheda's Chana Dal. Total carbohydrate printed as '52 mg' (unit typo, read as 52 g); %DV table also says carbohydrate in mg. Calories from fat 160. 18*4+52*4+17*9=433, close to 440. Fibre 17 g per 94 g is high for fried chana dal. Added sugar not printed. Brand page not found."
+ },
+ {
+  "id": "b120",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/5a36af09fbc8a3877962.png (pack back; same values in f7b158c8e2120c98fd45.png and 1180eb6be41c1949dda0.png)",
+  "flavour_on_panel": null,
+  "per100": {
+   "kcal": 137.0,
+   "pro": 15.0,
+   "carb": 5.43,
+   "sug": 0.0,
+   "asug": null,
+   "fat": 1.73,
+   "sfat": 0.32,
+   "fib": null
+  },
+  "per_serving": null,
+  "serving_on_pack": null,
+  "net_qty": "200 GM",
+  "mrp": "blank on image",
+  "animal_ingredients": [],
+  "added_sugars": [],
+  "confidence": "high",
+  "notes": "Pack back is Treet tofu (All Pure Industries, 'TOFU'). Ingredients: soyabean (94.74%), coagulant, water. Calories don't add up: 15*4+5.43*4+1.73*9=97 vs 137 printed. PUFA 0.90 + MUFA 0.46 + SFA 0.32 = 1.68 vs total fat 1.73, ok. Fibre and added sugar not printed."
+ },
+ {
+  "id": "b126",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/15bb5c5d80b644be5bb2.png (Zepto carton back)",
+  "flavour_on_panel": "Chocolate (carton side, and 'flavouring substance (chocolate)' in ingredients)",
+  "per100": null,
+  "per_serving": {
+   "size_g": 60,
+   "kcal": 59,
+   "pro": 10,
+   "carb": 9.2,
+   "sug": 1.6,
+   "asug": 0.0,
+   "fat": 0.7,
+   "sfat": 0.5,
+   "fib": null
+  },
+  "serving_on_pack": "Serving size 60 mL (60 g); Recommended Serving Size: 1 No. (60 mL / 60 g); 4 servings per container",
+  "net_qty": "240 mL / 240 g (4 Pieces x 60 mL / 60 g)",
+  "mrp": null,
+  "animal_ingredients": [
+   "milk solids"
+  ],
+  "added_sugars": [],
+  "confidence": "high",
+  "notes": "Per serving only (no per-100 column). Lactose <0.1, glucose 0.8, galactose 0.8 g. Calories don't add up by Atwater: 10*4+9.2*4+0.7*9=83 vs 59 printed (carbs include polydextrose and FOS, which are low-calorie fibres, but fibre is not printed). Contains sucralose (955). Values sit slightly above their row lines in the image; read in row order."
+ },
+ {
+  "id": "b221",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/60d2de819c3c85149fa2.png (Zepto wrapper back)",
+  "flavour_on_panel": "Strawberry (ingredients: strawberry fruit powder, strawberry flavouring)",
+  "per100": null,
+  "per_serving": {
+   "size_g": 40,
+   "kcal": 178.6,
+   "pro": 10,
+   "carb": 20.6,
+   "sug": 3.54,
+   "asug": 0,
+   "fat": 9.4,
+   "sfat": 4.28,
+   "fib": 3.04
+  },
+  "serving_on_pack": "Per 40 gm serve",
+  "net_qty": "40 g",
+  "mrp": "blank on image",
+  "animal_ingredients": [
+   "milk solids"
+  ],
+  "added_sugars": [],
+  "confidence": "high",
+  "notes": "Per serving only (40 g = whole bar). Polyols 10 g (maltitol INS 965); MUFA+PUFA 5 g; trans 0. Gross Atwater 10*4+20.6*4+9.4*9=207 vs 178.6; with polyols at 2.4 kcal/g and fibre at 2 kcal/g it comes to about 185, so roughly consistent. Ingredient line is cut off at the bottom of the image (last words 'ethyl vanillin')."
+ },
+ {
+  "id": "c75",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/5ad3e08ca64b195b97a3.png (hookdsnacks.com nutrition image; same in f42ecb228d990fc6fbdb.png); also on pack-back photo on the brand page",
+  "flavour_on_panel": "Classic Chicken Chips (pack back 'Product: Classic Chicken Chips'; panel graphic itself has no name)",
+  "per100": {
+   "kcal": 335.5,
+   "pro": 56.8,
+   "carb": 17.9,
+   "sug": 2.0,
+   "asug": null,
+   "fat": 11.4,
+   "sfat": null,
+   "fib": null
+  },
+  "per_serving": {
+   "size_g": 30,
+   "kcal": 100.7,
+   "pro": 17.1,
+   "carb": 5.4,
+   "sug": 0.6,
+   "asug": null,
+   "fat": 3.4,
+   "sfat": null,
+   "fib": null
+  },
+  "serving_on_pack": "Serving Size : 30g; Number of serving per pack : 1 (approx)",
+  "net_qty": "30 gm",
+  "mrp": null,
+  "animal_ingredients": [
+   "chicken",
+   "chicken fat"
+  ],
+  "added_sugars": [],
+  "confidence": "high",
+  "notes": "Calories don't add up: 56.8*4+17.9*4+11.4*9=401 vs 335.5 printed per 100 g (per serve 104/120 vs 100.7). Saturated fat, fibre, added sugar not printed. Cholesterol 85.1 mg, sodium 650.8 mg per 100 g. Ingredients (pack back on brand page): chicken, gluten free flour, chicken fat, salt, spices, seasonings. Brand site price Rs 120 (not printed MRP)."
+ },
+ {
+  "id": "a1039",
+  "panel_found": "yes",
+  "panel_source": "https://www.bbassets.com/media/uploads/p/xl/40371106-2_2-x.jpg (new 'No added sugar, 8g protein' jar, BigBasket gallery)",
+  "flavour_on_panel": "Blueberry (jar lid/pack photo; panel text does not name flavour)",
+  "per100": {
+   "kcal": 130.6,
+   "pro": 8.0,
+   "carb": 10.8,
+   "sug": 7.0,
+   "asug": 0.0,
+   "fat": 7.0,
+   "sfat": 4.5,
+   "fib": 3.8
+  },
+  "per_serving": null,
+  "serving_on_pack": "Serving size: 100g, Single serve pack",
+  "net_qty": "100 g",
+  "mrp": null,
+  "animal_ingredients": [
+   "milk",
+   "milk solids"
+  ],
+  "added_sugars": "not visible",
+  "confidence": "medium",
+  "notes": "No local image; read from BigBasket gallery. Serving = whole 100 g pack, so per serve = per 100 g. The SAME new-pack panel (130.6 kcal) appears on all four Pride of Cows flavours (a1039-a1042). BigBasket also shows the OLD blue jar (front 'Protein 8g, No added sugar') whose panel says per 100 g: 162 kcal, fat 6.00, SF 3.80, carb 19.0, sugars 19.0, ADDED SUGARS 12.0 g, protein 8.0, and whose ingredients include sugar in the blueberry fruit preparation: self-contradicting with its 'no added sugar' front. Ingredient list for the new no-added-sugar jar is not visible (only the old list with sugar). New panel: Atwater ok after fibre."
+ },
+ {
+  "id": "a1040",
+  "panel_found": "yes",
+  "panel_source": "https://www.bbassets.com/media/uploads/p/xl/40371108-2_2-x.jpg (new 'No added sugar, 8g protein' jar, BigBasket gallery)",
+  "flavour_on_panel": "Fig & Honey (in ingredients on the same label)",
+  "per100": {
+   "kcal": 130.6,
+   "pro": 8.0,
+   "carb": 10.8,
+   "sug": 7.0,
+   "asug": 0.0,
+   "fat": 7.0,
+   "sfat": 4.5,
+   "fib": 3.8
+  },
+  "per_serving": null,
+  "serving_on_pack": "Serving size: 100g, Single serve pack",
+  "net_qty": "100 g",
+  "mrp": null,
+  "animal_ingredients": [
+   "milk",
+   "milk solids"
+  ],
+  "added_sugars": [],
+  "confidence": "medium",
+  "notes": "No local image; read from BigBasket gallery (small print, readable). New jar ingredients: POC pasteurized cow's milk, milk solids, fig & honey fruit preparation (15%) [fructo-oligosaccharide, dried figs, water, fig puree, natural and nature-identical flavouring (fig & honey), stabilizer, colour 150d, sweetener INS 960, acidity regulator], active microbial culture: no honey or sugar listed, only 'fig & honey' flavouring. SF %DV printed 20.5% here vs 19.5% on other flavours. OLD jar panel: 150 kcal, carb 16.0, sugars 16.0, ADDED SUGARS 9.0 g, fat 6.00, SF 3.80, protein 8.0; old ingredients include sugar. Same 130.6 panel on all four flavours."
+ },
+ {
+  "id": "a1041",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/1710cf54843725c3bfce.png; same values on new jar photo https://www.bbassets.com/media/uploads/p/xl/40371105-2_2-x.jpg",
+  "flavour_on_panel": "Mixed Berries (jar lid/pack photo; panel text does not name flavour)",
+  "per100": {
+   "kcal": 130.6,
+   "pro": 8.0,
+   "carb": 10.8,
+   "sug": 7.0,
+   "asug": 0.0,
+   "fat": 7.0,
+   "sfat": 4.5,
+   "fib": 3.8
+  },
+  "per_serving": null,
+  "serving_on_pack": "Serving size: 100g, Single serve pack",
+  "net_qty": "100 g",
+  "mrp": null,
+  "animal_ingredients": [
+   "milk",
+   "milk solids"
+  ],
+  "added_sugars": [],
+  "confidence": "medium",
+  "notes": "Local panel names no flavour, but the identical panel is printed on the Mixed Berries new jar in the BigBasket gallery. The same 130.6 panel appears on all four flavours. OLD jar (also 'no added sugar') panel differs: 178 kcal, fat 6.70, SF 4.20, fibre 3.9, carb 6.8, sugars 2.9, added 0.0, protein 9.0 (178 does not add up: about 124 by Atwater). Ingredients (old-jar list): pasteurised cow milk, milk solids, mixed berry fruit preparation (15%) [FOS, strawberry, blueberry, raspberry puree, apple juice concentrate, flavouring, carrot colour, stabilizer, sweetener INS 960a, acidity regulator], culture: no added sugar listed. Apple juice concentrate is present."
+ },
+ {
+  "id": "a1042",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/883287ff0f908ab1a452.png and 788c01d8a4f89be20140.png; same values on new Pineapple jar https://www.bbassets.com/media/uploads/p/xl/40371107-2_2-x.jpg",
+  "flavour_on_panel": "Pineapple (jar lid/pack photo; panel text does not name flavour)",
+  "per100": {
+   "kcal": 130.6,
+   "pro": 8.0,
+   "carb": 10.8,
+   "sug": 7.0,
+   "asug": 0.0,
+   "fat": 7.0,
+   "sfat": 4.5,
+   "fib": 3.8
+  },
+  "per_serving": null,
+  "serving_on_pack": "Serving size: 100g, Single serve pack",
+  "net_qty": "100 g",
+  "mrp": null,
+  "animal_ingredients": [
+   "milk",
+   "milk solids"
+  ],
+  "added_sugars": "not visible",
+  "confidence": "medium",
+  "notes": "Two different panels for this product. New jar (no added sugar, used here): 130.6 kcal, same as all four flavours. Local Zepto image 6a72550c07d3a083f3b5.png names Pineapple in its ingredients, and is the OLD pack: per 100 g 158 kcal, fat 6.00, SF 3.80, carb 18.0, sugars 18.0, ADDED SUGARS 12.0 g, protein 8.0; ingredients include sugar in the pineapple fruit preparation, though the old jar front says 'No added sugar'. Ingredient list for the new jar not visible."
+ },
+ {
+  "id": "a1434",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/00601799721952a0aabe.png; same on pack back https://www.bbassets.com/media/uploads/p/xl/40268175-2_1-x.jpg",
+  "flavour_on_panel": "Atta Cookies (contents line on pack back)",
+  "per100": {
+   "kcal": 540,
+   "pro": 6,
+   "carb": 64,
+   "sug": 12,
+   "asug": null,
+   "fat": 28,
+   "sfat": 12,
+   "fib": 2
+  },
+  "per_serving": null,
+  "serving_on_pack": null,
+  "net_qty": null,
+  "mrp": null,
+  "animal_ingredients": [],
+  "added_sugars": [
+   "sugar",
+   "glucose"
+  ],
+  "confidence": "high",
+  "notes": "Ingredients: whole wheat, wheat flour, hydrogenated vegetable oil, sugar, custard, glucose, raising agents; 'may contain traces of milk, soya and nuts'; eggless. Only 6 g protein/100 g despite 'rich in protein' in name. Calories from fat 244. Atwater 532 vs 540, ok. Net weight blank in image (listing says 300 g)."
+ },
+ {
+  "id": "a1436",
+  "panel_found": "yes",
+  "panel_source": "https://www.bbassets.com/media/uploads/p/xxl/40299480-2_1-x.jpg (BigBasket pack back; same image on 1mg listing)",
+  "flavour_on_panel": "Oats Cranberry Cookies",
+  "per100": {
+   "kcal": 471.9,
+   "pro": 12.4,
+   "carb": 64.78,
+   "sug": 23.12,
+   "asug": null,
+   "fat": 18.14,
+   "sfat": 6.75,
+   "fib": 8.04
+  },
+  "per_serving": {
+   "size_g": 50,
+   "kcal": 235.95,
+   "pro": 6.2,
+   "carb": 32.39,
+   "sug": 11.56,
+   "asug": null,
+   "fat": 9.07,
+   "sfat": 3.38,
+   "fib": 4.02
+  },
+  "serving_on_pack": "per serve 50 g (header partly blurry); pack is 50 g",
+  "net_qty": "50 g (1.76 oz)",
+  "mrp": null,
+  "animal_ingredients": [],
+  "added_sugars": [
+   "jaggery"
+  ],
+  "confidence": "medium",
+  "notes": "Low-resolution image. Panel prints 'sugar as sucrose' 17.78 g/100 g (8.89 per serve) as a separate line, not 'added sugar'. Per-serve fat looks like 9.70 in the image but 18.14/2 = 9.07, and per-100 values add up (472 kcal), so 9.07 used; unsaturated fat 11.39. Ingredients: whole wheat flour, oats flakes (18%), oats flour (7%), rice flour, cranberry, jaggery, rice bran oil, cinnamon powder, soya protein isolate, wheat bran, baking soda, vanilla. Pack says vegan; 'jaggery based', '0% refined sugar'."
+ }
+]

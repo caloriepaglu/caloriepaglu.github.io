@@ -1,0 +1,620 @@
+[
+ {
+  "id": "a1347",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/da83bbdee0d6b4a3ee98.png (pack back; same values in 5454b1b5a5d53b3b98f9.png, 92bff0d02e7e99efd014.png, 47e0209d7634432b1ffa.png)",
+  "flavour_on_panel": "Caffe Mocha (footnote: 'Pintola High Protein Oats - Caffe Mocha'; front shows CAFFE MOCHA)",
+  "per100": {
+   "kcal": 389,
+   "pro": 26,
+   "carb": 54,
+   "sug": 15,
+   "asug": 8.6,
+   "fat": 8.2,
+   "sfat": 1.5,
+   "fib": 9.5
+  },
+  "per_serving": {
+   "size_g": 50,
+   "kcal": 194.5,
+   "pro": 13,
+   "carb": 27,
+   "sug": 7.5,
+   "asug": 4.3,
+   "fat": 4.1,
+   "sfat": 0.8,
+   "fib": 4.8
+  },
+  "serving_on_pack": "Serving Size: 50g; No. of Serves: 20",
+  "net_qty": "1kg",
+  "mrp": null,
+  "animal_ingredients": [],
+  "added_sugars": [
+   "brown sugar (unrefined)"
+  ],
+  "confidence": "high",
+  "notes": "Panel footnote counts added sugar from brown sugar and dates. Ingredients include raisins and almonds. No dairy in ingredients; facility also processes whey. Only a 1 kg pack is shown, not a 25 g single serve."
+ },
+ {
+  "id": "a1377",
+  "panel_found": "yes",
+  "panel_source": "https://www.bbassets.com/media/uploads/p/xxl/40358311-2_1-x.jpg (cup back with per-100g footnote); also verify/data/img/e49303422beb51db2fad.png (per-serve table only)",
+  "flavour_on_panel": null,
+  "per100": {
+   "kcal": 424,
+   "pro": 20,
+   "carb": 54.1,
+   "sug": 6.1,
+   "asug": 3.4,
+   "fat": 15.7,
+   "sfat": 3.2,
+   "fib": 7.1
+  },
+  "per_serving": {
+   "size_g": 66,
+   "kcal": 280,
+   "pro": 13,
+   "carb": 35.7,
+   "sug": 4,
+   "asug": 2.2,
+   "fat": 10.4,
+   "sfat": 2.1,
+   "fib": 4.7
+  },
+  "serving_on_pack": "Serving Measure: 66g; 1 serving per pack",
+  "net_qty": "66g",
+  "mrp": null,
+  "animal_ingredients": [],
+  "added_sugars": [
+   "brown sugar",
+   "jaggery powder (topping)"
+  ],
+  "confidence": "high",
+  "notes": "The table gives per-serve values only. A footnote printed under it gives the per-100g values. The panel does not name the flavour, but the same BigBasket gallery shows the Spicy Korean cup, and its ingredients include a chilli dressing. Made in a facility that handles milk."
+ },
+ {
+  "id": "a1077",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/b0ffb7a12e517501d23d.png (also 3b09d989c02dc89b2c6f.png, 4856139651f39c6ea26c.png)",
+  "flavour_on_panel": "Mocha Fudge Brownie",
+  "per100": {
+   "kcal": 99,
+   "pro": 2.7,
+   "carb": 19.7,
+   "sug": 3.9,
+   "asug": 0.0,
+   "fat": 4.8,
+   "sfat": 2.7,
+   "fib": 4.8
+  },
+  "per_serving": {
+   "size_g": "100 ml",
+   "kcal": 99,
+   "pro": 2.7,
+   "carb": 19.7,
+   "sug": 3.9,
+   "asug": 0.0,
+   "fat": 4.8,
+   "sfat": 2.7,
+   "fib": 4.8
+  },
+  "serving_on_pack": "Serving size: 1 cup (100ml)",
+  "net_qty": "100ml",
+  "mrp": null,
+  "animal_ingredients": [
+   "milk & milk solids",
+   "skimmed milk powder",
+   "butter",
+   "low fat cream",
+   "milk solids (in brownie)"
+  ],
+  "added_sugars": [],
+  "confidence": "high",
+  "notes": "The panel is per serve, and one serve is 1 cup (100 ml), so the per-100 values equal the per-serve values. It also lists polyol 10.0 g, from maltitol. Protein is only 2.7 g, although the listing says '2x protein'. Oligofructose and maltitol are not counted as added sugars. The brownie is labelled sugar-free."
+ },
+ {
+  "id": "a1106",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/7ccb2697aa511f0622c4.png",
+  "flavour_on_panel": "Protein Laddoo - Coffee Chocolate",
+  "per100": {
+   "kcal": 427.36,
+   "pro": 25.43,
+   "carb": 40.37,
+   "sug": 30.15,
+   "asug": 0.0,
+   "fat": 13.45,
+   "sfat": 2.48,
+   "fib": 10.07
+  },
+  "per_serving": {
+   "size_g": 10,
+   "kcal": 42.7,
+   "pro": 2.5,
+   "carb": 4.0,
+   "sug": 3.0,
+   "asug": 0.0,
+   "fat": 1.3,
+   "sfat": 0.2,
+   "fib": 1.0
+  },
+  "serving_on_pack": "Serve size - 10g (1 Laddoo)",
+  "net_qty": null,
+  "mrp": null,
+  "animal_ingredients": [
+   "whey protein concentrate"
+  ],
+  "added_sugars": [],
+  "confidence": "high",
+  "notes": "Sweetened with dates (41.4%), and added sugars are printed as 0. The kcal do not add up: 4/4/9 on the macros gives about 384 kcal (about 404 with fibre counted separately), against 427.36 printed. The net quantity is not shown in the image."
+ },
+ {
+  "id": "a1547",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/40765b2b64cec703b657.png (box back; same values in 4ec79cf7c185f3b8146d.png)",
+  "flavour_on_panel": null,
+  "per100": null,
+  "per_serving": {
+   "size_g": 55,
+   "kcal": 258,
+   "pro": 10.0,
+   "carb": 22.3,
+   "sug": 11.0,
+   "asug": 6.1,
+   "fat": 14.7,
+   "sfat": 9.5,
+   "fib": 4.0
+  },
+  "serving_on_pack": "Serving size 55g; serving size per pack 1",
+  "net_qty": "55g x 6 Cookies: 330g",
+  "mrp": null,
+  "animal_ingredients": [
+   "whey protein concentrate"
+  ],
+  "added_sugars": [
+   "invert syrup",
+   "sugar"
+  ],
+  "confidence": "medium",
+  "notes": "The panel gives per-serving values only. The box back says 'Soft Baked - Protein Cookie' but does not print 'Chili Brownie'. The ingredients include chilly flakes and chilly oleoresin, which fits the flavour. Contains hydrogenated vegetable fat, and oligofructose 2.2 g/100g."
+ },
+ {
+  "id": "a478",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/c6ae3c58447342d9a21d.png (box back; same table in 675c95feea5bf527bfc6.png)",
+  "flavour_on_panel": null,
+  "per100": {
+   "kcal": 397,
+   "pro": 20.0,
+   "carb": 58.0,
+   "sug": 28.9,
+   "asug": 16.4,
+   "fat": 12.8,
+   "sfat": 8.5,
+   "fib": 15.0
+  },
+  "per_serving": {
+   "size_g": 20,
+   "kcal": 79,
+   "pro": 4.0,
+   "carb": 11.6,
+   "sug": 5.8,
+   "asug": 3.3,
+   "fat": 2.6,
+   "sfat": 1.7,
+   "fib": 3.0
+  },
+  "serving_on_pack": "20g per serve; No. of serves per pack: 24",
+  "net_qty": null,
+  "mrp": null,
+  "animal_ingredients": [
+   "milk solids (skimmed milk powder, whey)",
+   "honey"
+  ],
+  "added_sugars": [
+   "sugar (in dark compound)",
+   "honey"
+  ],
+  "confidence": "medium",
+  "notes": "The panel does not name the flavour. The ingredients include peanut butter 5%, peanut chunks and dark compound, which fit choco peanut butter. Kcal match only if fibre is in the carbs: (58-15)x4 + 20x4 + 12.8x9 + 15x2 = 397. The compound contains hydrogenated fat."
+ },
+ {
+  "id": "a1301",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/b0679e937e40a3e15e46.png (identical: ade2b796ab3a74fd8950.png)",
+  "flavour_on_panel": null,
+  "per100": {
+   "kcal": 670,
+   "pro": 29,
+   "carb": 12,
+   "sug": 0,
+   "asug": 0,
+   "fat": 56,
+   "sfat": 11,
+   "fib": 10
+  },
+  "per_serving": {
+   "size_g": 15,
+   "kcal": 101,
+   "pro": 4,
+   "carb": 2,
+   "sug": 0,
+   "asug": 0,
+   "fat": 8,
+   "sfat": 2,
+   "fib": 2
+  },
+  "serving_on_pack": "per 15g (1 tbsp)",
+  "net_qty": null,
+  "mrp": null,
+  "animal_ingredients": [],
+  "added_sugars": [],
+  "confidence": "medium",
+  "notes": "This is a generic panel: it does not name the brand, product or 'creamy'. The only ingredient is white sesame seeds (100%), which fits tahini. FSSAI no. 11521008000345."
+ },
+ {
+  "id": "a219",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/7aa53b4b9520cdca57e6.png",
+  "flavour_on_panel": "Strawberry/yogurt (no flavour title; ingredients list dehydrated strawberry pieces, yogurt powder, strawberry flavouring)",
+  "per100": null,
+  "per_serving": {
+   "size_g": 65,
+   "kcal": 227.8,
+   "pro": 21.0,
+   "carb": 26.8,
+   "sug": 9.8,
+   "asug": 2.0,
+   "fat": 5.8,
+   "sfat": 2.6,
+   "fib": 7.7
+  },
+  "serving_on_pack": "Serving size: 65g; No. of serving: 1",
+  "net_qty": null,
+  "mrp": null,
+  "animal_ingredients": [
+   "whey protein isolate",
+   "milk solids",
+   "yogurt powder",
+   "cream cheese powder"
+  ],
+  "added_sugars": [],
+  "confidence": "medium",
+  "notes": "The panel gives per-serving values only. The same image carries a 'no added sugar' badge, but the panel prints added sugars 2.00 g. The bar is sweetened with date paste. Images 0268d2ba7c36c7460824.png and 487ce512f2f38786115a.png are the Mocha Nut Fudge flavour (other_flavour) and were not used."
+ },
+ {
+  "id": "a313",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/be6030e43a735afe2151.png (names Cookie Crunch Delight; same values in c424b0d52d82cd4bd1de.png, 4c501ae84e2c608d19b2.png, c07fbe04a58b25ce867d.png)",
+  "flavour_on_panel": "Cookie Crunch Delight",
+  "per100": null,
+  "per_serving": {
+   "size_g": 63,
+   "kcal": 256.21,
+   "pro": 20.21,
+   "carb": 25.11,
+   "sug": null,
+   "asug": 2,
+   "fat": 9.92,
+   "sfat": 5.95,
+   "fib": 4.03
+  },
+  "serving_on_pack": "63g per serving",
+  "net_qty": null,
+  "mrp": null,
+  "animal_ingredients": [
+   "milk protein concentrate",
+   "honey"
+  ],
+  "added_sugars": [
+   "honey",
+   "(Oreo bits; white chocolate compound, sub-ingredients not listed)"
+  ],
+  "confidence": "high",
+  "notes": "Total sugars are not printed. The panel shows natural sugar 13.8 g and added sugar 2 g separately, which would total 15.8 g. Per-serving values only. Protein %RDA is 35% on one panel and 37% on another. The listing says 63 g."
+ },
+ {
+  "id": "a1086",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/3aa37ca98d2dfb2436ba.png",
+  "flavour_on_panel": null,
+  "per100": null,
+  "per_serving": {
+   "size_g": "125 ml",
+   "kcal": 105,
+   "pro": 4.7,
+   "carb": 16.3,
+   "sug": 6.3,
+   "asug": 2.8,
+   "fat": 4.7,
+   "sfat": 3.1,
+   "fib": 4.2
+  },
+  "serving_on_pack": "Serving Size 125ml; 1 serving",
+  "net_qty": null,
+  "mrp": null,
+  "animal_ingredients": "not visible",
+  "added_sugars": "not visible",
+  "confidence": "medium",
+  "notes": "Only a table crop is available. It does not name the flavour, and there is no ingredient list. Per-serving values only (125 ml). Polyol is 3.1 g and trans fat 0.1 g."
+ },
+ {
+  "id": "a958",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/3176890d7af8f5bc608c.png (identical: 0d0e8a1cc7c2836306b5.png)",
+  "flavour_on_panel": null,
+  "per100": null,
+  "per_serving": {
+   "size_g": "250 ml",
+   "kcal": 166,
+   "pro": 25.0,
+   "carb": 15.5,
+   "sug": 13.75,
+   "asug": 0.0,
+   "fat": "<0.5",
+   "sfat": 0.3,
+   "fib": null
+  },
+  "serving_on_pack": "Serving Size 250ml; Serving per pack: 1",
+  "net_qty": null,
+  "mrp": null,
+  "animal_ingredients": [
+   "high protein pasteurised skimmed milk"
+  ],
+  "added_sugars": [],
+  "confidence": "high",
+  "notes": "Per 250 ml only. Total fat is printed as '<0.5g'. Fibre is not printed. Ingredients include ube, banana, vanilla extract and lactase enzyme, so ube matches. Lactose is 0.1 g while total sugars are 13.75 g (lactose-free, so the lactose is split into glucose and galactose). Calcium is 600 mg."
+ },
+ {
+  "id": "a54",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/4bde17880bd039d0102c.png",
+  "flavour_on_panel": "Choco Peanut Butter (wrapper in same image)",
+  "per100": null,
+  "per_serving": {
+   "size_g": 50,
+   "kcal": 187,
+   "pro": 12,
+   "carb": 16.2,
+   "sug": null,
+   "asug": 0,
+   "fat": 8,
+   "sfat": 3.9,
+   "fib": 5.4
+  },
+  "serving_on_pack": "per 50g Serve",
+  "net_qty": "50G (wrapper)",
+  "mrp": null,
+  "animal_ingredients": [
+   "whey protein isolate"
+  ],
+  "added_sugars": [
+   "date syrup"
+  ],
+  "confidence": "high",
+  "notes": "Total sugars are not printed. Added sugar is printed as 0 g, but date syrup is an ingredient. Per-serving values only."
+ },
+ {
+  "id": "a1318",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/4e6ca22934f57abc7761.png (pack back; same values in e2e83e0f877b5e0a98a2.png)",
+  "flavour_on_panel": null,
+  "per100": {
+   "kcal": 392,
+   "pro": 25,
+   "carb": 49.37,
+   "sug": 5.08,
+   "asug": 2.12,
+   "fat": 13.05,
+   "sfat": 3.34,
+   "fib": 11.48
+  },
+  "per_serving": null,
+  "serving_on_pack": "Serving Size: 40g (1 scoop); ~10 servings per pack",
+  "net_qty": "400 g",
+  "mrp": null,
+  "animal_ingredients": [],
+  "added_sugars": [
+   "sugar"
+  ],
+  "confidence": "medium",
+  "notes": "The panel prints no flavour name. The pack back mentions 'bold Mexican-inspired spices', and the front has Mexican artwork; Korean Fire and Indian Masala appear only as other flavours. Kcal match only if fibre is in the carbs. Saturated fat %RDA is 6.09% on the pack and 6.9% on the infographic. Per-100g values only."
+ },
+ {
+  "id": "a869",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/bb599e6df68bdd8e8897.png (same values in 482f8d9cc8c889f2fe1d.png)",
+  "flavour_on_panel": "Pistachio (ingredients: nature identical flavour - pistachio)",
+  "per100": null,
+  "per_serving": {
+   "size_g": "200 ml",
+   "kcal": 90.2,
+   "pro": 10.0,
+   "carb": 13.72,
+   "sug": 7.5,
+   "asug": 0.0,
+   "fat": 0.6,
+   "sfat": 0.0,
+   "fib": 5.0
+  },
+  "serving_on_pack": "Serving size: 200 ML; 1 serving",
+  "net_qty": null,
+  "mrp": null,
+  "animal_ingredients": [
+   "milk protein concentrate",
+   "skimmed milk (flavoured milk base)"
+  ],
+  "added_sugars": [],
+  "confidence": "high",
+  "notes": "Per-serving values only (200 ml). Sweetened with stevia. Fibre is FOS."
+ },
+ {
+  "id": "a1084",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/f1bab60b498104a28524.png (values); ingredients from d9572acd1f76d27fb39a.png",
+  "flavour_on_panel": "LOW FAT DARK CHOCOLATE ICE CREAM (tub)",
+  "per100": null,
+  "per_serving": {
+   "size_g": "125 ml",
+   "kcal": 85,
+   "pro": 5.3,
+   "carb": 8.3,
+   "sug": 2.7,
+   "asug": null,
+   "fat": 2.6,
+   "sfat": null,
+   "fib": 6.6
+  },
+  "serving_on_pack": "PER 125ml",
+  "net_qty": null,
+  "mrp": null,
+  "animal_ingredients": [
+   "milk and milk solids",
+   "milk protein concentrate",
+   "cream"
+  ],
+  "added_sugars": [
+   "sugar"
+  ],
+  "confidence": "medium",
+  "notes": "Per 125 ml only. Saturated fat and added sugar are not printed; the tub says total saturated fat is not more than 1.7% by weight. In the tub render (d9572...) the values column sits one row lower than the labels (FAT next to 85 kcal); the flat table (f1bab...) lines up. Contains erythritol and oligofructose."
+ },
+ {
+  "id": "a620",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/786cea77fccf0ff29f08.png (pack back; 82347e9f5bfc16ff0a07.png contradicts it)",
+  "flavour_on_panel": "Ragi Chaat Chips",
+  "per100": {
+   "kcal": 425,
+   "pro": 6.2,
+   "carb": 78.1,
+   "sug": 2,
+   "asug": null,
+   "fat": 9.7,
+   "sfat": 0,
+   "fib": null
+  },
+  "per_serving": {
+   "size_g": 30,
+   "kcal": 127.5,
+   "pro": 1.86,
+   "carb": 23.43,
+   "sug": 0.6,
+   "asug": null,
+   "fat": 2.91,
+   "sfat": 0,
+   "fib": null
+  },
+  "serving_on_pack": "Value per 30 g",
+  "net_qty": "210g",
+  "mrp": null,
+  "animal_ingredients": [],
+  "added_sugars": [
+   "sugar"
+  ],
+  "confidence": "medium",
+  "notes": "The two panels disagree. The pack-back panel is consistent with itself (per 30 g x 100/30 = per 100 g). The standalone table 82347e... has the same per-30 g figures but per 100 g of 531 kcal, protein 5.7, fat 32.7, saturated fat 15.4, carbs 53.4, sugars 0.9, which do not match its own per-30 g column. Pack-back values are used here. Protein of 6.2 g/100g does not support the 'High Protein' claim. Fibre and added sugar are not printed. Saturated fat is 0 despite palmolein oil."
+ },
+ {
+  "id": "a408",
+  "panel_found": "yes",
+  "panel_source": "https://media.thewholetruthfoods.com/public/backend-assets/01M8KWF0H74MDVQMNT8G97WXDY.png (wrapper back); also 01M8KWF0H5EW0XPPH0E6JZWKZN.png (brand product page gallery)",
+  "flavour_on_panel": "peanut millet cocoa",
+  "per100": null,
+  "per_serving": {
+   "size_g": 55,
+   "kcal": 270.9,
+   "pro": 13.6,
+   "carb": 23.3,
+   "sug": 11.7,
+   "asug": 0.0,
+   "fat": 13.7,
+   "sfat": 3.9,
+   "fib": 4.6
+  },
+  "serving_on_pack": "per 55 g serve (=1 bar = 55 g)",
+  "net_qty": "55 g (single bar)",
+  "mrp": null,
+  "animal_ingredients": [
+   "whey protein concentrate"
+  ],
+  "added_sugars": [],
+  "confidence": "high",
+  "notes": "There were no local images, so the panel comes from the brand's own product page. Per-serve values only. Ingredients: peanuts 41%, dates 28%, WPC 12%, cocoa solids 7%, cocoa butter 5%, ragi 4%, bajra 3%. The wrapper's food category reads '6.3 Breakfast Cereals'. The page's variant data also mentions 52 g packs, which may belong to other products."
+ },
+ {
+  "id": "a1397",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/a10fd092c61ededde9c9.png",
+  "flavour_on_panel": null,
+  "per100": {
+   "kcal": 372,
+   "pro": 18,
+   "carb": 68,
+   "sug": 27,
+   "asug": 7,
+   "fat": 4.3,
+   "sfat": 0.8,
+   "fib": 5.5
+  },
+  "per_serving": {
+   "size_g": 70,
+   "kcal": 259,
+   "pro": 12,
+   "carb": 48,
+   "sug": 19,
+   "asug": 5,
+   "fat": 3,
+   "sfat": 0.6,
+   "fib": 4
+  },
+  "serving_on_pack": "Serving Size = 70 g; Servings Per Pack: 1",
+  "net_qty": null,
+  "mrp": null,
+  "animal_ingredients": [
+   "milk solids (skimmed milk powder)",
+   "honey"
+  ],
+  "added_sugars": [
+   "sugar",
+   "invert syrup",
+   "honey"
+  ],
+  "confidence": "medium",
+  "notes": "The panel does not name the product. The ingredients include raisins, cranberries, almonds, dates and milk solids 26.7%, which fit 'Fruit & Nut with milk inside'. The pack contains 12 g protein per serve. 4/4/9 gives about 383 kcal, against 372 printed."
+ },
+ {
+  "id": "a163",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/5a76f55eb3b1440a8212.png (in the Blueberry Muffin gallery slot on getmymettle.com; the 3 other local images are identical)",
+  "flavour_on_panel": null,
+  "per100": {
+   "kcal": 403.13,
+   "pro": 33.33,
+   "carb": 34.8,
+   "sug": 1.13,
+   "asug": 0,
+   "fat": 14.52,
+   "sfat": 2.67,
+   "fib": 13.2
+  },
+  "per_serving": {
+   "size_g": 60,
+   "kcal": 241.88,
+   "pro": 20,
+   "carb": 20.88,
+   "sug": 0.68,
+   "asug": 0,
+   "fat": 8.71,
+   "sfat": 1.6,
+   "fib": 7.92
+  },
+  "serving_on_pack": "Serving Size: 60 g; No. of Serving: 1",
+  "net_qty": null,
+  "mrp": null,
+  "animal_ingredients": "not visible",
+  "added_sugars": "not visible",
+  "confidence": "low",
+  "notes": "The panel does not name a flavour. The four NI images, one for each flavour variant (Choco Brownie, Cookie and Cream, Blueberry Muffin, Choco Almond), are identical, so this is probably one generic panel for all flavours. No ingredient list was found. The energy %RDA of 2.09 is wrong (it should be about 12%)."
+ }
+]

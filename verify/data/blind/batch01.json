@@ -1,0 +1,425 @@
+[
+ {
+  "id": "a1097",
+  "brand": "The Brooklyn Creamery",
+  "name": "Protein Ice Cream Minis (stickless protein ice cream bar multipack)",
+  "variant": "Cookies & Cream",
+  "category": "Ice cream & desserts",
+  "unit": "ml",
+  "label_image_files": [
+   "verify/data/img/bbfc40b4549d586c8ee5.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40323938-3_1-x.jpg"
+  ],
+  "listing_pages": [
+   "https://www.bigbasket.com/pd/40323938/the-brooklyn-creamery-protein-ice-cream-minis-cookies-cream-4-pcs/",
+   "https://www.bigbasket.com/pd/40323938/the-brooklyn-creamery-protein-ice-cream-minis-cookies-cream-4-pcs/"
+  ],
+  "why": "A10_vegan_vs_ingredients,A8,N1_atwater"
+ },
+ {
+  "id": "a72",
+  "brand": "Chase Protein",
+  "name": "Millionaire Brownie 20g Protein Bars",
+  "variant": null,
+  "category": "Bars",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/a4ec91511fa4c85a9fb9.png",
+   "verify/data/img/b046fa34b2af9fddcdf9.png",
+   "verify/data/img/dfccc7cd675a248a5c67.png",
+   "verify/data/img/f828de0ff18f19895f77.png"
+  ],
+  "label_image_urls": [
+   "https://cdn.shopify.com/s/files/1/0743/2634/3818/files/4_9da1d52a-0489-4b02-956b-c74074ce5cdc.png?v=1792649943",
+   "https://cdn.shopify.com/s/files/1/0743/2634/3818/files/protein_bar.jpg?v=1796882064",
+   "https://chaseprotein.com/cdn/shop/files/142_1.png?v=1774509160&width=1600",
+   "https://chaseprotein.com/cdn/shop/files/Protein_Barsss_NEW_LR_1__page-0001.jpg?v=1786429606&width=1600"
+  ],
+  "listing_pages": [
+   "https://chaseprotein.com/products/millionaire-brownie-20g-protein-bars",
+   "https://chaseprotein.com/products/millionaire-brownie-20g-protein-bars",
+   "https://chaseprotein.com/products/millionaire-brownie-20g-protein-bars",
+   "https://chaseprotein.com/products/millionaire-brownie-20g-protein-bars"
+  ],
+  "why": "N6_claim"
+ },
+ {
+  "id": "a230",
+  "brand": "Pro.Fitness",
+  "name": "Choco Berry Protein Bar",
+  "variant": null,
+  "category": "Bars",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/827ff2985eecbca49077.png",
+   "verify/data/img/e9adf7d86789fee8993e.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40341345-4_1-x.jpg",
+   "https://www.bbassets.com/media/uploads/p/xl/40341345-8_1-x.jpg"
+  ],
+  "listing_pages": [
+   "https://www.bigbasket.com/pd/40341345/profitness-choco-berry-protein-bar-34-g/"
+  ],
+  "why": "N3_sfat_share"
+ },
+ {
+  "id": "a231",
+  "brand": "Pro.Fitness",
+  "name": "Choco Berry Protein Bar",
+  "variant": null,
+  "category": "Bars",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/5656cb158f3e15bcded6.png",
+   "verify/data/img/db5358f14030efa5dffa.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40346000-4_1-x.jpg",
+   "https://www.bbassets.com/media/uploads/p/xl/40346000-8_1-x.jpg"
+  ],
+  "listing_pages": [
+   "https://www.bigbasket.com/pd/40346000/profitness-choco-berry-protein-bar-60-g/",
+   "https://www.bigbasket.com/pd/40346000/profitness-choco-berry-protein-bar-60-g/"
+  ],
+  "why": "N3_sfat_share"
+ },
+ {
+  "id": "a234",
+  "brand": "Pro.Fitness",
+  "name": "Protein Bar (20g Protein), 6 bars, Choco Berry",
+  "variant": null,
+  "category": "Bars",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/6065769b52da70d0e539.png"
+  ],
+  "label_image_urls": [
+   "https://img10.hkrtcdn.com/39984/prd_3998389-Pro.Fitness-Protein-Bar-20g-Protein-6-bars-Choco-Berry_o.jpg"
+  ],
+  "listing_pages": [
+   "https://www.healthkart.com/sv/prodotfitness-protein-bar-20g-protein/SP-136027",
+   "https://www.healthkart.com/sv/prodotfitness-protein-bar-20g-protein/SP-136027"
+  ],
+  "why": "N3_sfat_share"
+ },
+ {
+  "id": "a269",
+  "brand": "RiteBite",
+  "name": "Max Protein Bar - Daily Fruit & Nut",
+  "variant": null,
+  "category": "Bars",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/4abb53840e7229559e4f.png",
+   "verify/data/img/bf77c5d5d6e824e71672.png",
+   "verify/data/img/b72ff9128b599cfbfafd.png",
+   "verify/data/img/e3fd99756b331530ab06.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40211099-6_1-x.jpg",
+   "https://cdn.shopify.com/s/files/1/0512/8827/7146/products/Max_Protein_Daily_Fruit_Nut_Bar.png?v=1739183205",
+   "https://cdn.shopify.com/s/files/1/0512/8827/7146/products/Max_Protein_Daily_Fruit_Nut_Bar_Front.png?v=1739183244",
+   "https://cdn.shopify.com/s/files/1/0512/8827/7146/files/Max_Protein_Daily_Fruit_Nut_Pack_of_6_f3a4b401-f10e-43f5-a57f-141877ff846b.png?v=1787145899"
+  ],
+  "listing_pages": [
+   "https://maxprotein.in/collections/all/products/max-protein-daily-fruit-nut",
+   "https://maxprotein.in/collections/all/products/max-protein-daily-fruit-nut",
+   "https://www.bigbasket.com/pd/40211099/ritebite-max-protein-daily-fruit-nut-bar-with-10-g-protein-50-g/"
+  ],
+  "why": "N1_atwater"
+ },
+ {
+  "id": "a279",
+  "brand": "RiteBite",
+  "name": "Max Protein Daily Fruit & Nut 10g Protein Bar",
+  "variant": null,
+  "category": "Bars",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/4abb53840e7229559e4f.png",
+   "verify/data/img/0019778625f0b49827ee.png",
+   "verify/data/img/994ca3d7e472ef322414.png",
+   "verify/data/img/cee59e3fb3dcb3932471.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40211099-6_1-x.jpg",
+   "https://www.bbassets.com/media/uploads/p/xl/40211099_1-x.jpg",
+   "https://www.bbassets.com/media/uploads/p/xl/40211099-2_1-x.jpg",
+   "https://www.bbassets.com/media/uploads/p/xl/40211099-4_1-x.jpg"
+  ],
+  "listing_pages": [
+   "https://www.bigbasket.com/pd/40211099/ritebite-max-protein-daily-fruit-nut-bar-with-10-g-protein-50-g/",
+   "https://www.zepto.com/pn/ritebite-max-protein-10g-protein-bar-fruit-nut/pvid/1d1c0ece-859b-401c-9d78-b334b9b40e1b",
+   "https://maxprotein.in/collections/all/products/max-protein-daily-fruit-nut",
+   "https://www.bigbasket.com/pd/40211099/ritebite-max-protein-daily-fruit-nut-bar-with-10-g-protein-50-g/"
+  ],
+  "why": "N1_atwater"
+ },
+ {
+  "id": "a303",
+  "brand": "Stroom",
+  "name": "Berry White Chocolate 10g Protein Bar",
+  "variant": null,
+  "category": "Bars",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/3297c1a706f4c3cd5f49.png",
+   "verify/data/img/a20545ecaf4081819ada.png",
+   "verify/data/img/df1a7f3aabed5c812fc4.png",
+   "verify/data/img/a893ac30bbb0558be157.png"
+  ],
+  "label_image_urls": [
+   "https://cdn.zeptonow.com/production/ik-seo/cms/product_variant/c998ce80-031d-4443-a040-8a049a49f663/Stroom-Berry-White-Chocolate-10G-Protein-Bar.png",
+   "https://cdn.zeptonow.com/production/ik-seo/cms/product_variant/3592864f-2604-407b-a93d-a84688d81af1/Stroom-Berry-White-Chocolate-10G-Protein-Bar.jpg",
+   "https://cdn.shopify.com/s/files/1/0661/5013/8092/files/2_3b44e476-d419-442d-8eac-0bef717c952d.png?v=1787336083",
+   "https://www.stroom.in/cdn/shop/files/3_93c2284a-9694-42c4-9006-687fd6757515.png?v=1774524260&width=827"
+  ],
+  "listing_pages": [
+   "https://www.zepto.com/pn/stroom-berry-white-chocolate-10g-protein-bar/pvid/445ec731-a7e8-440c-a0a4-6f8296b9eddb",
+   "https://stroom.in/products/berry-white-chocolate-10g-protein-bar-pack-of-6",
+   "https://stroom.in/products/berry-white-chocolate-10g-protein-bar-pack-of-6",
+   "https://www.zepto.com/pn/stroom-berry-white-chocolate-10g-protein-bar/pvid/445ec731-a7e8-440c-a0a4-6f8296b9eddb"
+  ],
+  "why": "N1_atwater"
+ },
+ {
+  "id": "a304",
+  "brand": "Stroom",
+  "name": "Choco Almond Bliss 10g Protein Bar",
+  "variant": null,
+  "category": "Bars",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/c9853d480dee8e960dbf.png",
+   "verify/data/img/a87a15415a6646167250.png",
+   "verify/data/img/d884b19cbe99e44f0a9e.png",
+   "verify/data/img/a935472b848328c5c930.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40352707-4_1-x.jpg",
+   "https://www.bbassets.com/media/uploads/p/xl/40352707-8_1-x.jpg",
+   "https://cdn.shopify.com/s/files/1/0661/5013/8092/files/1_01a2acfc-5c62-41a1-a1fa-3c9c2d336c07.png?v=1787336079",
+   "https://www.stroom.in/cdn/shop/files/2_8f6d820a-40b8-497b-aa36-dd562472228e.png?v=1774524259&width=827"
+  ],
+  "listing_pages": [
+   "https://www.bigbasket.com/pd/40352707/stroom-choco-almond-bliss-10g-protein-bar-45-g/",
+   "https://stroom.in/products/choco-almond-bliss-10g-protein-bar-pack-of-6",
+   "https://www.bigbasket.com/pd/40352707/stroom-choco-almond-bliss-10g-protein-bar-45-g/",
+   "https://stroom.in/products/choco-almond-bliss-10g-protein-bar-pack-of-6"
+  ],
+  "why": "N3_sfat_share"
+ },
+ {
+  "id": "a310",
+  "brand": "Stroom",
+  "name": "Coffee Almond Fix 10g Protein Bar",
+  "variant": null,
+  "category": "Bars",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/5fd4c22a23076df7b2b1.png",
+   "verify/data/img/c39b40c20e7506735a5d.png"
+  ],
+  "label_image_urls": [
+   "https://cdn.shopify.com/s/files/1/0661/5013/8092/files/3_501e6d71-e6c2-4172-808e-f71967a5f703.png?v=1787336077",
+   "https://www.stroom.in/cdn/shop/files/4_7f59a65c-f223-4bbe-ad2e-ce381b125635.png?v=1774524259&width=827"
+  ],
+  "listing_pages": [
+   "https://stroom.in/products/coffee-almond-fix",
+   "https://stroom.in/products/coffee-almond-fix"
+  ],
+  "why": "N1_atwater"
+ },
+ {
+  "id": "a601",
+  "brand": "Eat Anytime",
+  "name": "Cream N Onion Protein Chips | 40 grams protein",
+  "variant": null,
+  "category": "Chips & puffs",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/a6793d90594442957814.png"
+  ],
+  "label_image_urls": [
+   "https://cdn.shopify.com/s/files/1/0310/9729/0885/files/Cream___Onion_Protein_Chips_07.png?v=1784333467"
+  ],
+  "listing_pages": [
+   "https://eatanytime.in/products/cream-n-onion-protein-chips-40-grams-protein",
+   "https://eatanytime.in/products/cream-n-onion-protein-chips-40-grams-protein",
+   "https://eatanytime.in/products/cream-n-onion-protein-chips-40-grams-protein",
+   "https://eatanytime.in/products/cream-n-onion-protein-chips-40-grams-protein"
+  ],
+  "why": "N6_claim"
+ },
+ {
+  "id": "a604",
+  "brand": "Eat Anytime",
+  "name": "Indian Twist Protein Chips | 40 grams protein",
+  "variant": null,
+  "category": "Chips & puffs",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/246214da97e54a5e2af4.png"
+  ],
+  "label_image_urls": [
+   "https://cdn.shopify.com/s/files/1/0310/9729/0885/files/Indian_Twist_Protein_Chips_07.png?v=1784333469"
+  ],
+  "listing_pages": [
+   "https://eatanytime.in/products/indian-twist-protein-chips-40-grams-protein",
+   "https://eatanytime.in/products/indian-twist-protein-chips-40-grams-protein",
+   "https://eatanytime.in/products/indian-twist-protein-chips-40-grams-protein",
+   "https://eatanytime.in/products/indian-twist-protein-chips-40-grams-protein"
+  ],
+  "why": "N6_claim"
+ },
+ {
+  "id": "a607",
+  "brand": "Eat Anytime",
+  "name": "Peri Peri Protein Chips | 40 grams protein",
+  "variant": null,
+  "category": "Chips & puffs",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/dba08ebb78f863327aff.png"
+  ],
+  "label_image_urls": [
+   "https://cdn.shopify.com/s/files/1/0310/9729/0885/files/Peri_Peri_Protein_Chips_07.png?v=1784333467"
+  ],
+  "listing_pages": [
+   "https://eatanytime.in/products/peri-peri-protein-chips-40-grams-protein",
+   "https://eatanytime.in/products/peri-peri-protein-chips-40-grams-protein",
+   "https://eatanytime.in/products/peri-peri-protein-chips-40-grams-protein",
+   "https://eatanytime.in/products/peri-peri-protein-chips-40-grams-protein"
+  ],
+  "why": "N6_claim"
+ },
+ {
+  "id": "a610",
+  "brand": "Eat Anytime",
+  "name": "Tangy Tomato Protein Chips | 40 grams protein",
+  "variant": null,
+  "category": "Chips & puffs",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/bef7fafc886cde25f86a.png"
+  ],
+  "label_image_urls": [
+   "https://cdn.shopify.com/s/files/1/0310/9729/0885/files/TangyTamotoProteinChips_07.png?v=1784333470"
+  ],
+  "listing_pages": [
+   "https://eatanytime.in/products/tangy-tomato-protein-chips-40-grams-protein",
+   "https://eatanytime.in/products/tangy-tomato-protein-chips-40-grams-protein",
+   "https://eatanytime.in/products/tangy-tomato-protein-chips-40-grams-protein",
+   "https://eatanytime.in/products/tangy-tomato-protein-chips-40-grams-protein"
+  ],
+  "why": "N6_claim"
+ },
+ {
+  "id": "a940",
+  "brand": "Godrej Jersey",
+  "name": "Full Cream Milk - 14g Protein",
+  "variant": "Plain",
+  "category": "Milk, lassi & curd",
+  "unit": "ml",
+  "label_image_files": [
+   "verify/data/img/1c6fd40a63788dd68142.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40147595-4_6-x.jpg"
+  ],
+  "listing_pages": [
+   "https://www.bigbasket.com/pd/40147595/godrej-jersey-rich-full-cream-milk-500-ml-pouch/",
+   "https://www.bigbasket.com/pd/40147595/godrej-jersey-rich-full-cream-milk-500-ml-pouch/"
+  ],
+  "why": "N6_claim"
+ },
+ {
+  "id": "a1059",
+  "brand": "Amul",
+  "name": "High Protein Kulfi",
+  "variant": "Mango",
+  "category": "Ice cream & desserts",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/91ce35a2735f28bf9dd1.png"
+  ],
+  "label_image_urls": [
+   "https://images.openfoodfacts.org/images/products/890/126/230/1862/nutrition_en.8.full.jpg"
+  ],
+  "listing_pages": [
+   "https://deshgujarat.com/2025/04/26/amul-launches-worlds-highest-protein-kulfi/"
+  ],
+  "why": "N1_atwater"
+ },
+ {
+  "id": "a1241",
+  "brand": "Pintola",
+  "name": "Dark Chocolate Peanut Butter (With 18.6g Protein & 5.2g Fiber)",
+  "variant": "Dark Chocolate Crunchy",
+  "category": "Peanut butter & spreads",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/3b2df836c933d933d9a6.png",
+   "verify/data/img/5b9dcace73e3c00a86cf.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40127457-5_8-x.jpg",
+   "https://www.bbassets.com/media/uploads/p/xl/40127457-3_8-x.jpg"
+  ],
+  "listing_pages": [
+   "https://www.bigbasket.com/pd/40127457/pintola-chocolate-peanut-butter-crunchy-1-kg/",
+   "https://www.bigbasket.com/pd/40127457/pintola-chocolate-peanut-butter-crunchy-1-kg/"
+  ],
+  "why": "N6_claim"
+ },
+ {
+  "id": "a1259",
+  "brand": "Pintola",
+  "name": "Organic Peanut Butter (With 30g Protein)",
+  "variant": "Unsweetened Crunchy",
+  "category": "Peanut butter & spreads",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/3065d37f3eb19be1f527.png",
+   "verify/data/img/14b10c1862a8bcbb2eab.png"
+  ],
+  "label_image_urls": [
+   "https://cdn.shopify.com/s/files/1/0538/2137/4655/files/06_05ec6ba6-8a7f-472d-82e7-f5a2b17bb934.png?v=1780122980",
+   "https://www.bbassets.com/media/uploads/p/xl/40127461-5_9-x.jpg"
+  ],
+  "listing_pages": [
+   "https://www.bigbasket.com/pd/40127461/pintola-organic-peanut-butter-crunchy-unsweetened-100-natural-1-kg/",
+   "https://www.bigbasket.com/pd/40127461/pintola-organic-peanut-butter-crunchy-unsweetened-100-natural-1-kg/",
+   "https://pintola.in/collections/all/products/high-protein-all-natural-peanut-butter-unsweetened"
+  ],
+  "why": "N6_claim"
+ },
+ {
+  "id": "a1291",
+  "brand": "The Butternut Co.",
+  "name": "Mango Peanut Butter (Creamy), 20 g Protein",
+  "variant": "Mango Creamy",
+  "category": "Peanut butter & spreads",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/a163e1456eeb799f0a3d.png",
+   "verify/data/img/83b88069a2b2fc94f4d1.png",
+   "verify/data/img/2d83517807a83940a066.png",
+   "verify/data/img/e85cf1feea4518629a51.png"
+  ],
+  "label_image_urls": [
+   "https://cdn.shopify.com/s/files/1/0646/1551/4330/files/61_OFYVJx7L.jpg?v=1739121899",
+   "https://cdn.shopify.com/s/files/1/0646/1551/4330/files/71Qsoxlpf0L.jpg?v=1739121899",
+   "https://shop.globalbees.com/cdn/shop/files/61_OFYVJx7L.jpg?v=1739121899",
+   "https://shop.globalbees.com/cdn/shop/files/71Qsoxlpf0L.jpg?v=1739121899"
+  ],
+  "listing_pages": [
+   "https://shop.globalbees.com/products/the-butternut-co-mango-peanut-butter-creamy-340g-1000000049130",
+   "https://shop.globalbees.com/products/the-butternut-co-mango-peanut-butter-creamy-340g-1000000049130"
+  ],
+  "why": "N1_atwater"
+ }
+]

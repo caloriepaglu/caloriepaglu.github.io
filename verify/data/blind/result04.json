@@ -1,0 +1,501 @@
+[
+ {
+  "id": "a1584",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/54264eb2b194ada380aa.png",
+  "flavour_on_panel": null,
+  "per100": {
+   "kcal": 503.5,
+   "pro": 6.2,
+   "carb": 65.5,
+   "sug": 17.7,
+   "asug": null,
+   "fat": 24.1,
+   "sfat": 15.7,
+   "fib": 7.15
+  },
+  "per_serving": null,
+  "serving_on_pack": "Serving size: 30g; approx 2.5 servings per pack",
+  "net_qty": null,
+  "mrp": null,
+  "animal_ingredients": "not visible",
+  "added_sugars": "not visible",
+  "confidence": "medium",
+  "notes": "Standalone panel image with no brand/product name on it (from Zepto Unifit Muesli Cookies listing). Energy row printed without unit; 503.5 matches kcal (fat/carb/protein sum ~504). Added sugars not printed. Protein only 6.2 g/100 g despite 'High Protein' in product name. Ingredient list not in image."
+ },
+ {
+  "id": "b79",
+  "panel_found": "yes",
+  "panel_source": "https://cdn.grofers.com/da/cms-assets/cms/product/3732e0ec-3eab-41f4-a24c-fc41f93167ce.jpg (Blinkit prid 587285 pack back; same values in .../87ec3958-fe90-46f3-b03a-714e270edf27.jpg)",
+  "flavour_on_panel": "Butter Millet Jaggery (front: 'Millet Cookie with Jowar, Butter & Coconut'; ingredients list jaggery)",
+  "per100": {
+   "kcal": 515,
+   "pro": 11.4,
+   "carb": 64.5,
+   "sug": 24.4,
+   "asug": 21.5,
+   "fat": 24.3,
+   "sfat": 17.9,
+   "fib": 3.5
+  },
+  "per_serving": null,
+  "serving_on_pack": "Serving Size: Approx. 23 g (2 Cookies); about 3.5 servings per pack",
+  "net_qty": "80 g",
+  "mrp": null,
+  "animal_ingredients": [
+   "butter",
+   "skimmed milk powder"
+  ],
+  "added_sugars": [
+   "jaggery"
+  ],
+  "confidence": "high",
+  "notes": "No local image; panel taken from Blinkit listing (the given Instamart page did not render). Blinkit text attributes show an older/different panel (499 kcal, protein 8.4, carb 64.5, fat 23.7, sat 17.6, fibre 2.9); the pack-back image (new Protein Chef pack) shows 515/11.4. Gallery says 'packaging might vary' (older LC Gluten Smart pack). MRP not printed on image; listing price Rs 99."
+ },
+ {
+  "id": "b80",
+  "panel_found": "yes",
+  "panel_source": "https://cdn.grofers.com/da/cms-assets/cms/product/a5c8cddf-b14e-46f0-a46f-a9e05d58840e.jpg (Blinkit prid 561628; same values on pack back .../7e65f436-cf62-4bf7-822e-0c6f8db8ab7c.jpg)",
+  "flavour_on_panel": "Cashew & Pistachio Millet Cookie (pack front/gallery); panel itself not flavour-labelled, ingredients list cashew and pistachio",
+  "per100": {
+   "kcal": 535,
+   "pro": 11.4,
+   "carb": 56.5,
+   "sug": 1.2,
+   "asug": 0,
+   "fat": 30,
+   "sfat": 20.6,
+   "fib": 3.1
+  },
+  "per_serving": null,
+  "serving_on_pack": "Serving Size: Approx. 18 g (Approx. 2 Cookies); about 4.5 servings per pack",
+  "net_qty": "75 g (listing; older pack back also prints Net Quantity 75 g)",
+  "mrp": null,
+  "animal_ingredients": [
+   "butter",
+   "skimmed milk powder"
+  ],
+  "added_sugars": [],
+  "confidence": "high",
+  "notes": "No local image; panel from Blinkit gallery. TWO panels in the gallery: new Protein Chef pack = 535 kcal, P 11.4, C 56.5, sug 1.2, polyol 17, fibre 3.1, fat 30, sat 20.6 (reported); older LC Gluten Smart pack = 521 kcal, P 7.9, C 59.1, sug 1.2, fibre 2.5, fat 29.4, sat 20.3, serving 19 g, net 75 g. Blinkit text attributes match the older panel. Sweeteners: maltitol (INS 965), FOS - no sugars. Polyol 17 g/100 g. Listing price Rs 99."
+ },
+ {
+  "id": "b88",
+  "panel_found": "yes",
+  "panel_source": "https://rukminim2.flixcart.com/image/1664/1664/xif0q/cookie-biscuit/t/x/g/0-2-sugar-free-protein-cookies-healthy-1-cookieman-original-imahdx3bjwzx5w5t.jpeg (Flipkart listing back-label image)",
+  "flavour_on_panel": "Multigrain Protein Cookies (Sugar Free, No Maida)",
+  "per100": {
+   "kcal": 419,
+   "pro": 9,
+   "carb": 49,
+   "sug": 0,
+   "asug": null,
+   "fat": 26,
+   "sfat": 12,
+   "fib": 0.7
+  },
+  "per_serving": null,
+  "serving_on_pack": "PER SERVING 25G",
+  "net_qty": "200g",
+  "mrp": null,
+  "animal_ingredients": [
+   "whey protein concentrate"
+  ],
+  "added_sugars": [],
+  "confidence": "medium",
+  "notes": "No local image; label from Flipkart gallery. Panel prints per 100 g and an 'RDA per serving %' column only (no per-serving grams). Calories do not add up: 9*4+49*4+26*9 = 466 kcal vs 419 printed (~450 if 10% polyols counted at 2.4). RDA% column looks wrong (fat 20.5%, sat 11.6%). Text says 'saturated fat not more than 128' (typo). Polyols 10%. Sweeteners INS 960/965, no sugars listed. Added sugars row not printed. Ingredients include interesterified hydrogenated vegetable fat."
+ },
+ {
+  "id": "b186",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/6c03eeccd5e66e4a5019.png",
+  "flavour_on_panel": null,
+  "per100": null,
+  "per_serving": {
+   "size_g": 12.5,
+   "kcal": 61.0,
+   "pro": 1.39,
+   "carb": 7.48,
+   "sug": 1.5,
+   "asug": 1.26,
+   "fat": 2.86,
+   "sfat": 1.21,
+   "fib": 0.53
+  },
+  "serving_on_pack": "Serving Size (per Cookie) - 12.5g; 2 servings in pack",
+  "net_qty": null,
+  "mrp": null,
+  "animal_ingredients": [
+   "milk solids",
+   "honey"
+  ],
+  "added_sugars": [
+   "sugar",
+   "honey",
+   "liquid glucose"
+  ],
+  "confidence": "high",
+  "notes": "Open Secret back panel; flavour not named on panel but ingredients list Peanut Butter (10%) and peanuts. Per-serving only. Net weight/MRP 'refer to batch coding panel' (not shown). Total sugar 1.50 g/cookie looks low given milk compound 25% (contains sugar) plus honey, liquid glucose, sugar. Malt extract also present. kcal adds up (~61)."
+ },
+ {
+  "id": "b188",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/d91cffe156a7aeeb9f5e.png",
+  "flavour_on_panel": null,
+  "per100": null,
+  "per_serving": {
+   "size_g": 12.5,
+   "kcal": 57.0,
+   "pro": 1.29,
+   "carb": 7.8,
+   "sug": 1.69,
+   "asug": 0.9,
+   "fat": 2.65,
+   "sfat": 1.28,
+   "fib": 1.08
+  },
+  "serving_on_pack": "Serving Size (per Cookie) - 12.5g; 5 units per pack",
+  "net_qty": "62.5 g (5 units x 12.5 g)",
+  "mrp": null,
+  "animal_ingredients": [
+   "milk solids",
+   "honey"
+  ],
+  "added_sugars": [
+   "sugar",
+   "honey",
+   "liquid glucose"
+  ],
+  "confidence": "medium",
+  "notes": "Panel not flavour-labelled; ingredients: Cashews 25%, White Compounds 24%, Peanuts 24% - image URL says 'White Chocolate Cashew Protein Cookies'. Small text, read from zoom. kcal slightly off: 2.65*9+7.8*4+1.29*4 = 60.2 vs 57.0. Added sugar 0.90 g looks low given white compound 24% (sugar-based) + honey + glucose. Protein only 1.29 g per cookie (~10 g/100 g)."
+ },
+ {
+  "id": "c66",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/46eb6c8867a02719ac83.png (same panel in 5d781b098002b051f578.png)",
+  "flavour_on_panel": "Almond Wrap (story text)",
+  "per100": {
+   "kcal": 427.25,
+   "pro": 16.68,
+   "carb": 29.81,
+   "sug": 3.66,
+   "asug": null,
+   "fat": 26.81,
+   "sfat": 2.772,
+   "fib": null
+  },
+  "per_serving": null,
+  "serving_on_pack": "Per 30g serving",
+  "net_qty": "180g",
+  "mrp": null,
+  "animal_ingredients": [],
+  "added_sugars": [],
+  "confidence": "high",
+  "notes": "Gobbleright pack back. Dietary fibre printed as '-' (not given). Added sugars not printed. MRP box blank. Ingredients: almond flour, water, tapioca flour, apple cider vinegar, pink Himalayan salt, xanthan gum. kcal adds up. Sodium 1278 mg/100 g."
+ },
+ {
+  "id": "a696",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/11f82bf28035ee849576.png",
+  "flavour_on_panel": null,
+  "per100": {
+   "kcal": 509,
+   "pro": 16,
+   "carb": 73,
+   "sug": 5,
+   "asug": 2,
+   "fat": 16,
+   "sfat": 3,
+   "fib": 5
+  },
+  "per_serving": null,
+  "serving_on_pack": "Serving Size 18g; about 1 serving per container",
+  "net_qty": null,
+  "mrp": null,
+  "animal_ingredients": "not visible",
+  "added_sugars": "not visible",
+  "confidence": "medium",
+  "notes": "Standalone Taali-style orange panel, no flavour/brand name on it. Panel says 18 g single-serve container, but the listing is a 25 g pouch - may be a different pack size. Per-100 values identical to the a705 (Smoky Barbeque) 18 g panel except sodium (660 vs 785). The 25 g Cream & Onion / Pudina pouches (a698/a703) use a different, simpler panel. kcal ~500 vs 509 printed (ok)."
+ },
+ {
+  "id": "a697",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/683c8581abbb5d344fb6.png (same values on pack back b164d83a6e21a4d50c84.png)",
+  "flavour_on_panel": "Cheese & Herbs (ingredients: 'Cheese & Herbs Seasoning 13%')",
+  "per100": {
+   "kcal": 461,
+   "pro": 16,
+   "carb": 64,
+   "sug": 5,
+   "asug": 3,
+   "fat": 16,
+   "sfat": 4,
+   "fib": 5
+  },
+  "per_serving": null,
+  "serving_on_pack": "Serving Size 28g; about 2 servings per pack",
+  "net_qty": "60g",
+  "mrp": null,
+  "animal_ingredients": [
+   "milk solids",
+   "cheese powder"
+  ],
+  "added_sugars": [
+   "sugar"
+  ],
+  "confidence": "high",
+  "notes": "Taali 60 g pack back confirms panel; allergen: contains soy, milk. '10g protein in this bag'. kcal adds up (~464)."
+ },
+ {
+  "id": "a698",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/3942cb5e4a6ade07e127.png (same panel in 1e5331f74b1302b38a6d.png)",
+  "flavour_on_panel": "Cream & Onion",
+  "per100": {
+   "kcal": 411,
+   "pro": 17,
+   "carb": 52,
+   "sug": 6,
+   "asug": null,
+   "fat": 15,
+   "sfat": 6,
+   "fib": 5
+  },
+  "per_serving": null,
+  "serving_on_pack": null,
+  "net_qty": null,
+  "mrp": null,
+  "animal_ingredients": [
+   "milk solids"
+  ],
+  "added_sugars": [
+   "sugar"
+  ],
+  "confidence": "high",
+  "notes": "Taali Cream & Onion panel (per 100 g only, no serving size, no added sugars row). 'Of which sugar' = total sugars. kcal adds up exactly (411). Differs from the 60 g Cream & Onion panel (a699: 450 kcal)."
+ },
+ {
+  "id": "a699",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/31428ae3e147e47c8aca.png",
+  "flavour_on_panel": null,
+  "per100": {
+   "kcal": 450,
+   "pro": 16,
+   "carb": 63,
+   "sug": 3,
+   "asug": 2,
+   "fat": 15,
+   "sfat": 7,
+   "fib": 5
+  },
+  "per_serving": null,
+  "serving_on_pack": "Serving Size 28g; about 2 servings per pack",
+  "net_qty": null,
+  "mrp": null,
+  "animal_ingredients": "not visible",
+  "added_sugars": "not visible",
+  "confidence": "medium",
+  "notes": "Standalone teal panel with no flavour name; only the listing (Cream & Onion 60 g) links it. kcal adds up (~451). Per-28 g column: added sugars 0 while per-100 says 2 (rounding)."
+ },
+ {
+  "id": "a703",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/e9482c37e9a2e21a9a22.png (same panel in db705c0f62fa70f54951.png)",
+  "flavour_on_panel": "Pudina Punch",
+  "per100": {
+   "kcal": 415,
+   "pro": 17,
+   "carb": 53,
+   "sug": 2,
+   "asug": null,
+   "fat": 15,
+   "sfat": 6,
+   "fib": 5
+  },
+  "per_serving": null,
+  "serving_on_pack": null,
+  "net_qty": null,
+  "mrp": null,
+  "animal_ingredients": [],
+  "added_sugars": [
+   "sugar"
+  ],
+  "confidence": "high",
+  "notes": "Taali Pudina Punch panel (per 100 g only, no serving size, no added sugars row). Contains soy; no milk listed. kcal adds up (415). Seasoning also contains white dextrin (a starch, not counted as sugar)."
+ },
+ {
+  "id": "a704",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/eebd4ddefb227b3c1ef1.png",
+  "flavour_on_panel": null,
+  "per100": {
+   "kcal": 462,
+   "pro": 16,
+   "carb": 64,
+   "sug": 5,
+   "asug": 3,
+   "fat": 16,
+   "sfat": 4,
+   "fib": 5
+  },
+  "per_serving": null,
+  "serving_on_pack": "Serving Size 28g; about 2 servings per pack",
+  "net_qty": null,
+  "mrp": null,
+  "animal_ingredients": "not visible",
+  "added_sugars": "not visible",
+  "confidence": "medium",
+  "notes": "Standalone green panel with no flavour name; only the listing (Pudina Punch 60 g) links it. Nearly identical to the Cheese & Herbs 60 g panel (461 kcal) except kcal 462, per-serve protein 5, sat fat %, sodium 762. kcal adds up (~464)."
+ },
+ {
+  "id": "a705",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/fbdadf4afa37cd3083ca.png",
+  "flavour_on_panel": null,
+  "per100": {
+   "kcal": 509,
+   "pro": 16,
+   "carb": 73,
+   "sug": 5,
+   "asug": 2,
+   "fat": 16,
+   "sfat": 3,
+   "fib": 5
+  },
+  "per_serving": null,
+  "serving_on_pack": "Serving Size 18g; about 1 serving per container",
+  "net_qty": null,
+  "mrp": null,
+  "animal_ingredients": "not visible",
+  "added_sugars": "not visible",
+  "confidence": "low",
+  "notes": "Panel has no flavour name. Self-contradicting: per-18 g column shows 145 kcal, protein 5, carb 20, fat 5 - these fit a 28 g serving, not 18 g (509*0.18 = 92). Per-100 values identical to the a696 (Cheese & Herbs) 18 g panel except sodium 785. Listing is a 25 g pouch, panel says 18 g single serving."
+ },
+ {
+  "id": "a706",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/fd6f391cc9a6838efe96.png (same values on pack back 3df19505b9b23f2b181c.png)",
+  "flavour_on_panel": "Smoky Barbeque (ingredients: 'BBQ Seasoning 12%')",
+  "per100": {
+   "kcal": 454,
+   "pro": 16,
+   "carb": 66,
+   "sug": 5,
+   "asug": 3,
+   "fat": 14,
+   "sfat": 7,
+   "fib": 5
+  },
+  "per_serving": null,
+  "serving_on_pack": "Serving Size 28g; about 2 servings per pack",
+  "net_qty": "60g",
+  "mrp": null,
+  "animal_ingredients": [],
+  "added_sugars": [
+   "sugar"
+  ],
+  "confidence": "high",
+  "notes": "Taali 60 g pack back confirms panel. Allergen: contains soy; front says dairy free. kcal adds up (454)."
+ },
+ {
+  "id": "a1026",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/ddd7a8571fb1b3ab76d7.png (same values on 225 g tub ee43c5fd79c2710b222b.png and 100 g cup 9c9c1ee7218884669b91.png)",
+  "flavour_on_panel": "Natural (Greek Yogurt, Probiotic, partly skimmed)",
+  "per100": {
+   "kcal": 77.8,
+   "pro": 8.0,
+   "carb": 6.5,
+   "sug": 6.5,
+   "asug": 0.0,
+   "fat": 2.2,
+   "sfat": 1.6,
+   "fib": null
+  },
+  "per_serving": null,
+  "serving_on_pack": "Serving size 100 g; 2.2 servings per pack (225 g tub); 1 serving per 100 g cup",
+  "net_qty": "225 g (tub image); 100 g cup image also present",
+  "mrp": null,
+  "animal_ingredients": [
+   "milk (pasteurized double toned milk)",
+   "milk solids",
+   "yogurt cultures"
+  ],
+  "added_sugars": [],
+  "confidence": "high",
+  "notes": "Saturated fat printed as '<1.6' (recorded 1.6 as upper bound). Fibre not printed. kcal adds up (77.8). Listing title says 250 g but tub image says Net Quantity 225 g. Panels on 225 g tub and 100 g cup identical."
+ },
+ {
+  "id": "a1028",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/1627b25830d9fcc64d77.png",
+  "flavour_on_panel": null,
+  "per100": {
+   "kcal": 89.8,
+   "pro": 8.0,
+   "carb": 9.5,
+   "sug": 9.5,
+   "asug": 0.0,
+   "fat": 2.2,
+   "sfat": 1.6,
+   "fib": null
+  },
+  "per_serving": null,
+  "serving_on_pack": "Serving size 100 g; 7 servings per pack",
+  "net_qty": null,
+  "mrp": null,
+  "animal_ingredients": "not visible",
+  "added_sugars": "not visible",
+  "confidence": "medium",
+  "notes": "Standalone panel, no product name on it (from 700 g cup listing; 7 x 100 g fits). Saturated fat printed '< 1.6' (recorded 1.6 as upper bound). Differs from the 225 g/100 g Milky Mist Greek yogurt panel (a1026): carbs and sugars 9.5 vs 6.5, kcal 89.8 vs 77.8, with added sugars 0.0. kcal adds up (89.8)."
+ },
+ {
+  "id": "b99",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/0d4434a385749794841d.png (same values in 01587c7e9af4d6c5afda.png, a47ff578f51e03a9b425.png, a75dd0a1893224eb5a22.png)",
+  "flavour_on_panel": "Himalayan Salt Makhana (canister image)",
+  "per100": {
+   "kcal": 510.0,
+   "pro": 7.8,
+   "carb": 68.0,
+   "sug": 0.5,
+   "asug": 0.0,
+   "fat": 22.5,
+   "sfat": 9.2,
+   "fib": 11.2
+  },
+  "per_serving": null,
+  "serving_on_pack": "Suggested Serving Size 20g",
+  "net_qty": "77 gm (canister image)",
+  "mrp": null,
+  "animal_ingredients": [],
+  "added_sugars": [],
+  "confidence": "high",
+  "notes": "Ingredients: foxnut (makhana), olive oil, rock salt. Saturated fat 9.2 g of 22.5 g fat is high for olive oil. kcal roughly adds up (~506). Barcode 8906120100663 (canister)."
+ },
+ {
+  "id": "b157",
+  "panel_found": "yes",
+  "panel_source": "verify/data/img/7248d79a1d047eadb970.png",
+  "flavour_on_panel": null,
+  "per100": {
+   "kcal": 450.0,
+   "pro": 6.1,
+   "carb": 52.1,
+   "sug": 6.2,
+   "asug": 0.0,
+   "fat": 21.8,
+   "sfat": 5.0,
+   "fib": 10.3
+  },
+  "per_serving": null,
+  "serving_on_pack": "Suggested Serving Size 14g",
+  "net_qty": null,
+  "mrp": null,
+  "animal_ingredients": [],
+  "added_sugars": [],
+  "confidence": "medium",
+  "notes": "Panel does not name the flavour; ingredients foxnut, olive oil, rock salt (same as Himalayan Salted). Different barcode (8906163833214) and different values from b99 panel (510 kcal etc). Total sugar 6.2 g/100 g is odd for makhana + oil + salt with 0 added. kcal does not quite add up: 6.1*4+52.1*4+21.8*9 = 429 vs 450."
+ }
+]

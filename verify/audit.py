@@ -23,6 +23,7 @@ DAIRY = re.compile(r'\b(milk|whey|casein|curd|yog(h)?urt|dahi|paneer|cheese|butt
 NOT_DAIRY = re.compile(r'(peanut|almond|cashew|coconut|oat|soy|soya|plant|rice|cocoa|nut|seed|shea|vegan|kokum|mango|apple)\s+(milk|butter|cream|cheese)|'
                        r'butter\s*nut|butternut|cream\s*of|creamery|(dairy|milk|lactose|egg)[- ]free|non[- ]dairy|no\s+(milk|dairy|lactose)|'
                        r'free\s+from\s+(dairy|milk|lactose)|(contains\s+)?no\s+(animal|dairy)', re.I)
+ADDED = re.compile(r'(?<!no )(?<!without )(?<!no white sugar, )\b(honey|date syrup|jaggery|gur|liquid glucose|glucose syrup|brown rice syrup|invert sugar|corn syrup|cane sugar)\b', re.I)
 WHEAT = re.compile(r'\b(wheat|atta|maida|semolina|sooji|suji|barley|rye)\b', re.I)
 
 
@@ -218,6 +219,10 @@ def run(d, ids=None):
                 'tag given for a sugar substitute (maltitol), not for sugar-free')
         if 'no added sugar' in tg and (n.get('asug') or 0) > 0.5:
             add(x, 'A10_nas_vs_added_sugar', 'error', f"tagged no added sugar but label added sugar {n['asug']:g} g/100", 'tag or added-sugar value wrong')
+        sweet = ADDED.search(f"{x.get('ps') or ''} {x.get('cl') or ''} {x.get('sw') or ''}")
+        if 'no added sugar' in tg and sweet and x['id'] not in tag_ok:
+            add(x, 'A10_nas_vs_ingredients', 'error', f"tagged no added sugar but ingredients include '{sweet.group(0)}'",
+                'label prints 0 g added sugar although honey/syrups/jaggery are added sugars (FSSAI)')
         if 'keto' in tg and (n.get('carb') or 0) > 20:
             add(x, 'A10_keto_vs_carbs', 'info', f"tagged keto with carbs {n['carb']:g} g/100", 'brand claim; check net carbs')
         wh = WHEAT.search(f"{x.get('ps') or ''} {title}")

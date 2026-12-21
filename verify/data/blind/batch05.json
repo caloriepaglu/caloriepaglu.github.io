@@ -1,0 +1,419 @@
+[
+ {
+  "id": "a1392",
+  "brand": "Yoga Bar",
+  "name": "High Protein Oats+ (20g Protein)",
+  "variant": "Choco Almond",
+  "category": "Oats, muesli & cereal",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/12c9cc35a424af31f719.png"
+  ],
+  "label_image_urls": [
+   "https://img8.hkrtcdn.com/37783/prd_3778247-Yogabar-High-Protein-Oats-350-g-Choco-Almond_o.jpg"
+  ],
+  "listing_pages": [
+   "https://www.healthkart.com/sv/yogabar-high-protein-oats/SP-108244?navKey=VRNT-260209"
+  ],
+  "why": "A12_pack_variants_differ"
+ },
+ {
+  "id": "a1001",
+  "brand": "Epigamia",
+  "name": "Greek Yogurt, Natural",
+  "variant": null,
+  "category": "Yogurt & skyr",
+  "unit": "g",
+  "label_image_files": [],
+  "label_image_urls": [],
+  "listing_pages": [
+   "https://epigamiastore.com/collections/yogurt-curd/products.json"
+  ],
+  "why": "A12_pack_variants_differ"
+ },
+ {
+  "id": "a1002",
+  "brand": "Epigamia",
+  "name": "Greek Yogurt, Natural",
+  "variant": null,
+  "category": "Yogurt & skyr",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/0905322eb9f9791e5dc9.png",
+   "verify/data/img/ca85beb0a80fbac9a7ff.png",
+   "verify/data/img/a2df87149d825f1ad713.png",
+   "verify/data/img/9e01f8ad17c15b4e886b.png"
+  ],
+  "label_image_urls": [
+   "https://cdn.shopify.com/s/files/1/0331/1983/0148/files/13_058cb0f3-ac0d-40b7-997a-0e7dff05b8d9.jpg?v=1762508341",
+   "https://cdn.shopify.com/s/files/1/0331/1983/0148/files/11_c18d0fad-2e57-4110-9582-dc7ecbd5840c.jpg?v=1749614263",
+   "https://www.bbassets.com/media/uploads/p/xl/1201998-2_2-x.jpg",
+   "https://www.bbassets.com/media/uploads/p/xl/1201998-4_2-x.jpg"
+  ],
+  "listing_pages": [
+   "https://epigamiastore.com/collections/yogurt-curd/products.json",
+   "https://epigamiastore.com/products/greek-yogurt-natural-85-gm-pack-of-8-v-epigamia-v-zfwmalviyanagar",
+   "https://bigbasket.com/pd/1201998/epigamia-greek-yogurt-natural-8x90-g"
+  ],
+  "why": "A12_pack_variants_differ"
+ },
+ {
+  "id": "a1006",
+  "brand": "Epigamia",
+  "name": "Natural Greek Yogurt",
+  "variant": null,
+  "category": "Yogurt & skyr",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/1cb7fd14fcdd5cb1a936.png",
+   "verify/data/img/9ee577679c61c73ab04e.png",
+   "verify/data/img/ca85beb0a80fbac9a7ff.png",
+   "verify/data/img/0905322eb9f9791e5dc9.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40046546-4_4-x.jpg",
+   "https://www.bbassets.com/media/uploads/p/xl/40046546-2_5-x.jpg",
+   "https://cdn.shopify.com/s/files/1/0331/1983/0148/files/11_c18d0fad-2e57-4110-9582-dc7ecbd5840c.jpg?v=1749614263",
+   "https://cdn.shopify.com/s/files/1/0331/1983/0148/files/13_058cb0f3-ac0d-40b7-997a-0e7dff05b8d9.jpg?v=1762508341"
+  ],
+  "listing_pages": [
+   "https://www.bigbasket.com/pd/40046546/epigamia-greek-yogurt-natural-90-g-cup/",
+   "https://www.bigbasket.com/pd/40046546/epigamia-greek-yogurt-natural-90-g-cup/",
+   "https://epigamiastore.com/products/greek-yogurt-natural-85-gm-pack-of-8-v-epigamia-v-zfwmalviyanagar"
+  ],
+  "why": "A12_pack_variants_differ"
+ },
+ {
+  "id": "a1007",
+  "brand": "Epigamia",
+  "name": "Natural Greek Yogurt",
+  "variant": null,
+  "category": "Yogurt & skyr",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/5cb56753521462273317.png",
+   "verify/data/img/9c20d18c2c4fe4b8c7fd.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40103424-6_3-x.jpg",
+   "https://www.bbassets.com/media/uploads/p/xl/40103424-2_6-x.jpg"
+  ],
+  "listing_pages": [
+   "https://www.bigbasket.com/pd/40103424/epigamia-greek-yogurt-natural-low-fat-400-g-cup/",
+   "https://www.bigbasket.com/pd/40103424/epigamia-greek-yogurt-natural-low-fat-400-g-cup/"
+  ],
+  "why": "A12_pack_variants_differ"
+ },
+ {
+  "id": "a133",
+  "brand": "HealthXP",
+  "name": "Protein Bars (18g Protein)",
+  "variant": "Vanilla",
+  "category": "Bars",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/68455acb5676049beb73.png",
+   "verify/data/img/600aca85b62b0e16dec7.png",
+   "verify/data/img/d5c5af52640d7b5f2580.png"
+  ],
+  "label_image_urls": [
+   "https://img1.hkrtcdn.com/21062/bnr_2106160_o.jpg",
+   "https://img5.hkrtcdn.com/21062/prd_2106144-HealthXP-Protein-Bars-18g-Protein-6-bars-Vanilla_o.jpg",
+   "https://img3.hkrtcdn.com/21062/prd_2106142-HealthXP-Protein-Bars-18g-Protein-6-bars-Vanilla_o.jpg"
+  ],
+  "listing_pages": [
+   "https://www.healthkart.com/sv/healthxp-protein-bars-18g-protein/SP-73831?navKey=VRNT-153059",
+   "https://www.healthkart.com/sv/healthxp-protein-bars-18g-protein/SP-73831?navKey=VRNT-153059"
+  ],
+  "why": "sample"
+ },
+ {
+  "id": "a1415",
+  "brand": "Tata Soulfull",
+  "name": "Crunchy Millet Muesli With Almonds & Raisins (Source of Protein)",
+  "variant": null,
+  "category": "Oats, muesli & cereal",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/62a679b7e2b48dcc6801.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40256658-4_8-x.jpg"
+  ],
+  "listing_pages": [
+   "https://www.bigbasket.com/pd/40256658/tata-soulfull-crunchy-millet-muesli-80-whole-grains-nuts-fruits-source-of-protein-500-g-pouch/",
+   "https://www.bigbasket.com/pd/40256658/tata-soulfull-crunchy-millet-muesli-80-whole-grains-nuts-fruits-source-of-protein-500-g-pouch/"
+  ],
+  "why": "sample"
+ },
+ {
+  "id": "a161",
+  "brand": "Mettle",
+  "name": "60 Grams Protein Bar | Single Piece",
+  "variant": "Choco Brownie",
+  "category": "Bars",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/bf3b1ee73873083d277e.png",
+   "verify/data/img/9d305ceacb708e753130.png",
+   "verify/data/img/5a76f55eb3b1440a8212.png",
+   "verify/data/img/baeda2212c3cbc29dc20.png"
+  ],
+  "label_image_urls": [
+   "https://cdn.shopify.com/s/files/1/0580/5450/8730/files/NI_8a468711-dd9d-4e67-8de9-30fac99b5512.webp?v=1787209445",
+   "https://cdn.shopify.com/s/files/1/0580/5450/8730/files/NI_39d04ce4-1bb7-4b3c-9d2c-0b0adb96e3d8.webp?v=1787209450",
+   "https://cdn.shopify.com/s/files/1/0580/5450/8730/files/NI_a5773021-4a69-40b6-bffc-47a39d61beca.webp?v=1787209453",
+   "https://cdn.shopify.com/s/files/1/0580/5450/8730/files/NI_1a9f7c84-f927-4788-99a7-373e56216024.webp?v=1787209526"
+  ],
+  "listing_pages": [
+   "https://getmymettle.com/products/getmymettle-60gram-protein-bar-pack-of-1",
+   "https://getmymettle.com/products/getmymettle-60gram-protein-bar-pack-of-1",
+   "https://www.flipkart.com/mettle-cookies-cream-protein-bars-each-60g-bar/p/itmb19faef76538a"
+  ],
+  "why": "sample"
+ },
+ {
+  "id": "a1419",
+  "brand": "True Elements",
+  "name": "26g High Protein Muesli",
+  "variant": "Fruit, Nuts & Seeds",
+  "category": "Oats, muesli & cereal",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/f4002d8121311a358554.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40363605-4_1-x.jpg"
+  ],
+  "listing_pages": [
+   "https://www.bigbasket.com/pd/40363605/true-elements-high-protein-muesli-fruit-nuts-seeds-400-g/",
+   "https://www.bigbasket.com/pd/40363605/true-elements-high-protein-muesli-fruit-nuts-seeds-400-g/"
+  ],
+  "why": "sample"
+ },
+ {
+  "id": "a975",
+  "brand": "Mother Dairy",
+  "name": "High Protein Curd",
+  "variant": "Plain, pouch",
+  "category": "Milk, lassi & curd",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/a13ef582d080f63be127.png",
+   "verify/data/img/51dfb3ebb060fb3ba664.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40369242-2_1-x.jpg",
+   "https://www.bbassets.com/media/uploads/p/xl/40369242-4_1-x.jpg"
+  ],
+  "listing_pages": [
+   "https://www.bigbasket.com/pd/40369242/mother-dairy-high-protein-curd-750-g-pouch/",
+   "https://www.bigbasket.com/pd/40369242/mother-dairy-high-protein-curd-750-g-pouch/"
+  ],
+  "why": "sample"
+ },
+ {
+  "id": "a1195",
+  "brand": "MyFitness",
+  "name": "Peanut Butter Chocolate with Almond Crunch - 25% Protein",
+  "variant": "Chocolate Almond Crunch",
+  "category": "Peanut butter & spreads",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/4459bf16be27edaaec56.png",
+   "verify/data/img/d5dd33d6c493ada055c0.png"
+  ],
+  "label_image_urls": [
+   "https://cdn.shopify.com/s/files/1/0440/7921/8842/files/6_13__converted.webp?v=1775745730",
+   "https://www.bbassets.com/media/uploads/p/xl/40324690-4_3-x.jpg"
+  ],
+  "listing_pages": [
+   "https://myfitness.in/collections/all/products/myfitness-chocolate-peanut-butter-with-almond-crunch",
+   "https://www.bigbasket.com/pd/40324690/myfitness-chocolate-peanut-butter-with-almond-crunch-510-g/",
+   "https://myfitness.in/collections/all/products/myfitness-chocolate-peanut-butter-with-almond-crunch"
+  ],
+  "why": "sample"
+ },
+ {
+  "id": "a157",
+  "brand": "Mettle",
+  "name": "60 Grams Protein Bar",
+  "variant": "Choco Brownie & Choco Almond",
+  "category": "Bars",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/d45198964980aad6d418.png",
+   "verify/data/img/f923e0d2f85484be9f7a.png",
+   "verify/data/img/f7b9f7ff5ae0da9e3799.png",
+   "verify/data/img/5767e7d5c3053e8fe730.png"
+  ],
+  "label_image_urls": [
+   "https://cdn.shopify.com/s/files/1/0580/5450/8730/files/NI_69648295-3a0d-4264-9285-c1fc447b7493.webp?v=1787212279",
+   "https://cdn.shopify.com/s/files/1/0580/5450/8730/files/NI_031b6432-1975-41f8-baa9-714a2a7cbf14.webp?v=1787212281",
+   "https://cdn.shopify.com/s/files/1/0580/5450/8730/files/NI_009afe70-9b2b-411f-b33a-d0eed05a3242.webp?v=1787212292",
+   "https://cdn.shopify.com/s/files/1/0580/5450/8730/files/NI_6b00828d-10f4-4b01-85a7-fc96f369bbd1.webp?v=1787212296"
+  ],
+  "listing_pages": [
+   "https://getmymettle.com/products/getmymettle-protein-bar-pack-of-6-60-gram-each",
+   "https://getmymettle.com/products/getmymettle-protein-bar-pack-of-6-60-gram-each",
+   "https://www.flipkart.com/mettle-cookies-cream-protein-bars-each-60g-bar/p/itmb19faef76538a"
+  ],
+  "why": "sample"
+ },
+ {
+  "id": "a514",
+  "brand": "Snactivate",
+  "name": "Protein Wafer Bar - Double Chocolate",
+  "variant": null,
+  "category": "Wafers & cookies",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/453c430b2ccc14e53934.png",
+   "verify/data/img/6b1cdffe3fd428de68ec.png",
+   "verify/data/img/a5361a5e94bc7bdfd7a3.png",
+   "verify/data/img/786c20e4402001350a43.png"
+  ],
+  "label_image_urls": [
+   "https://rukmini1.flixcart.com/image/1500/1500/xif0q/protein-supplement/v/f/b/whey-protein-protein-wafer-bar-double-chocolate-pwbdc001-original-imah95pa7gthhsfn.jpeg?q=70",
+   "https://rukmini1.flixcart.com/image/1500/1500/xif0q/protein-supplement/g/w/5/whey-protein-protein-wafer-bar-double-chocolate-pwbdc001-original-imah95paj6t2fsnm.jpeg?q=70",
+   "https://rukmini1.flixcart.com/image/1500/1500/xif0q/protein-supplement/a/6/u/whey-protein-protein-wafer-bar-double-chocolate-pwbdc001-original-imah95pabhdgvjgq.jpeg?q=70",
+   "https://rukminim1.flixcart.com/image/800/1070/xif0q/protein-supplement/v/f/b/whey-protein-protein-wafer-bar-double-chocolate-pwbdc001-original-imah95pa7gthhsfn.jpeg?q=80"
+  ],
+  "listing_pages": [
+   "https://www.flipkart.com/snactivate-protein-wafer-bar-double-chocolate-whey/p/itmcaaa2d99587f9",
+   "https://www.1mg.com/otc/snactivate-protein-wafer-bar-40gm-each-double-chocolate-otc838629",
+   "https://www.flipkart.com/snactivate-protein-wafer-bar-double-chocolate-whey/p/itmcaaa2d99587f9"
+  ],
+  "why": "sample"
+ },
+ {
+  "id": "a520",
+  "brand": "SuperYou",
+  "name": "20G Mega Protein Wafer - Cranberry Crunch x 2",
+  "variant": null,
+  "category": "Wafers & cookies",
+  "unit": "g",
+  "label_image_files": [],
+  "label_image_urls": [],
+  "listing_pages": [
+   "https://www.kindlife.in/cranberry-crunch-mega-protein-wafer-bar-pack-of-6-20g-protein-4.8g-fibre-no-added-sugar-yeast-fermented-energy-barscrunchy-wafer-bar100-vegetarianno-palm-oil-360g"
+  ],
+  "why": "sample"
+ },
+ {
+  "id": "a262",
+  "brand": "RiteBite",
+  "name": "Max Protein Bar - Active Date & Almond",
+  "variant": null,
+  "category": "Bars",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/93848ab15a4a8b720521.png",
+   "verify/data/img/592aa0c91112f2b67292.png",
+   "verify/data/img/9621700b91667474b837.png",
+   "verify/data/img/c23536a5af29a84c82d3.png"
+  ],
+  "label_image_urls": [
+   "https://cdn.shopify.com/s/files/1/0512/8827/7146/files/DateAlmond-3_182a924b-32d6-4b76-bab9-67bfe935fcc8.jpg?v=1787735762",
+   "https://cdn.zeptonow.com/production/ik-seo/cms/product_variant/1a26a0de-98f8-426d-9577-814fff2d6b44/RiteBite-Max-Protein-20g-Protein-Bar-Date-Almond.jpg",
+   "https://cdn.zeptonow.com/production/ik-seo/cms/product_variant/31996374-497a-46c3-aa9b-72048ade6b5a/RiteBite-Max-Protein-20g-Protein-Bar-Date-Almond.png",
+   "https://cdn.zeptonow.com/production/ik-seo/tr:w-470,ar-2000-2000,pr-true,f-auto,q-40,dpr-2/cms/product_variant/1a26a0de-98f8-426d-9577-814fff2d6b44/RiteBite-Max-Protein-20g-Protein-Bar-Date-Almond.jpg"
+  ],
+  "listing_pages": [
+   "https://www.zepto.com/pn/ritebite-max-protein-20g-protein-bar-date-almond/pvid/5ae29ee8-a065-4a74-a1a7-51d39ca3408d",
+   "https://maxprotein.in/collections/all/products/max-protein-active-date-almond",
+   "https://maxprotein.in/collections/all/products/max-protein-active-date-almond",
+   "https://instamart.in/p/ritebite-max-protein-active-date-almond-20g-protein-bar-8NK9SUIFR5"
+  ],
+  "why": "sample"
+ },
+ {
+  "id": "a1514",
+  "brand": "Prolicious",
+  "name": "Methi Protein Khakra",
+  "variant": null,
+  "category": "Bread, atta & staples",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/6e10ddca50862d46a498.png",
+   "verify/data/img/48d045670d07cdf307ca.png",
+   "verify/data/img/c4d01f596bc443066af4.png",
+   "verify/data/img/e276c5286b953e2729bc.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40374341-4_1-x.jpg",
+   "https://www.bbassets.com/media/uploads/p/xl/40374341_1-x.jpg",
+   "https://www.bbassets.com/media/uploads/p/xl/40374341-8_1-x.jpg",
+   "https://cdn01.pharmeasy.in/dam/products_otc/C89422/prolicious-protein-methi-khakra-no-palm-oil-high-protein-fiber-roasted-170g-pack-of-3-6.06-1777016009.jpg"
+  ],
+  "listing_pages": [
+   "https://www.bigbasket.com/pd/40374341/prolicious-methi-protein-khakra-170-g/",
+   "https://www.bigbasket.com/pd/40374341/prolicious-methi-protein-khakra-170-g/",
+   "https://pharmeasy.in/health-care/products/prolicious-protein-methi-khakra-no-palm-oil-high-protein-fiber-roasted-170g-pack-of-3--4752260"
+  ],
+  "why": "sample"
+ },
+ {
+  "id": "a140",
+  "brand": "HYP",
+  "name": "Sugarfree Protein Bar - Oats Brownie",
+  "variant": null,
+  "category": "Bars",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/3769b557017af2508f63.png",
+   "verify/data/img/b707056d82755a1e27c3.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40131092-3_3-x.jpg",
+   "https://rukminim1.flixcart.com/image/800/800/l3ahpjk0/protein-supplement/l/u/x/protein-bars-oats-brownie-box-of-6-sf-1-hyp-original-imageg2sqvx7knzk.jpeg?q=80"
+  ],
+  "listing_pages": [
+   "https://www.flipkart.com/hyp-oats-brownie-box-6-protein-bars/p/itmf5db83166de6f",
+   "https://www.bigbasket.com/pd/40131092/hyp-protein-bar-sugar-free-oats-brownie-40-g/"
+  ],
+  "why": "sample"
+ },
+ {
+  "id": "a433",
+  "brand": "True Elements",
+  "name": "Sweet Escape Protein Bar",
+  "variant": null,
+  "category": "Bars",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/a8561ba1e59a2511a40c.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40358460-4_1-x.jpg"
+  ],
+  "listing_pages": [
+   "https://www.bigbasket.com/pd/40358460/true-elements-sweet-escape-protein-bar-50-g/",
+   "https://www.bigbasket.com/pd/40358460/true-elements-sweet-escape-protein-bar-50-g/"
+  ],
+  "why": "sample"
+ },
+ {
+  "id": "a583",
+  "brand": "Chase Protein",
+  "name": "Sour Cream 20G Protein Puffs",
+  "variant": null,
+  "category": "Chips & puffs",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/ff8e5fa3c5f6646fa5bd.png",
+   "verify/data/img/830d8eb02fdf817fbfd4.png"
+  ],
+  "label_image_urls": [
+   "https://cdn.shopify.com/s/files/1/0743/2634/3818/files/28_62d14ca2-8c60-4ecb-ba98-8f095a26c3eb.png?v=1792239469",
+   "https://cdn.shopify.com/s/files/1/0743/2634/3818/files/protein_chips.jpg?v=1796882416"
+  ],
+  "listing_pages": [
+   "https://chaseprotein.com/products/sour-cream",
+   "https://chaseprotein.com/products/sour-cream",
+   "https://chaseprotein.com/products/sour-cream",
+   "https://chaseprotein.com/products/sour-cream"
+  ],
+  "why": "sample"
+ }
+]

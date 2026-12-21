@@ -1,0 +1,385 @@
+[
+ {
+  "id": "a1584",
+  "brand": "Unifit",
+  "name": "Muesli Cookies - High Protein and Fiber",
+  "variant": null,
+  "category": "Wafers & cookies",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/54264eb2b194ada380aa.png"
+  ],
+  "label_image_urls": [
+   "https://cdn.zeptonow.com/production/ik-seo/cms/product_variant/5d089628-2ce6-4836-83c7-8bb2b93252c8/Unifit-Muesli-Cookies.png"
+  ],
+  "listing_pages": [
+   "https://www.zepto.com/pn/unifit-muesli-cookies-crunchy-and-wholesome-high-protein-and-fiber/pvid/24529694-7002-4f8e-add7-2a1ea497582c",
+   "https://www.zepto.com/pn/unifit-muesli-cookies-crunchy-and-wholesome-high-protein-and-fiber/pvid/24529694-7002-4f8e-add7-2a1ea497582c"
+  ],
+  "why": "A8"
+ },
+ {
+  "id": "b79",
+  "brand": "Protein Chef",
+  "name": "Gluten Free Butter Millet Cookies",
+  "variant": "Butter millet, jaggery",
+  "category": "Wafers & cookies",
+  "unit": "g",
+  "label_image_files": [],
+  "label_image_urls": [],
+  "listing_pages": [
+   "https://instamart.in/p/protein-chef-gluten-free-butter-millet-cookies"
+  ],
+  "why": "A8"
+ },
+ {
+  "id": "b80",
+  "brand": "Protein Chef",
+  "name": "Gluten Free Cashew Millet Cookies",
+  "variant": null,
+  "category": "Wafers & cookies",
+  "unit": "g",
+  "label_image_files": [],
+  "label_image_urls": [],
+  "listing_pages": [
+   "https://blinkit.com/prn/p/prid/561628",
+   "https://instamart.in/p/protein-chef-gluten-free-cashew-millet-cookies"
+  ],
+  "why": "A8"
+ },
+ {
+  "id": "b88",
+  "brand": "Cookie Man",
+  "name": "Sugar Free Multigrain Protein Cookie",
+  "variant": "Multigrain, sugar free",
+  "category": "Wafers & cookies",
+  "unit": "g",
+  "label_image_files": [],
+  "label_image_urls": [],
+  "listing_pages": [
+   "https://www.zepto.com/pn/cookieman-sugar-free-multigrain-cookies/pvid/592aa291-13a0-4e78-a2a2-6411b4278cf4",
+   "https://www.flipkart.com/cookieman-sugarless-multigrain-protein-cookies-200g/p/itm6e54ad4330c8a",
+   "https://instamart.in/p/cookie-man-sugar-free-multigrain-maida-free-protein-cookie"
+  ],
+  "why": "A8"
+ },
+ {
+  "id": "b186",
+  "brand": "Open Secret",
+  "name": "Zero Maida Peanut Butter Protein Cookies",
+  "variant": null,
+  "category": "Wafers & cookies",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/6c03eeccd5e66e4a5019.png"
+  ],
+  "label_image_urls": [
+   "https://cdn.zeptonow.com/production/ik-seo/cms/product_variant/f1e4069b-7d66-4b7c-a5e0-73a6f90c1718/Open-Secret-Zero-Maida-Peanut-Butter-Protein-Cookies.jpeg"
+  ],
+  "listing_pages": [
+   "https://www.zepto.com/pn/open-secret-zero-maida-peanut-butter-protein-cookies/pvid/d424f317-0ac4-48ee-a7ba-79be4965608a",
+   "https://www.zepto.com/pn/open-secret-zero-maida-peanut-butter-protein-cookies/pvid/d424f317-0ac4-48ee-a7ba-79be4965608a"
+  ],
+  "why": "A8"
+ },
+ {
+  "id": "b188",
+  "brand": "Open Secret",
+  "name": "Zero Maida White Chocolate Protein Cookies",
+  "variant": null,
+  "category": "Wafers & cookies",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/d91cffe156a7aeeb9f5e.png"
+  ],
+  "label_image_urls": [
+   "https://cdn.zeptonow.com/production/ik-seo/cms/product_variant/64ca6910-8d7d-4dfa-aa22-4a252b782e33/Open-Secret-White-Chocolate-Cashew-Protein-Cookies.jpg"
+  ],
+  "listing_pages": [
+   "https://www.zepto.com/pn/open-secret-zero-maida-white-chocolate-protein-cookies/pvid/e4850817-536a-4c5c-b89d-4eb07b92200f",
+   "https://www.zepto.com/pn/open-secret-zero-maida-white-chocolate-protein-cookies/pvid/e4850817-536a-4c5c-b89d-4eb07b92200f"
+  ],
+  "why": "A8"
+ },
+ {
+  "id": "c66",
+  "brand": "Gobbleright",
+  "name": "Almond Wraps",
+  "variant": null,
+  "category": "Bread, atta & staples",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/46eb6c8867a02719ac83.png",
+   "verify/data/img/5d781b098002b051f578.png"
+  ],
+  "label_image_urls": [
+   "https://cdn.shopify.com/s/files/1/0777/4692/9960/files/AlmondWrap-2-840X900.jpg?v=1718709518",
+   "https://gobbleright.com/cdn/shop/files/AlmondWrap-2-840X900.jpg?v=1718709518&width=640"
+  ],
+  "listing_pages": [
+   "https://gobbleright.com/products/almond-wraps",
+   "https://gobbleright.com/products/almond-wraps",
+   "https://gobbleright.com/products/almond-wraps",
+   "https://gobbleright.com/products/almond-wraps"
+  ],
+  "why": "A8"
+ },
+ {
+  "id": "a696",
+  "brand": "Taali",
+  "name": "Protein Puffs - Cheese & Herbs",
+  "variant": null,
+  "category": "Chips & puffs",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/11f82bf28035ee849576.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40277399-4_2-x.jpg"
+  ],
+  "listing_pages": [
+   "https://www.bigbasket.com/pd/40277399/taali-protein-puffs-cheese-herbs-roasted-non-fried-gluten-free-25-g-pouch/",
+   "https://www.bigbasket.com/pd/40277399/taali-protein-puffs-cheese-herbs-roasted-non-fried-gluten-free-25-g-pouch/",
+   "https://www.1mg.com/otc/taali-protein-puffs-masala-mania-otc1058135"
+  ],
+  "why": "A12_pack_variants_differ"
+ },
+ {
+  "id": "a697",
+  "brand": "Taali",
+  "name": "Protein Puffs - Cheese & Herbs",
+  "variant": null,
+  "category": "Chips & puffs",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/683c8581abbb5d344fb6.png",
+   "verify/data/img/b164d83a6e21a4d50c84.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40220652-4_7-x.jpg",
+   "https://www.bbassets.com/media/uploads/p/xl/40220652-2_7-x.jpg"
+  ],
+  "listing_pages": [
+   "https://www.bigbasket.com/pd/40220652/taali-protein-puffs-roasted-gluten-free-no-maida-msg-cheese-herbs-flavour-60-g/",
+   "https://www.bigbasket.com/pd/40220652/taali-protein-puffs-roasted-gluten-free-no-maida-msg-cheese-herbs-flavour-60-g/",
+   "https://www.1mg.com/otc/taali-protein-puffs-masala-mania-otc1058135"
+  ],
+  "why": "A12_pack_variants_differ"
+ },
+ {
+  "id": "a698",
+  "brand": "Taali",
+  "name": "Protein Puffs - Cream & Onion",
+  "variant": null,
+  "category": "Chips & puffs",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/1e5331f74b1302b38a6d.png",
+   "verify/data/img/3942cb5e4a6ade07e127.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40277398-4_1-x.jpg",
+   "https://www.bbassets.com/media/uploads/p/xl/40277398-8_1-x.jpg"
+  ],
+  "listing_pages": [
+   "https://www.bigbasket.com/pd/40277398/taali-protein-puffs-cream-onion-roasted-non-fried-gluten-free-25-g-pouch/",
+   "https://www.bigbasket.com/pd/40277398/taali-protein-puffs-cream-onion-roasted-non-fried-gluten-free-25-g-pouch/",
+   "https://www.1mg.com/otc/taali-protein-puffs-masala-mania-otc1058135"
+  ],
+  "why": "A12_pack_variants_differ"
+ },
+ {
+  "id": "a699",
+  "brand": "Taali",
+  "name": "Protein Puffs - Cream & Onion",
+  "variant": null,
+  "category": "Chips & puffs",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/31428ae3e147e47c8aca.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40220651-4_7-x.jpg"
+  ],
+  "listing_pages": [
+   "https://www.bigbasket.com/pd/40220651/taali-protein-puffs-roasted-gluten-free-no-maida-msg-cream-onion-flavour-60-g/",
+   "https://www.bigbasket.com/pd/40220651/taali-protein-puffs-roasted-gluten-free-no-maida-msg-cream-onion-flavour-60-g/",
+   "https://www.1mg.com/otc/taali-protein-puffs-masala-mania-otc1058135"
+  ],
+  "why": "A12_pack_variants_differ"
+ },
+ {
+  "id": "a703",
+  "brand": "Taali",
+  "name": "Protein Puffs - Pudina Punch",
+  "variant": null,
+  "category": "Chips & puffs",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/db705c0f62fa70f54951.png",
+   "verify/data/img/e9482c37e9a2e21a9a22.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40277397-4_1-x.jpg",
+   "https://www.bbassets.com/media/uploads/p/xl/40277397-8_1-x.jpg"
+  ],
+  "listing_pages": [
+   "https://www.amazon.in/dp/B0FM42JRLT",
+   "https://www.bigbasket.com/pd/40277397/taali-protein-puffs-pudina-punch-roasted-non-fried-gluten-free-25-g-pouch"
+  ],
+  "why": "A12_pack_variants_differ"
+ },
+ {
+  "id": "a704",
+  "brand": "Taali",
+  "name": "Protein Puffs - Pudina Punch",
+  "variant": null,
+  "category": "Chips & puffs",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/eebd4ddefb227b3c1ef1.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40220650-4_7-x.jpg"
+  ],
+  "listing_pages": [
+   "https://www.bigbasket.com/pd/40220650/taali-protein-puffs-roasted-gluten-free-no-maida-msg-pudina-punch-flavour-60-g/",
+   "https://www.bigbasket.com/pd/40220650/taali-protein-puffs-roasted-gluten-free-no-maida-msg-pudina-punch-flavour-60-g/",
+   "https://www.1mg.com/otc/taali-protein-puffs-masala-mania-otc1058135"
+  ],
+  "why": "A12_pack_variants_differ"
+ },
+ {
+  "id": "a705",
+  "brand": "Taali",
+  "name": "Protein Puffs - Smoky Barbeque",
+  "variant": null,
+  "category": "Chips & puffs",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/fbdadf4afa37cd3083ca.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40277394-4_2-x.jpg"
+  ],
+  "listing_pages": [
+   "https://www.bigbasket.com/pd/40277394/taali-protein-puffs-smoky-barbeque-roasted-non-fried-gluten-free-25-g-pouch/",
+   "https://www.bigbasket.com/pd/40277394/taali-protein-puffs-smoky-barbeque-roasted-non-fried-gluten-free-25-g-pouch/",
+   "https://www.1mg.com/otc/taali-protein-puffs-masala-mania-otc1058135"
+  ],
+  "why": "A12_pack_variants_differ"
+ },
+ {
+  "id": "a706",
+  "brand": "Taali",
+  "name": "Protein Puffs - Smoky Barbeque",
+  "variant": null,
+  "category": "Chips & puffs",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/fd6f391cc9a6838efe96.png",
+   "verify/data/img/3df19505b9b23f2b181c.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40220647-4_7-x.jpg",
+   "https://www.bbassets.com/media/uploads/p/xl/40220647-2_7-x.jpg"
+  ],
+  "listing_pages": [
+   "https://www.bigbasket.com/pd/40220647/taali-protein-puffs-roasted-gluten-free-no-maida-smoky-barbeque-flavour-60-g/",
+   "https://www.bigbasket.com/pd/40220647/taali-protein-puffs-roasted-gluten-free-no-maida-smoky-barbeque-flavour-60-g/",
+   "https://www.1mg.com/otc/taali-protein-puffs-masala-mania-otc1058135"
+  ],
+  "why": "A12_pack_variants_differ"
+ },
+ {
+  "id": "a1026",
+  "brand": "Milky Mist",
+  "name": "Probiotic Plain Greek Yogurt",
+  "variant": null,
+  "category": "Yogurt & skyr",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/ee43c5fd79c2710b222b.png",
+   "verify/data/img/15dd43e6ae567a83ba17.png",
+   "verify/data/img/ddd7a8571fb1b3ab76d7.png",
+   "verify/data/img/9c9c1ee7218884669b91.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40313757-2_3-x.jpg",
+   "https://www.bbassets.com/media/uploads/p/xl/40313757-3_3-x.jpg",
+   "https://www.bbassets.com/media/uploads/p/xl/40313757-5_3-x.jpg",
+   "https://www.bbassets.com/media/uploads/p/xl/40281258-3_3-x.jpg"
+  ],
+  "listing_pages": [
+   "https://www.bigbasket.com/pd/40313757/milky-mist-natural-greek-yoghurt-250-g/",
+   "https://www.bigbasket.com/pd/40281258/milky-mist-greek-yogurt-natural-high-protein-no-added-sugar-100-g/",
+   "https://www.zepto.com/pn/milky-mist-greek-yogurt/pvid/7994b5d8-14ac-4325-ba44-dcf659ad697a",
+   "https://www.bigbasket.com/pd/40281258/milky-mist-greek-yogurt-natural-high-protein-no-added-sugar-100-g/",
+   "https://www.milkymist.com/packof4"
+  ],
+  "why": "A12_pack_variants_differ"
+ },
+ {
+  "id": "a1028",
+  "brand": "Milky Mist",
+  "name": "Probiotic Plain Greek Yogurt",
+  "variant": null,
+  "category": "Yogurt & skyr",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/1627b25830d9fcc64d77.png"
+  ],
+  "label_image_urls": [
+   "https://www.bbassets.com/media/uploads/p/xl/40354216-4_2-x.jpg"
+  ],
+  "listing_pages": [
+   "https://www.bigbasket.com/pd/40354216/milky-mist-greek-yogurt-700-g-cup/",
+   "https://www.bigbasket.com/pd/40354216/milky-mist-greek-yogurt-700-g-cup/"
+  ],
+  "why": "A12_pack_variants_differ"
+ },
+ {
+  "id": "b99",
+  "brand": "Farmley",
+  "name": "Himalayan Salted Makhana Roasted In Olive Oil Healthy Snacks",
+  "variant": null,
+  "category": "Makhana & roasted",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/0d4434a385749794841d.png",
+   "verify/data/img/01587c7e9af4d6c5afda.png",
+   "verify/data/img/a47ff578f51e03a9b425.png",
+   "verify/data/img/a75dd0a1893224eb5a22.png"
+  ],
+  "label_image_urls": [
+   "https://cdn.zeptonow.com/production/ik-seo/cms/product_variant/16b1f7eb-07f2-4562-84eb-99bb39dc8159/Farmley-Himalayan-Salted-Makhana-Roasted-In-Olive-Oil-Healthy-Snacks.jpeg",
+   "https://cdn.zeptonow.com/production/ik-seo/cms/product_variant/aa050f42-22de-4554-bb6b-38d6aa01d605/Farmley-Himalayan-Salted-Makhana-Roasted-In-Olive-Oil-Healthy-Snacks.jpeg",
+   "https://cdn.zeptonow.com/production/ik-seo/cms/product_variant/b8788822-a6a7-47b6-a8aa-9b62404ad9c8/Farmley-Himalayan-Salted-Makhana-Roasted-In-Olive-Oil-Healthy-Snacks.jpg",
+   "https://cdn.zeptonow.com/production/ik-seo/cms/product_variant/c878c8c7-3504-4e02-999d-b6b3ea8ca6ad/Farmley-Himalayan-Salted-Makhana-Roasted-In-Olive-Oil-Healthy-Snacks.jpg"
+  ],
+  "listing_pages": [
+   "https://www.zepto.com/pn/farmley-himalayan-salted-makhana-roasted-in-olive-oil/pvid/9e39e969-a986-4081-a8a8-1af7d6527cd3",
+   "https://www.zepto.com/pn/farmley-himalayan-salted-makhana-roasted-in-olive-oil/pvid/9e39e969-a986-4081-a8a8-1af7d6527cd3"
+  ],
+  "why": "A12_pack_variants_differ"
+ },
+ {
+  "id": "b157",
+  "brand": "Farmley",
+  "name": "Himalayan Salted Makhana Roasted In Olive Oil Healthy Snacks",
+  "variant": null,
+  "category": "Makhana & roasted",
+  "unit": "g",
+  "label_image_files": [
+   "verify/data/img/7248d79a1d047eadb970.png"
+  ],
+  "label_image_urls": [
+   "https://cdn.zeptonow.com/production/ik-seo/cms/product_variant/4e7f46e8-6cc7-4ffb-8c98-88e2976ed5e6/Farmley-Himalayan-Salted-Makhana-Roasted-In-Olive-Oil-Healthy-Snacks.jpeg"
+  ],
+  "listing_pages": [
+   "https://www.zepto.com/pn/farmley-himalayan-salted-makhana-roasted-in-olive-oil/pvid/400c143e-e223-4a3a-b57b-fbdb40533d95",
+   "https://www.zepto.com/pn/farmley-himalayan-salted-makhana-roasted-in-olive-oil/pvid/400c143e-e223-4a3a-b57b-fbdb40533d95"
+  ],
+  "why": "A12_pack_variants_differ"
+ }
+]
