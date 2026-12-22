@@ -1,0 +1,42 @@
+40183664|135|135|65 g|001|InStock|bb Gooddiet 20g Whey Protein Bar - Chocolate Cranberry, 65 g
+40183665|135|135|65 g|001|InStock|bb Gooddiet 20g Whey Protein Bar - Coconut, 65 g
+40183669|135|135|65 g|001|InStock|bb Gooddiet 20g Whey Protein Bar - Cranberry Orange, 65 g
+40183666|139|139|65 g|001|InStock|bb Gooddiet 20g Whey Protein Bar - Double Chocolate Caramel, 65 g
+40183667|139|139|65 g|001|InStock|bb Gooddiet 20g Whey Protein Bar - Hazelnut Coffee, 65 g
+40183668|135|135|65 g|001|InStock|bb Gooddiet 20g Whey Protein Bar - Kesar Almond Fudge, 65 g
+40339890|70|70|52 g|001|InStock|Better Food Factory Choco Banana Protein Bar, 52 g
+40345144|100|100|44 g|001|InStock|Beyond Food Cranberry Zest Protein Bar, 44 g
+40313658|60.78|65|45 g|001|InStock|Britannia Be You Choco Berries Protein Bar, 45 g
+40313659|115.8|120|65 g|001|InStock|Britannia Be You Nutty Choco Fudge Protein Bar, 65 g
+40299229|225|225|100 g|001|InStock|Eatopia Protein Bar - Fruit Minis, Dates & Nuts, 100 g (5 pcs x 20 g each)
+40299231|225|225|100 g|001|InStock|Eatopia Protein Bar - Fruit Minis, Jackfruit Almond, 100 g (5 pcs x 20 g each)
+40299233|225|225|100 g|001|InStock|Eatopia Protein Bar - Fruit Minis, Mango Chia, 100 g (5 pcs x 20 g each)
+40286121|350|350|200 g|001|InStock|Fabbox Belgian Brownie Protein Bar - Crunchy, High-fiber, Workout-snack, Diet-friendly, 200 g
+40299117|60|60|40 g|001|InStock|Fitsport Nutrition Happy Sport Protein Bar - Energy Booster, No Preservatives, 40 g
+40350859|149|149|50 g|001|InStock|Hampa Nutrition Dark Chocolate Hemp Protein Bar, 50 g
+40350860|139|139|50 g|001|InStock|Hampa Nutrition Mixed Berries Hemp Protein Bar, 50 g
+40327073|73.95|75|50 g|001|InStock|Happilo Daily 10 G Cookies & Cream Protein Bar, 50 g
+40327072|73.95|75|50 g|001|InStock|Happilo Daily 10 G Dark Chocolate Protein Bar, 50 g
+40346127|65|65|50 g|001|InStock|Happilo Mocha Brownie 10 g Daily Protein Bar - No Added Sugar, 50 g
+40131094|65|65|40 g|001|InStock|Hyp Protein Bar - Sugar Free, Berry Burst, 40 g
+40131095|65|65|40 g|001|InStock|Hyp Protein Bar - Sugar Free, Coconut Almond, 40 g
+40224475|120|120|60 g|001|InStock|Hyp Whey Protein Bar - Cookies & Cream, 60 g
+40274165|450|450|200 g|001|InStock|Karachi Sugar-Free Dry Fruits Protein Bar - Nutritious, Rich & Sweet, 200 g
+40226084|70|70|35 g|001|InStock|Phab Chocolate Brownie 11 g Protein Bar, 35 g
+40226086|70|70|35 g|001|InStock|Phab Bar Mocha Fudge 11 g Protein, 35 g
+40226085|70|70|35 g|001|InStock|Phab Strawberries & Greek Yogurt 11 g Protein Bar, 35 g
+40226081|30|30|15 g|001|InStock|Phab Protein Bomb – 20% Protein, 50% Nuts, Almond Butter, 15 g
+40359484|65|65|35 g|001|InStock|Phab Spicy Peri Peri Bhel Bar, 35 g
+40359483|65|65|35 g|001|InStock|Phab The OG Bhel Bar, 35 g
+40346000|125|125|60 g|001|InStock|Pro.Fitness Choco Berry Protein Bar, 60 g
+40341347|62|62|34 g|001|InStock|Pro.Fitness Choco Peanut Butter Protein Bar, 34 g
+40346001|109|109|60 g|001|InStock|Pro.Fitness Choco Peanut Butter Protein Bar, 60 g
+40339664|39.6|40|17 g|001|InStock|RiteBite Max Protein Max 5g Protein Choco Almond Bar Protein Bytes, 17 g
+40339665|39.6|40|17 g|001|InStock|RiteBite Max Protein Max 5g Protein Choco Berry Bar Protein Bytes, 17 g
+40339666|39.6|40|19 g|001|InStock|RiteBite Max Protein Max 5g Protein Date & Almond Bar Protein Bytes, 19 g
+40339662|140|140|75 g|001|InStock|RiteBite Max Protein Max 20g Protein Active Fig & Date Bar, 75 g
+40122058|691.92|744|70 g|001|InStock|RiteBite Max Protein Green Coffee 20g Protein Bar, 70 g (Pack of 6)
+40366749|72|80|45 g|001|InStock|RiteBite Max Protein Coffee Mocha Roots Ghee Jaggery 10 g Protein Bar, 45 g
+40339676|480|480|270 g|001|InStock|RiteBite Max Protein Max Protein Daily Fig & Date Protein Bar, 270 g (6 pcs x 45 g)
+40339655|496.32|528|480 g|001|InStock|RiteBite Max Protein Max Protein Wellness Choco Filled Fiber Melting Chocolate Bar, 480 g (12 pcs x 40 g)
+40339656|496.32|528|480 g|001|InStock|RiteBite Max Protein Max Protein Wellness Fruit Filled Berry Delite Bar, 480 g (12 pcs x 40 g)
