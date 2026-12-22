@@ -40,3 +40,39 @@
 40339676|480|480|270 g|001|InStock|RiteBite Max Protein Max Protein Daily Fig & Date Protein Bar, 270 g (6 pcs x 45 g)
 40339655|496.32|528|480 g|001|InStock|RiteBite Max Protein Max Protein Wellness Choco Filled Fiber Melting Chocolate Bar, 480 g (12 pcs x 40 g)
 40339656|496.32|528|480 g|001|InStock|RiteBite Max Protein Max Protein Wellness Fruit Filled Berry Delite Bar, 480 g (12 pcs x 40 g)
+40339654|43.56|44|40 g|001|InStock|RiteBite Max Protein Max Protein Wellness Fruit Filled Fiber Figs & Dates Bar, 40 g
+40172418|446.4|480|35 g|001|InStock|RiteBite Max Protein Multigrain Energy Bar - Fruit & Seeds, 35 g (Pack of 12)
+40172416|446.4|480|35 g|001|InStock|RiteBite Max Protein Multigrain Energy Bar - Nuts & Seeds, 35 g (Pack of 12)
+20002297|44.55|45|40 g|001|InStock|RiteBite Max Protein Sports 4g Energy Bar, 40 g
+40172419|44.55|45|35 g|001|InStock|RiteBite Max Protein Yogurt Berry 4g Energy Bar, 35 g
+40352715|125|125|63 g|001|InStock|Stroom Exotic Mango Coconut 20G Protein Bar, 63 g
+40346143|425|425|200 g|001|InStock|Supafuelz Protein Bar Mix For 7+ Years, 200 g
+40350877|65|65|51 g|001|InStock|The Drill Coffee Cocoa Bite Protein Bar, 51 g
+40350876|99|99|77 g|001|InStock|The Drill Coffee Cocoa Protein Bar, 77 g
+40350878|65|65|49 g|001|InStock|The Drill Nutty Cocoa Bite Protein Bar, 49 g
+40201399|118|130|52 g|001|InStock|The Whole Truth Coffee Cocoa Protein Bar, 52 g
+40201402|540|540|52 g|001|InStock|The Whole Truth Cranberry Protein Bar, 52 g (Pack of 6)
+40378809|74|80|27 g|001|InStock|The Whole Truth Double Cocoa Protein Block, 27 g
+40378808|74|80|27 g|001|InStock|The Whole Truth Hazelnut Cocoa Protein Block, 27 g
+40378807|74|80|27 g|001|InStock|The Whole Truth Peanut Cocoa Protein Block, 27 g
+40378801|147|175|55 g|001|InStock|The Whole Truth Peanut Millet Cocoa Protein Bar, 55 g
+40297523|171|199|67 g|001|InStock|The Whole Truth Coffee Cocoa Protein Bar, 67 g
+40201396|660|660|52 g|001|InStock|The Whole Truth Protein Bars - Coconut Cocoa, No Added Sugar, All Natural, 52 g (Pack of 6)
+40201398|600|600|52 g|001|InStock|The Whole Truth Protein Bars - Coffee Cocoa, All Natural, No Added Sugar, 52 g (Pack of 6)
+40201400|660|660|52 g|001|InStock|The Whole Truth Protein Bars - Peanut Butter, No Added Sugar, All Natural, 52 g (Pack of 6)
+40201404|660|660|52 g|001|InStock|The Whole Truth Protein Bars - Peanut Cocoa, No Added Sugar, All Natural, 52 g (Pack of 6)
+40359353|45|60|25 g|001|InStock|True Crew Choco Berry Protein Bar, 25 g
+40357624|450|600|25 g|001|InStock|True Crew Choco Berry Protein Bar, 25 g (Pack of 10)
+40358457|64|80|50 g|001|InStock|True Elements Choc ‘N’ Roll Almond Protein Bar, 50 g
+40358460|80|80|50 g|001|InStock|True Elements Sweet Escape Protein Bar, 50 g
+40358458|64|80|50 g|001|InStock|True Elements Trippin On Strawberry Berry Protein Bar, 50 g
+40358839|330|660|300 g|001|InStock|Upnourish by Pluckk Cocoa Hazelnut 15 g Plant Protein Bar, 300 g (6x50 g)
+40352434|69.3|110|50 g|001|InStock|Upnourish by Pluckk Cocoa Hazelnut 15 g Plant Protein Bar, 50 g
+40362727|330|660|300 g|001|InStock|Upnourish by Pluckk Orange Cocoa 15 g Plant Protein Bar, 300 g (6x50 g)
+40362726|69.3|110|50 g|001|InStock|Upnourish by Pluckk Orange Cocoa 15 g Plant Protein Bar, 50 g
+40095296|97|125|70 g|001|InStock|Yoga Bar Almond Fudge 20 g Protein Bar, 70 g
+40095300|839|839|70 g|001|InStock|Yoga Bar 20g Protein Bar - Double Chocolate, No Added Sugar, Loaded With Fibre, 70 g (Pack of 6)
+40124233|839|839|70 g|001|InStock|Yoga Bar 20g Protein Bars - Hazelnut, No Added Sugar, Loaded With Fibre, 70 g (Pack of 6)
+40366614|49.01|65|50 g|001|InStock|Yoga Bar Breakfast Dark Chocolate Flavour Protein Bar, 50 g
+40131384|60|60|50 g|001|InStock|Yoga Bar Breakfast Protein Bar - Almond Coconut, Healthy Snack, Rich In Protein & Fibre, 50 g
+40131389|290|290|50 g|001|InStock|Yoga Bar Breakfast Protein Bars - Apple Cinnamon, Healthy Snack, Rich In Protein & Fibre, 50 g (Pack of 6)
