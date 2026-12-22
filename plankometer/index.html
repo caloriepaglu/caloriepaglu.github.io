@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Smart Plankometer</title>
+<meta name="description" content="The plank timer that hides the clock. No numbers while you hold, so you beat your last plank without staring at a timer.">
+<meta name="theme-color" content="#0a0b0f">
+<link rel="canonical" href="https://caloriepaglu.github.io/plankometer/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Plankometer">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Smart Plankometer">
+<meta property="og:title" content="Smart Plankometer">
+<meta property="og:description" content="The plank timer that hides the clock. Beat your last plank without staring at a timer.">
+<meta property="og:url" content="https://caloriepaglu.github.io/plankometer/">
+<meta property="og:image" content="https://caloriepaglu.github.io/plankometer/og-image.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Smart Plankometer: the plank timer that hides the clock">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Smart Plankometer">
+<meta name="twitter:description" content="The plank timer that hides the clock.">
+<meta name="twitter:image" content="https://caloriepaglu.github.io/plankometer/og-image.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, focused, a little defiant — a coach who never says the number.
+   IDEA: a core-temperature gauge with the dial removed; you feel it, you don't read it.
+   PICTURE: one large glowing ring that breathes and warms as you hold.
+   COLOUR and TYPE: near-black ink, coral-to-ember glow, one cool teal for "past your best"; Sora display, Inter body.
+   LAYOUT: one centred column, screens swap in place; big thumb targets low on the screen. */
+:root{color-scheme:dark;--bg:#0a0b0f;--panel:#14161d;--line:#232633;--ink:#f3f1ee;--mute:#8b8f9c;--a:#ff5a4e;--b:#ffa45c;--c:#4fe3c1}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+button:focus-visible{outline:2px solid var(--b);outline-offset:4px}
+.screen{display:none;min-height:100dvh;max-width:520px;margin:0 auto;padding:28px 20px 32px;flex-direction:column;align-items:center}
+.screen.on{display:flex;animation:in .5s ease both}
+@keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.rule{color:var(--mute);font-size:14px;text-align:center;max-width:30ch;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<!-- HOME -->
+<style>
+h1{font:800 clamp(38px,11vw,52px)/1.05 Sora,sans-serif;letter-spacing:-.03em;margin:8px 0 4px;text-align:center}
+h1 span{display:block;font-size:.42em;font-weight:600;letter-spacing:0;color:var(--b);margin-bottom:2px}
+.tag{color:var(--mute);margin:0 0 28px;text-align:center}
+.pb{width:100%;display:flex;justify-content:space-between;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:16px 20px;margin-bottom:34px}
+.pb small{color:var(--mute);font-size:14px;display:block}
+.pb b{font:600 32px/1.1 Sora,sans-serif;white-space:nowrap}
+.pb .last{text-align:right}.pb .last b{font-size:22px;color:var(--mute)}
+.go{position:relative;width:min(64vw,230px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,var(--b),var(--a) 60%,#b8263a);font:800 30px Sora,sans-serif;letter-spacing:.02em;color:#1a0806;box-shadow:0 20px 60px -10px rgba(255,90,78,.55),inset 0 -8px 24px rgba(0,0,0,.25);transition:transform .15s}
+.go:active{transform:scale(.96)}
+.go::before{content:"";position:absolute;inset:-14px;border-radius:50%;border:1px solid rgba(255,140,90,.35);animation:halo 3.2s ease-out infinite}
+@keyframes halo{from{transform:scale(.92);opacity:1}to{transform:scale(1.18);opacity:0}}
+.home .rule{margin-top:30px}
+.hist{width:100%;margin-top:40px}
+.hist header{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px}
+.hist h2{font:600 18px Sora,sans-serif;margin:0}
+.link{color:var(--mute);font-size:14px;min-height:44px;padding:0 4px}
+.hist ol{list-style:none;margin:0;padding:0}
+.hist li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 0;border-top:1px solid var(--line)}
+.hist li span{color:var(--mute);font-size:14px}
+.hist li b{font:600 18px Sora,sans-serif;white-space:nowrap}
+.badge{font:600 12px Inter,sans-serif;color:#0a0b0f;background:var(--c);border-radius:99px;padding:2px 8px;margin-right:8px;vertical-align:2px}
+.empty{color:var(--mute);font-size:15px;padding:16px 0;border-top:1px solid var(--line)}
+.confirm{display:none;gap:8px;align-items:center;font-size:14px}.confirm.on{display:flex}
+.confirm button{min-height:44px;padding:0 12px;border-radius:12px;background:var(--panel)}
+.confirm .danger{color:var(--a)}
+.mini{display:block;margin-top:6px;min-height:36px;padding:0 14px;border-radius:99px;border:1px solid var(--line);color:var(--b);font-size:14px;font-weight:600}
+</style>
+<section class="screen home on" id="home">
+  <h1><span>Smart</span>Plankometer</h1>
+  <p class="tag">No clock. Just you and the floor.</p>
+  <div class="pb">
+    <div><small>Personal best</small><b id="pbVal">—</b><button class="mini" id="sharePbBtn" hidden>Share my best</button></div>
+    <div class="last"><small>Last hold</small><b id="lastVal">—</b></div>
+  </div>
+  <button class="go" id="startBtn" aria-label="Start plank">START</button>
+  <p class="rule">Stop when your form breaks, not when a timer tells you.</p>
+  <div class="hist">
+    <header><h2>Recent holds</h2>
+      <button class="link" id="clearBtn">Clear</button>
+      <div class="confirm" id="confirmBox"><span>Delete all?</span><button class="danger" id="yesClear">Delete</button><button id="noClear">Keep</button></div>
+    </header>
+    <ol id="histList"></ol>
+  </div>
+</section>
+
+<!-- READY -->
+<style>
+.ready{justify-content:center;gap:18px;text-align:center}
+.ready p{color:var(--mute);margin:0}
+.count{font:300 clamp(120px,40vw,180px)/1 Sora,sans-serif;background:linear-gradient(var(--b),var(--a));-webkit-background-clip:text;background-clip:text;color:transparent}
+.count.tick{animation:tick 1s ease-out}
+@keyframes tick{from{transform:scale(1.25);opacity:.2}to{transform:none;opacity:1}}
+.ghost{min-height:52px;padding:0 24px;border-radius:99px;border:1px solid var(--line);color:var(--mute)}
+</style>
+<section class="screen ready" id="ready">
+  <p>Get into position</p>
+  <div class="count" id="count">5</div>
+  <button class="ghost" id="skipBtn">I'm set, start now</button>
+  <button class="link" id="cancelBtn">Cancel</button>
+</section>
+
+<!-- HOLD -->
+<style>
+.hold{justify-content:space-between;--h1:var(--a);--h2:var(--b);transition:background 2s}
+.hold.pastpb{--h1:#2bb8a0;--h2:var(--c);background:radial-gradient(circle at 50% 40%,rgba(79,227,193,.08),transparent 70%)}
+.stage{position:relative;width:min(84vw,340px);aspect-ratio:1;margin-top:5vh}
+.orb{position:absolute;inset:18%;border-radius:50%;background:radial-gradient(circle,var(--h2),var(--h1) 55%,transparent 72%);filter:blur(18px);opacity:.55;animation:breathe 5.3s ease-in-out infinite;transition:background 2s}
+@keyframes breathe{0%,100%{transform:scale(.82);opacity:.4}50%{transform:scale(1.05);opacity:.7}}
+.stage svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
+.track{fill:none;stroke:var(--line);stroke-width:6}
+.arc{fill:none;stroke:url(#g);stroke-width:8;stroke-linecap:round;transition:stroke-dashoffset 1.2s linear}
+.hold.pastgoal .stage svg{animation:spin 14s linear infinite}
+@keyframes spin{to{transform:rotate(270deg)}}
+.msg{min-height:64px;font:600 clamp(22px,6.5vw,28px)/1.2 Sora,sans-serif;text-align:center;text-wrap:balance;opacity:0;transition:opacity .9s}
+.msg.show{opacity:1}
+.stop{width:100%;min-height:96px;border-radius:28px;background:var(--ink);color:var(--bg);font:800 30px Sora,sans-serif;letter-spacing:.04em;transition:transform .12s}
+.stop:active{transform:scale(.98)}
+.hold .rule{margin:14px auto 0}
+</style>
+<section class="screen hold" id="hold">
+  <div class="stage" aria-hidden="true">
+    <div class="orb"></div>
+    <svg viewBox="0 0 260 260"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="var(--h2)"/><stop offset="1" stop-color="var(--h1)"/></linearGradient></defs>
+      <circle class="track" cx="130" cy="130" r="118"/><circle class="arc" id="arc" cx="130" cy="130" r="118"/></svg>
+  </div>
+  <div class="msg" id="msg" role="status" aria-live="polite"></div>
+  <div style="width:100%">
+    <button class="stop" id="stopBtn">STOP</button>
+    <p class="rule">Stop when your form breaks, not when a timer tells you.</p>
+  </div>
+</section>
+
+<!-- RESULT -->
+<style>
+.result{justify-content:center;text-align:center;gap:6px;position:relative;overflow:hidden}
+.result small{color:var(--mute);font-size:15px}
+.big{font:800 clamp(84px,30vw,140px)/1 Sora,sans-serif;letter-spacing:-.04em;white-space:nowrap;margin:6px 0}
+.big em{font-style:normal;font-size:.4em;font-weight:600;color:var(--mute);margin-left:4px}
+.result.isbest .big{background:linear-gradient(var(--c),#2bb8a0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cheer{font:600 22px Sora,sans-serif;min-height:30px}
+.result.isbest .cheer{color:var(--c)}
+.delta{display:inline-block;margin:10px auto 0;padding:8px 16px;border-radius:99px;background:var(--panel);border:1px solid var(--line);font-weight:600;white-space:nowrap}
+.delta.up{color:var(--c)}.delta.down{color:var(--b)}
+.goal{color:var(--mute);font-size:15px;margin:14px 0 0;min-height:24px}
+.acts{display:flex;flex-direction:column;gap:10px;width:100%;margin-top:34px}
+.prim{min-height:64px;border-radius:22px;background:linear-gradient(90deg,var(--a),var(--b));color:#1a0806;font:800 20px Sora,sans-serif}
+.burst{position:absolute;left:50%;top:38%;width:10px;height:10px;pointer-events:none}
+.burst i{position:absolute;width:8px;height:8px;border-radius:2px;animation:fly 1.6s cubic-bezier(.2,.7,.3,1) forwards}
+@keyframes fly{from{transform:translate(0,0) rotate(0);opacity:1}to{transform:translate(var(--x),var(--y)) rotate(540deg);opacity:0}}
+</style>
+<section class="screen result" id="result">
+  <div class="burst" id="burst"></div>
+  <small>You actually held</small>
+  <div class="big" id="bigTime">0<em>s</em></div>
+  <div class="cheer" id="cheer"></div>
+  <div><span class="delta" id="delta"></span></div>
+  <p class="goal" id="goal"></p>
+  <div class="acts">
+    <button class="sec" id="shareBtn">Share image</button>
+    <button class="prim" id="doneBtn">Done</button>
+    <button class="link" id="discardBtn">Discard this hold</button>
+  </div>
+</section>
+
+<!-- SHARE SHEET (fallback when the phone's share menu isn't available) -->
+<style>
+.sec{min-height:64px;border-radius:22px;border:1.5px solid var(--b);color:var(--b);font:700 20px Sora,sans-serif}
+.result.isbest .sec{border-color:var(--c);color:var(--c)}
+.sheet{position:fixed;inset:0;z-index:9;display:none;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:20px;background:rgba(5,6,9,.92);backdrop-filter:blur(6px)}
+.sheet.on{display:flex;animation:in .3s ease both}
+.sheet img{max-width:min(100%,420px);max-height:58dvh;border-radius:18px;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+.sheet p{color:var(--mute);font-size:14px;margin:0;text-align:center}
+.sheet .row{display:flex;gap:10px;width:min(100%,420px)}
+.sheet .row>*{flex:1;display:flex;align-items:center;justify-content:center;min-height:54px;border-radius:16px;font-weight:600;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line)}
+.sheet .wa{background:#1fa855;border-color:#1fa855;color:#fff}
+</style>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Share image">
+  <img id="sheetImg" alt="Your plank result card">
+  <p>Long-press the image to save or share it.</p>
+  <div class="row"><a id="saveLink" download="smart-plankometer.png">Save image</a><a id="waLink" class="wa" target="_blank" rel="noopener">WhatsApp text</a></div>
+  <button class="link" id="sheetClose">Close</button>
+</div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const KEY='plankometer.v1';
+let store={holds:[]};
+try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&Array.isArray(s.holds))store=s}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(store))}catch(e){}};
+const best=()=>store.holds.reduce((m,h)=>Math.max(m,h.d),0);
+const last=()=>store.holds[0]?.d||0;
+
+const fmt=s=>{s=Math.max(0,s);if(s<60)return `${s<10?s.toFixed(1):Math.floor(s)}<em>s</em>`;const m=Math.floor(s/60),r=Math.floor(s%60);return `${m}:${String(r).padStart(2,'0')}`};
+const fmtTxt=s=>{if(!s)return'—';if(s<60)return Math.round(s)+'s';const m=Math.floor(s/60),r=Math.round(s%60);return `${m}m ${r}s`};
+const fmtDate=t=>{const d=new Date(t);return d.toLocaleDateString(undefined,{weekday:'short',day:'numeric',month:'short'})+' · '+d.toLocaleTimeString(undefined,{hour:'numeric',minute:'2-digit'})};
+
+function show(id){document.querySelectorAll('.screen').forEach(s=>s.classList.toggle('on',s.id===id));window.scrollTo(0,0)}
+
+function renderHome(){
+  const b=best();
+  $('pbVal').textContent=fmtTxt(b);$('lastVal').textContent=fmtTxt(last());
+  const list=store.holds.slice(0,20);
+  $('histList').innerHTML=list.length?list.map(h=>`<li><span>${fmtDate(h.t)}</span><b>${h.pb?'<i class="badge">PB</i>':''}${fmtTxt(h.d)}</b></li>`).join(''):'<li class="empty">No holds yet. Your first one sets the bar.</li>';
+  $('clearBtn').style.display=list.length?'':'none';
+  $('confirmBox').classList.remove('on');
+  $('sharePbBtn').hidden=!b;
+  if(b){const h=store.holds.find(x=>x.d===b);prepCard(pbOpts(h))}
+}
+const pbOpts=h=>({key:'pb'+h.t,d:h.d,isBest:true,label:'Personal best',color:'#0a0b0f',sub:fmtDay(h.t),
+  text:`My plank personal best: ${fmtTxt(h.d)} on Smart Plankometer. No clock, just me and the floor.`});
+const fmtDay=t=>new Date(t).toLocaleDateString(undefined,{weekday:'short',day:'numeric',month:'short',year:'numeric'});
+
+/* ---------- share card ---------- */
+const SITE='https://caloriepaglu.github.io/plankometer/';
+let card=null,cardJob=null;
+const fontsReady=()=>{try{return Promise.all(['800 200px Sora','600 60px Sora','700 44px Inter','500 36px Inter'].map(f=>document.fonts.load(f))).catch(()=>{})}catch(e){return Promise.resolve()}};
+function rr(x,X,Y,w,h,r){x.beginPath();x.moveTo(X+r,Y);x.arcTo(X+w,Y,X+w,Y+h,r);x.arcTo(X+w,Y+h,X,Y+h,r);x.arcTo(X,Y+h,X,Y,r);x.arcTo(X,Y,X+w,Y,r);x.closePath()}
+async function makeCard(o){
+  await fontsReady();
+  const W=1080,H=1350,cv=document.createElement('canvas');cv.width=W;cv.height=H;const x=cv.getContext('2d');
+  const A=o.isBest?['#4fe3c1','#2bb8a0']:['#ffa45c','#ff5a4e'],cx=540,cy=640,R=310;
+  x.fillStyle='#0a0b0f';x.fillRect(0,0,W,H);
+  const g=x.createRadialGradient(cx,cy,40,cx,cy,660);g.addColorStop(0,A[1]+'59');g.addColorStop(1,'rgba(10,11,15,0)');x.fillStyle=g;x.fillRect(0,0,W,H);
+  x.textAlign='center';
+  x.fillStyle='#ffa45c';x.font='600 44px Sora, sans-serif';x.fillText('Smart',cx,140);
+  x.fillStyle='#f3f1ee';x.font='800 92px Sora, sans-serif';x.fillText('Plankometer',cx,232);
+  // ring
+  x.lineWidth=24;x.strokeStyle='#232633';x.beginPath();x.arc(cx,cy,R,0,Math.PI*2);x.stroke();
+  const lg=x.createLinearGradient(cx-R,cy-R,cx+R,cy+R);lg.addColorStop(0,A[0]);lg.addColorStop(1,A[1]);
+  x.save();x.shadowColor=A[0];x.shadowBlur=50;x.strokeStyle=lg;x.lineWidth=28;x.beginPath();x.arc(cx,cy,R,0,Math.PI*2);x.stroke();x.restore();
+  // confetti around the ring, kept clear of the text
+  if(o.isBest){const cols=['#4fe3c1','#ffa45c','#ff5a4e','#f3f1ee'];let n=0,tries=0;
+    while(n<48&&tries++<600){const a=Math.random()*Math.PI*2,r=R+50+Math.random()*150,px=cx+Math.cos(a)*r,py=cy+Math.sin(a)*r;
+      if(py<290||py>990||px<30||px>W-30)continue;
+      x.save();x.translate(px,py);x.rotate(Math.random()*3);x.globalAlpha=.85;x.fillStyle=cols[n%4];x.fillRect(-7,-7,14,14);x.restore();n++}}
+  // time
+  const d=o.d,big=d<60?String(d<10?d.toFixed(1):Math.floor(d)):`${Math.floor(d/60)}:${String(Math.floor(d%60)).padStart(2,'0')}`,unit=d<60?'s':'';
+  let fs=220,bw,uw;
+  do{x.font=`800 ${fs}px Sora, sans-serif`;bw=x.measureText(big).width;x.font=`600 ${fs*.4}px Sora, sans-serif`;uw=unit?x.measureText(unit).width+10:0;fs-=10}while(bw+uw>500&&fs>80);
+  fs+=10;const sx=cx-(bw+uw)/2;x.textAlign='left';
+  x.fillStyle='#f3f1ee';x.font=`800 ${fs}px Sora, sans-serif`;x.fillText(big,sx,cy+fs*.3);
+  if(unit){x.fillStyle='#8b8f9c';x.font=`600 ${fs*.4}px Sora, sans-serif`;x.fillText(unit,sx+bw+10,cy+fs*.3)}
+  x.textAlign='center';x.fillStyle='#8b8f9c';x.font='500 38px Inter, sans-serif';x.fillText('plank hold',cx,cy+fs*.3+80);
+  // pill
+  x.font='700 44px Inter, sans-serif';const pw=x.measureText(o.label).width+84,py=1020;
+  rr(x,cx-pw/2,py,pw,92,46);
+  if(o.isBest){x.fillStyle=A[0];x.fill()}else{x.fillStyle='#14161d';x.fill();x.lineWidth=2;x.strokeStyle='#2c3040';x.stroke()}
+  x.fillStyle=o.color;x.fillText(o.label,cx,py+61);
+  x.fillStyle='#8b8f9c';x.font='500 36px Inter, sans-serif';x.fillText(o.sub,cx,1180);
+  x.fillStyle='#5d616d';x.font='500 32px Inter, sans-serif';x.fillText('No clock. Just me and the floor.',cx,1262);
+  x.font='500 28px Inter, sans-serif';x.fillText(SITE.replace(/^https:\/\/|\/$/g,''),cx,1306);
+  return new Promise(r=>cv.toBlob(r,'image/png'));
+}
+function prepCard(o){
+  if(card&&card.key===o.key)return Promise.resolve(card);
+  card=null;
+  const job=cardJob=makeCard(o).then(blob=>{if(job!==cardJob||!blob)return null;
+    card={key:o.key,blob,file:new File([blob],'smart-plankometer.png',{type:'image/png'}),text:o.text+' '+SITE};return card}).catch(()=>null);
+  return job;
+}
+async function shareCard(btn,o){
+  let c=card&&card.key===o.key?card:null;
+  if(!c){const t=btn.textContent;btn.textContent='Making image…';c=await prepCard(o);btn.textContent=t}
+  if(!c)return;
+  try{if(navigator.canShare&&navigator.canShare({files:[c.file]})){await navigator.share({files:[c.file],text:c.text});return}}
+  catch(e){if(e&&e.name==='AbortError')return}
+  openSheet(c);
+}
+function openSheet(c){
+  if(!c.url)c.url=URL.createObjectURL(c.blob);
+  $('sheetImg').src=c.url;$('saveLink').href=c.url;
+  $('waLink').href='https://wa.me/?text='+encodeURIComponent(c.text);
+  $('sheet').classList.add('on');
+}
+let resultOpts=null;
+
+/* ---------- wake lock ---------- */
+let lock=null;
+async function wake(on){try{if(on&&navigator.wakeLock)lock=await navigator.wakeLock.request('screen');else if(lock){await lock.release();lock=null}}catch(e){}}
+const buzz=p=>{try{navigator.vibrate&&navigator.vibrate(p)}catch(e){}};
+
+/* ---------- get ready ---------- */
+let cdTimer=null,cd=5;
+function startReady(){
+  cd=5;$('count').textContent=cd;show('ready');wake(true);
+  cdTimer=setInterval(()=>{cd--;if(cd<=0){clearInterval(cdTimer);beginHold();return}
+    const c=$('count');c.textContent=cd;c.classList.remove('tick');void c.offsetWidth;c.classList.add('tick');if(cd<=3)buzz(30)},1000);
+}
+
+/* ---------- the hold ---------- */
+const C=2*Math.PI*118;const arc=$('arc');arc.style.strokeDasharray=C;
+let t0=0,raf=0,target=0,prevLast=0,prevBest=0,flags={},msgTimer=null,lastFill=-1;
+function say(text,ms=4200){const m=$('msg');m.classList.remove('show');clearTimeout(msgTimer);
+  setTimeout(()=>{m.textContent=text;m.classList.add('show');msgTimer=setTimeout(()=>m.classList.remove('show'),ms)},400)}
+
+function beginHold(){
+  clearInterval(cdTimer);
+  prevLast=last();prevBest=best();
+  target=prevLast?prevLast+5+Math.random()*5:0; // hidden: last + 5–10s
+  flags={};lastFill=-1;
+  const h=$('hold');h.classList.remove('pastpb','pastgoal');
+  arc.style.transition='none';arc.style.strokeDashoffset=C;void arc.offsetWidth;arc.style.transition='';
+  $('msg').classList.remove('show');
+  show('hold');buzz(80);
+  t0=performance.now();
+  // jittered opener so the first message isn't a clock
+  setTimeout(()=>say(['Breathe low and slow.','Long line, head to heels.','Squeeze everything.'][Math.floor(Math.random()*3)]),1500+Math.random()*2000);
+  loop();
+}
+
+function loop(){
+  const s=(performance.now()-t0)/1000;
+  // Ring: non-linear, so its position can't be mapped back to seconds.
+  let f;
+  if(target){const x=s/target;f=x<1?0.92*(1-Math.pow(1-x,1.7))+0.08*x:1}
+  else f=1-Math.exp(-s/45);
+  f=Math.round(f*200)/200;
+  if(f!==lastFill){arc.style.strokeDashoffset=C*(1-f);lastFill=f}
+
+  const h=$('hold');
+  if(!flags.mid&&target&&s>target*0.55){flags.mid=1;say(['Stay with it.','Quiet mind. Strong core.','You have more than you think.'][Math.floor(Math.random()*3)])}
+  if(!flags.last&&prevLast&&s>prevLast&&prevLast<prevBest){flags.last=1;say('Past your usual.');buzz(40)}
+  if(!flags.pb&&prevBest&&s>prevBest){flags.pb=1;h.classList.add('pastpb');say('New territory.',5000);buzz([60,50,60])}
+  if(!flags.goal&&target&&s>target){flags.goal=1;h.classList.add('pastgoal');say('Beyond the edge. Hold only while form holds.',5500);buzz([30,40,30,40,30])}
+  if(!target&&!flags.first&&s>20+Math.random()*10){flags.first=1;say('Setting your first mark.')}
+  raf=requestAnimationFrame(loop);
+}
+
+let pending=null;
+function stopHold(){
+  cancelAnimationFrame(raf);wake(false);buzz(120);
+  const d=Math.round((performance.now()-t0)/100)/10;
+  const isBest=d>prevBest&&prevBest>0;
+  const first=!store.holds.length;
+  pending={t:Date.now(),d,pb:isBest||first};
+  store.holds.unshift(pending);save();
+  revealResult(d,isBest,first);
+}
+
+function revealResult(d,isBest,first){
+  const r=$('result');r.classList.toggle('isbest',isBest);
+  show('result');
+  // count-up reveal
+  const big=$('bigTime'),dur=Math.min(1600,400+d*15),start=performance.now();
+  (function up(now){const k=Math.min(1,(now-start)/dur),e=1-Math.pow(1-k,3);big.innerHTML=fmt(d*e);if(k<1)requestAnimationFrame(up);else big.innerHTML=fmt(d)})(start);
+
+  $('cheer').textContent=isBest?'New personal best':first?'First mark set':d>=prevLast?'Solid hold':'Every hold counts';
+  const del=$('delta');
+  if(prevLast){const x=Math.round(d-prevLast);del.textContent=(x>0?'+':x<0?'−':'±')+Math.abs(x)+'s vs last time';del.className='delta '+(x>0?'up':x<0?'down':'');del.style.display=''}
+  else del.style.display='none';
+  const dx=prevLast?Math.round(d-prevLast):null,dStr=dx===null?'':(dx>0?'+':dx<0?'−':'±')+Math.abs(dx)+'s vs last time';
+  resultOpts={key:'r'+(pending?pending.t:Date.now()),d,isBest,
+    label:isBest?'New personal best':first?'First mark set':dStr||'Solid hold',
+    color:isBest?'#0a0b0f':dx>0?'#4fe3c1':dx<0?'#ffa45c':'#f3f1ee',
+    sub:isBest&&dStr?`${dStr} · ${fmtDay(Date.now())}`:fmtDay(Date.now()),
+    text:isBest?`New plank personal best: ${fmtTxt(d)} on Smart Plankometer. No clock, just me and the floor.`:`Just held a ${fmtTxt(d)} plank on Smart Plankometer. No clock, just me and the floor.`};
+  prepCard(resultOpts);
+  $('goal').textContent=target?(d>=target?`Today's hidden target was ${Math.round(target)}s. You cleared it.`:`Today's hidden target was ${Math.round(target)}s.`):'';
+  const b=$('burst');b.innerHTML='';
+  if(isBest){buzz([80,60,80,60,200]);
+    const cols=['#4fe3c1','#ffa45c','#ff5a4e','#f3f1ee'];
+    b.innerHTML=Array.from({length:42},(_,i)=>{const a=Math.random()*Math.PI*2,r=120+Math.random()*180;
+      return `<i style="background:${cols[i%4]};--x:${Math.cos(a)*r}px;--y:${Math.sin(a)*r-60}px;animation-delay:${Math.random()*.25}s"></i>`}).join('')}
+}
+
+/* ---------- events ---------- */
+$('startBtn').addEventListener('click',startReady);
+$('skipBtn').addEventListener('click',beginHold);
+$('cancelBtn').addEventListener('click',()=>{clearInterval(cdTimer);wake(false);show('home')});
+$('stopBtn').addEventListener('click',stopHold);
+$('doneBtn').addEventListener('click',()=>{pending=null;renderHome();show('home')});
+$('discardBtn').addEventListener('click',()=>{if(pending){store.holds=store.holds.filter(h=>h!==pending);save();pending=null}renderHome();show('home')});
+$('clearBtn').addEventListener('click',()=>{$('clearBtn').style.display='none';$('confirmBox').classList.add('on')});
+$('noClear').addEventListener('click',renderHome);
+$('shareBtn').addEventListener('click',e=>{if(resultOpts)shareCard(e.currentTarget,resultOpts)});
+$('sharePbBtn').addEventListener('click',e=>{const b=best();if(b)shareCard(e.currentTarget,pbOpts(store.holds.find(x=>x.d===b)))});
+$('sheetClose').addEventListener('click',()=>$('sheet').classList.remove('on'));
+$('sheet').addEventListener('click',e=>{if(e.target.id==='sheet')$('sheet').classList.remove('on')});
+$('yesClear').addEventListener('click',()=>{store.holds=[];save();renderHome()});
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&$('hold').classList.contains('on'))wake(true)});
+
+renderHome();
+}
+</script>
+</body>
+</html>
