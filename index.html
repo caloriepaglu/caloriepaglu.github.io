@@ -499,6 +499,7 @@ body.dopen{overflow:hidden}
 .lab tr.ind td:first-child{padding-left:16px}
 .lab thead th{font-size:13px;font-weight:700;border-bottom:4px solid var(--ink)}
 .lab tbody tr:first-child td{font-weight:800}
+.buy small .ck{opacity:.75;white-space:nowrap}
 .lab .foot{font-size:12.5px;padding-top:6px;color:var(--mute)}
 #dbody h4{font-size:17px;font-weight:800;margin:26px 0 8px}
 .buy{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
@@ -1172,6 +1173,7 @@ function srcTxt(ns) {
 }
 const ISS_TXT = {"Printed calories don't match protein, carbs and fat": 'The calories printed on the pack don\u2019t add up from its protein, carbs and fat. We show the label as printed.'};
 const premTxt = p => p >= 0.9 && p <= 1.1 ? 'about category median' : `${f1(p)}× category median`;
+const ckDate = d => new Date(d + 'T00:00:00').toLocaleDateString('en-IN', {day: 'numeric', month: 'short'});
 const svLabel = r => `per ${f1(r.sv)} ${r.u}${r.svt ? ' (typical)' : ''}`;
 function labelRows(r) {
   const n = r.n, k = r.sv / 100;
@@ -1187,7 +1189,7 @@ function renderP(id) {
   const lab = r.ok ? `<div class="lab"><h3>Nutrition</h3><table><thead><tr><th></th><th>per 100 ${esc(r.u)}</th><th>${esc(svLabel(r))}</th></tr></thead><tbody>${labelRows(r)}</tbody></table>
       <div class="foot">${srcTxt(r.ns) ? 'Source: ' + esc(srcTxt(r.ns)) + '. ' : ''}${r.svt ? 'Serving size not printed; a typical serve for this category is used.' : ''}</div></div>` : '';
   const offs = r.offs || []; const seen = new Set(offs.map(o => o.p));
-  const buy = offs.map((o, i) => `<div class="buy ${i === 0 ? 'best' : ''}"><div class="pl">${esc(o.p)}${i === 0 && offs.length > 1 ? '<span class="tag">Best value</span>' : ''}<small>${inr(o.pr)} for ${f1(o.sz)} ${esc(r.u)}${o.mrp && o.mrp > o.pr ? ` · MRP ${inr(o.mrp)}` : ''} · ${inr(o.per)} per 100 ${esc(r.u)}</small></div>${o.url ? `<a href="${esc(o.url)}" target="_blank" rel="noopener">Open</a>` : ''}</div>`).join('')
+  const buy = offs.map((o, i) => `<div class="buy ${i === 0 ? 'best' : ''}"><div class="pl">${esc(o.p)}${i === 0 && offs.length > 1 ? '<span class="tag">Best value</span>' : ''}<small>${inr(o.pr)} for ${f1(o.sz)} ${esc(r.u)}${o.mrp && o.mrp > o.pr ? ` · MRP ${inr(o.mrp)}` : ''} · ${inr(o.per)} per 100 ${esc(r.u)}<span class="ck">${o.ck ? ' · checked ' + ckDate(o.ck) : ' · not re-checked'}</span></small></div>${o.url ? `<a href="${esc(o.url)}" target="_blank" rel="noopener">Open</a>` : ''}</div>`).join('')
     + (r.w || []).filter(w => !seen.has(w.p) && w.url).map(w => `<div class="buy"><div class="pl">${esc(w.p)}<small>${w.k === 'search' ? 'Listed here; price not captured' : 'Price not captured'}</small></div><a href="${esc(w.url)}" target="_blank" rel="noopener">${w.k === 'search' ? 'Search' : 'Open'}</a></div>`).join('');
   const alts = r.ok ? P.filter(x => x.c === r.c && x.ok && x.id !== r.id && x.c10 && x.pct >= r.pct && (!r.c10 || x.c10 < r.c10 * 0.85)).sort(SORTS.sc).slice(0, 3) : [];
   const facts = [['Protein source', r.ps_src], ['Sweetener', r.sw], ['Ingredients and claims', r.cl]].filter(x => x[1] && !/^none listed$/i.test(x[1]));

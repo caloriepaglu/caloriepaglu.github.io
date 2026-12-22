@@ -49,6 +49,9 @@ def owner_toks(t):
     return ' '.join(w for w in lib.norm(t).split() if w not in OWNER_STOP and not re.match(r'^\d+(g|gm|ml|kg)?$', w))
 
 
+CAUSE = re.compile(r'identity|flavour|variant|median|deep discount|pack [\d.]+ < serving|multipack|different (pack form|kind)|fits a\d|assorted|rejected by review|but price taken|duplicate')
+
+
 def rows(prefix):
     out = defaultdict(list)
     for p in sorted(glob.glob(os.path.join(S, prefix + '*.jsonl'))):
@@ -132,7 +135,13 @@ def judge(apply=False):
         listings = [{'url': o['url'], 'p': o['p'], '_old': o} for o in x.get('offs') or []] + \
                    [{'url': w['url'], 'p': w['p']} for w in x.get('w') or [] if w.get('k') == 'link'] + cand.get(x['id'], [])
         seen, conf, notes = set(), [], []
-        for w in listings:
+        bad, prev, n0 = [], None, 0
+        for w in listings + [None]:
+            if prev is not None and any(CAUSE.search(n) for n in notes[n0:]):
+                bad.append(prev['url'])     # rejected for a concrete reason (not just "could not read")
+            prev, n0 = w, len(notes)
+            if w is None:
+                break
             if w['url'] in seen:
                 continue
             seen.add(w['url'])
@@ -224,7 +233,7 @@ def judge(apply=False):
             if ok:
                 keep_bb.append(o['url'])
         status[st] += 1
-        plans[x['id']] = {'status': st, 'confirmed': conf, 'keep_bb': keep_bb, 'notes': notes}
+        plans[x['id']] = {'status': st, 'confirmed': conf, 'keep_bb': keep_bb, 'notes': notes, 'bad': bad}
         table.append(dict(id=x['id'], brand=x['b'], name=x['nm'], status=st, shops=','.join(sorted(shops)),
                           confirmed='; '.join(f"{c['p']} Rs{c['pr']:g}/{c['sz']:g}{x['u']} mrp {c.get('mrp')}" for c in conf),
                           current='; '.join(f"{o['p']} Rs{o['pr']:g}/{o['sz']:g}" for o in x.get('offs') or []),
@@ -249,11 +258,15 @@ def apply_plans(d, plans):
             o = {k: v for k, v in c.items() if not k.startswith('_')}
             if o.get('mrp') is None:
                 o.pop('mrp', None)
+            o['ck'] = TODAY          # price confirmed on a live page today (shown as "checked <date>")
             new.append(o)
-        new += [o for o in old if o['url'] in p['keep_bb']]
+        new += [dict(o, ck=TODAY) for o in old if o['url'] in p['keep_bb']]
+        if not new:                  # owner's choice 2026-12-22: keep the last price, shown as "not re-checked"
+            new = [{k: v for k, v in o.items() if k != 'ck'} for o in old if o['url'] not in p['bad']]
         olds = {(o['url'], round(o['pr'], 1), round(o['sz'])) for o in old}
         news = {(o['url'], round(o['pr'], 1), round(o['sz'])) for o in new}
         if olds == news:
+            x['offs'] = new
             continue
         for o in old:
             if (o['url'], round(o['pr'], 1), round(o['sz'])) not in news:
@@ -266,16 +279,15 @@ def apply_plans(d, plans):
             if not any(o['url'] == q['url'] for q in old):
                 log.append([TODAY, x['id'], x['b'], x['nm'], 'offs+', 'new confirmed source', '', f"{o['p']} Rs{o['pr']:g}/{o['sz']:g}", o['url'], 'second source found by shop search', 'added'])
         if new:
-            x['offs'] = new
+            x['offs'] = sorted(new, key=lambda o: o['per'])
             linked = {o['url'] for o in new}
             x['w'] = [w for w in x.get('w') or [] if w['url'] not in linked]
-            for o in new:  # every confirmed source is also a "buy" link
-                x['w'].append({'p': o['p'], 'url': o['url'], 'k': 'link'})
+            for o in old:      # a dropped offer stays as a plain shop link
+                if o['url'] not in linked and o['url'] not in {w['url'] for w in x['w']}:
+                    x['w'].append({'p': o['p'], 'url': o['url'], 'k': 'link'})
+            if not x['w']:
+                x.pop('w')
         else:
-            have = {w['url'] for w in x.get('w') or []}
-            for o in old:
-                if o['url'] not in have:
-                    x.setdefault('w', []).append({'p': o['p'], 'url': o['url'], 'k': 'link'})
             x.pop('offs', None)
     ch = lib.recompute(d)
     lib.save(d)
