@@ -1,5 +1,5 @@
 /* Calorie Paglu design lab: shared styles for the test homepages (/v3 to /v6). Light only. */
-:root{color-scheme:light;--ink:#0c0c0c;--ink2:#3d3d38;--mute:#66665f;--line:#e6e5df;--soft:#f6f5f0;--acc:#ffe14d;--g:#15803d;--a:#f5b700;--at:#a35200;--r:#c2410c;--rad:18px;--font:'Archivo',system-ui,-apple-system,'Segoe UI',sans-serif}
+:root{color-scheme:only light;--ink:#0c0c0c;--ink2:#3d3d38;--mute:#66665f;--line:#e6e5df;--soft:#f6f5f0;--acc:#ffe14d;--g:#15803d;--a:#f5b700;--at:#a35200;--r:#c2410c;--rad:18px;--font:'Archivo',system-ui,-apple-system,'Segoe UI',sans-serif}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
 body{margin:0;background:#fff;color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.4;-webkit-font-smoothing:antialiased}

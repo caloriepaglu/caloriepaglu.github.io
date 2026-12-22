@@ -18,6 +18,7 @@
 <link rel="manifest" href="../manifest.webmanifest">
 <meta name="apple-mobile-web-app-title" content="Calorie Paglu">
 <meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="only light">
 <meta property="og:description" content="Same protein, fewer calories, less money. Compare every high-protein packaged food in India.">
 <meta name="claude:search" content="Calorie Paglu is a photo-led guide to high-protein packaged foods sold in India, ranked by how much of their calories come from protein and what 10 g of protein costs. Visitors search in plain words like 'chocolate bar under 200 kcal', filter veg or non-veg, start from a scatter map of every product with four labelled corners, rank any category by leanest, cheapest protein or fewest calories, find a leaner swap for what they eat now, and open any product for its nutrition label and where to buy it. Clean white design with product photos and a highlighter-yellow accent. Also known as a protein snack finder or macro value comparison.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -38,8 +39,8 @@ if (location.hostname === 'caloriepaglu.github.io' || /[?&]phtest\b/.test(locati
 });
 </script>
 <style>
-:root{color-scheme:light dark;--glass:light-dark(rgb(255 255 255/.88),rgb(22 22 21/.86));--glass2:light-dark(rgb(255 255 255/.95),rgb(22 22 21/.94));--gline:light-dark(rgb(0 0 0/.07),rgb(255 255 255/.09));--blur:blur(22px) saturate(180%);--bg:light-dark(#fff,#0c0c0c);--ink:light-dark(#0c0c0c,#f3f3f0);--mute:light-dark(#66665f,#a09f99);--line:light-dark(#e6e5df,#292927);--soft:light-dark(#f5f4ef,#171716);--card:light-dark(#fff,#141413);--acc:#ffe14d;--on-acc:#0c0c0c;--warn:light-dark(#cf3a1c,#ff7759)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:only light;--glass:light-dark(rgb(255 255 255/.88),rgb(22 22 21/.86));--glass2:light-dark(rgb(255 255 255/.95),rgb(22 22 21/.94));--gline:light-dark(rgb(0 0 0/.07),rgb(255 255 255/.09));--blur:blur(22px) saturate(180%);--bg:light-dark(#fff,#0c0c0c);--ink:light-dark(#0c0c0c,#f3f3f0);--mute:light-dark(#66665f,#a09f99);--line:light-dark(#e6e5df,#292927);--soft:light-dark(#f5f4ef,#171716);--card:light-dark(#fff,#141413);--acc:#ffe14d;--on-acc:#0c0c0c;--warn:light-dark(#cf3a1c,#ff7759)}
+
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:124px;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;font-variant-numeric:tabular-nums}
