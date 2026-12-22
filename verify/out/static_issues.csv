@@ -2,20 +2,17 @@ id,brand,name,check,severity,field,detail,likely_cause
 a1,Acme Poshan,Protein Bar Dark Chocolate and Dry Fruits (12.5g protein),P3_size_vs_url,warn,offs,Flipkart: stored size 300 but URL says [50.0],pack size mismatch (multipack vs single)
 a2,Acme Poshan,Protein Bar Dates and Almonds (10g protein),M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a2,Acme Poshan,Protein Bar Dates and Almonds (10g protein),P3_size_vs_url,warn,offs,Flipkart: stored size 300 but URL says [50.0],pack size mismatch (multipack vs single)
+a2,Acme Poshan,Protein Bar Dates and Almonds (10g protein),P3_size_vs_url,warn,offs,Flipkart: stored size 300 but URL says [50.0],pack size mismatch (multipack vs single)
 a3,Acme Poshan,Protein Bar White Chocolate and Dry Fruits (15g protein),M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a3,Acme Poshan,Protein Bar White Chocolate and Dry Fruits (15g protein),P3_size_vs_url,warn,offs,Flipkart: stored size 300 but URL says [50.0],pack size mismatch (multipack vs single)
-a4,AS-IT-IS Nutrition,ATOM High Protein Bar Protein | (60g x 6),L2_shared_url,info,offs,"Brand site URL also used by ['a5', 'a6', 'a7']",one listing reused for several variants (check flavour/size)
-a5,AS-IT-IS Nutrition,ATOM High Protein Bar Protein | (60g x 6),L2_shared_url,info,offs,"Brand site URL also used by ['a4', 'a6', 'a7']",one listing reused for several variants (check flavour/size)
-a6,AS-IT-IS Nutrition,ATOM High Protein Bar Protein | (60g x 6),L2_shared_url,info,offs,"Brand site URL also used by ['a4', 'a5', 'a7']",one listing reused for several variants (check flavour/size)
-a7,AS-IT-IS Nutrition,ATOM High Protein Bar Protein | (60g x 6),L2_shared_url,info,offs,"Brand site URL also used by ['a4', 'a5', 'a6']",one listing reused for several variants (check flavour/size)
 a15,Beastlife,Snack'D Protein Bar - Cookies & Cream x 35 g),P3_size_vs_url,warn,offs,1mg: stored size 175 but URL says [35.0],pack size mismatch (multipack vs single)
 a19,Beyond Food,Protein Bar,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a20,Beyond Food,Protein Bar,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
+a24,CaliBar,10g Protein Bar - Berry Almond Crispy Bar,P3_size_vs_url,warn,offs,Flipkart: stored size 240 but URL says [10.0],pack size mismatch (multipack vs single)
 a24,CaliBar,10g Protein Bar - Berry Almond Crispy Bar,L1_flavour_vs_url,warn,w,Instamart URL mentions ['choco'] not in product name,link points at another flavour/variant
 a25,CaliBar,10g Protein Bar - Choco Blueberry Crispy Bar,L1_flavour_vs_url,warn,w,Instamart URL mentions ['almond'] not in product name,link points at another flavour/variant
+a26,CaliBar,10g Protein Bar - Roasted Coffee Bean Crispy Bar,P3_size_vs_url,warn,offs,Flipkart: stored size 240 but URL says [10.0],pack size mismatch (multipack vs single)
 a26,CaliBar,10g Protein Bar - Roasted Coffee Bean Crispy Bar,L1_flavour_vs_url,warn,w,"Instamart URL mentions ['choco', 'almond'] not in product name",link points at another flavour/variant
-a30,CaliBar,20g Protein Bar - Almond Choco Crispy Bar,P1_price_gt_mrp,error,offs,Instamart: price 126.5 > MRP 125.0,"MRP and price swapped, or MRP of a smaller pack"
-a30,CaliBar,20g Protein Bar - Almond Choco Crispy Bar,P3_size_vs_url,warn,offs,Instamart: stored size 65 but URL says [20.0],pack size mismatch (multipack vs single)
 a31,CaliBar,20g Protein Bar - Banana Binge Crispy Bar,L1_flavour_vs_url,warn,w,"Instamart URL mentions ['choco', 'almond'] not in product name",link points at another flavour/variant
 a32,CaliBar,20g Protein Bar - Cookie Crunch Crispy Bar,L1_flavour_vs_url,warn,w,"Instamart URL mentions ['choco', 'almond'] not in product name",link points at another flavour/variant
 a36,Calopro,Whey Isolate Protein Bar n Bites,P3_size_vs_url,warn,offs,1mg: stored size 270 but URL says [45.0],pack size mismatch (multipack vs single)
@@ -24,28 +21,17 @@ a108,eatyumm,Dry Fruits & Seeds Laddu Protein Bars,M1_no_nutrition,info,n,no usa
 a109,Endura,Protein Bar,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a110,Endura,Protein Bar,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a113,FitFeast,Protein Dessert Bar,L2_shared_url,info,offs,HealthKart URL also used by ['a1114'],one listing reused for several variants (check flavour/size)
+a113,FitFeast,Protein Dessert Bar,L1_flavour_vs_url,warn,offs,Amazon URL mentions ['chocolate'] not in product name,link points at another flavour/variant
 a116,Fitsport Nutrition,"20g Protein Bar - Energy Booster, No Preservatives",M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a117,Fitsport Nutrition,"Happy Sport Protein Bar - Energy Booster, No Preservatives",M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
-a118,Flat Tummies,Protein Bars - Cocoa,P3_size_vs_url,warn,offs,BigBasket: stored size 210 but URL says [35.0],pack size mismatch (multipack vs single)
+a118,Flat Tummies,Protein Bars - Cocoa,P3_size_vs_url,warn,offs,1mg: stored size 210 but URL says [35.0],pack size mismatch (multipack vs single)
 a122,Grenade,Carb Killa High Protein Bar - Fudge Brownie,P3_size_vs_url,warn,offs,1mg: stored size 720 but URL says [60.0],pack size mismatch (multipack vs single)
 a134,HYP,"Protein Bar - Sugar Free, Berry Burst",N1_atwater,info,kcal,kcal 377.5 vs 4P+4C+9F 439 (-16%); sweeteners/fibre counted in carbs explain this,label counts polyols/fibre inside carbs (usually not a mistake)
+a136,HYP,"Protein Bar - Sugar Free, Espresso",P3_size_vs_url,warn,offs,1mg: stored size 240 but URL says [40.0],pack size mismatch (multipack vs single)
+a137,HYP,"Protein Bar - Sugar Free, Oats Brownie",P3_size_vs_url,warn,offs,1mg: stored size 240 but URL says [40.0],pack size mismatch (multipack vs single)
 a142,HYP,"Whey Protein Bar (60gm X 6), Almond Fudge",M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
+a143,HYP,"Whey Protein Bar (60gm X 6), Banana Split",P3_size_vs_url,warn,offs,1mg: stored size 360 but URL says [60.0],pack size mismatch (multipack vs single)
 a145,HYP,"Whey Protein Bar (60gm X 6), Peanut Butter",M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
-a149,Mettle,30 Grams Protein Bar,L2_shared_url,info,offs,"Brand site URL also used by ['a150', 'a151', 'a152', 'a153']",one listing reused for several variants (check flavour/size)
-a150,Mettle,30 Grams Protein Bar,L2_shared_url,info,offs,"Brand site URL also used by ['a149', 'a151', 'a152', 'a153']",one listing reused for several variants (check flavour/size)
-a151,Mettle,30 Grams Protein Bar,L2_shared_url,info,offs,"Brand site URL also used by ['a149', 'a150', 'a152', 'a153']",one listing reused for several variants (check flavour/size)
-a152,Mettle,30 Grams Protein Bar,L2_shared_url,info,offs,"Brand site URL also used by ['a149', 'a150', 'a151', 'a153']",one listing reused for several variants (check flavour/size)
-a153,Mettle,30 Grams Protein Bar,L2_shared_url,info,offs,"Brand site URL also used by ['a149', 'a150', 'a151', 'a152']",one listing reused for several variants (check flavour/size)
-a156,Mettle,60 Grams Protein Bar,L2_shared_url,info,offs,"Brand site URL also used by ['a157', 'a158', 'a159', 'a160']",one listing reused for several variants (check flavour/size)
-a157,Mettle,60 Grams Protein Bar,L2_shared_url,info,offs,"Brand site URL also used by ['a156', 'a158', 'a159', 'a160']",one listing reused for several variants (check flavour/size)
-a158,Mettle,60 Grams Protein Bar,L2_shared_url,info,offs,"Brand site URL also used by ['a156', 'a157', 'a159', 'a160']",one listing reused for several variants (check flavour/size)
-a159,Mettle,60 Grams Protein Bar,L2_shared_url,info,offs,"Brand site URL also used by ['a156', 'a157', 'a158', 'a160']",one listing reused for several variants (check flavour/size)
-a160,Mettle,60 Grams Protein Bar,L2_shared_url,info,offs,"Brand site URL also used by ['a156', 'a157', 'a158', 'a159']",one listing reused for several variants (check flavour/size)
-a161,Mettle,60 Grams Protein Bar | Single Piece,L2_shared_url,info,offs,"Brand site URL also used by ['a162', 'a163', 'a164', 'a165']",one listing reused for several variants (check flavour/size)
-a162,Mettle,60 Grams Protein Bar | Single Piece,L2_shared_url,info,offs,"Brand site URL also used by ['a161', 'a163', 'a164', 'a165']",one listing reused for several variants (check flavour/size)
-a163,Mettle,60 Grams Protein Bar | Single Piece,L2_shared_url,info,offs,"Brand site URL also used by ['a161', 'a162', 'a164', 'a165']",one listing reused for several variants (check flavour/size)
-a164,Mettle,60 Grams Protein Bar | Single Piece,L2_shared_url,info,offs,"Brand site URL also used by ['a161', 'a162', 'a163', 'a165']",one listing reused for several variants (check flavour/size)
-a165,Mettle,60 Grams Protein Bar | Single Piece,L2_shared_url,info,offs,"Brand site URL also used by ['a161', 'a162', 'a163', 'a164']",one listing reused for several variants (check flavour/size)
 a167,Millimo,Healthy Choco Almond Nutribar,L1_flavour_vs_url,warn,offs,Flipkart URL mentions ['dates'] not in product name,link points at another flavour/variant
 a168,Millwize,Nutri Bar (7.2g protein),P3_size_vs_url,warn,offs,Flipkart: stored size 105 but URL says [35.0],pack size mismatch (multipack vs single)
 a175,MuscleBlaze,"Protein Bar (10 gm Protein), 1 bar",L2_shared_url,info,offs,"Brand site URL also used by ['a176', 'a177']",one listing reused for several variants (check flavour/size)
@@ -58,6 +44,7 @@ a183,MuscleBlaze,"Protein Bar (20 gm Protein), 6 bars",M1_no_nutrition,info,n,no
 a184,Musclife,"Protein Bar, 6 Piece(s)/Pack, Blueberry",N1_atwater,info,kcal,kcal 366.0 vs 4P+4C+9F 430 (-18%); sweeteners/fibre counted in carbs explain this,label counts polyols/fibre inside carbs (usually not a mistake)
 a185,Myprotein,Crispy Square,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a186,Myprotein,High Protein Bar,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
+a189,Notta,Sin No Added Sugar Choco Almond Protein Bar (8g protein),L1_flavour_vs_url,warn,offs,Amazon URL mentions ['sweetened'] not in product name,link points at another flavour/variant
 a194,Phab,11g Protein Bar (mini) - Strawberries & Greek Yogurt,L1_flavour_vs_url,warn,offs,BigBasket URL mentions ['strawberry'] not in product name,link points at another flavour/variant
 a194,Phab,11g Protein Bar (mini) - Strawberries & Greek Yogurt,L1_flavour_vs_url,warn,w,BigBasket URL mentions ['strawberry'] not in product name,link points at another flavour/variant
 a203,Phab,Cheat Bar - Blueberry Cheesecake,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
@@ -74,6 +61,7 @@ a231,Pro.Fitness,Choco Berry Protein Bar,N3_sfat_share,warn,sfat,sat fat 6.68 is
 a234,Pro.Fitness,"Protein Bar (20g Protein), 6 bars, Choco Berry",N3_sfat_share,warn,sfat,sat fat 6.68 is 99% of fat 6.75,possible mis-read (check label)
 a240,PurFerme,Project Millet PurGrain Protein Bar,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a240,PurFerme,Project Millet PurGrain Protein Bar,P3_size_vs_url,warn,offs,Flipkart: stored size 500 but URL says [50.0],pack size mismatch (multipack vs single)
+a240,PurFerme,Project Millet PurGrain Protein Bar,P3_size_vs_url,warn,offs,Flipkart: stored size 500 but URL says [50.0],pack size mismatch (multipack vs single)
 a242,Quaker,Protein Chikki Bites - Ragi Choco,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a243,Quest Nutrition,Protein Bar,N1_atwater,info,kcal,kcal 283.33 vs 4P+4C+9F 377 (-33%); sweeteners/fibre counted in carbs explain this,label counts polyols/fibre inside carbs (usually not a mistake)
 a244,Quest Nutrition,Protein Bar,N1_atwater,info,kcal,kcal 316.67 vs 4P+4C+9F 415 (-31%); sweeteners/fibre counted in carbs explain this,label counts polyols/fibre inside carbs (usually not a mistake)
@@ -83,14 +71,13 @@ a246,Quest Nutrition,Protein Bar,L1_flavour_vs_url,warn,w,Flipkart URL mentions 
 a247,Quest Nutrition,"Protein Bar, Double Chocolate Chunk",N1_atwater,info,kcal,kcal 283.33 vs 4P+4C+9F 398 (-41%); sweeteners/fibre counted in carbs explain this,label counts polyols/fibre inside carbs (usually not a mistake)
 a252,RiteBite,Max 5g Protein Bytes - Choco Almond,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a253,RiteBite,Max 5g Protein Bytes - Choco Berry,N1_atwater,info,kcal,kcal 382.35 vs 4P+4C+9F 471 (-23%); sweeteners/fibre counted in carbs explain this,label counts polyols/fibre inside carbs (usually not a mistake)
-a256,RiteBite,Max Protein Active Choco Fudge 20g Protein Bar,P3_size_vs_url,warn,offs,BigBasket: stored size 450 but URL says [75.0],pack size mismatch (multipack vs single)
 a257,RiteBite,Max Protein Active Choco Slim 20g Protein Bar,N1_atwater,info,kcal,kcal 370.15 vs 4P+4C+9F 442 (-19%); sweeteners/fibre counted in carbs explain this,label counts polyols/fibre inside carbs (usually not a mistake)
-a257,RiteBite,Max Protein Active Choco Slim 20g Protein Bar,P3_size_vs_url,warn,offs,BigBasket: stored size 402 but URL says [67.0],pack size mismatch (multipack vs single)
 a259,RiteBite,Max Protein Active Green Coffee Beans 20g Protein Bar,N1_atwater,info,kcal,kcal 335.71 vs 4P+4C+9F 402 (-20%); sweeteners/fibre counted in carbs explain this,label counts polyols/fibre inside carbs (usually not a mistake)
 a259,RiteBite,Max Protein Active Green Coffee Beans 20g Protein Bar,P3_size_vs_url,warn,offs,BigBasket: stored size 420 but URL says [70.0],pack size mismatch (multipack vs single)
 a260,RiteBite,Max Protein Bar - Active Choco Fudge,P3_size_vs_url,warn,offs,Brand site: stored size 75 but URL says [20.0],pack size mismatch (multipack vs single)
 a261,RiteBite,Max Protein Bar - Active Choco Slim,N1_atwater,info,kcal,kcal 370.15 vs 4P+4C+9F 442 (-19%); sweeteners/fibre counted in carbs explain this,label counts polyols/fibre inside carbs (usually not a mistake)
 a261,RiteBite,Max Protein Bar - Active Choco Slim,P3_size_vs_url,warn,offs,Brand site: stored size 67 but URL says [20.0],pack size mismatch (multipack vs single)
+a262,RiteBite,Max Protein Bar - Active Date & Almond,L1_flavour_vs_url,warn,offs,Amazon URL mentions ['sweetened'] not in product name,link points at another flavour/variant
 a263,RiteBite,Max Protein Bar - Active Green Coffee Beans,N1_atwater,info,kcal,kcal 335.71 vs 4P+4C+9F 402 (-20%); sweeteners/fibre counted in carbs explain this,label counts polyols/fibre inside carbs (usually not a mistake)
 a263,RiteBite,Max Protein Bar - Active Green Coffee Beans,P3_size_vs_url,warn,offs,Brand site: stored size 70 but URL says [20.0],pack size mismatch (multipack vs single)
 a264,RiteBite,Max Protein Bar - Active Peanut Butter,N1_atwater,info,kcal,kcal 427.14 vs 4P+4C+9F 510 (-20%); sweeteners/fibre counted in carbs explain this,label counts polyols/fibre inside carbs (usually not a mistake)
@@ -99,30 +86,22 @@ a266,RiteBite,Max Protein Bar - Daily Choco Almond,P3_size_vs_url,warn,offs,Bran
 a267,RiteBite,Max Protein Bar - Daily Choco Berry,N1_atwater,info,kcal,kcal 346.0 vs 4P+4C+9F 407 (-18%); sweeteners/fibre counted in carbs explain this,label counts polyols/fibre inside carbs (usually not a mistake)
 a267,RiteBite,Max Protein Bar - Daily Choco Berry,P3_size_vs_url,warn,offs,Brand site: stored size 50 but URL says [10.0],pack size mismatch (multipack vs single)
 a268,RiteBite,Max Protein Bar - Daily Choco Classic,P3_size_vs_url,warn,offs,Brand site: stored size 50 but URL says [10.0],pack size mismatch (multipack vs single)
-a269,RiteBite,Max Protein Bar - Daily Fruit & Nut,N1_atwater,warn,kcal,kcal 506.0 vs 4P+4C+9F 427 (+16%),"kcal or a macro mis-read, or values mixed from two labels / per-serving vs per-100 mix"
 a270,RiteBite,Max Protein Bar - Ultimate Choco Almond,N1_atwater,info,kcal,kcal 361.0 vs 4P+4C+9F 431 (-19%); sweeteners/fibre counted in carbs explain this,label counts polyols/fibre inside carbs (usually not a mistake)
-a270,RiteBite,Max Protein Bar - Ultimate Choco Almond,P3_size_vs_url,warn,offs,Brand site: stored size 100 but URL says [30.0],pack size mismatch (multipack vs single)
 a271,RiteBite,Max Protein Bar - Ultimate Choco Berry,N1_atwater,info,kcal,kcal 336.0 vs 4P+4C+9F 402 (-20%); sweeteners/fibre counted in carbs explain this,label counts polyols/fibre inside carbs (usually not a mistake)
-a271,RiteBite,Max Protein Bar - Ultimate Choco Berry,P3_size_vs_url,warn,offs,Brand site: stored size 100 but URL says [30.0],pack size mismatch (multipack vs single)
 a273,RiteBite,Max Protein Daily Choco Almond 10g Protein Bar,N1_atwater,info,kcal,kcal 358.0 vs 4P+4C+9F 422 (-18%); sweeteners/fibre counted in carbs explain this,label counts polyols/fibre inside carbs (usually not a mistake)
 a273,RiteBite,Max Protein Daily Choco Almond 10g Protein Bar,P3_size_vs_url,warn,offs,BigBasket: stored size 300 but URL says [50.0],pack size mismatch (multipack vs single)
 a274,RiteBite,Max Protein Daily Choco Berry 10g Protein Bar,N1_atwater,info,kcal,kcal 346 vs 4P+4C+9F 407 (-18%); sweeteners/fibre counted in carbs explain this,label counts polyols/fibre inside carbs (usually not a mistake)
-a274,RiteBite,Max Protein Daily Choco Berry 10g Protein Bar,P3_size_vs_url,warn,offs,BigBasket: stored size 300 but URL says [50.0],pack size mismatch (multipack vs single)
-a275,RiteBite,Max Protein Daily Choco Classic 10g Protein Bar,P3_size_vs_url,warn,offs,BigBasket: stored size 300 but URL says [50.0],pack size mismatch (multipack vs single)
-a279,RiteBite,Max Protein Daily Fruit & Nut 10g Protein Bar,N1_atwater,warn,kcal,kcal 506.0 vs 4P+4C+9F 427 (+16%),"kcal or a macro mis-read, or values mixed from two labels / per-serving vs per-100 mix"
-a279,RiteBite,Max Protein Daily Fruit & Nut 10g Protein Bar,P3_size_vs_url,warn,offs,BigBasket: stored size 300 but URL says [50.0],pack size mismatch (multipack vs single)
 a283,RiteBite,Max Protein Roots - Cocoa Brownie Protein Bar,L2_shared_url,info,offs,"Brand site URL also used by ['a284', 'a285']",one listing reused for several variants (check flavour/size)
 a284,RiteBite,Max Protein Roots - Coffee Mocha Protein Bar,L2_shared_url,info,offs,"Brand site URL also used by ['a283', 'a285']",one listing reused for several variants (check flavour/size)
 a285,RiteBite,Max Protein Roots - Orange Burst Protein Bar,L2_shared_url,info,offs,"Brand site URL also used by ['a283', 'a284']",one listing reused for several variants (check flavour/size)
 a287,RiteBite,Max Protein Ultimate Choco Almond 30g Protein Bar,N1_atwater,info,kcal,kcal 361.0 vs 4P+4C+9F 431 (-19%); sweeteners/fibre counted in carbs explain this,label counts polyols/fibre inside carbs (usually not a mistake)
+a287,RiteBite,Max Protein Ultimate Choco Almond 30g Protein Bar,P3_size_vs_url,warn,offs,"Flipkart: stored size 600 but URL says [30.0, 30.0]",pack size mismatch (multipack vs single)
 a288,RiteBite,Max Protein Ultimate Choco Berry 30g Protein Bar,N1_atwater,info,kcal,kcal 336.0 vs 4P+4C+9F 402 (-20%); sweeteners/fibre counted in carbs explain this,label counts polyols/fibre inside carbs (usually not a mistake)
-a288,RiteBite,Max Protein Ultimate Choco Berry 30g Protein Bar,P3_size_vs_url,warn,offs,BigBasket: stored size 600 but URL says [100.0],pack size mismatch (multipack vs single)
-a292,RiteBite,Choco Delite Bar,P3_size_vs_url,warn,offs,BigBasket: stored size 480 but URL says [40.0],pack size mismatch (multipack vs single)
+a288,RiteBite,Max Protein Ultimate Choco Berry 30g Protein Bar,P3_size_vs_url,warn,offs,"Flipkart: stored size 600 but URL says [30.0, 30.0]",pack size mismatch (multipack vs single)
 a293,RiteBite,Fruit & Seeds Bar,N1_atwater,info,kcal,kcal 308.57 vs 4P+4C+9F 387 (-25%); sweeteners/fibre counted in carbs explain this,label counts polyols/fibre inside carbs (usually not a mistake)
 a293,RiteBite,Fruit & Seeds Bar,P3_size_vs_url,warn,offs,BigBasket: stored size 420 but URL says [35.0],pack size mismatch (multipack vs single)
 a294,RiteBite,Nuts & Seeds Bar,N1_atwater,info,kcal,kcal 314.29 vs 4P+4C+9F 386 (-23%); sweeteners/fibre counted in carbs explain this,label counts polyols/fibre inside carbs (usually not a mistake)
 a294,RiteBite,Nuts & Seeds Bar,P3_size_vs_url,warn,offs,BigBasket: stored size 420 but URL says [35.0],pack size mismatch (multipack vs single)
-a295,RiteBite,Peanut Butter (dark chocolate coating) Bar,P3_size_vs_url,warn,offs,BigBasket: stored size 480 but URL says [40.0],pack size mismatch (multipack vs single)
 a299,Snickers,HiProtein Crisp,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a303,Stroom,Berry White Chocolate 10g Protein Bar,N1_atwater,warn,kcal,kcal 447.0 vs 4P+4C+9F 339 (+24%),"kcal or a macro mis-read, or values mixed from two labels / per-serving vs per-100 mix"
 a304,Stroom,Choco Almond Bliss 10g Protein Bar,N3_sfat_share,warn,sfat,sat fat 12.49 is 100% of fat 12.53,possible mis-read (check label)
@@ -130,23 +109,19 @@ a310,Stroom,Coffee Almond Fix 10g Protein Bar,N1_atwater,warn,kcal,kcal 424.44 v
 a318,Supafuelz,Protein Bar Mix For 7+ Years,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a319,TeinPro,Protein Bar 12g Protein,L2_shared_url,info,offs,HealthKart URL also used by ['a320'],one listing reused for several variants (check flavour/size)
 a320,TeinPro,Protein Bar 12g Protein,L2_shared_url,info,offs,HealthKart URL also used by ['a319'],one listing reused for several variants (check flavour/size)
+a321,TeinPro,Protein Bar 20g Protein,P3_size_vs_url,warn,offs,Flipkart: stored size 240 but URL says [20.0],pack size mismatch (multipack vs single)
 a321,TeinPro,Protein Bar 20g Protein,L2_shared_url,info,offs,HealthKart URL also used by ['a323'],one listing reused for several variants (check flavour/size)
 a323,TeinPro,Protein Bar 20g Protein,L2_shared_url,info,offs,HealthKart URL also used by ['a321'],one listing reused for several variants (check flavour/size)
+a330,The Drill,Tender Cocoa Bite Protein Bar,P3_size_vs_url,warn,offs,Amazon: stored size 380 but URL says [5.0],pack size mismatch (multipack vs single)
 a338,The Whole Truth,Almond Choco Fudge (energy bar),L1_flavour_vs_url,warn,offs,Instamart URL mentions ['sweetened'] not in product name,link points at another flavour/variant
-a338,The Whole Truth,Almond Choco Fudge (energy bar),L1_flavour_vs_url,warn,w,Instamart URL mentions ['sweetened'] not in product name,link points at another flavour/variant
-a344,The Whole Truth,Cocoa Cranberry Fudge (energy bar),L1_flavour_vs_url,warn,offs,Brand site URL mentions ['chocolate'] not in product name,link points at another flavour/variant
+a344,The Whole Truth,Cocoa Cranberry Fudge (energy bar),L1_flavour_vs_url,warn,w,Brand site URL mentions ['chocolate'] not in product name,link points at another flavour/variant
 a353,The Whole Truth,Coffee Cocoa Protein Bar,L1_flavour_vs_url,warn,offs,Instamart URL mentions ['sweetened'] not in product name,link points at another flavour/variant
 a353,The Whole Truth,Coffee Cocoa Protein Bar,L1_flavour_vs_url,warn,w,Instamart URL mentions ['sweetened'] not in product name,link points at another flavour/variant
 a357,The Whole Truth,Cranberry Protein Bar,P3_size_vs_url,warn,offs,BigBasket: stored size 312 but URL says [52.0],pack size mismatch (multipack vs single)
-a359,The Whole Truth,Cranberry Raisin Protein Bar,P3_size_vs_url,warn,offs,BigBasket: stored size 312 but URL says [52.0],pack size mismatch (multipack vs single)
 a364,The Whole Truth,Double Cocoa Pro (20g protein),P4_offer_spread,warn,offs,Rs/100 ranges 102-231 across offers,one offer has wrong size or is a multipack/single mix-up
-a367,The Whole Truth,Double Cocoa Protein Bar,P3_size_vs_url,warn,offs,BigBasket: stored size 312 but URL says [52.0],pack size mismatch (multipack vs single)
 a375,The Whole Truth,Hazelnut Cocoa Pro (20g protein),L1_flavour_vs_url,warn,offs,Instamart URL mentions ['sweetened'] not in product name,link points at another flavour/variant
-a375,The Whole Truth,Hazelnut Cocoa Pro (20g protein),L1_flavour_vs_url,warn,w,Instamart URL mentions ['sweetened'] not in product name,link points at another flavour/variant
 a391,The Whole Truth,Orange Cocoa Protein Bars,L1_flavour_vs_url,warn,offs,Instamart URL mentions ['sweetened'] not in product name,link points at another flavour/variant
-a391,The Whole Truth,Orange Cocoa Protein Bars,L1_flavour_vs_url,warn,w,Instamart URL mentions ['sweetened'] not in product name,link points at another flavour/variant
 a412,The Whole Truth,Pro 20g Protein Bar - Double Cocoa,L1_flavour_vs_url,warn,offs,Instamart URL mentions ['sweetened'] not in product name,link points at another flavour/variant
-a412,The Whole Truth,Pro 20g Protein Bar - Double Cocoa,L1_flavour_vs_url,warn,w,Instamart URL mentions ['sweetened'] not in product name,link points at another flavour/variant
 a413,The Whole Truth,Pro 20g Protein Bar - Peanut Cocoa,L1_flavour_vs_url,warn,w,Instamart URL mentions ['sweetened'] not in product name,link points at another flavour/variant
 a416,The Whole Truth,Protein Bars - Coconut Cocoa,P3_size_vs_url,warn,offs,BigBasket: stored size 312 but URL says [52.0],pack size mismatch (multipack vs single)
 a417,The Whole Truth,Protein Bars - Coffee Cocoa,P3_size_vs_url,warn,offs,BigBasket: stored size 312 but URL says [52.0],pack size mismatch (multipack vs single)
@@ -154,7 +129,6 @@ a418,The Whole Truth,Protein Bars - Peanut Butter,P3_size_vs_url,warn,offs,BigBa
 a419,The Whole Truth,Protein Bars - Peanut Cocoa,P3_size_vs_url,warn,offs,BigBasket: stored size 312 but URL says [52.0],pack size mismatch (multipack vs single)
 a428,True Crew,Choco Berry Protein Bar,P3_size_vs_url,warn,offs,BigBasket: stored size 250 but URL says [25.0],pack size mismatch (multipack vs single)
 a444,Voll Pro,"Plant Protein Bar with Daily Greens (20g protein, 5.5g fibre, 0g sugar)",P3_size_vs_url,warn,offs,Flipkart: stored size 50 but URL says [5.0],pack size mismatch (multipack vs single)
-a445,Voll Pro,Plant Protein Bar with Daily Greens (High Protein 26g),P3_size_vs_url,warn,offs,"Flipkart: stored size 65 but URL says [26.0, 4.0]",pack size mismatch (multipack vs single)
 a446,Voll Sante,"Plant Protein Bar with Daily Greens (20g protein, 0g sugar)",P3_size_vs_url,warn,offs,Flipkart: stored size 50 but URL says [5.0],pack size mismatch (multipack vs single)
 a451,Yoga Bar,20g Protein Bar - Almond Fudge,P3_size_vs_url,warn,offs,BigBasket: stored size 70 but URL says [50.0],pack size mismatch (multipack vs single)
 a452,Yoga Bar,20g Protein Bar - Chocolate Brownie,P3_size_vs_url,warn,offs,BigBasket: stored size 70 but URL says [50.0],pack size mismatch (multipack vs single)
@@ -162,33 +136,28 @@ a453,Yoga Bar,20g Protein Bar - Double Chocolate,P3_size_vs_url,warn,offs,BigBas
 a453,Yoga Bar,20g Protein Bar - Double Chocolate,L1_flavour_vs_url,warn,offs,BigBasket URL mentions ['cranberry'] not in product name,link points at another flavour/variant
 a453,Yoga Bar,20g Protein Bar - Double Chocolate,L1_flavour_vs_url,warn,w,BigBasket URL mentions ['cranberry'] not in product name,link points at another flavour/variant
 a455,Yoga Bar,20g Protein Bars - Hazelnut,P3_size_vs_url,warn,offs,BigBasket: stored size 420 but URL says [60.0],pack size mismatch (multipack vs single)
-a458,Yoga Bar,Breakfast Protein Bar - Apricot Fig,P3_size_vs_url,warn,offs,BigBasket: stored size 45 but URL says [50.0],pack size mismatch (multipack vs single)
-a459,Yoga Bar,Breakfast Protein Bar - Blueberry Pie,P3_size_vs_url,warn,offs,BigBasket: stored size 45 but URL says [50.0],pack size mismatch (multipack vs single)
+a459,Yoga Bar,Breakfast Protein Bar - Blueberry Pie,L1_flavour_vs_url,warn,offs,Zepto URL mentions ['berries'] not in product name,link points at another flavour/variant
 a460,Yoga Bar,Breakfast Protein Bars - Apple Cinnamon,P3_size_vs_url,warn,offs,BigBasket: stored size 300 but URL says [50.0],pack size mismatch (multipack vs single)
+a466,Yoga Bar,Coffee Crush Protein Mini Bars,L1_flavour_vs_url,warn,offs,Amazon URL mentions ['chocolate'] not in product name,link points at another flavour/variant
 a472,Yoga Bar,Power Up Choco Peanut Butter 20g Protein Bars,N1_atwater,info,kcal,kcal 360.0 vs 4P+4C+9F 425 (-18%); sweeteners/fibre counted in carbs explain this,label counts polyols/fibre inside carbs (usually not a mistake)
-a472,Yoga Bar,Power Up Choco Peanut Butter 20g Protein Bars,P3_size_vs_url,warn,offs,Brand site: stored size 350 but URL says [20.0],pack size mismatch (multipack vs single)
-a472,Yoga Bar,Power Up Choco Peanut Butter 20g Protein Bars,P3_size_vs_url,warn,offs,Instamart: stored size 70 but URL says [2000.0],pack size mismatch (multipack vs single)
 a473,Yoga Bar,Power Up Choco Peanut Butter Bar 20 g Protein - 350 g,N1_atwater,info,kcal,kcal 360.0 vs 4P+4C+9F 425 (-18%); sweeteners/fibre counted in carbs explain this,label counts polyols/fibre inside carbs (usually not a mistake)
-a479,Yoga Bar,Strong 12g Protein Bar,P2_deep_discount,warn,offs,HealthKart: price 299.0 is 53% below MRP 630.0,"limited-time offer, wrong MRP, or price of a smaller pack"
 a493,BRB,Shortcuts - Protein Wafer Bites with 16g Protein - Classic,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a494,Divine Nutrition,Protein Wafer Bar - Almond Coffee,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a496,GNC,Pro Performance Protein Wafer Bar,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
+a496,GNC,Pro Performance Protein Wafer Bar,P3_size_vs_url,warn,offs,1mg: stored size 400 but URL says [40.0],pack size mismatch (multipack vs single)
 a497,GNC,Pro Performance Protein Wafer Bar,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
-a497,GNC,Pro Performance Protein Wafer Bar,P2_deep_discount,warn,offs,Zepto: price 57.0 is 97% below MRP 1899.0,"limited-time offer, wrong MRP, or price of a smaller pack"
 a497,GNC,Pro Performance Protein Wafer Bar,L1_flavour_vs_url,warn,w,1mg URL mentions ['chocolate'] not in product name,link points at another flavour/variant
 a498,GNC,Pro Performance Protein Wafer Bar,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a498,GNC,Pro Performance Protein Wafer Bar,L1_flavour_vs_url,warn,w,1mg URL mentions ['chocolate'] not in product name,link points at another flavour/variant
 a506,RiteBite,Millet Wafer Protein Bar - Choco Temptation,P3_size_vs_url,warn,offs,Brand site: stored size 20 but URL says [5.0],pack size mismatch (multipack vs single)
 a510,RiteBite,Millet Wafer Protein Bar - Coffee Mousse,P3_size_vs_url,warn,offs,Brand site: stored size 20 but URL says [5.0],pack size mismatch (multipack vs single)
 a512,RiteBite,Millet Wafer Protein Bar - Strawberry Truffle,P3_size_vs_url,warn,offs,Brand site: stored size 20 but URL says [5.0],pack size mismatch (multipack vs single)
-a513,Snactivate,Protein Wafer Bar - Cookies & Creme,P3_size_vs_url,warn,offs,1mg: stored size 240 but URL says [40.0],pack size mismatch (multipack vs single)
 a513,Snactivate,Protein Wafer Bar - Cookies & Creme,L1_flavour_vs_url,warn,w,Flipkart URL mentions ['chocolate'] not in product name,link points at another flavour/variant
-a516,Snactivate,Protein Wafer Bar - French Vanilla,P3_size_vs_url,warn,offs,1mg: stored size 240 but URL says [40.0],pack size mismatch (multipack vs single)
 a516,Snactivate,Protein Wafer Bar - French Vanilla,L1_flavour_vs_url,warn,w,1mg URL mentions ['chocolate'] not in product name,link points at another flavour/variant
 a516,Snactivate,Protein Wafer Bar - French Vanilla,L1_flavour_vs_url,warn,w,Flipkart URL mentions ['chocolate'] not in product name,link points at another flavour/variant
-a517,Snactivate,Protein Wafer Bar - Mixed Berries,P3_size_vs_url,warn,offs,1mg: stored size 240 but URL says [40.0],pack size mismatch (multipack vs single)
 a517,Snactivate,Protein Wafer Bar - Mixed Berries,L1_flavour_vs_url,warn,w,Flipkart URL mentions ['chocolate'] not in product name,link points at another flavour/variant
-a525,SuperYou,5g Choco Hazelnut Mini Protein Wafer,P3_size_vs_url,warn,offs,Brand site: stored size 200 but URL says [5.0],pack size mismatch (multipack vs single)
+a519,SuperYou,20G Mega Protein Wafer - Cranberry Crunch,L2_shared_url,info,offs,KindLife URL also used by ['a520'],one listing reused for several variants (check flavour/size)
+a520,SuperYou,20G Mega Protein Wafer - Cranberry Crunch x 2,L2_shared_url,info,offs,Brand site URL also used by ['a519'],one listing reused for several variants (check flavour/size)
 a527,SuperYou,5g Mango Mini Protein Wafer,P3_size_vs_url,warn,offs,Brand site: stored size 200 but URL says [5.0],pack size mismatch (multipack vs single)
 a528,SuperYou,5g Orange Mini Protein Wafer,P3_size_vs_url,warn,offs,Brand site: stored size 200 but URL says [5.0],pack size mismatch (multipack vs single)
 a532,SuperYou,Cheese Protein Wafer,N1_atwater,info,kcal,kcal 448.75 vs 4P+4C+9F 519 (-16%); sweeteners/fibre counted in carbs explain this,label counts polyols/fibre inside carbs (usually not a mistake)
@@ -201,6 +170,7 @@ a541,SuperYou,Cookies & Cream 10g Protein Wafer Bar,N1_atwater,info,kcal,kcal 45
 a542,SuperYou,Cookies & Cream Protein Wafers,N1_atwater,info,kcal,kcal 451.0 vs 4P+4C+9F 520 (-15%); sweeteners/fibre counted in carbs explain this,label counts polyols/fibre inside carbs (usually not a mistake)
 a546,SuperYou,Strawberry Creme Protein Wafer,N1_atwater,info,kcal,kcal 446.5 vs 4P+4C+9F 518 (-16%); sweeteners/fibre counted in carbs explain this,label counts polyols/fibre inside carbs (usually not a mistake)
 a547,SuperYou,Strawberry Creme Protein Wafer Bar,N1_atwater,info,kcal,kcal 446.5 vs 4P+4C+9F 518 (-16%); sweeteners/fibre counted in carbs explain this,label counts polyols/fibre inside carbs (usually not a mistake)
+a551,Yoga Bar,10g Protein Wafer Bars Dark Chocolate Flavour,P3_size_vs_url,warn,offs,Flipkart: stored size 400 but URL says [10.0],pack size mismatch (multipack vs single)
 a552,Yoga Bar,10g Protein Wafer Bars Strawberry Pop Flavour,P4_offer_spread,warn,offs,Rs/100 ranges 114-292 across offers,one offer has wrong size or is a multipack/single mix-up
 a554,Yoga Bar,10g Protein Wafer - Orange,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a555,Avvatar,Protein Popped Chips | Magic Masala Flavour,P3_size_vs_url,warn,offs,Brand site: stored size 300 but URL says [350.0],pack size mismatch (multipack vs single)
@@ -260,6 +230,7 @@ a706,Taali,Protein Puffs - Smoky Barbeque,L1_flavour_vs_url,warn,w,Instamart URL
 a707,Taali,Protein Puffs - Tomato Basil,L1_flavour_vs_url,warn,w,1mg URL mentions ['masala'] not in product name,link points at another flavour/variant
 a707,Taali,Protein Puffs - Tomato Basil,L1_flavour_vs_url,warn,w,Instamart URL mentions ['masala'] not in product name,link points at another flavour/variant
 a714,The Healthy Binge,High Protein Millet Chips Classic Cheese,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
+a719,Troovy,High Protein Mix Veggie Chips,L1_flavour_vs_url,warn,offs,Flipkart URL mentions ['masala'] not in product name,link points at another flavour/variant
 a721,Troovy,High Protein Puffs - Chatpata,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a727,Troovy,The Healthy High Protein Moong Dal Munchies,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a728,Troovy,The Healthy High Protein Puffs - Pudina,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
@@ -272,31 +243,25 @@ a742,Farmley,Roasted Makhana - Rich in Protein & Calcium,P3_size_vs_url,warn,off
 a743,Farmley,Roasted Makhana - Rich in Protein & Calcium,P3_size_vs_url,warn,offs,BigBasket: stored size 77 but URL says [90.0],pack size mismatch (multipack vs single)
 a755,Open Secret,Roasted & Salted Almonds - High In Protein,L1_flavour_vs_url,warn,offs,BigBasket URL mentions ['almond'] not in product name,link points at another flavour/variant
 a755,Open Secret,Roasted & Salted Almonds - High In Protein,L1_flavour_vs_url,warn,w,BigBasket URL mentions ['almond'] not in product name,link points at another flavour/variant
-a777,Taali,Roasted Peanuts - Hing Jeera (Rich in Protein),P3_size_vs_url,warn,offs,BigBasket: stored size 140 but URL says [150.0],pack size mismatch (multipack vs single)
 a778,Taali,Roasted Peanuts - Masala (Rich in Protein),P3_size_vs_url,warn,offs,BigBasket: stored size 140 but URL says [150.0],pack size mismatch (multipack vs single)
 a779,Taali,Roasted Peanuts - Nimbu Pudina (Rich in Protein),P3_size_vs_url,warn,offs,BigBasket: stored size 140 but URL says [150.0],pack size mismatch (multipack vs single)
 a780,Taali,Roasted Peanuts - Salted (Rich in Protein),P3_size_vs_url,warn,offs,BigBasket: stored size 150 but URL says [160.0],pack size mismatch (multipack vs single)
 a784,Troovy,The Healthy High-Protein Makhana Chips (Cheese & Herbs),M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
-a797,Avvatar,Protein Cold Coffee Classic Cold Coffee (15g protein),P3_size_vs_url,warn,offs,Brand site: stored size 3000 but URL says [250.0],pack size mismatch (multipack vs single)
-a800,Avvatar,Protein Cold Coffee Vanilla Cold Coffee (15g protein),P3_size_vs_url,warn,offs,Brand site: stored size 3000 but URL says [250.0],pack size mismatch (multipack vs single)
 a816,Grenade,Carb Killa High Protein Shake (330ml Each),P3_size_vs_url,warn,offs,1mg: stored size 2640 but URL says [330.0],pack size mismatch (multipack vs single)
 a836,MuscleBlaze,18g Protein Shake (No Added Sugar),P3_size_vs_url,warn,offs,1mg: stored size 2400 but URL says [200.0],pack size mismatch (multipack vs single)
-a837,MuscleBlaze,18g Protein Shake (No Added Sugar),P3_size_vs_url,warn,offs,1mg: stored size 1200 but URL says [200.0],pack size mismatch (multipack vs single)
 a887,Raw Pressery,25g Protein Milkshake,P3_size_vs_url,warn,offs,BigBasket: stored size 250 but URL says [200.0],pack size mismatch (multipack vs single)
 a888,Raw Pressery,25g Protein Milkshake,P3_size_vs_url,warn,offs,BigBasket: stored size 250 but URL says [200.0],pack size mismatch (multipack vs single)
+a900,Yoga Bar,OG Smoothie (6g protein),L1_flavour_vs_url,warn,offs,"Zepto URL mentions ['banana', 'dates'] not in product name",link points at another flavour/variant
 a935,Akshayakalpa,Organic High Protein Milk - Coffee,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a935,Akshayakalpa,Organic High Protein Milk - Coffee,L2_shared_url,info,offs,"Brand site URL also used by ['a936', 'a970']",one listing reused for several variants (check flavour/size)
 a936,Akshayakalpa,Organic High Protein Milk - Kesar Elaichi,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a936,Akshayakalpa,Organic High Protein Milk - Kesar Elaichi,L2_shared_url,info,offs,"Brand site URL also used by ['a935', 'a970']",one listing reused for several variants (check flavour/size)
-a939,Country Delight,High Protein Cow Milk,P0_price_from_news,error,offs,price Rs41.0 from a news site www.tribuneindia.com,launch article price used as a shop listing
 a940,Godrej Jersey,Full Cream Milk - 14g Protein,N6_claim,warn,pro,name claims 14 g protein; per serving (50) = 1.6; per pack options [16.0],"serving size wrong, values from another pack/flavour, or claim is per multi-serve pack"
 a945,Nandini,N-Pro Milk,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
-a947,Provilac,High Protein Coffee,L2_shared_url,info,offs,"Brand site URL also used by ['a949', 'a952', 'a953', 'a958']",one listing reused for several variants (check flavour/size)
-a949,Provilac,High Protein Kesar Elaichi,L2_shared_url,info,offs,"Brand site URL also used by ['a947', 'a952', 'a953', 'a958']",one listing reused for several variants (check flavour/size)
-a952,Provilac,High Protein Milk,L2_shared_url,info,offs,"Brand site URL also used by ['a947', 'a949', 'a953', 'a958']",one listing reused for several variants (check flavour/size)
-a953,Provilac,High Protein Milk - 5 Bottle Pack,L2_shared_url,info,offs,"Brand site URL also used by ['a947', 'a949', 'a952', 'a958']",one listing reused for several variants (check flavour/size)
-a954,Provilac,High Protein Milk 0.5L,P3_size_vs_url,warn,offs,Brand site: stored size 500 but URL says [5000.0],pack size mismatch (multipack vs single)
-a958,Provilac,High Protein Ube,L2_shared_url,info,offs,"Brand site URL also used by ['a947', 'a949', 'a952', 'a953']",one listing reused for several variants (check flavour/size)
+a947,Provilac,High Protein Coffee,L2_shared_url,info,offs,"Brand site URL also used by ['a952', 'a953', 'a958']",one listing reused for several variants (check flavour/size)
+a952,Provilac,High Protein Milk,L2_shared_url,info,offs,"Brand site URL also used by ['a947', 'a953', 'a958']",one listing reused for several variants (check flavour/size)
+a953,Provilac,High Protein Milk - 5 Bottle Pack,L2_shared_url,info,offs,"Brand site URL also used by ['a947', 'a952', 'a958']",one listing reused for several variants (check flavour/size)
+a958,Provilac,High Protein Ube,L2_shared_url,info,offs,"Brand site URL also used by ['a947', 'a952', 'a953']",one listing reused for several variants (check flavour/size)
 a964,XLR8,FitMilk Cookies & Cream Flavour Protein Milkshake (High Protein Milk),P3_size_vs_url,warn,offs,BigBasket: stored size 250 but URL says [300.0],pack size mismatch (multipack vs single)
 a965,XLR8,FitMilk Roasted Almond Flavour Protein Milkshake (High Protein Milk),P3_size_vs_url,warn,offs,BigBasket: stored size 250 but URL says [300.0],pack size mismatch (multipack vs single)
 a970,Akshayakalpa,Organic High Protein Dahi,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
@@ -304,29 +269,22 @@ a970,Akshayakalpa,Organic High Protein Dahi,L2_shared_url,info,offs,"Brand site 
 a974,Heritage,Nourish+ High Protein Curd,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a977,OSAM,Plain Curd/Dahi - Rich in Calcium & Protein,P3_size_vs_url,warn,offs,BigBasket: stored size 1000 but URL says [400.0],pack size mismatch (multipack vs single)
 a982,Verka,High Protein Probiotic Curd,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
-a982,Verka,High Protein Probiotic Curd,P0_price_from_news,error,offs,price Rs55.0 from a news site www.5dariyanews.com,launch article price used as a shop listing
 a985,Akshayakalpa,Organic Greek Yoghurt - Mango,P3_size_vs_url,warn,offs,BigBasket: stored size 90 but URL says [100.0],pack size mismatch (multipack vs single)
-a986,Akshayakalpa,Organic Greek Yoghurt - Plain,P3_size_vs_url,warn,offs,BigBasket: stored size 90 but URL says [100.0],pack size mismatch (multipack vs single)
 a997,Epigamia,Greek Yogurt - Mango,P3_size_vs_url,warn,offs,BigBasket: stored size 120 but URL says [90.0],pack size mismatch (multipack vs single)
 a1001,Epigamia,"Greek Yogurt, Natural",L2_shared_url,info,offs,Brand site URL also used by ['a1002'],one listing reused for several variants (check flavour/size)
 a1002,Epigamia,"Greek Yogurt, Natural",L2_shared_url,info,offs,Brand site URL also used by ['a1001'],one listing reused for several variants (check flavour/size)
 a1005,Epigamia,Mixed Berries Greek Yogurt - With Zero Added Sugar,P3_size_vs_url,warn,offs,BigBasket: stored size 85 but URL says [120.0],pack size mismatch (multipack vs single)
 a1005,Epigamia,Mixed Berries Greek Yogurt - With Zero Added Sugar,L1_flavour_vs_url,warn,offs,BigBasket URL mentions ['berry'] not in product name,link points at another flavour/variant
 a1005,Epigamia,Mixed Berries Greek Yogurt - With Zero Added Sugar,L1_flavour_vs_url,warn,w,BigBasket URL mentions ['berry'] not in product name,link points at another flavour/variant
-a1014,Epigamia,Turbo 15 g Protein Yogurt - Mixed Berries,P3_size_vs_url,warn,offs,BigBasket: stored size 140 but URL says [120.0],pack size mismatch (multipack vs single)
-a1015,Epigamia,Turbo 15 g Protein Yogurt - Strawberry,P3_size_vs_url,warn,offs,BigBasket: stored size 140 but URL says [120.0],pack size mismatch (multipack vs single)
-a1017,Epigamia,Turbo 50 g Protein Yogurt - Natural,P3_size_vs_url,warn,offs,BigBasket: stored size 430 but URL says [460.0],pack size mismatch (multipack vs single)
+a1017,Epigamia,Turbo 50 g Protein Yogurt - Natural,N6_claim,warn,pro,name claims 50 g protein; per serving (100) = 12.0; per pack options [],"serving size wrong, values from another pack/flavour, or claim is per multi-serve pack"
 a1019,Heritage,Plain Greek Yogurt,P3_size_vs_url,warn,offs,BigBasket: stored size 100 but URL says [90.0],pack size mismatch (multipack vs single)
-a1026,Milky Mist,Probiotic Plain Greek Yogurt,P3_size_vs_url,warn,offs,BigBasket: stored size 225 but URL says [250.0],pack size mismatch (multipack vs single)
-a1031,Milky Mist,Skyr High Protein Plain Yogurt - Probiotic,P3_size_vs_url,warn,offs,BigBasket: stored size 225 but URL says [250.0],pack size mismatch (multipack vs single)
 a1036,Nestle a+,Grekyo Alphonso Mango Greek Yoghurt,P3_size_vs_url,warn,offs,BigBasket: stored size 90 but URL says [100.0],pack size mismatch (multipack vs single)
 a1037,Nestle a+,Grekyo Blueberry Greek Yoghurt,P3_size_vs_url,warn,offs,BigBasket: stored size 90 but URL says [100.0],pack size mismatch (multipack vs single)
 a1038,Nestle a+,Grekyo Mahabaleshwar Strawberry Greek Yoghurt,P3_size_vs_url,warn,offs,BigBasket: stored size 90 but URL says [100.0],pack size mismatch (multipack vs single)
 a1043,Akshayakalpa,Organic High Protein Paneer,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a1048,Desi Farms,High Protein Paneer,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
-a1052,iD Fresh,High Protein Paneer,P3_size_vs_url,warn,offs,Zepto: stored size 200 but URL says [2000.0],pack size mismatch (multipack vs single)
 a1058,Sid's Farm,Sids Farm Paneer - Rich in Protein & Calcium (Malai Paneer),P3_size_vs_url,warn,offs,BigBasket: stored size 200 but URL says [180.0],pack size mismatch (multipack vs single)
-a1059,Amul,High Protein Kulfi,N1_atwater,error,kcal,kcal 95.0 vs 4P+4C+9F 136 (-43%),"kcal or a macro mis-read, or values mixed from two labels / per-serving vs per-100 mix"
+a1059,Amul,High Protein Kulfi,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a1061,Get-A-Whey,Belgian Chocolate Ice Cream - 4 Pack,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a1062,Get-A-Whey,Belgian Chocolate Ice Cream Tub,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a1063,Get-A-Whey,Blueberry Cheesecake Ice Cream,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
@@ -347,22 +305,13 @@ a1098,Artinci,"Sugar-Free Protein Laddu - 5.5g Protein Per Ladoo, Pure Desi Ghee
 a1101,Darkins,65% Dark Chocolate (7.6g Protein),M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a1102,Darkins,85% Dark Chocolate (8.9g Protein),N6_claim,warn,pro,name claims 8.9 g protein; per serving (65) = 5.8; per pack options [],"serving size wrong, values from another pack/flavour, or claim is per multi-serve pack"
 a1111,Eat Better Co,Orange Cranberry - Protein Laddoos (10g protein per 40 g pack),L1_flavour_vs_url,warn,offs,Brand site URL mentions ['peanut'] not in product name,link points at another flavour/variant
-a1111,Eat Better Co,Orange Cranberry - Protein Laddoos (10g protein per 40 g pack),L1_flavour_vs_url,warn,offs,Brand site URL mentions ['peanut'] not in product name,link points at another flavour/variant
-a1111,Eat Better Co,Orange Cranberry - Protein Laddoos (10g protein per 40 g pack),L1_flavour_vs_url,warn,offs,Brand site URL mentions ['peanut'] not in product name,link points at another flavour/variant
-a1111,Eat Better Co,Orange Cranberry - Protein Laddoos (10g protein per 40 g pack),L1_flavour_vs_url,warn,w,Brand site URL mentions ['peanut'] not in product name,link points at another flavour/variant
 a1114,FitFeast,Protein Dessert Bar,L2_shared_url,info,offs,HealthKart URL also used by ['a113'],one listing reused for several variants (check flavour/size)
 a1118,Progen Weight Management,Pudding (instant pudding mix) - 15 g protein per meal,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a1119,Progen Weight Management,Pudding (instant pudding mix) - 15 g protein per meal,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a1120,Progen Weight Management,Pudding (instant pudding mix) - 15 g protein per meal,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a1143,bGREEN,Vegan Protein Peanut Butter - 38 g Protein,N6_claim,warn,pro,name claims 38 g protein; per serving (33) = 12.5; per pack options [],"serving size wrong, values from another pack/flavour, or claim is per multi-serve pack"
-a1157,MuscleBlaze,Chocolate Peanut Butter,L2_shared_url,info,offs,"Brand site URL also used by ['a1158', 'a1160']",one listing reused for several variants (check flavour/size)
-a1158,MuscleBlaze,Chocolate Peanut Butter,L2_shared_url,info,offs,"Brand site URL also used by ['a1157', 'a1160']",one listing reused for several variants (check flavour/size)
-a1160,MuscleBlaze,Chocolate Peanut Butter,L2_shared_url,info,offs,"Brand site URL also used by ['a1157', 'a1158']",one listing reused for several variants (check flavour/size)
-a1162,MuscleBlaze,High Protein Peanut Butter,L2_shared_url,info,offs,"Brand site URL also used by ['a1163', 'a1164']",one listing reused for several variants (check flavour/size)
-a1162,MuscleBlaze,High Protein Peanut Butter,L2_shared_url,info,offs,"Brand site URL also used by ['a1163', 'a1164']",one listing reused for several variants (check flavour/size)
 a1162,MuscleBlaze,High Protein Peanut Butter,L2_shared_url,info,offs,"Brand site URL also used by ['a1163', 'a1164']",one listing reused for several variants (check flavour/size)
 a1163,MuscleBlaze,High Protein Peanut Butter,L2_shared_url,info,offs,"Brand site URL also used by ['a1162', 'a1164']",one listing reused for several variants (check flavour/size)
-a1164,MuscleBlaze,High Protein Peanut Butter,L2_shared_url,info,offs,"Brand site URL also used by ['a1162', 'a1163']",one listing reused for several variants (check flavour/size)
 a1164,MuscleBlaze,High Protein Peanut Butter,L2_shared_url,info,offs,"Brand site URL also used by ['a1162', 'a1163']",one listing reused for several variants (check flavour/size)
 a1164,MuscleBlaze,High Protein Peanut Butter,L2_shared_url,info,offs,"Brand site URL also used by ['a1162', 'a1163']",one listing reused for several variants (check flavour/size)
 a1169,MuscleBlaze,"High Protein Peanut Butter (Whey Concentrate), 27 g Protein",N6_claim,warn,pro,name claims 27 g protein; per serving (32) = 8.5; per pack options [],"serving size wrong, values from another pack/flavour, or claim is per multi-serve pack"
@@ -373,16 +322,17 @@ a1173,MyFitness,X Wonder Woman Original Peanut Butter - 29% Protein,P3_size_vs_u
 a1177,MyFitness,Peanut Butter Chocolate - 26g Protein,N6_claim,warn,pro,name claims 26 g protein; per serving (32) = 8.5; per pack options [],"serving size wrong, values from another pack/flavour, or claim is per multi-serve pack"
 a1178,MyFitness,Peanut Butter Chocolate - 26g Protein,N6_claim,warn,pro,name claims 26 g protein; per serving (32) = 8.4; per pack options [],"serving size wrong, values from another pack/flavour, or claim is per multi-serve pack"
 a1188,MyFitness,Peanut Butter Chocolate - 27g Protein,N6_claim,warn,pro,name claims 27 g protein; per serving (32) = 8.9; per pack options [],"serving size wrong, values from another pack/flavour, or claim is per multi-serve pack"
+a1209,MyFitness,Peanut Butter Natural Unsweetened - 25% Protein,P3_size_vs_url,warn,offs,Amazon: stored size 1000 but URL says [1250.0],pack size mismatch (multipack vs single)
 a1229,Pintola,"All Natural Honey Peanut Butter (With 27g Protein, 7.2g Fiber)",N6_claim,warn,pro,name claims 27 g protein; per serving (32) = 8.6; per pack options [270.0],"serving size wrong, values from another pack/flavour, or claim is per multi-serve pack"
-a1230,Pintola,All Natural Peanut Butter (With 30g Protein),N6_claim,warn,pro,name claims 30 g protein; per serving (32) = 9.6; per pack options [300.0],"serving size wrong, values from another pack/flavour, or claim is per multi-serve pack"
-a1231,Pintola,All Natural Peanut Butter (With 30g Protein),N6_claim,warn,pro,name claims 30 g protein; per serving (32) = 9.6; per pack options [300.0],"serving size wrong, values from another pack/flavour, or claim is per multi-serve pack"
-a1232,Pintola,All Natural Peanut Butter (With 30g Protein),N6_claim,warn,pro,name claims 30 g protein; per serving (40) = 12.0; per pack options [300.0],"serving size wrong, values from another pack/flavour, or claim is per multi-serve pack"
-a1237,Pintola,"Classic Peanut Butter, American Recipe (With 26g Protein)",N6_claim,warn,pro,name claims 26 g protein; per serving (32) = 8.3; per pack options [91.0],"serving size wrong, values from another pack/flavour, or claim is per multi-serve pack"
-a1238,Pintola,"Classic Peanut Butter, American Recipe (With 26g Protein)",N6_claim,warn,pro,name claims 26 g protein; per serving (32) = 8.3; per pack options [91.0],"serving size wrong, values from another pack/flavour, or claim is per multi-serve pack"
+a1230,Pintola,All Natural Peanut Butter (With 30g Protein),N6_claim,warn,pro,name claims 30 g protein; per serving (32) = 9.6; per pack options [],"serving size wrong, values from another pack/flavour, or claim is per multi-serve pack"
+a1231,Pintola,All Natural Peanut Butter (With 30g Protein),N6_claim,warn,pro,name claims 30 g protein; per serving (32) = 9.6; per pack options [],"serving size wrong, values from another pack/flavour, or claim is per multi-serve pack"
+a1232,Pintola,All Natural Peanut Butter (With 30g Protein),N6_claim,warn,pro,name claims 30 g protein; per serving (40) = 12.0; per pack options [],"serving size wrong, values from another pack/flavour, or claim is per multi-serve pack"
+a1237,Pintola,"Classic Peanut Butter, American Recipe (With 26g Protein)",N6_claim,warn,pro,name claims 26 g protein; per serving (32) = 8.3; per pack options [],"serving size wrong, values from another pack/flavour, or claim is per multi-serve pack"
+a1238,Pintola,"Classic Peanut Butter, American Recipe (With 26g Protein)",N6_claim,warn,pro,name claims 26 g protein; per serving (32) = 8.3; per pack options [],"serving size wrong, values from another pack/flavour, or claim is per multi-serve pack"
 a1241,Pintola,Dark Chocolate Peanut Butter (With 18.6g Protein & 5.2g Fiber),N6_claim,warn,pro,name claims 18.6 g protein; per serving (32) = 7.7; per pack options [240.0],"serving size wrong, values from another pack/flavour, or claim is per multi-serve pack"
-a1242,Pintola,Dark Chocolate Peanut Butter (With 24g Protein),N6_claim,warn,pro,name claims 24 g protein; per serving (32) = 7.7; per pack options [240.0],"serving size wrong, values from another pack/flavour, or claim is per multi-serve pack"
-a1259,Pintola,Organic Peanut Butter (With 30g Protein),N6_claim,warn,pro,name claims 30 g protein; per serving (32) = 11.8; per pack options [370.0],"serving size wrong, values from another pack/flavour, or claim is per multi-serve pack"
-a1260,Pintola,Organic Peanut Butter (With 30g Protein),N6_claim,warn,pro,name claims 30 g protein; per serving (32) = 9.6; per pack options [300.0],"serving size wrong, values from another pack/flavour, or claim is per multi-serve pack"
+a1242,Pintola,Dark Chocolate Peanut Butter (With 24g Protein),N6_claim,warn,pro,name claims 24 g protein; per serving (32) = 7.7; per pack options [],"serving size wrong, values from another pack/flavour, or claim is per multi-serve pack"
+a1259,Pintola,Organic Peanut Butter (With 30g Protein),N6_claim,warn,pro,name claims 30 g protein; per serving (32) = 9.6; per pack options [],"serving size wrong, values from another pack/flavour, or claim is per multi-serve pack"
+a1260,Pintola,Organic Peanut Butter (With 30g Protein),N6_claim,warn,pro,name claims 30 g protein; per serving (32) = 9.6; per pack options [],"serving size wrong, values from another pack/flavour, or claim is per multi-serve pack"
 a1267,Saffola,FITTIFY Plant Protein Peanut Butter Super Creamy,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a1270,Saffola,FITTIFY Whey Protein Peanut Butter Unsweetened Extra Crunchy,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a1287,The Butternut Co.,"Chocolate Peanut Butter (Creamy), 18 g Protein",N6_claim,warn,pro,name claims 18 g protein; per serving (15) = 2.7; per pack options [],"serving size wrong, values from another pack/flavour, or claim is per multi-serve pack"
@@ -395,47 +345,52 @@ a1294,The Butternut Co.,"Natural Peanut Butter (Crunchy), 32g Protein",P3_size_v
 a1297,The Butternut Co.,"Natural Peanut Butter (Crunchy), Unsweetened, 32g Protein",N6_claim,warn,pro,name claims 32 g protein; per serving (15) = 4.8; per pack options [],"serving size wrong, values from another pack/flavour, or claim is per multi-serve pack"
 a1298,The Butternut Co.,"Protein Peanut Butter Chocolate Fudge (32G Protein, No Refined Sugar, Whey Protein Isolate)",N6_claim,warn,pro,name claims 32 g protein; per serving (30) = 9.6; per pack options [],"serving size wrong, values from another pack/flavour, or claim is per multi-serve pack"
 a1299,The Butternut Co.,"Protein Peanut Butter Classic, Creamy (32G Protein, No Refined Sugar, Whey Protein Isolate)",N6_claim,warn,pro,name claims 32 g protein; per serving (30) = 9.6; per pack options [296.0],"serving size wrong, values from another pack/flavour, or claim is per multi-serve pack"
-a1300,The Butternut Co.,"Protein Peanut Butter Unsweetened, Creamy (38G Protein)",N6_claim,warn,pro,name claims 38 g protein; per serving (30) = 11.4; per pack options [351.5],"serving size wrong, values from another pack/flavour, or claim is per multi-serve pack"
+a1300,The Butternut Co.,"Protein Peanut Butter Unsweetened, Creamy (38G Protein)",N6_claim,warn,pro,name claims 38 g protein; per serving (30) = 11.4; per pack options [],"serving size wrong, values from another pack/flavour, or claim is per multi-serve pack"
+a1301,The Butternut Co.,"Tahini Sesame Seed Spread Creamy, High Protein",L1_flavour_vs_url,warn,offs,Amazon URL mentions ['unsweetened'] not in product name,link points at another flavour/variant
+a1313,Alpino,High Protein Super Rolled Oats,L1_flavour_vs_url,warn,offs,Amazon URL mentions ['peanut'] not in product name,link points at another flavour/variant
 a1320,Bagrry's,High Protein Oats - 25g Protein,N6_claim,warn,pro,name claims 25 g protein; per serving (40) = 10.0; per pack options [],"serving size wrong, values from another pack/flavour, or claim is per multi-serve pack"
 a1321,Bagrry's,High Protein Oats - 25g Protein,N6_claim,warn,pro,name claims 25 g protein; per serving (50) = 12.6; per pack options [],"serving size wrong, values from another pack/flavour, or claim is per multi-serve pack"
 a1322,Bagrry's,Jumbo Rolled Oats (High Fibre & Protein),P3_size_vs_url,warn,offs,BigBasket: stored size 1000 but URL says [12000.0],pack size mismatch (multipack vs single)
-a1324,Bagrry's,"Steel Cut Oats (High Fibre, Protein)",P3_size_vs_url,warn,offs,BigBasket: stored size 1500 but URL says [15000.0],pack size mismatch (multipack vs single)
 a1325,Bodywise,Sattu-Enriched Protein Oats,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a1326,Fast&Up,Instant Protein Masala Oats,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
-a1327,MuscleBlaze,Fit High Protein Oats,L2_shared_url,info,offs,"Brand site URL also used by ['a1330', 'a1331', 'a1332', 'a1334', 'a1339', 'a1340', 'a1341']",one listing reused for several variants (check flavour/size)
-a1330,MuscleBlaze,High Protein Oats,L2_shared_url,info,offs,"Brand site URL also used by ['a1327', 'a1331', 'a1332', 'a1334', 'a1339', 'a1340', 'a1341']",one listing reused for several variants (check flavour/size)
-a1330,MuscleBlaze,High Protein Oats,L2_shared_url,info,offs,"Brand site URL also used by ['a1327', 'a1331', 'a1332', 'a1334', 'a1339', 'a1340', 'a1341']",one listing reused for several variants (check flavour/size)
-a1331,MuscleBlaze,High Protein Oats,L2_shared_url,info,offs,"Brand site URL also used by ['a1327', 'a1330', 'a1332', 'a1334', 'a1339', 'a1340', 'a1341']",one listing reused for several variants (check flavour/size)
-a1332,MuscleBlaze,High Protein Oats,L2_shared_url,info,offs,"Brand site URL also used by ['a1327', 'a1330', 'a1331', 'a1334', 'a1339', 'a1340', 'a1341']",one listing reused for several variants (check flavour/size)
-a1332,MuscleBlaze,High Protein Oats,L2_shared_url,info,offs,"Brand site URL also used by ['a1327', 'a1330', 'a1331', 'a1334', 'a1339', 'a1340', 'a1341']",one listing reused for several variants (check flavour/size)
-a1332,MuscleBlaze,High Protein Oats,L2_shared_url,info,offs,"Brand site URL also used by ['a1327', 'a1330', 'a1331', 'a1334', 'a1339', 'a1340', 'a1341']",one listing reused for several variants (check flavour/size)
-a1334,MuscleBlaze,High Protein Oats,L2_shared_url,info,offs,"Brand site URL also used by ['a1327', 'a1330', 'a1331', 'a1332', 'a1339', 'a1340', 'a1341']",one listing reused for several variants (check flavour/size)
-a1339,MuscleBlaze,High Protein Oats Ready To Eat,L2_shared_url,info,offs,"Brand site URL also used by ['a1327', 'a1330', 'a1331', 'a1332', 'a1334', 'a1340', 'a1341']",one listing reused for several variants (check flavour/size)
-a1340,MuscleBlaze,High Protein Oats Ready To Eat,L2_shared_url,info,offs,"Brand site URL also used by ['a1327', 'a1330', 'a1331', 'a1332', 'a1334', 'a1339', 'a1341']",one listing reused for several variants (check flavour/size)
-a1341,MuscleBlaze,High Protein Oats Special Naruto Edition,L2_shared_url,info,offs,"Brand site URL also used by ['a1327', 'a1330', 'a1331', 'a1332', 'a1334', 'a1339', 'a1340']",one listing reused for several variants (check flavour/size)
+a1327,MuscleBlaze,Fit High Protein Oats,L2_shared_url,info,offs,"Brand site URL also used by ['a1328', 'a1329', 'a1330', 'a1331', 'a1332', 'a1334', 'a1336', 'a1339', 'a1340', 'a1341']",one listing reused for several variants (check flavour/size)
+a1328,MuscleBlaze,High Protein Oats,L2_shared_url,info,offs,"Brand site URL also used by ['a1327', 'a1329', 'a1330', 'a1331', 'a1332', 'a1334', 'a1336', 'a1339', 'a1340', 'a1341']",one listing reused for several variants (check flavour/size)
+a1329,MuscleBlaze,High Protein Oats,L2_shared_url,info,offs,"Brand site URL also used by ['a1327', 'a1328', 'a1330', 'a1331', 'a1332', 'a1334', 'a1336', 'a1339', 'a1340', 'a1341']",one listing reused for several variants (check flavour/size)
+a1330,MuscleBlaze,High Protein Oats,P3_size_vs_url,warn,offs,Flipkart: stored size 1200 but URL says [26.0],pack size mismatch (multipack vs single)
+a1330,MuscleBlaze,High Protein Oats,L2_shared_url,info,offs,"Brand site URL also used by ['a1327', 'a1328', 'a1329', 'a1331', 'a1332', 'a1334', 'a1336', 'a1339', 'a1340', 'a1341']",one listing reused for several variants (check flavour/size)
+a1330,MuscleBlaze,High Protein Oats,L2_shared_url,info,offs,"Brand site URL also used by ['a1327', 'a1328', 'a1329', 'a1331', 'a1332', 'a1334', 'a1336', 'a1339', 'a1340', 'a1341']",one listing reused for several variants (check flavour/size)
+a1331,MuscleBlaze,High Protein Oats,P3_size_vs_url,warn,offs,Flipkart: stored size 1200 but URL says [26.0],pack size mismatch (multipack vs single)
+a1331,MuscleBlaze,High Protein Oats,L2_shared_url,info,offs,"Brand site URL also used by ['a1327', 'a1328', 'a1329', 'a1330', 'a1332', 'a1334', 'a1336', 'a1339', 'a1340', 'a1341']",one listing reused for several variants (check flavour/size)
+a1332,MuscleBlaze,High Protein Oats,L2_shared_url,info,offs,"Brand site URL also used by ['a1327', 'a1328', 'a1329', 'a1330', 'a1331', 'a1334', 'a1336', 'a1339', 'a1340', 'a1341']",one listing reused for several variants (check flavour/size)
+a1332,MuscleBlaze,High Protein Oats,L2_shared_url,info,offs,"Brand site URL also used by ['a1327', 'a1328', 'a1329', 'a1330', 'a1331', 'a1334', 'a1336', 'a1339', 'a1340', 'a1341']",one listing reused for several variants (check flavour/size)
+a1332,MuscleBlaze,High Protein Oats,L2_shared_url,info,offs,"Brand site URL also used by ['a1327', 'a1328', 'a1329', 'a1330', 'a1331', 'a1334', 'a1336', 'a1339', 'a1340', 'a1341']",one listing reused for several variants (check flavour/size)
+a1334,MuscleBlaze,High Protein Oats,L2_shared_url,info,offs,"Brand site URL also used by ['a1327', 'a1328', 'a1329', 'a1330', 'a1331', 'a1332', 'a1336', 'a1339', 'a1340', 'a1341']",one listing reused for several variants (check flavour/size)
+a1336,MuscleBlaze,High Protein Oats,L2_shared_url,info,offs,"Brand site URL also used by ['a1327', 'a1328', 'a1329', 'a1330', 'a1331', 'a1332', 'a1334', 'a1339', 'a1340', 'a1341']",one listing reused for several variants (check flavour/size)
+a1339,MuscleBlaze,High Protein Oats Ready To Eat,L2_shared_url,info,offs,"Brand site URL also used by ['a1327', 'a1328', 'a1329', 'a1330', 'a1331', 'a1332', 'a1334', 'a1336', 'a1340', 'a1341']",one listing reused for several variants (check flavour/size)
+a1340,MuscleBlaze,High Protein Oats Ready To Eat,L2_shared_url,info,offs,"Brand site URL also used by ['a1327', 'a1328', 'a1329', 'a1330', 'a1331', 'a1332', 'a1334', 'a1336', 'a1339', 'a1341']",one listing reused for several variants (check flavour/size)
+a1341,MuscleBlaze,High Protein Oats Special Naruto Edition,L2_shared_url,info,offs,"Brand site URL also used by ['a1327', 'a1328', 'a1329', 'a1330', 'a1331', 'a1332', 'a1334', 'a1336', 'a1339', 'a1340']",one listing reused for several variants (check flavour/size)
 a1348,Pintola,High Protein Dark Chocolate Oats,L1_flavour_vs_url,warn,offs,Zepto URL mentions ['raisin'] not in product name,link points at another flavour/variant
 a1348,Pintola,High Protein Dark Chocolate Oats,L1_flavour_vs_url,warn,w,Instamart URL mentions ['raisin'] not in product name,link points at another flavour/variant
-a1348,Pintola,High Protein Dark Chocolate Oats,L1_flavour_vs_url,warn,w,Zepto URL mentions ['raisin'] not in product name,link points at another flavour/variant
 a1356,Quaker,Rolled High Protein Instant Oats,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a1357,Quaker,Rolled High Protein Oats,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a1369,Too Yumm!,Yumm Oats Protein Super Oats Masala Magic Protein,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a1372,True Elements,Dark Chocolate High Protein Oats,P3_size_vs_url,warn,offs,BigBasket: stored size 2000 but URL says [1000.0],pack size mismatch (multipack vs single)
 a1378,True Elements,Whole Oatmeal With Chia & Real Fruits - High In Protein & Fibre,P3_size_vs_url,warn,offs,BigBasket: stored size 1200 but URL says [2000.0],pack size mismatch (multipack vs single)
+a1380,Yoga Bar,26% High Protein Oats,L2_shared_url,info,offs,Flipkart URL also used by ['a1382'],one listing reused for several variants (check flavour/size)
+a1382,Yoga Bar,26% High Protein Oats,L2_shared_url,info,offs,Flipkart URL also used by ['a1380'],one listing reused for several variants (check flavour/size)
 a1389,Yoga Bar,High Protein Oats (20g Protein),N6_claim,warn,pro,name claims 20 g protein; per serving (50) = 11.5; per pack options [],"serving size wrong, values from another pack/flavour, or claim is per multi-serve pack"
-a1391,Yoga Bar,High Protein Oats+ (20g Protein),N6_claim,warn,pro,name claims 20 g protein; per serving (50) = 13.0; per pack options [91.0],"serving size wrong, values from another pack/flavour, or claim is per multi-serve pack"
-a1392,Yoga Bar,High Protein Oats+ (20g Protein),N6_claim,warn,pro,name claims 20 g protein; per serving (50) = 10.9; per pack options [],"serving size wrong, values from another pack/flavour, or claim is per multi-serve pack"
+a1391,Yoga Bar,High Protein Oats+ (20g Protein),N6_claim,warn,pro,name claims 20 g protein; per serving (50) = 10.9; per pack options [76.3],"serving size wrong, values from another pack/flavour, or claim is per multi-serve pack"
 a1393,Yoga Bar,Instant Oats+ (Rich in Fibre & Protein),P3_size_vs_url,warn,offs,BigBasket: stored size 1000 but URL says [900.0],pack size mismatch (multipack vs single)
 a1402,Kellogg's,Pro Muesli with 100% Plant Protein,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
-a1404,MuscleBlaze,High Protein Muesli,L2_shared_url,info,offs,"Brand site URL also used by ['a1405', 'a1406']",one listing reused for several variants (check flavour/size)
-a1404,MuscleBlaze,High Protein Muesli,L2_shared_url,info,offs,"Brand site URL also used by ['a1405', 'a1406']",one listing reused for several variants (check flavour/size)
-a1405,MuscleBlaze,High Protein Muesli,L2_shared_url,info,offs,"Brand site URL also used by ['a1404', 'a1406']",one listing reused for several variants (check flavour/size)
-a1405,MuscleBlaze,High Protein Muesli,L2_shared_url,info,offs,"Brand site URL also used by ['a1404', 'a1406']",one listing reused for several variants (check flavour/size)
-a1406,MuscleBlaze,High Protein Muesli,L2_shared_url,info,offs,"Brand site URL also used by ['a1404', 'a1405']",one listing reused for several variants (check flavour/size)
+a1404,MuscleBlaze,High Protein Muesli,L2_shared_url,info,offs,Brand site URL also used by ['a1406'],one listing reused for several variants (check flavour/size)
+a1404,MuscleBlaze,High Protein Muesli,L2_shared_url,info,offs,Brand site URL also used by ['a1406'],one listing reused for several variants (check flavour/size)
+a1405,MuscleBlaze,High Protein Muesli,P3_size_vs_url,warn,offs,Flipkart: stored size 1200 but URL says [24.0],pack size mismatch (multipack vs single)
+a1406,MuscleBlaze,High Protein Muesli,L2_shared_url,info,offs,Brand site URL also used by ['a1404'],one listing reused for several variants (check flavour/size)
 a1410,Pintola,24g High Protein Muesli,L1_flavour_vs_url,warn,offs,Zepto URL mentions ['sweetened'] not in product name,link points at another flavour/variant
 a1410,Pintola,24g High Protein Muesli,L1_flavour_vs_url,warn,w,Zepto URL mentions ['sweetened'] not in product name,link points at another flavour/variant
+a1411,Pintola,High Protein Dark Chocolate & Cranberry Muesli,P3_size_vs_url,warn,offs,"Flipkart: stored size 1000 but URL says [25.0, 76000.0]",pack size mismatch (multipack vs single)
 a1422,Yoga Bar,High Protein Muesli,L1_flavour_vs_url,warn,offs,Zepto URL mentions ['apple'] not in product name,link points at another flavour/variant
-a1422,Yoga Bar,High Protein Muesli,L1_flavour_vs_url,warn,w,Zepto URL mentions ['apple'] not in product name,link points at another flavour/variant
-a1424,Yoga Bar,High Protein Muesli+ (21g Protein),N6_claim,warn,pro,name claims 21 g protein; per serving (50) = 11.5; per pack options [80.5],"serving size wrong, values from another pack/flavour, or claim is per multi-serve pack"
+a1424,Yoga Bar,High Protein Muesli+ (21g Protein),N6_claim,warn,pro,name claims 21 g protein; per serving (50) = 11.5; per pack options [],"serving size wrong, values from another pack/flavour, or claim is per multi-serve pack"
 a1429,Yoga Bar,Yo Chos Choco Cereal (Rich in Protein),P2_deep_discount,warn,offs,BigBasket: price 99.04 is 57% below MRP 230.0,"limited-time offer, wrong MRP, or price of a smaller pack"
 a1435,Bakitos,Fruit Kaju Cookies Premium Handmade Eggless Rich in Protein,N3_sfat_share,warn,sfat,sat fat 23.0 is 96% of fat 24.0,possible mis-read (check label)
 a1439,Doctors Foodstore,"Longevity Flour (high protein atta, 51.84 g protein/100 g claim)",M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
@@ -449,10 +404,7 @@ a1468,Lo! Foods,Keto Jeera Cookies (High Protein Healthy Snacks),M1_no_nutrition
 a1469,Lo! Foods,Low Carb High Protein Atta,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 a1477,Mille,High Protein Pasta Gluten Free 21g Protein,N6_claim,warn,pro,name claims 21 g protein; per serving (50) = 10.7; per pack options [],"serving size wrong, values from another pack/flavour, or claim is per multi-serve pack"
 a1478,Mille,High Protein Pasta Gluten Free 21g Protein,N6_claim,warn,pro,name claims 21 g protein; per serving (50) = 10.7; per pack options [],"serving size wrong, values from another pack/flavour, or claim is per multi-serve pack"
-a1480,MTR,3 Minute Poha with 10g Protein,L2_shared_url,info,offs,Brand site URL also used by ['a1481'],one listing reused for several variants (check flavour/size)
-a1481,MTR,3 Minute Poha with 10g Protein (Buy One Get One Free),L2_shared_url,info,offs,Brand site URL also used by ['a1480'],one listing reused for several variants (check flavour/size)
 a1486,Naturally Yours,Amaranth (Rajgira) Instant Ramen (rich in protein),P3_size_vs_url,warn,offs,Brand site: stored size 525 but URL says [175.0],pack size mismatch (multipack vs single)
-a1487,Naturally Yours,Buckwheat (Kuttu) Soba Ramen (rich in protein & fiber),P3_size_vs_url,warn,offs,Brand site: stored size 525 but URL says [175.0],pack size mismatch (multipack vs single)
 a1508,Prolicious,Chorafali Protein Khakra,P4_offer_spread,warn,offs,Rs/100 ranges 71-160 across offers,one offer has wrong size or is a multipack/single mix-up
 a1516,Prolicious,Up It 20g Protein Enhancer Powder With 8 g Fibre,N6_claim,warn,pro,"name claims 20 g protein; per serving (15) = 6.8; per pack options [451.0, 225.5]","serving size wrong, values from another pack/flavour, or claim is per multi-serve pack"
 a1534,Quaker,Protein Ladooz - Rose Dry Fruit,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
@@ -470,29 +422,22 @@ b70,Milky Mist,Briyas Tofu Soya Paneer,M1_no_nutrition,info,n,no usable nutritio
 b78,Protein Chef,42g Protein Bread,N6_claim,warn,pro,name claims 42 g protein; per serving (50) = 7.8; per pack options [],"serving size wrong, values from another pack/flavour, or claim is per multi-serve pack"
 b101,Khari Foods,Makhana Pops,L1_flavour_vs_url,warn,offs,Zepto URL mentions ['onion'] not in product name,link points at another flavour/variant
 b101,Khari Foods,Makhana Pops,L1_flavour_vs_url,warn,w,Zepto URL mentions ['onion'] not in product name,link points at another flavour/variant
-b103,Sattviko,Antioxidant Mint Roasted Makhana,P2_deep_discount,warn,offs,Zepto: price 61.0 is 53% below MRP 130.0,"limited-time offer, wrong MRP, or price of a smaller pack"
-b104,Chheda's,Chana Dal,N1_atwater,warn,kcal,kcal 440.0 vs 4P+4C+9F 343 (+22%),"kcal or a macro mis-read, or values mixed from two labels / per-serving vs per-100 mix"
-b104,Chheda's,Chana Dal,N3_addsug_gt_sug,error,asug,added sugar 1.0 > total sugar 0.0,field mix-up or mis-read
-b120,Treet,Soya Paneer (Tofu),N1_atwater,error,kcal,kcal 137.0 vs 4P+4C+9F 97 (+29%),"kcal or a macro mis-read, or values mixed from two labels / per-serving vs per-100 mix"
+b104,Chheda's,Chana Dal,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
+b120,Treet,Soya Paneer (Tofu),M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 b123,Sri Bhagyalakshmi,Fried Gram,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
-b126,Amul,Protein Icecream Bar Chocolate,N1_atwater,error,kcal,kcal 98.3 vs 4P+4C+9F 139 (-41%),"kcal or a macro mis-read, or values mixed from two labels / per-serving vs per-100 mix"
+b126,Amul,Protein Icecream Bar Chocolate,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 b133,Bio Nutrients,Pure Diet Gold Tofu Paneer,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 b136,Chukde,Phool Makhana,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 b137,Wellbeing Nutrition,Cold Coffee Whey Protein Shake - Wellbeing,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 b138,Complan,Powerplay Protein Milkshake Chocolate Flavour,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 b143,Daily Good,Makhana,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
-b143,Daily Good,Makhana,P2_deep_discount,warn,offs,Zepto: price 140.0 is 53% below MRP 295.0,"limited-time offer, wrong MRP, or price of a smaller pack"
 b144,Daily Good,Roasted Chana Dal / Phutana,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 b145,Daily Good,Roasted Chana Whole With Husk,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 b146,Wellbeing Nutrition,Dark Chocolate Whey Protein Isolate Shake,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
-b147,DiSano,"Natural Peanut Butter - Creamy, Unsweetened, 28.3% Protein, No Added Sugar,Pure Peanut",P2_deep_discount,warn,offs,Zepto: price 244.0 is 51% below MRP 500.0,"limited-time offer, wrong MRP, or price of a smaller pack"
-b148,DiSano,"Natural Peanut Butter - Crunchy, Unsweetened, 28.3% Protein, No Added Sugar,100% Peanut",P2_deep_discount,warn,offs,Zepto: price 247.0 is 51% below MRP 500.0,"limited-time offer, wrong MRP, or price of a smaller pack"
-b149,DiSano,"Peanut Butter - Crunchy, 26% Protein, No Trans Fat & Preservatives",P2_deep_discount,warn,offs,Zepto: price 214.0 is 52% below MRP 450.0,"limited-time offer, wrong MRP, or price of a smaller pack"
 b150,Doctor's Choice,"Protein Oats, 27g Pure Protein, Jaggery Sweetened, No Additives & Refined Sugar Box",M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 b171,Wellbeing Nutrition,Mango Whey Protein Shake - Wellbeing,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 b179,Minus Thirty,Dark Chocolate Vegan And Sugar Free,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 b185,Nutraj,Phool Makhana,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
-b185,Nutraj,Phool Makhana,P2_deep_discount,warn,offs,Zepto: price 278.0 is 56% below MRP 629.0,"limited-time offer, wrong MRP, or price of a smaller pack"
 b187,Open Secret,Peanut Butter Protein Cookies,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 b202,5 Super Foods,Multigrain Bread (54 g Protein / Zero Maida / Premium Brown Atta Bread),M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 b207,Real,"Truly Natural Peanut Butter -Crunchy | No added Sugar, Salt & Oil",M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
@@ -501,34 +446,11 @@ b221,SuperYou,Strawberry Protein Wafer Bar,N1_atwater,warn,kcal,kcal 446.5 vs 4P
 b232,True Elements,"Muesli Dark Chocolate, Fibre Rich Ready To Eat Breakfast",M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 b236,Brand not listed,Whey Protein Masala Chaas,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 b249,Yoga Bar,Protein Biscuit Chocodip,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
-c15,DitchTheGuilt,Protein Dark Chocolate,P2_deep_discount,warn,offs,Brand site: price 89.0 is 60% below MRP 225.0,"limited-time offer, wrong MRP, or price of a smaller pack"
-c16,DitchTheGuilt,Protein Dark Chocolate,P2_deep_discount,warn,offs,Brand site: price 89.0 is 60% below MRP 225.0,"limited-time offer, wrong MRP, or price of a smaller pack"
-c17,DitchTheGuilt,Protein Dark Chocolate,P2_deep_discount,warn,offs,Brand site: price 89.0 is 60% below MRP 225.0,"limited-time offer, wrong MRP, or price of a smaller pack"
-c18,DitchTheGuilt,Protein Dark Chocolate,P2_deep_discount,warn,offs,Brand site: price 89.0 is 60% below MRP 225.0,"limited-time offer, wrong MRP, or price of a smaller pack"
-c19,DitchTheGuilt,Protein Dark Chocolate (centre-filled),P2_deep_discount,warn,offs,Brand site: price 89.0 is 60% below MRP 225.0,"limited-time offer, wrong MRP, or price of a smaller pack"
-c20,DitchTheGuilt,Protein Dark Chocolate (centre-filled),P2_deep_discount,warn,offs,Brand site: price 89.0 is 60% below MRP 225.0,"limited-time offer, wrong MRP, or price of a smaller pack"
-c20,DitchTheGuilt,Protein Dark Chocolate (centre-filled),P3_size_vs_url,warn,offs,Brand site: stored size 100 but URL says [40.0],pack size mismatch (multipack vs single)
-c21,DitchTheGuilt,Protein Dark Chocolate (centre-filled),P2_deep_discount,warn,offs,Brand site: price 89.0 is 60% below MRP 225.0,"limited-time offer, wrong MRP, or price of a smaller pack"
-c21,DitchTheGuilt,Protein Dark Chocolate (centre-filled),L1_flavour_vs_url,warn,offs,Brand site URL mentions ['pista'] not in product name,link points at another flavour/variant
 c21,DitchTheGuilt,Protein Dark Chocolate (centre-filled),L1_flavour_vs_url,warn,w,Brand site URL mentions ['pista'] not in product name,link points at another flavour/variant
-c22,DitchTheGuilt,Protein Dark Chocolate,P2_deep_discount,warn,offs,Brand site: price 89.0 is 60% below MRP 225.0,"limited-time offer, wrong MRP, or price of a smaller pack"
 c23,DitchTheGuilt,Protein White Chocolate,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
-c23,DitchTheGuilt,Protein White Chocolate,P2_deep_discount,warn,offs,Brand site: price 89.0 is 60% below MRP 225.0,"limited-time offer, wrong MRP, or price of a smaller pack"
-c23,DitchTheGuilt,Protein White Chocolate,L1_flavour_vs_url,warn,offs,Brand site URL mentions ['cranberry'] not in product name,link points at another flavour/variant
 c23,DitchTheGuilt,Protein White Chocolate,L1_flavour_vs_url,warn,w,Brand site URL mentions ['cranberry'] not in product name,link points at another flavour/variant
-c24,DitchTheGuilt,Protein White Chocolate,P2_deep_discount,warn,offs,Brand site: price 89.0 is 60% below MRP 225.0,"limited-time offer, wrong MRP, or price of a smaller pack"
 c25,DitchTheGuilt,Protein White Chocolate,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
-c25,DitchTheGuilt,Protein White Chocolate,P2_deep_discount,warn,offs,Brand site: price 89.0 is 60% below MRP 225.0,"limited-time offer, wrong MRP, or price of a smaller pack"
 c26,DitchTheGuilt,Protein Brownie,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
-c26,DitchTheGuilt,Protein Brownie,P2_deep_discount,warn,offs,Brand site: price 89.0 is 60% below MRP 225.0,"limited-time offer, wrong MRP, or price of a smaller pack"
-c30,DOKi Foods,Chicken Chips,L2_shared_url,info,offs,"Brand site URL also used by ['c31', 'c32', 'c33']",one listing reused for several variants (check flavour/size)
-c30,DOKi Foods,Chicken Chips,L2_shared_url,info,offs,"Brand site URL also used by ['c31', 'c32', 'c33']",one listing reused for several variants (check flavour/size)
-c31,DOKi Foods,Chicken Chips,L2_shared_url,info,offs,"Brand site URL also used by ['c30', 'c32', 'c33']",one listing reused for several variants (check flavour/size)
-c31,DOKi Foods,Chicken Chips,L2_shared_url,info,offs,"Brand site URL also used by ['c30', 'c32', 'c33']",one listing reused for several variants (check flavour/size)
-c32,DOKi Foods,Chicken Chips,L2_shared_url,info,offs,"Brand site URL also used by ['c30', 'c31', 'c33']",one listing reused for several variants (check flavour/size)
-c32,DOKi Foods,Chicken Chips,L2_shared_url,info,offs,"Brand site URL also used by ['c30', 'c31', 'c33']",one listing reused for several variants (check flavour/size)
-c33,DOKi Foods,Chicken Chips,L2_shared_url,info,offs,"Brand site URL also used by ['c30', 'c31', 'c32']",one listing reused for several variants (check flavour/size)
-c33,DOKi Foods,Chicken Chips,L2_shared_url,info,offs,"Brand site URL also used by ['c30', 'c31', 'c32']",one listing reused for several variants (check flavour/size)
 c49,GoodDot,Jhatpat Protein Toppers,L1_flavour_vs_url,warn,offs,Brand site URL mentions ['masala'] not in product name,link points at another flavour/variant
 c53,Licious,Daily Protein Fix Cooked Chicken Breast,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 c53,Licious,Daily Protein Fix Cooked Chicken Breast,L2_shared_url,info,offs,"Brand site URL also used by ['c54', 'c55', 'c56', 'c57']",one listing reused for several variants (check flavour/size)
@@ -540,36 +462,24 @@ c56,Licious,Daily Protein Fix Cooked Chicken Breast,M1_no_nutrition,info,n,no us
 c56,Licious,Daily Protein Fix Cooked Chicken Breast,L2_shared_url,info,offs,"Brand site URL also used by ['c53', 'c54', 'c55', 'c57']",one listing reused for several variants (check flavour/size)
 c57,Licious,Daily Protein Fix Cooked Chicken Breast,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 c57,Licious,Daily Protein Fix Cooked Chicken Breast,L2_shared_url,info,offs,"Brand site URL also used by ['c53', 'c54', 'c55', 'c56']",one listing reused for several variants (check flavour/size)
-c59,Aquatein,Protein Water 18g,P3_size_vs_url,warn,offs,Brand site: stored size 500 but URL says [18.0],pack size mismatch (multipack vs single)
-c59,Aquatein,Protein Water 18g,L2_shared_url,info,offs,"Brand site URL also used by ['c60', 'c61', 'c62']",one listing reused for several variants (check flavour/size)
-c60,Aquatein,Protein Water 18g,P3_size_vs_url,warn,offs,Brand site: stored size 500 but URL says [18.0],pack size mismatch (multipack vs single)
-c60,Aquatein,Protein Water 18g,L2_shared_url,info,offs,"Brand site URL also used by ['c59', 'c61', 'c62']",one listing reused for several variants (check flavour/size)
-c61,Aquatein,Protein Water 18g,P3_size_vs_url,warn,offs,Brand site: stored size 500 but URL says [18.0],pack size mismatch (multipack vs single)
-c61,Aquatein,Protein Water 18g,L2_shared_url,info,offs,"Brand site URL also used by ['c59', 'c60', 'c62']",one listing reused for several variants (check flavour/size)
-c62,Aquatein,Protein Water 18g,P3_size_vs_url,warn,offs,Brand site: stored size 500 but URL says [18.0],pack size mismatch (multipack vs single)
-c62,Aquatein,Protein Water 18g,L2_shared_url,info,offs,"Brand site URL also used by ['c59', 'c60', 'c61']",one listing reused for several variants (check flavour/size)
-c67,Sunfeast,25g Protein Drink,P0_price_from_news,error,offs,price Rs125.0 from a news site easternherald.com,launch article price used as a shop listing
 c68,Myprotein,Protein Biskoot,L2_shared_url,info,offs,Myprotein India site URL also used by ['c69'],one listing reused for several variants (check flavour/size)
 c69,Myprotein,Protein Biskoot,L2_shared_url,info,offs,Myprotein India site URL also used by ['c68'],one listing reused for several variants (check flavour/size)
 c71,Poptein,High Protein Popcorn,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 c73,Poptein,High Protein Popcorn,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
-c74,Hookd,Chicken Chips,P3_size_vs_url,warn,offs,Brand site: stored size 90 but URL says [30.0],pack size mismatch (multipack vs single)
 c75,Hookd,Chicken Chips,N1_atwater,warn,kcal,kcal 335.5 vs 4P+4C+9F 401 (-20%),"kcal or a macro mis-read, or values mixed from two labels / per-serving vs per-100 mix"
 c76,Prosa Foods,High Protein Chapathi (half-cooked),M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 c77,Prosa Foods,Protein Dosa Idli Batter,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 c78,Urban Platter,Roasted Salted Edamame,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
-c78,Urban Platter,Roasted Salted Edamame,P4_offer_spread,warn,offs,Rs/100 ranges 80-200 across offers,one offer has wrong size or is a multipack/single mix-up
 c80,Organic Mandya,Roasted Salted Edamame,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 c91,The Whole Truth,Dates Cinnamon Protein Oats,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
-c98,Athena Protein,High Protein Greek Yogurt,P0_price_from_news,error,offs,price Rs75.0 from a news site theprint.in,launch article price used as a shop listing
-c99,Protein Chef,"High Protein Pav Bun (Zero Maida, Multigrain)",L2_shared_url,info,offs,"Brand site URL also used by ['c101', 'c102']",one listing reused for several variants (check flavour/size)
-c101,Protein Chef,Double Protein Crunchy Soya Sticks,L2_shared_url,info,offs,"Brand site URL also used by ['c102', 'c99']",one listing reused for several variants (check flavour/size)
-c102,Protein Chef,High Protein Puffs,L2_shared_url,info,offs,"Brand site URL also used by ['c101', 'c99']",one listing reused for several variants (check flavour/size)
+c95,Goat Life,Overnight Oats,P3_size_vs_url,warn,offs,Flipkart: stored size 375 but URL says [20.0],pack size mismatch (multipack vs single)
+c96,Goat Life,Overnight Oats,P3_size_vs_url,warn,offs,Flipkart: stored size 300 but URL says [10.0],pack size mismatch (multipack vs single)
+c99,Protein Chef,"High Protein Pav Bun (Zero Maida, Multigrain)",L2_shared_url,info,offs,Brand site URL also used by ['c102'],one listing reused for several variants (check flavour/size)
+c101,Protein Chef,Double Protein Crunchy Soya Sticks,P4_offer_spread,warn,offs,Rs/100 ranges 39-91 across offers,one offer has wrong size or is a multipack/single mix-up
+c102,Protein Chef,High Protein Puffs,L2_shared_url,info,offs,Brand site URL also used by ['c99'],one listing reused for several variants (check flavour/size)
 c106,Cloud Shake,Protein Shake (RTD),M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 c107,Cloud Shake,Protein Shake (RTD),M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
 c110,Healthy Master,High Protein Chips - Moong Dal,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
-c111,Pure Nutrition,Gainz & Grabs Protein Chips,L2_shared_url,info,offs,Brand site URL also used by ['c112'],one listing reused for several variants (check flavour/size)
 c112,Pure Nutrition,Gainz & Grabs Protein Chips,M1_no_nutrition,info,n,no usable nutrition (not shown in rankings),label not found when product was added
-c112,Pure Nutrition,Gainz & Grabs Protein Chips,L2_shared_url,info,offs,Brand site URL also used by ['c111'],one listing reused for several variants (check flavour/size)
-c112,Pure Nutrition,Gainz & Grabs Protein Chips,L1_flavour_vs_url,warn,offs,Brand site URL mentions ['masala'] not in product name,link points at another flavour/variant
 c112,Pure Nutrition,Gainz & Grabs Protein Chips,L1_flavour_vs_url,warn,w,Brand site URL mentions ['masala'] not in product name,link points at another flavour/variant
+d10,Bikano,Navratan Mixture,P4_offer_spread,warn,offs,Rs/100 ranges 27-62 across offers,one offer has wrong size or is a multipack/single mix-up
