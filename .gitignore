@@ -1,24 +1,4 @@
 .venv/
 __pycache__/
-# verification cache: big or reproducible. Keep only the label match and the agents' review results.
-verify/data/*
-!verify/data/label_match.json
-!verify/data/review/
-verify/data/review/*
-!verify/data/review/*.json
-!verify/data/fill/
-verify/data/fill/*
-!verify/data/fill/result*.json
-!verify/data/links/
-verify/data/links/*
-!verify/data/links/result*.json
-!verify/data/fill/accepted.json
-!verify/data/fill/price_ok.json
-!verify/data/fill/tag_ok.json
-!verify/data/fill/sources_review.json
-!verify/data/newprod/
-verify/data/newprod/*
-!verify/data/newprod/result*.json
-!verify/data/newprod/held.csv
-!verify/data/newprod/added.json
-!verify/data/newprod/unpriced.json
+# moved to the private pipeline repo
+verify/
