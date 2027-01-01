@@ -2,7 +2,7 @@
    Load lab/engine.js (the homepage's search engine) before this file. */
 const CP = (() => {
 'use strict';
-const ROOT = '../';
+const ROOT = document.documentElement.dataset.root || '../';
 const VER = document.documentElement.dataset.v || '';
 const $ = (s, el = document) => el.querySelector(s);
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
@@ -187,12 +187,15 @@ function sheetHTML(r) {
 }
 function openSheet(id, opt = {}) {
   const r = byId[id]; if (!r) return;
-  $('#cp-sb').innerHTML = sheetHTML(r);
-  $('#cp-sheet').scrollTop = 0;
-  if (stack[stack.length - 1] === 'sheet') history.replaceState(history.state, '', '#p-' + id);
+  const sb = $('#cp-sb'), inPlace = stack[stack.length - 1] === 'sheet';
+  if (inPlace && !reduce) {
+    sb.classList.add('swapping');
+    setTimeout(() => { sb.innerHTML = sheetHTML(r); $('#cp-sheet').scrollTo({top: 0}); sb.classList.remove('swapping'); }, 120);
+  } else { sb.innerHTML = sheetHTML(r); $('#cp-sheet').scrollTop = 0; }
+  if (inPlace) history.replaceState(history.state, '', '#p-' + id);
   else pushLayer('sheet', '#p-' + id);
   setTimeout(() => $('#cp-sheet .cp-x').focus({preventScroll: true}), 40);
-  track('product_viewed', {product_id: id, brand: r.b, category: r.c, from: opt.from || ''});
+  track('product_viewed', {product_id: id, brand: r.b, product_name: r.nm, category: r.c, scored: !!r.ok, from: opt.from || ''});
 }
 
 /* ---------- product list ---------- */
@@ -220,6 +223,7 @@ function renderList(glide) {
     : L.none ? `<div style="grid-column:1/-1">${emptyHTML(L.q)}</div>`
     : `<p class="lnone" style="grid-column:1/-1">No “${esc(L.q)}” in ${esc(catLabel(L.cat))}. <button class="linkb" type="button" data-lcat="All">Show all shelves</button></p>`;
   $('#cp-lm').hidden = a.length <= L.shown;
+  if (glide) { const g = $('#cp-lg'); g.classList.remove('gin'); void g.offsetWidth; g.classList.add('gin'); }
 }
 /* keep the selected shelf in the middle of the filter row */
 function centerChip(smooth) {
@@ -234,7 +238,7 @@ function openList(opt = {}) {
   renderList();
   $('#cp-list').scrollTop = 0;
   if (!stack.includes('list')) pushLayer('list', '#all');
-  track('list_opened', {category: L.cat, q: L.q});
+  track(L.q ? 'search_see_all' : 'category_tile_selected', {category: L.cat, q: L.q});
 }
 
 /* ---------- live search box with instant verdicts ---------- */
@@ -292,7 +296,7 @@ function attachSearch(form, opt = {}) {
         + (all.length > limit ? `<button type="button" class="dall" data-allq>See all ${nf(all.length)} results</button>` : '')
       : (() => { const sim = opt.hints ? similarTo(q).slice(0, 4) : []; return `<div class="dnone"><b>We don’t have “${esc(q)}” yet.</b><div data-reqbox><button class="linkb" type="button" data-req="${esc(q)}">Request this product</button></div></div>${sim.length ? `<div class="hh"><b>Similar products</b></div><div class="dgrid">${sim.map(card).join('')}</div>` : ''}`; })();
     show();
-    clearTimeout(tq); tq = setTimeout(() => track('search', {q, results: all.length}), 1200);
+    clearTimeout(tq); tq = setTimeout(() => track('search_performed', {q, results: all.length}), 1200);
   }
   const hi = () => { const items = box.querySelectorAll('.dr[data-i], .dgrid .pc'); items.forEach((b, i) => b.classList.toggle('on', i === on)); if (on >= 0 && items[on]) { if (items[on].id) input.setAttribute('aria-activedescendant', items[on].id); items[on].scrollIntoView({block: 'nearest'}); } };
   input.addEventListener('input', () => render(false));
@@ -447,7 +451,7 @@ function buildSearch() {
   const rp = rotatePlaceholder(inp);
   let tq;
   $('#cp-search .sback').addEventListener('click', closeTop);
-  inp.addEventListener('input', () => { renderScreen(false); clearTimeout(tq); const q = inp.value.trim(); if (q) tq = setTimeout(() => track('search', {q, results: search(q).length, screen: true}), 1200); });
+  inp.addEventListener('input', () => { renderScreen(false); clearTimeout(tq); const q = inp.value.trim(); if (q) tq = setTimeout(() => track('search_performed', {q, results: search(q).length, screen: true}), 1200); });
   $('#cp-ssf').addEventListener('submit', e => { e.preventDefault(); const q = inp.value.trim(); if (!q) return; addRecent(q); inp.blur(); openList(SSORT === 'rel' ? {q} : {q, sort: SSORT}); });
   $('#cp-ssb').addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
@@ -484,9 +488,9 @@ function renderScreen(settled) {
     + `<div class="lgrid ssgrid">${rows.map(card).join('')}</div>` + (all.length > rows.length ? `<button type="button" class="lmore" data-allq>See all ${nf(all.length)} results</button>` : '');
 }
 function openSearch(prefill = '') {
-  if (!stack.includes('search')) pushLayer('search', '#search');
   const inp = $('#cp-ssq');
   SSORT = 'rel'; inp.value = prefill || ''; inp.dispatchEvent(new Event('change')); renderScreen(); $('#cp-search').scrollTop = 0;
+  if (!stack.includes('search')) pushLayer('search', '#search');
   inp.focus();   // runs inside the tap, so phones bring the keyboard up
   track('search_opened');
 }
@@ -495,10 +499,23 @@ buildSearch();
 /* ---------- page chrome built once the data is in ---------- */
 function footer() {
   const el = document.getElementById('ft'); if (!el) return;
+  const test = /^v\d$/.test(VER), home = !test && VER !== 'map';
   el.className = 'ft';
   el.innerHTML = `<div class="wrap"><p>Calorie Paglu compares ${nf(okN)} high-protein packaged foods sold in India by how much of their calories come from protein, and what that protein costs.</p>
-    <nav><a href="${document.getElementById('method') ? '#method' : ROOT + '#method'}">How it’s scored</a><a href="${ROOT}">Full site</a><a href="https://www.instagram.com/caloriepaglu/" target="_blank" rel="noopener">Instagram</a></nav>
-    <p class="lab">Test designs:${['v3', 'v4', 'v5', 'v6', 'v7'].map(v => `<a href="${ROOT}${v}/"${v === VER ? ' aria-current="page"' : ''}>${v}</a>`).join('')}</p></div>`;
+    <nav><a href="${document.getElementById('method') ? '#method' : ROOT + '#method'}">How it’s scored</a>${home ? `<a href="${ROOT}map/">Protein map</a>` : `<a href="${ROOT}">Home</a>`}<a href="https://www.instagram.com/caloriepaglu/" target="_blank" rel="noopener">Instagram</a><button type="button" class="linkb" data-fbopen>Send feedback</button></nav>
+    <div class="ffb" data-fbo hidden></div>
+    <p class="fine">Not medical or nutrition advice. We count visits and clicks anonymously to improve the site. No sign-up, no ads.</p>
+    ${test ? `<p class="lab">Test designs:${['v3', 'v4', 'v5', 'v6'].map(v => `<a href="${ROOT}${v}/"${v === VER ? ' aria-current="page"' : ''}>${v}</a>`).join('')}</p>` : ''}</div>`;
+  el.addEventListener('click', e => {
+    const box = el.querySelector('[data-fbo]');
+    if (e.target.closest('[data-fbopen]')) {
+      box.hidden = false;
+      box.innerHTML = '<b>What should we fix or add?</b><textarea rows="3" maxlength="800" placeholder="Anything: a missing product, a wrong number, an idea…"></textarea><button class="sfbs" type="button" data-fbsendopen disabled>Send</button>';
+      box.querySelector('textarea').addEventListener('input', ev => { box.querySelector('[data-fbsendopen]').disabled = !ev.target.value.trim(); });
+      box.querySelector('textarea').focus(); track('feedback_prompt_shown', {prompt: 'open'}); return;
+    }
+    if (e.target.closest('[data-fbsendopen]')) { track('feedback_submitted', {feedback_type: 'open', message: box.querySelector('textarea').value.trim()}); box.innerHTML = '<b>Thanks! We read every message.</b>'; }
+  });
 }
 function build() {
   document.body.insertAdjacentHTML('beforeend', `<div id="cp-scrim"></div>
@@ -512,7 +529,7 @@ function build() {
   $('#cp-scrim').addEventListener('click', closeTop);
   $('#cp-sheet .cp-x').addEventListener('click', closeTop);
   $('#cp-list .lback').addEventListener('click', closeTop);
-  $('#cp-lm').addEventListener('click', () => { L.shown += 24; renderList(); });
+  $('#cp-lm').addEventListener('click', () => { L.shown += 24; renderList(); track('list_show_more', {shown: L.shown, category: L.cat, q: L.q}); });
   $('#cp-lg').addEventListener('click', e => { const b = e.target.closest('[data-lcat]'); if (b) { L.cat = b.dataset.lcat; L.shown = 24; renderList(true); } });
   let lt;
   $('#cp-lq').addEventListener('input', e => { clearTimeout(lt); lt = setTimeout(() => { const q = e.target.value.trim(); if (q !== L.q) L.cat = 'All'; L.q = q; L.sort = q ? 'rel' : (L.sort === 'rel' ? 'dens' : L.sort); L.shown = 24; renderList(); }, 200); });
@@ -525,10 +542,10 @@ function build() {
   });
   /* mouse wheel scrolls the filter row sideways on desktop */
   $('#cp-lc').addEventListener('wheel', e => { const row = e.currentTarget; if (Math.abs(e.deltaY) > Math.abs(e.deltaX) && row.scrollWidth > row.clientWidth) { row.scrollLeft += e.deltaY; e.preventDefault(); } }, {passive: false});
-  $('#cp-ls').addEventListener('click', e => { const b = e.target.closest('[data-lsort]'); if (b) { L.sort = b.dataset.lsort; L.shown = 24; renderList(); } });
+  $('#cp-ls').addEventListener('click', e => { const b = e.target.closest('[data-lsort]'); if (b) { L.sort = b.dataset.lsort; L.shown = 24; renderList(true); } });
   $('#cp-sb').addEventListener('click', e => {
     const s = e.target.closest('[data-swap]'); if (s) { track('swap_clicked', {product_id: s.dataset.swap}); openSheet(s.dataset.swap, {from: 'swap'}); return; }
-    const a = e.target.closest('[data-shop]'); if (a) { track('shop_clicked', {shop: a.dataset.shop}); return; }
+    const a = e.target.closest('[data-shop]'); if (a) { const r = byId[($('#cp-sb [data-fbp]') || {}).dataset?.fbp]; track('shop_link_clicked', {shop: a.dataset.shop, product_id: r && r.id, brand: r && r.b}); return; }
     const pc = e.target.closest('[data-pid]'); if (pc) { openSheet(pc.dataset.pid, {from: 'alternative'}); return; }
     const box = e.target.closest('[data-fbp]'); if (!box) return;
     if (e.target.closest('[data-fbwrong]')) {
@@ -573,10 +590,15 @@ const ready = (async () => {
   document.querySelectorAll('[data-okn-ph]').forEach(el => { el.placeholder = el.dataset.oknPh.replace('{n}', nf(okN)); });
   document.querySelectorAll('.rph-w i').forEach(i => { if (/ products$/.test(i.textContent)) i.textContent = phItem(0); });
   build();
-  const h = location.hash;
-  if (h.startsWith('#p-') && byId[h.slice(3)]) { history.replaceState(null, '', location.pathname + location.search); openSheet(h.slice(3), {from: 'link'}); }
-  else if (h === '#all') { history.replaceState(null, '', location.pathname + location.search); openList({}); }
+  const h = location.hash, clean = () => history.replaceState(null, '', location.pathname + location.search);
+  const sw = h.match(/^#swap-(.+)$/);
+  if (h.startsWith('#p-') && byId[h.slice(3)]) { clean(); openSheet(h.slice(3), {from: 'link'}); }
+  else if (sw && byId[sw[1]]) { clean(); openSheet(sw[1], {from: 'link'}); }
+  else if (['#all', '#browse', '#rank', '#aisles'].includes(h)) { clean(); openList({}); }
+  else if (['#map-sec', '#fullmap'].includes(h)) location.replace(ROOT + 'map/');
+  else if (['#search', '#swap'].includes(h)) clean();
 })();
+ready.then(() => track('catalog_loaded', {products: P.length, scored: okN})).catch(() => {});
 ready.catch(err => { track('catalog_load_failed', {error: String(err).slice(0, 200)}); const m = document.getElementById('loadfail'); if (m) m.hidden = false; });
 
 /* product by id, only if it has a scored label (curated picks fall back gracefully if one is missing) */
