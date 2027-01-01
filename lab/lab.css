@@ -78,6 +78,15 @@ h2{font-size:21px}
 .schips button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
 .drop .schips{margin:6px 0 2px;padding:0 8px}
 .sgl{padding:2px 0 6px}
+/* rotating placeholder */
+.rph{position:absolute;z-index:1;display:flex;align-items:center;pointer-events:none;white-space:nowrap;overflow:hidden;color:#85857e}
+.rph-s{flex:0 0 auto}
+.rph-w{position:relative;flex:1;min-width:0;height:1.4em;line-height:1.4em;overflow:hidden}
+.rph-w i{display:block;font-style:normal;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:transform .32s ease,opacity .32s ease}
+.rph-w i.up{transform:translateY(-100%);opacity:0}
+.rph-w i.down{transform:translateY(100%);opacity:0;transition:none}
+.has-text>.rph{display:none}
+#cp-ssf{position:relative}
 .drop .sgl{padding:4px 4px 6px}
 .sgr{display:flex;align-items:center;gap:12px;width:100%;min-height:44px;padding:6px 8px;border:0;border-radius:10px;background:none;text-align:left;font-size:15px;color:var(--ink2)}
 .ssb .sgr{padding:6px 0;border-bottom:1px solid var(--line);border-radius:0}

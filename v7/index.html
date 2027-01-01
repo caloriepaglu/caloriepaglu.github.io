@@ -294,6 +294,7 @@ $('#tabs').addEventListener('click', e => {
 
 /* desktop: suggestions drop down under the box; phones: a full search screen opens with the keyboard up */
 const s = CP.attachSearch($('#sf'), {hints: true, limit: 8, screen: true});
+CP.rotatePlaceholder(s.input);
 $('#sbtn').addEventListener('click', () => { if (CP.isPhone()) CP.openSearch(); else s.input.focus(); });
 $('#rm').addEventListener('click', () => {
   const open = $('#method').classList.toggle('open');

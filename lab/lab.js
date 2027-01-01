@@ -230,7 +230,7 @@ function centerChip(smooth) {
 function openList(opt = {}) {
   Object.assign(L, {cat: 'All', q: '', sort: 'dens'}, opt, {shown: 24});
   if (L.q && !opt.sort) L.sort = 'rel';
-  $('#cp-lq').value = L.q;
+  $('#cp-lq').value = L.q; $('#cp-lq').dispatchEvent(new Event('change'));
   renderList();
   $('#cp-list').scrollTop = 0;
   if (!stack.includes('list')) pushLayer('list', '#all');
@@ -313,7 +313,7 @@ function attachSearch(form, opt = {}) {
     const b = e.target.closest('button'); if (!b) return;
     if (b.dataset.i != null) pick(rows[+b.dataset.i]);
     else if (b.dataset.pid) { const hit = rows.find(r => r.id === b.dataset.pid); if (hit) { pick(hit); return; } close(); input.blur(); openSheet(b.dataset.pid, {from: 'similar'}); }
-    else if (b.dataset.try) { input.value = b.dataset.try; render(true); input.focus(); track(b.classList.contains('sgr') ? 'search_suggestion_tapped' : 'search_example_tapped', {query: b.dataset.try.trim()}); }
+    else if (b.dataset.try) { input.value = b.dataset.try; input.dispatchEvent(new Event('change')); render(true); input.focus(); track(b.classList.contains('sgr') ? 'search_suggestion_tapped' : 'search_example_tapped', {query: b.dataset.try.trim()}); }
     else if (b.dataset.hcat) { close(); input.blur(); openList({cat: b.dataset.hcat}); }
     else if (b.hasAttribute('data-clrrec')) { store.set('cp-recent', []); render(); input.focus(); }
     else if (b.hasAttribute('data-allq')) { const q = input.value.trim(); addRecent(q); close(); openList(dsort === 'rel' ? {q} : {q, sort: dsort}); }
@@ -381,6 +381,39 @@ function sortRows(rows, sort, q) {
 const suggRows = (sugg, typed) => sugg.map(t => { const i = t.toLowerCase().lastIndexOf(typed.toLowerCase()); const pre = i >= 0 ? t.slice(0, i + typed.length) : ''; return `<button class="sgr" type="button" data-try="${esc(t)} ">${SI}<span>${esc(pre)}<b>${esc(t.slice(pre.length))}</b></span></button>`; }).join('');
 const lastTok = raw => ((raw || '').trim().split(/\s+/).pop() || '');
 
+/* ---------- rotating placeholder: "Search" + an example that slides up every few seconds ---------- */
+const PH_WORDS = ['chocolate bar under 200 kcal', 'Yoga Bar', 'Greek yogurt', 'chips under ₹50', 'high protein curd', 'makhana', '20 g protein drink', 'peanut butter', 'Amul lassi', 'lean bar under ₹100'];
+const phItem = k => k % (PH_WORDS.length + 1) === 0 ? `${okN ? nf(okN) : 'all'} products` : `“${PH_WORDS[(k % (PH_WORDS.length + 1)) - 1]}”`;
+function rotatePlaceholder(input) {
+  if (!input || input._rph) return; input._rph = true;
+  const form = input.parentNode;
+  input.removeAttribute('data-okn-ph'); input.placeholder = '';
+  if (!input.getAttribute('aria-label') && !form.querySelector('label')) input.setAttribute('aria-label', 'Search products');
+  const ph = document.createElement('span');
+  ph.className = 'rph'; ph.setAttribute('aria-hidden', 'true');
+  ph.innerHTML = '<span class="rph-s">Search&nbsp;</span><span class="rph-w"><i></i></span>';
+  form.appendChild(ph);
+  const word = ph.querySelector('i');
+  let k = 0; word.textContent = phItem(k);
+  const place = () => {
+    const cs = getComputedStyle(input), pl = parseFloat(cs.paddingLeft) + parseFloat(cs.borderLeftWidth), pr = parseFloat(cs.paddingRight) + parseFloat(cs.borderRightWidth);
+    Object.assign(ph.style, {left: input.offsetLeft + pl + 'px', top: input.offsetTop + 'px', height: input.offsetHeight + 'px', width: Math.max(0, input.offsetWidth - pl - pr) + 'px', fontSize: cs.fontSize});
+  };
+  const sync = () => form.classList.toggle('has-text', !!input.value);
+  place(); sync();
+  new ResizeObserver(place).observe(input);
+  input.addEventListener('input', sync);
+  input.addEventListener('change', sync);
+  setInterval(() => {
+    if (document.hidden || input.value || !input.offsetParent) return;
+    k++;
+    if (reduce) { word.textContent = phItem(k); return; }
+    word.classList.add('up');
+    setTimeout(() => { word.classList.remove('up'); word.classList.add('down'); word.textContent = phItem(k); void word.offsetWidth; word.classList.remove('down'); }, 320);
+  }, 2600);
+  return {sync};
+}
+
 /* ---------- nothing found ---------- */
 function similarTo(q) {
   const words = ((q || '').toLowerCase().match(/[a-z0-9]+/g) || []).filter(w => w.length >= 3), seen = new Set(), out = [];
@@ -411,13 +444,14 @@ function buildSearch() {
     <div class="ssh"><div class="wrap sshr"><button class="ib sback" type="button" aria-label="Back">${I.back}</button><form id="cp-ssf" role="search"><label class="sr" for="cp-ssq">Search products</label><input id="cp-ssq" type="search" placeholder="Search products" data-okn-ph="Search {n} products" autocomplete="off" enterkeyhint="search"></form></div></div>
     <div class="wrap ssb" id="cp-ssb"></div></section>`);
   const inp = $('#cp-ssq');
+  const rp = rotatePlaceholder(inp);
   let tq;
   $('#cp-search .sback').addEventListener('click', closeTop);
   inp.addEventListener('input', () => { renderScreen(false); clearTimeout(tq); const q = inp.value.trim(); if (q) tq = setTimeout(() => track('search', {q, results: search(q).length, screen: true}), 1200); });
   $('#cp-ssf').addEventListener('submit', e => { e.preventDefault(); const q = inp.value.trim(); if (!q) return; addRecent(q); inp.blur(); openList(SSORT === 'rel' ? {q} : {q, sort: SSORT}); });
   $('#cp-ssb').addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
-    if (b.dataset.try != null) { inp.value = b.dataset.try; renderScreen(true); inp.focus(); track(b.classList.contains('sgr') ? 'search_suggestion_tapped' : 'search_example_tapped', {query: b.dataset.try.trim(), screen: true}); }
+    if (b.dataset.try != null) { inp.value = b.dataset.try; inp.dispatchEvent(new Event('change')); renderScreen(true); inp.focus(); track(b.classList.contains('sgr') ? 'search_suggestion_tapped' : 'search_example_tapped', {query: b.dataset.try.trim(), screen: true}); }
     else if (b.dataset.hcat) { inp.blur(); openList({cat: b.dataset.hcat}); }
     else if (b.hasAttribute('data-clrrec')) { store.set('cp-recent', []); renderScreen(); }
     else if (b.hasAttribute('data-allq')) { const q = inp.value.trim(); addRecent(q); inp.blur(); openList(SSORT === 'rel' ? {q} : {q, sort: SSORT}); }
@@ -452,7 +486,7 @@ function renderScreen(settled) {
 function openSearch(prefill = '') {
   if (!stack.includes('search')) pushLayer('search', '#search');
   const inp = $('#cp-ssq');
-  SSORT = 'rel'; inp.value = prefill || ''; renderScreen(); $('#cp-search').scrollTop = 0;
+  SSORT = 'rel'; inp.value = prefill || ''; inp.dispatchEvent(new Event('change')); renderScreen(); $('#cp-search').scrollTop = 0;
   inp.focus();   // runs inside the tap, so phones bring the keyboard up
   track('search_opened');
 }
@@ -474,6 +508,7 @@ function build() {
     <div class="lcats" id="cp-lc"></div></div>
     <div class="wrap"><div class="lhd"><div><h2 id="cp-lh"></h2><p id="cp-ln"></p></div><div class="lsort" id="cp-ls" role="group" aria-label="Sort"></div></div><div class="lgrid" id="cp-lg"></div><button class="lmore" id="cp-lm" type="button">Show more</button></div>
   </section>`);
+  rotatePlaceholder($('#cp-lq'));
   $('#cp-scrim').addEventListener('click', closeTop);
   $('#cp-sheet .cp-x').addEventListener('click', closeTop);
   $('#cp-list .lback').addEventListener('click', closeTop);
@@ -536,6 +571,7 @@ const ready = (async () => {
   cats = CAT_ORDER.filter(c => c !== 'Other' && cnt[c] >= 5).map(c => ({c, n: cnt[c]}));
   document.querySelectorAll('[data-okn]').forEach(el => { el.textContent = nf(okN); });
   document.querySelectorAll('[data-okn-ph]').forEach(el => { el.placeholder = el.dataset.oknPh.replace('{n}', nf(okN)); });
+  document.querySelectorAll('.rph-w i').forEach(i => { if (/ products$/.test(i.textContent)) i.textContent = phItem(0); });
   build();
   const h = location.hash;
   if (h.startsWith('#p-') && byId[h.slice(3)]) { history.replaceState(null, '', location.pathname + location.search); openSheet(h.slice(3), {from: 'link'}); }
@@ -547,6 +583,6 @@ ready.catch(err => { track('catalog_load_failed', {error: String(err).slice(0, 2
 const get = id => { const r = byId[id] || (P.length ? null : (typeof CP_SEED !== 'undefined' ? CP_SEED : {})[id]); return r && r.ok ? r : null; };
 const pickIds = ids => ids.map(get).filter(r => r && r.c10);
 
-return {ready, get, pickIds, all: () => P, okN: () => okN, cats: () => cats, search, swapFor, openSheet, openList, openSearch, isPhone, attachSearch,
+return {ready, get, pickIds, all: () => P, okN: () => okN, cats: () => cats, search, swapFor, openSheet, openList, openSearch, isPhone, attachSearch, rotatePlaceholder,
   full, img, badge, vd, card, pserv, short, count, reduce, tone, grade, cword, per10, claim, noun, catLabel, esc, f1, nf, inr0, track};
 })();
