@@ -73,6 +73,15 @@
 .sf:focus-within .go{top:9px}
 .sf .go svg{width:20px;height:20px;fill:none;stroke:var(--ink);stroke-width:2.4;stroke-linecap:round}
 .sf .drop{top:calc(100% + 10px)}
+/* floating glass search: appears once the page's search box has scrolled away */
+.fsearch{position:fixed;z-index:40;top:max(10px,env(safe-area-inset-top));left:50%;width:min(560px,calc(100% - 24px));height:48px;display:flex;align-items:center;gap:10px;padding:0 16px;border-radius:999px;background:rgb(255 255 255/.68);-webkit-backdrop-filter:blur(18px) saturate(1.6);backdrop-filter:blur(18px) saturate(1.6);border:1px solid rgb(255 255 255/.7);box-shadow:0 8px 28px rgb(0 0 0/.12),inset 0 0 0 1px rgb(0 0 0/.05);transform:translate(-50%,-150%);opacity:0;pointer-events:none;transition:transform .3s cubic-bezier(.2,.8,.2,1),opacity .2s ease}
+.fsearch.show{transform:translate(-50%,0);opacity:1;pointer-events:auto}
+.fsearch:active{transform:translate(-50%,0) scale(.98)}
+.fsearch svg{flex:0 0 auto;width:18px;height:18px;fill:none;stroke:var(--ink);stroke-width:2.3;stroke-linecap:round}
+.fsearch input{flex:1;min-width:0;height:100%;border:0;background:transparent;font-size:15px;cursor:pointer;color:var(--ink)}
+.fsearch input:focus{outline:none}
+.fsearch .rph{color:#55554f}
+body.cp-lock .fsearch{opacity:0;pointer-events:none}
 .chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;max-width:640px;margin:16px auto 0}
 .chips button{border:0;background:var(--soft);border-radius:999px;padding:9px 15px;font-size:14px;font-weight:600}
 .chips button:hover{background:#ecebe5}
@@ -146,6 +155,10 @@
   <a class="logo" href="./"><i></i>Calorie Paglu</a>
   <button class="ib" id="sbtn" type="button" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
 </header></div>
+<form class="fsearch" id="fsearch" role="search" aria-hidden="true" onsubmit="return false">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+  <input id="fq2" type="search" readonly tabindex="-1" aria-label="Search products">
+</form>
 <main>
   <section class="hero" id="compare" data-sec="compare">
     <div class="wrap hg">
@@ -308,6 +321,20 @@ $('#tabs').addEventListener('click', e => {
 const s = CP.attachSearch($('#sf'), {hints: true, limit: 8, screen: true});
 CP.rotatePlaceholder(s.input);
 $('#sbtn').addEventListener('click', () => { if (CP.isPhone()) CP.openSearch(); else s.input.focus(); });
+/* floating search: shows when the page's search box is above the screen, hides when you scroll back to it */
+const fs = $('#fsearch'), fq2 = $('#fq2');
+CP.rotatePlaceholder(fq2);
+const showFs = on => { fs.classList.toggle('show', on); fs.setAttribute('aria-hidden', String(!on)); fq2.tabIndex = on ? 0 : -1; };
+new IntersectionObserver(([e]) => showFs(!e.isIntersecting && e.boundingClientRect.top < 0), {threshold: 0}).observe($('#sf'));
+const openFromFloat = () => {
+  CP.track('floating_search_tapped', {screen: CP.isPhone() ? 'phone' : 'wide'});
+  if (CP.isPhone()) { CP.openSearch(); return; }
+  $('#srch').scrollIntoView({block: 'start', behavior: CP.reduce ? 'auto' : 'smooth'});
+  setTimeout(() => s.input.focus({preventScroll: true}), CP.reduce ? 0 : 380);
+};
+fs.addEventListener('click', openFromFloat);
+fq2.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openFromFloat(); } });
+
 /* which sections people reach (same event as the old site) */
 const seenSec = new Set();
 const io2 = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting && !seenSec.has(e.target.id)) { seenSec.add(e.target.id); CP.track('section_viewed', {section: e.target.id}); } }), {threshold: .35});
