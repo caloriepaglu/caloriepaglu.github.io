@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en" data-v="map">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Protein map · Calorie Paglu</title>
+<meta name="description" content="Every high-protein packaged food sold in India on one chart: how much of the calories is protein, and what the protein costs.">
+<link rel="canonical" href="https://caloriepaglu.github.io/map/">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Every protein snack on one map">
+<meta property="og:description" content="How much of the calories is protein, and what that protein costs.">
+<meta property="og:image" content="https://caloriepaglu.github.io/og.png">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="only light">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../lab/lab.css">
+<script src="../lab/ph.js"></script>
+<style>
+.hd{height:60px}
+.back{display:flex;align-items:center;gap:2px;min-height:44px;padding:0 10px 0 4px;border-radius:12px;text-decoration:none;font-size:14px;font-weight:700}
+.back svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.back:hover{background:var(--soft)}
+.intro h1{font-size:clamp(28px,7vw,44px);line-height:1.05;font-weight:900;letter-spacing:-.02em}
+.intro p{margin:8px 0 0;font-size:15px;color:var(--ink2);max-width:56ch}
+.bar2{display:flex;gap:8px;align-items:center;margin-top:16px;flex-wrap:wrap}
+.find{position:relative;flex:1 1 240px;min-width:0}
+.find input{width:100%;height:44px;padding:0 14px 0 40px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font-size:15px}
+.find input:focus{outline:none;border-color:var(--ink)}
+.find svg{position:absolute;left:14px;top:13px;width:18px;height:18px;fill:none;stroke:var(--mute);stroke-width:2.2;stroke-linecap:round;pointer-events:none}
+.cats{display:flex;gap:8px;overflow-x:auto;margin:12px -20px 0;padding:0 20px 2px;scrollbar-width:none}
+.cats::-webkit-scrollbar{display:none}
+.cats button{flex:0 0 auto;min-height:38px;padding:0 13px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font-size:14px;font-weight:600;white-space:nowrap}
+.cats button small{margin-left:5px;font-size:12px;opacity:.6}
+.cats button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.mapbox{position:relative;margin-top:12px;border:1px solid var(--line);border-radius:20px;background:#fff;overflow:hidden}
+.mcap{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 10px 2px 16px;font-size:12.5px;color:var(--mute)}
+.mcapb{padding:2px 16px 12px;font-size:12px}
+.fsb{flex:0 0 auto;white-space:nowrap;display:flex;align-items:center;gap:6px;min-height:36px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:13px;font-weight:700;color:var(--ink)}
+.fsb svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.plot{position:relative}
+#map{display:block;width:100%;height:clamp(380px,60vh,620px);touch-action:pan-y;cursor:crosshair}
+#map text{font:12px 'Archivo',system-ui,sans-serif;fill:var(--mute)}
+#map .zone{fill:rgb(255 225 77/.34)}
+#map .zone2{fill:rgb(194 65 12/.07)}
+#map .dv{stroke:var(--ink);stroke-opacity:.35;stroke-dasharray:4 4}
+#map .dot{fill:#b4b3ac;stroke:#fff;stroke-width:1}
+#map .dot.off{fill:#ebeae5;stroke:none}
+#map .dot.on{fill:var(--acc);stroke:#0c0c0c;stroke-width:1}
+#map .dot.hov{fill:var(--ink);stroke:#fff;stroke-width:2}
+#map .dot.sel{fill:var(--r);stroke:#fff;stroke-width:2}
+#corners button{position:absolute;z-index:2;border:1px solid rgb(0 0 0/.08);border-radius:8px;background:rgb(255 255 255/.9);padding:3px 8px;font-size:12px;font-weight:700;white-space:nowrap}
+#corners .z-lc{background:rgb(255 225 77/.95);border-color:transparent}
+#corners .z-pc{background:#fbe3dd;color:var(--r);border-color:transparent}
+#corners button small{font-weight:600;opacity:.7;margin-left:4px}
+#corners button[aria-pressed=true]{outline:2px solid var(--ink);outline-offset:1px}
+#tip{position:absolute;z-index:3;display:none;max-width:240px;padding:8px 10px;border-radius:8px;background:var(--ink);color:#fff;font-size:13px;line-height:1.35;pointer-events:none}
+#tip b{display:block;font-size:14px}
+.note{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:10px;font-size:13px;color:var(--mute)}
+.note button{border:0;background:none;padding:0;font-size:13px;font-weight:700;text-decoration:underline;color:var(--ink)}
+.pick{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:12px;align-items:center;margin-top:12px;padding:10px;border:1px solid var(--line);border-radius:16px}
+.pick .ph{width:64px;height:64px;border-radius:12px}
+.pick b{display:block;font-size:15px;line-height:1.25}
+.pick small{display:block;font-size:13px;color:var(--mute)}
+.pick .s{font-size:13.5px;margin-top:3px}
+.pick button{min-height:42px;padding:0 16px;border-radius:999px;border:0;background:var(--ink);color:#fff;font-size:14px;font-weight:700}
+.zl{margin-top:22px}
+.zl h2{font-size:19px}
+.zl>p{margin:4px 0 8px;font-size:13px;color:var(--mute)}
+.zr{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:12px;align-items:center;width:100%;padding:8px 0;border:0;border-bottom:1px solid var(--line);background:none;text-align:left}
+.zr .ph{width:48px;height:48px;border-radius:10px}
+.zr span.n{font-size:14px;font-weight:700;line-height:1.25}
+.zr span.n small{display:block;font-size:12px;font-weight:500;color:var(--mute)}
+.zr .v{text-align:right;font-size:12px;color:var(--mute)}
+.zr .v b{display:block;font-size:16px}
+.zmore{display:block;margin:14px auto 0;min-height:44px;padding:0 22px;border-radius:999px;border:1.5px solid var(--ink);background:#fff;font-weight:700}
+/* full screen: the map fills the window */
+body.fs{overflow:hidden}
+body.fs .mapbox{position:fixed;inset:0;z-index:40;margin:0;border:0;border-radius:0;display:flex;flex-direction:column}
+body.fs .plot{flex:1;min-height:0}
+body.fs #map{height:100%;touch-action:none}
+</style>
+</head>
+<body>
+<header class="wrap hd">
+  <a class="back" href="../v7/" id="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>Home</a>
+  <a class="logo" href="../v7/"><i></i>Calorie Paglu</a>
+</header>
+<main class="wrap">
+  <section class="intro">
+    <h1>Every protein snack, on one map</h1>
+    <p>Each dot is a product. Higher up, more of its calories are protein. Further left, its protein costs less.</p>
+    <div class="bar2">
+      <form class="find" id="ff" role="search"><label class="sr" for="fq">Find on the map</label><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="fq" type="search" placeholder="Find a product or brand on the map" autocomplete="off" enterkeyhint="search"></form>
+    </div>
+    <div class="cats" id="cats" role="group" aria-label="Highlight a shelf"></div>
+  </section>
+
+  <div class="mapbox" id="box">
+    <div class="mcap"><span>↑ More of the calories are protein</span><button class="fsb" id="fsb" type="button" aria-label="Open the map full screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg><span>Full screen</span></button></div>
+    <div class="plot"><svg id="map" role="img" aria-label="Scatter map: share of calories from protein against rupees per 10 g of protein"></svg><div id="corners"></div><div id="tip"></div></div>
+    <div class="mcap mcapb"><span>← Cheaper</span><span>₹ per 10 g of protein</span><span>Pricier →</span></div>
+  </div>
+  <div class="note"><span id="mnote">Loading products…</span><span>Tap a dot to see it. Tap a corner to list it.</span></div>
+  <div id="pick"></div>
+  <section class="zl" id="zl" hidden></section>
+  <p id="loadfail" hidden>Couldn’t load the product list. Reload to try again.</p>
+</main>
+<footer id="ft"></footer>
+
+<script src="../lab/seed.js"></script>
+<script src="../lab/engine.js"></script>
+<script src="../lab/lab.js"></script>
+<script>
+{
+const $ = s => document.querySelector(s);
+const {esc, img, tone, f1, nf, inr0, catLabel} = CP;
+const svg = $('#map');
+const ZONES = {lc: ['Lean & cheap', 'z-lc'], lp: ['Lean, but pricey', ''], cc: ['Cheap, but mostly calories', ''], pc: ['Pricey & mostly calories', 'z-pc']};
+const zoneOf = r => r.pct >= 35 ? (r.c10 <= 40 ? 'lc' : 'lp') : (r.c10 <= 40 ? 'cc' : 'pc');
+const S = {cat: 'All', zone: '', q: '', sel: null, hov: null, zn: 12};
+let PTS = [], hits = null;   // hits: ids matching the find box, or null
+const qtl = (a, q) => a[Math.min(a.length - 1, Math.max(0, Math.round(q * (a.length - 1))))];
+const base = () => CP.all().filter(CP.full);            // only products with a label and a price
+const lit = r => (S.cat === 'All' || r.c === S.cat) && (!S.zone || zoneOf(r) === S.zone) && (!hits || hits.has(r.id));
+const anyF = () => S.cat !== 'All' || S.zone || hits;
+
+function cats() {
+  const cnt = {}; base().forEach(r => { cnt[r.c] = (cnt[r.c] || 0) + 1; });
+  $('#cats').innerHTML = [['All', base().length], ...CAT_ORDER.filter(c => cnt[c] >= 5).map(c => [c, cnt[c]])]
+    .map(([c, n]) => `<button type="button" data-mc="${esc(c)}" aria-pressed="${S.cat === c}">${esc(c === 'All' ? 'All' : catLabel(c))}<small>${nf(n)}</small></button>`).join('');
+}
+function draw() {
+  const W = svg.clientWidth, H = svg.clientHeight, set = base();
+  if (!W || !set.length) return;
+  const sm = W < 560, m = {l: sm ? 40 : 50, r: sm ? 12 : 20, t: 10, b: 26};
+  const xs = set.map(r => r.c10).sort((a, b) => a - b);
+  const lo = Math.max(1, qtl(xs, .01) * .8), hi = qtl(xs, .99) * 1.15;
+  const lx = v => Math.log(Math.min(hi, Math.max(lo, v)));
+  const X = v => m.l + (lx(v) - Math.log(lo)) / (Math.log(hi) - Math.log(lo)) * (W - m.l - m.r);
+  const Y = v => m.t + (1 - Math.min(100, Math.max(0, v)) / 100) * (H - m.t - m.b);
+  let xt = [1, 2, 3, 5, 10, 20, 30, 50, 100, 200, 300, 500, 1000].filter(v => v >= lo && v <= hi);
+  while (xt.length > (sm ? 4 : 7)) xt = xt.filter((_, i) => i % 2 === 0);
+  const x0 = X(lo), xr = W - m.r, zx = X(Math.min(40, hi)), zy = Y(35);
+  let g = `<rect class="zone" x="${x0}" y="${Y(100)}" width="${zx - x0}" height="${zy - Y(100)}"/><rect class="zone2" x="${zx}" y="${zy}" width="${xr - zx}" height="${Y(0) - zy}"/>`;
+  [0, 25, 50, 75, 100].forEach(v => { g += `<line x1="${m.l}" x2="${xr}" y1="${Y(v)}" y2="${Y(v)}" stroke="#e6e5df"/><text x="${m.l - 8}" y="${Y(v) + 4}" text-anchor="end">${v}%</text>`; });
+  xt.forEach(v => { g += `<line y1="${m.t}" y2="${H - m.b}" x1="${X(v)}" x2="${X(v)}" stroke="#e6e5df"/><text x="${X(v)}" y="${H - m.b + 17}" text-anchor="middle">₹${v}</text>`; });
+  g += `<line class="dv" x1="${zx}" x2="${zx}" y1="${Y(100)}" y2="${Y(0)}"/><line class="dv" x1="${m.l}" x2="${xr}" y1="${zy}" y2="${zy}"/>`;
+  PTS = set.map(r => ({id: r.id, x: X(r.c10), y: Y(r.pct)}));
+  g += '<g id="dots">' + PTS.map(p => `<circle class="dot" data-id="${esc(p.id)}" cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${sm ? 3.4 : 3.8}"/>`).join('') + '</g>';
+  svg.innerHTML = g;
+  const cnt = {lc: 0, lp: 0, cc: 0, pc: 0};
+  set.filter(r => (S.cat === 'All' || r.c === S.cat) && (!hits || hits.has(r.id))).forEach(r => cnt[zoneOf(r)]++);
+  const pos = {lc: `left:${x0 + 4}px;top:${Y(100) + 4}px`, lp: `right:${m.r + 4}px;top:${Y(100) + 4}px`, cc: `left:${x0 + 4}px;top:${zy + 5}px`, pc: `right:${m.r + 4}px;bottom:${H - Y(0) + 4}px`};
+  $('#corners').innerHTML = Object.keys(ZONES).filter(z => cnt[z]).map(z => `<button type="button" class="${ZONES[z][1]}" data-z="${z}" aria-pressed="${S.zone === z}" style="${pos[z]}">${ZONES[z][0]}<small>${nf(cnt[z])}</small></button>`).join('');
+  dots();
+}
+function dots() {
+  const g = svg.querySelector('#dots'); if (!g) return;
+  const any = anyF(), top = [];
+  g.querySelectorAll('.dot').forEach(d => {
+    const r = CP.get(d.dataset.id), id = d.dataset.id;
+    const c = id === S.sel ? 'sel' : id === S.hov ? 'hov' : any ? (lit(r) ? 'on' : 'off') : '';
+    d.setAttribute('class', 'dot' + (c ? ' ' + c : ''));
+    d.setAttribute('r', c === 'sel' || c === 'hov' ? 7 : (svg.clientWidth < 560 ? 3.4 : 3.8));
+    if (c && c !== 'off') top.push(d);
+  });
+  top.forEach(d => g.appendChild(d));   // lit dots drawn on top
+  const n = base().filter(r => !any || lit(r)).length;
+  const why = [S.cat !== 'All' && catLabel(S.cat), S.zone && ZONES[S.zone][0], hits && `“${S.q}”`].filter(Boolean);
+  $('#mnote').innerHTML = any ? `<b>${nf(n)}</b> lit up · ${esc(why.join(' + '))} <button type="button" data-clear>Clear</button>` : `${nf(n)} products`;
+}
+function nearest(e, rad) {
+  const b = svg.getBoundingClientRect(), x = e.clientX - b.left, y = e.clientY - b.top, any = anyF();
+  let best = null, bd = rad * rad;
+  for (const p of PTS) { if (any && !lit(CP.get(p.id))) continue; const d = (p.x - x) ** 2 + (p.y - y) ** 2; if (d < bd) { bd = d; best = p; } }
+  return best;
+}
+function pick(id) {
+  if (document.body.classList.contains('fs')) { S.sel = id; dots(); CP.openSheet(id, {from: 'map'}); return; }   // full screen: straight to the details
+  S.sel = id; dots();
+  const r = CP.get(id); if (!r) { $('#pick').innerHTML = ''; return; }
+  $('#pick').innerHTML = `<div class="pick">${img(r)}<div><b>${esc(r.nm)}</b><small>${esc(r.b)} · ${esc(catLabel(r.c))}</small><div class="s"><b class="t-${tone(r.pct)}">${Math.round(r.pct)}%</b> protein · <b>${inr0(r.c10)}</b> per 10 g · ${Math.round(r.ks)} kcal</div></div><button type="button" data-pid="${esc(r.id)}" data-from="map">View</button></div>`;
+  CP.track('map_dot', {product_id: id});
+}
+function zoneList() {
+  const el = $('#zl');
+  if (!S.zone) { el.hidden = true; return; }
+  const rows = base().filter(lit).sort((a, b) => (b.sc ?? 0) - (a.sc ?? 0));
+  el.hidden = false;
+  el.innerHTML = `<h2>${esc(ZONES[S.zone][0])}${S.cat !== 'All' ? ` · ${esc(catLabel(S.cat))}` : ''}</h2><p>${nf(rows.length)} products, best lean score first</p>`
+    + rows.slice(0, S.zn).map(r => `<button class="zr" type="button" data-pid="${esc(r.id)}" data-from="map">${img(r)}<span class="n"><small>${esc(r.b)}</small>${esc(r.nm)}</span><span class="v"><b class="t-${tone(r.pct)}">${Math.round(r.pct)}%</b>${inr0(r.c10)} / 10 g</span></button>`).join('')
+    + (rows.length > S.zn ? `<button class="zmore" type="button" data-zmore>Show more</button>` : '');
+}
+const redraw = () => { draw(); zoneList(); };
+
+/* pointer: hover shows a tip on desktop, tap or click picks a dot */
+svg.addEventListener('pointermove', e => {
+  if (e.pointerType !== 'mouse') return;
+  const p = nearest(e, 14), id = p ? p.id : null;
+  if (id !== S.hov) { S.hov = id; dots(); }
+  const tip = $('#tip');
+  if (!p) { tip.style.display = 'none'; return; }
+  const r = CP.get(p.id);
+  tip.innerHTML = `<b>${esc(r.b)}</b>${esc(r.nm)}<br>${Math.round(r.pct)}% protein · ${inr0(r.c10)} per 10 g`;
+  tip.style.display = 'block';
+  const w = svg.clientWidth, left = p.x + 12 + 240 > w ? p.x - 252 : p.x + 12;
+  tip.style.left = Math.max(4, left) + 'px'; tip.style.top = Math.max(4, p.y - 10) + 'px';
+});
+svg.addEventListener('pointerleave', () => { S.hov = null; $('#tip').style.display = 'none'; dots(); });
+svg.addEventListener('click', e => { const p = nearest(e, e.pointerType === 'mouse' ? 14 : 24); if (p) pick(p.id); });
+
+document.addEventListener('click', e => {
+  const c = e.target.closest('[data-mc]'); if (c) { S.cat = c.dataset.mc; S.zn = 12; cats(); redraw(); CP.track('map_shelf', {category: S.cat}); return; }
+  const z = e.target.closest('[data-z]'); if (z) { S.zone = S.zone === z.dataset.z ? '' : z.dataset.z; S.zn = 12; redraw(); if (S.zone) { CP.track('map_corner', {zone: S.zone}); if (!document.body.classList.contains('fs')) setTimeout(() => $('#zl').scrollIntoView({block: 'start', behavior: CP.reduce ? 'auto' : 'smooth'}), 60); } return; }
+  if (e.target.closest('[data-zmore]')) { S.zn += 24; zoneList(); return; }
+  if (e.target.closest('[data-clear]')) { Object.assign(S, {cat: 'All', zone: '', q: ''}); hits = null; $('#fq').value = ''; cats(); redraw(); }
+});
+let ft;
+$('#fq').addEventListener('input', e => {
+  clearTimeout(ft);
+  ft = setTimeout(() => {
+    S.q = e.target.value.trim();
+    hits = S.q ? new Set(CP.search(S.q).filter(CP.full).map(r => r.id)) : null;
+    redraw();
+    if (S.q) CP.track('map_find', {q: S.q, results: hits.size});
+  }, 200);
+});
+$('#ff').addEventListener('submit', e => { e.preventDefault(); $('#fq').blur(); });
+
+/* full screen: the box itself fills the window; Esc or the button closes it */
+function fs(on) {
+  document.body.classList.toggle('fs', on);
+  $('#fsb span').textContent = on ? 'Close' : 'Full screen';
+  $('#fsb').setAttribute('aria-label', on ? 'Close full screen' : 'Open the map full screen');
+  requestAnimationFrame(draw);
+  if (on) CP.track('map_fullscreen');
+}
+$('#fsb').addEventListener('click', () => fs(!document.body.classList.contains('fs')));
+addEventListener('keydown', e => { if (e.key === 'Escape' && document.body.classList.contains('fs')) fs(false); });
+new ResizeObserver(() => draw()).observe(svg);
+
+CP.ready.then(() => { cats(); redraw(); });
+}
+</script>
+</body>
+</html>

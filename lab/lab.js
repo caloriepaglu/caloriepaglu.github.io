@@ -21,7 +21,7 @@ const catLabel = c => CAT_LABEL[c] || c;
 const NOUN = {'Bars': 'bar', 'Shakes': 'shake', 'Milk, lassi & curd': 'drink', 'Yogurt & skyr': 'cup', 'Protein water': 'bottle', 'Ice cream & desserts': 'tub', 'Peanut butter & spreads': 'jar'};
 const noun = r => NOUN[r.c] || 'pack';
 const claim = r => { const m = r.nm.match(/(\d+(?:\.\d+)?)\s*g(?:m|rams?)?\s*(?:of\s*)?protein/i); return m ? `${m[1]}g protein` : /rich in protein/i.test(r.nm) ? 'rich in protein' : /high protein/i.test(r.nm) && r.ps < 8 ? 'high protein' : `${Math.round(r.ps)}g protein`; };
-const SHORT = {a400: 'The Whole Truth bar', a42: 'Chase bar', a279: 'RiteBite Max', a126: 'Happilo bar', a330: 'The Drill bar', a967: 'Amul protein lassi', a618: 'Fabbox chips', a1034: 'Milky Mist Skyr', c1: 'Miracle Pops'};
+const SHORT = {a400: 'The Whole Truth bar', a42: 'Chase bar', a279: 'RiteBite Max', a126: 'Happilo bar', a330: 'The Drill bar', a967: 'Amul protein lassi', a618: 'Fabbox chips', a1034: 'Milky Mist Skyr', c1: 'Miracle Pops', a807: 'Epigamia Turbo shake'};
 const short = r => SHORT[r.id] || r.b;
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 /* count a number up from 0 (skipped for people who turn motion off) */
@@ -49,7 +49,7 @@ const img = (r, cls = '', extra = '', eager = false) => `<span class="ph ${cls}$
 const badge = (r, word = ' protein') => r.ok ? `<span class="bd b-${tone(r.pct)}">${Math.round(r.pct)}%${word}</span>` : '<span class="bd" style="background:#fff;color:var(--mute)">No label yet</span>';
 const vd = r => { if (!r.ok) return ''; const g = grade(r.pct), c = cword(r); return `<span class="vd"><i class="b-${tone(r.pct)}">${g}</i>${c ? `<i class="b-${CT[c]}">${c}</i>` : ''}</span>`; };
 const card = r => `<button class="pc" type="button" data-pid="${esc(r.id)}">${img(r, '', badge(r))}<span class="tx"><small>${esc(r.b)}</small><span class="nm">${esc(r.nm)}</span>${r.ok
-  ? `<span class="mt">${f1(r.ps)} g protein · ${Math.round(r.ks)} kcal</span><span class="pr"><b>${r.c10 ? inr0(r.c10) : '–'}</b> per 10 g protein</span>`
+  ? `<span class="mt">${f1(r.ps)} g protein · ${Math.round(r.ks)} kcal</span><span class="pr">${r.c10 ? `<b>${inr0(r.c10)}</b> per 10 g protein` : 'No price yet'}</span>`
   : '<span class="mt">No readable label yet</span>'}</span></button>`;
 document.addEventListener('error', e => { const t = e.target; if (t.tagName === 'IMG' && t.parentNode && t.parentNode.classList.contains('ph')) { t.parentNode.classList.add('noimg'); t.remove(); } }, true);
 
@@ -80,17 +80,20 @@ function search(q) {
   let res = out;
   if (Q.concepts.length) { const top = Math.max(0, ...out.map(r => r._rel)); res = out.filter(r => r._rel >= top * .5); }
   res.sort(C.sort ? SORTS[C.sort] : REL);
-  return wantsNV(q, C) ? res : vegFirst(res);
+  return fullFirst(wantsNV(q, C) ? res : vegFirst(res));
 }
 /* only a few non-veg products: keep them below veg ones unless someone asks for them */
 const NVQ = /\b(chicken|eggs?|fish|tuna|prawns?|meat|mutton|jerky|non[- ]?veg|nonveg)\b/i;
 const wantsNV = (q, C) => (C && C.diet === 'nv') || NVQ.test(q || '');
 const vegFirst = a => a.filter(r => !r.nv).concat(a.filter(r => r.nv));
+/* complete = a readable label and a price. Incomplete products only appear in search results, after the complete ones */
+const full = r => !!(r.ok && r.c10);
+const fullFirst = a => a.filter(full).concat(a.filter(r => !full(r)));
 
 /* a leaner product from the same shelf: clearly more protein per calorie, similar protein, not much pricier */
 function swapFor(r) {
   if (!r || !r.ok) return null;
-  const c = P.filter(x => x.ok && x.im && x.c === r.c && x.id !== r.id && x.b !== r.b && (r.nv || !x.nv)
+  const c = P.filter(x => full(x) && x.im && x.c === r.c && x.id !== r.id && x.b !== r.b && (r.nv || !x.nv)
     && x.pct >= r.pct + 8 && x.ps >= r.ps * .75 && x.ks <= r.ks * 1.05 && (!r.c10 || !x.c10 || x.c10 <= r.c10 * 1.25));
   c.sort((a, b) => (b.sc ?? 0) - (a.sc ?? 0) || b.pct - a.pct);
   return c[0] || null;
@@ -133,7 +136,7 @@ function sheetHTML(r) {
     ${r.ok ? `<div class="sbig"><b class="t-${tone(r.pct)}">${Math.round(r.pct)}%</b><span>of its calories<br>come from protein</span></div>
     <div class="bar sbar"><i style="width:${Math.min(100, r.pct).toFixed(0)}%"></i></div>
     <div class="svd">${vd(r)}</div>
-    <div class="sst"><div><b>${f1(r.ps)} g</b><span>protein</span></div><div><b>${Math.round(r.ks)}</b><span>kcal</span></div><div><b>${r.c10 ? inr0(r.c10) : '–'}</b><span>per 10 g protein</span></div></div>
+    <div class="sst"><div><b>${f1(r.ps)} g</b><span>protein</span></div><div><b>${Math.round(r.ks)}</b><span>kcal</span></div>${r.c10 ? `<div><b>${inr0(r.c10)}</b><span>per 10 g protein</span></div>` : '<div><b style="font-size:15px;line-height:1.3">No price yet</b><span>we couldn’t find one</span></div>'}</div>
     <p class="sper">Protein and calories ${per}.</p>`
     : '<div class="snote">We haven’t found a readable nutrition label for this one yet, so it has no verdict.</div>'}
     ${sw ? `<button class="sswap" type="button" data-swap="${esc(sw.id)}">${img(sw)}<span><small>Leaner swap</small><strong>${esc(sw.b)} · ${Math.round(sw.pct)}% protein</strong></span>${I.chev}</button>` : ''}
@@ -156,10 +159,11 @@ function openSheet(id, opt = {}) {
 const L = {cat: 'All', q: '', sort: 'dens', shown: 24};
 const SORT_LBL = [['rel', 'Best match'], ['dens', 'Leanest'], ['c10', 'Cheapest protein'], ['ks', 'Fewest kcal']];
 function listRows() {
-  let a = L.q ? search(L.q) : P.filter(r => r.ok);
+  let a = L.q ? search(L.q) : P.filter(full);
   if (L.cat !== 'All') a = a.filter(r => r.c === L.cat);
   if (L.sort !== 'rel') a = a.slice().sort(SORTS[L.sort]);
-  return L.q && wantsNV(L.q, parseQuery(L.q).C) || L.cat === 'Meat snacks' ? a : vegFirst(a);
+  const b = L.q && wantsNV(L.q, parseQuery(L.q).C) || L.cat === 'Meat snacks' ? a : vegFirst(a);
+  return L.q ? fullFirst(b) : b;
 }
 function renderList() {
   const a = listRows();
@@ -254,7 +258,7 @@ function footer() {
   const el = document.getElementById('ft'); if (!el) return;
   el.className = 'ft';
   el.innerHTML = `<div class="wrap"><p>Calorie Paglu compares ${nf(okN)} high-protein packaged foods sold in India by how much of their calories come from protein, and what that protein costs.</p>
-    <nav><a href="${ROOT}#method">How we score</a><a href="${ROOT}">Full site</a><a href="https://www.instagram.com/caloriepaglu/" target="_blank" rel="noopener">Instagram</a></nav>
+    <nav><a href="${document.getElementById('method') ? '#method' : ROOT + '#method'}">How we score</a><a href="${ROOT}">Full site</a><a href="https://www.instagram.com/caloriepaglu/" target="_blank" rel="noopener">Instagram</a></nav>
     <p class="lab">Test designs:${['v3', 'v4', 'v5', 'v6', 'v7'].map(v => `<a href="${ROOT}${v}/"${v === VER ? ' aria-current="page"' : ''}>${v}</a>`).join('')}</p></div>`;
 }
 function build() {
@@ -299,9 +303,9 @@ const ready = (async () => {
     byId[r.id] = r;
   });
   P.forEach(indexProduct);
-  okN = P.filter(r => r.ok).length;
+  okN = P.filter(full).length;
   const cnt = {};
-  P.forEach(r => { if (r.ok) cnt[r.c] = (cnt[r.c] || 0) + 1; });
+  P.forEach(r => { if (full(r)) cnt[r.c] = (cnt[r.c] || 0) + 1; });
   cats = CAT_ORDER.filter(c => c !== 'Other' && cnt[c] >= 5).map(c => ({c, n: cnt[c]}));
   document.querySelectorAll('[data-okn]').forEach(el => { el.textContent = nf(okN); });
   document.querySelectorAll('[data-okn-ph]').forEach(el => { el.placeholder = el.dataset.oknPh.replace('{n}', nf(okN)); });
@@ -314,8 +318,8 @@ ready.catch(err => { track('catalog_load_failed', {error: String(err).slice(0, 2
 
 /* product by id, only if it has a scored label (curated picks fall back gracefully if one is missing) */
 const get = id => { const r = byId[id] || (P.length ? null : (typeof CP_SEED !== 'undefined' ? CP_SEED : {})[id]); return r && r.ok ? r : null; };
-const pickIds = ids => ids.map(get).filter(Boolean);
+const pickIds = ids => ids.map(get).filter(r => r && r.c10);
 
 return {ready, get, pickIds, all: () => P, okN: () => okN, cats: () => cats, search, swapFor, openSheet, openList, attachSearch,
-  img, badge, vd, card, short, count, reduce, tone, grade, cword, per10, claim, noun, catLabel, esc, f1, nf, inr0, track};
+  full, img, badge, vd, card, short, count, reduce, tone, grade, cword, per10, claim, noun, catLabel, esc, f1, nf, inr0, track};
 })();

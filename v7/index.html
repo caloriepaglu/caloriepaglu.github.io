@@ -87,17 +87,39 @@
 .shelves button{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:56px;padding:0 16px;border-radius:16px;border:1px solid var(--line);background:#fff;font-size:15px;font-weight:700;text-align:left}
 .shelves button:hover{border-color:var(--ink)}
 .shelves small{font-size:12px;font-weight:600;color:var(--mute)}
-.how{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
-.how div{padding:12px 14px;border-radius:14px;background:var(--soft)}
-.how b{display:block;font-size:15px;line-height:1.2}
-.how span{display:block;margin-top:4px;font-size:12.5px;line-height:1.35;color:var(--ink2)}
-.mapc{display:flex;align-items:center;gap:14px;margin-top:12px;padding:12px 16px;border-radius:16px;border:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.mapc{display:flex;align-items:center;gap:14px;margin-top:20px;padding:12px 16px;border-radius:16px;border:1px solid var(--line);text-decoration:none;color:var(--ink)}
 .mapc:hover{border-color:var(--ink);color:var(--ink)}
 .mapc svg.dots{flex:0 0 auto;width:54px;height:40px}
 .mapc span{flex:1;font-size:14px;line-height:1.3}
 .mapc span b{display:block;font-size:15px}
 .mapc svg.ar{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
 
+/* how it's scored: black band, short by default, expands on Read more */
+.method{margin-top:56px;padding:40px 0 36px;background:var(--ink);color:#f4f3ee}
+.method h2{font-size:clamp(26px,6vw,36px);color:#fff}
+.rules{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin-top:22px}
+.rules div{border-top:3px solid var(--acc);padding-top:12px}
+.rules h3{font-size:18px;color:#fff}
+.rules p{margin:6px 0 0;font-size:15px;line-height:1.45;opacity:.86}
+.scale{display:grid;grid-template-columns:20fr 15fr 65fr;margin-top:26px;font-size:13px;line-height:1.3}
+.scale div{padding:10px 8px 0;border-left:1px solid rgb(255 255 255/.3)}
+.scale div::before{content:"";display:block;height:10px;margin:-10px -8px 10px;background:rgb(255 255 255/.22)}
+.scale div:nth-child(2)::before{background:rgb(255 255 255/.45)}
+.scale div:nth-child(3)::before{background:var(--acc)}
+.scale b{display:block;color:#fff}
+.scale.pz{grid-template-columns:40fr 30fr 30fr}
+.notes{margin-top:26px;max-width:760px}
+.notes h3{margin-top:18px;font-size:16px;color:#fff}
+.notes p{margin:6px 0 0;font-size:14px;line-height:1.5;opacity:.8}
+.method .more{display:none}
+.method.open .more{display:block}
+.method.open .scale.pz{display:grid}
+.rm{display:inline-flex;align-items:center;gap:6px;margin-top:26px;min-height:46px;padding:0 20px;border-radius:999px;border:1.5px solid #fff;background:none;color:#fff;font-weight:700}
+.rm:hover{background:#fff;color:var(--ink)}
+.rm::after{content:"";width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-3px)}
+.method.open .rm::after{transform:rotate(-135deg) translate(-2px,-2px)}
+.method+.ft,.ft{margin-top:0}
+@media (min-width:760px){.rules{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}.method{padding:56px 0 48px}}
 @media (max-width:380px){.ct b{font-size:26px}}
 @media (min-width:760px){
   .row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));overflow:visible;margin:0;padding:0}
@@ -105,8 +127,6 @@
   .g4{grid-template-columns:repeat(4,minmax(0,1fr))}
   .cc .ph{height:150px}
   .shelves{grid-template-columns:repeat(4,minmax(0,1fr))}
-  .how{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
-  .how div{padding:14px}
 }
 @media (min-width:900px){
   .hd{height:72px}
@@ -180,18 +200,39 @@
     </div>
   </section>
 
-  <section class="wrap sec">
-    <h2 style="margin-bottom:12px">How we score</h2>
-    <div class="how">
-      <div><b>Label, not the pack</b><span>Numbers from the nutrition label, per serving.</span></div>
-      <div><b>Protein %</b><span>Share of calories from protein. 35%+ is great.</span></div>
-      <div><b>₹ per 10 g protein</b><span>At the cheapest shop we found.</span></div>
-    </div>
-    <a class="mapc" href="../v2/">
+  <section class="wrap">
+    <a class="mapc" href="../map/">
       <svg class="dots" viewBox="0 0 54 40" aria-hidden="true"><path d="M2 38h50M2 38V2" stroke="#cfcec7" stroke-width="1.5"/><circle cx="12" cy="30" r="3" fill="#c2410c"/><circle cx="20" cy="26" r="3" fill="#f5b700"/><circle cx="26" cy="31" r="3" fill="#c2410c"/><circle cx="33" cy="16" r="3" fill="#15803d"/><circle cx="41" cy="11" r="3" fill="#15803d"/><circle cx="46" cy="20" r="3" fill="#f5b700"/></svg>
       <span><b>Protein map</b>Every product on one chart</span>
       <svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
     </a>
+  </section>
+
+  <section class="method" id="method">
+    <div class="wrap">
+      <h2>How it’s scored</h2>
+      <div class="rules">
+        <div><h3>Label, not the pack</h3><p>Protein and calories per serving, read from each product’s nutrition label.</p>
+          <p class="more">Where two sources disagreed, we kept the label whose protein, carbs and fat add up to its calories.</p></div>
+        <div><h3>Protein %</h3><p>Share of calories that comes from protein. 10 g of protein in a 100 kcal snack is 40%.</p>
+          <p class="more">Protein has 4 kcal per gram. It tells you whether a “20 g protein” bar is a protein food or a dessert with a protein claim.</p></div>
+        <div><h3>₹ per 10 g protein</h3><p>What 10 g of protein costs at the cheapest shop we found.</p>
+          <p class="more">Compared with the median of its own shelf. Ready-to-eat foods and kitchen staples are kept apart, so a bar is never ranked against raw soya chunks.</p></div>
+      </div>
+      <div class="scale" aria-label="Protein grades"><div><b>Low</b>under 20%</div><div><b>Mid</b>20–35%</div><div><b>High protein</b>35% and up</div></div>
+      <div class="more">
+        <div class="scale pz" aria-label="Price grades"><div><b>Costly</b>over ₹60 per 10 g</div><div><b>Mid-price</b>₹30–60</div><div><b>Cheap</b>₹30 or less</div></div>
+        <div class="notes">
+          <h3>Lean score, out of 100</h3>
+          <p>60% protein share (full marks at 50% of calories from protein) and 40% price (full marks at ₹4 per 10 g, zero at ₹40).</p>
+          <h3>Where the data comes from</h3>
+          <p>Built from two research sets compiled in December 2026, plus a third pass of 112 products from brand websites and new launches. 143 products appeared in both of the first two sets. Where both had a label, 49 agreed and 24 disagreed, usually because one copy recorded per-serving figures as per-100 g. Pack sizes of the same product are grouped.</p>
+          <p>Prices are one listing per shop on the day checked and move often. Product photos come from retailer and brand listings. Veg or non-veg is read from each product’s name and ingredients (egg, meat, fish, gelatine and collagen count as non-veg); check the mark on the pack.</p>
+          <p>Products whose label couldn’t be read, or whose price we couldn’t find, are hidden unless you search for them. Assorted and combo packs are left out unless they print one label for the whole pack. Protein powders are out of scope.</p>
+        </div>
+      </div>
+      <button class="rm" id="rm" type="button" aria-expanded="false" aria-controls="method">Read more</button>
+    </div>
   </section>
   <p class="wrap" id="loadfail" hidden>Couldn’t load the product list. Reload to try again.</p>
 </main>
@@ -214,7 +255,7 @@ const PAIRS = [
   {tab: 'Cookies', what: 'A protein wafer and a cookie', a: 'a488', b: 'a1540'},
 ];
 const CAUGHT = ['a279', 'a126', 'a330', 'a618'];
-const REAL = ['a967', 'a42', 'c1', 'a1034'];
+const REAL = ['a967', 'a42', 'c1', 'a807'];
 const SHELVES = ['Bars', 'Yogurt & skyr', 'Chips & puffs', 'Shakes', 'Milk, lassi & curd', 'Makhana & roasted', 'Peanut butter & spreads', 'Wafers & cookies'];
 const clean = nm => nm.replace(/\s*\(.*?\)\s*/g, ' ').split(' | ')[0].replace(/\s+-\s+.*$/, '').trim();
 let pi = 0;
@@ -239,7 +280,7 @@ function lists() {
   const caught = CP.pickIds(CAUGHT);
   if (CP.all().length) {   // a few more from live data: 10 g+ protein per serving but under 20% of calories from protein
     const used = new Set(caught.map(r => r.b));
-    CP.all().filter(r => r.ok && r.im && !r.nv && r.pr === 'ready' && r.ps >= 10 && r.pct < 20).sort((x, y) => y.ps - x.ps)
+    CP.all().filter(r => CP.full(r) && r.im && !r.nv && r.pr === 'ready' && r.ps >= 10 && r.pct < 20).sort((x, y) => y.ps - x.ps)
       .forEach(r => { if (caught.length < 8 && !used.has(r.b)) { used.add(r.b); caught.push(r); } });
   }
   $('#caught').innerHTML = caught.map(r => tile(r, `Says ${esc(claim(r))} · ${Math.round(r.ks)} kcal`)).join('');
@@ -265,6 +306,13 @@ s.input.addEventListener('focus', () => {
   if (innerWidth < 760) { const y = $('#srch').getBoundingClientRect().top + scrollY - 6; if (Math.abs(scrollY - y) > 20) scrollTo({top: y, behavior: CP.reduce ? 'auto' : 'smooth'}); }
 });
 $('#sbtn').addEventListener('click', () => { s.input.focus(); });
+$('#rm').addEventListener('click', () => {
+  const open = $('#method').classList.toggle('open');
+  $('#rm').textContent = open ? 'Show less' : 'Read more';
+  $('#rm').setAttribute('aria-expanded', open);
+  if (!open) $('#method').scrollIntoView({block: 'start', behavior: CP.reduce ? 'auto' : 'smooth'});
+  CP.track('method_read_more', {open});
+});
 }
 </script>
 </body>
