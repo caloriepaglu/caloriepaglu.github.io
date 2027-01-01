@@ -48,7 +48,7 @@ let P = [], byId = {}, okN = 0, cats = [];
 const img = (r, cls = '', extra = '', eager = false) => `<span class="ph ${cls}${r.im ? '' : ' noimg'}" data-b="${esc(r.b)}">${r.im ? `<img src="${ROOT}${esc(r.im)}" alt="" ${eager ? '' : 'loading="lazy" '}decoding="async">` : ''}${extra}</span>`;
 const badge = (r, word = ' protein') => r.ok ? `<span class="bd b-${tone(r.pct)}">${Math.round(r.pct)}%${word}</span>` : '<span class="bd" style="background:#fff;color:var(--mute)">No label yet</span>';
 const vd = r => { if (!r.ok) return ''; const g = grade(r.pct), c = cword(r); return `<span class="vd"><i class="b-${tone(r.pct)}">${g}</i>${c ? `<i class="b-${CT[c]}">${c}</i>` : ''}</span>`; };
-/* product card ("Card B, 3 in a row"): only the price is bold; name regular; facts and verdict as soft pills */
+/* product card ("Card B, text, numbers bold"): price bold; name regular; kcal and protein as one line with bold numbers; verdict as soft pills */
 const INFO = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 10.8v6"/><circle cx="12" cy="7.4" r=".6"/></svg>';
 const perUnit = r => r.c === 'Bars' ? 'bar' : `${f1(r.sv)} ${r.u}`;
 const pserv = r => r.c10 && r.ps ? r.c10 * r.ps / 10 : null;
@@ -59,7 +59,7 @@ const verdictPills = r => r.ok ? vpill(tone(r.pct), grade(r.pct)) + (cword(r) ? 
 const card = r => `<button class="pc" type="button" data-pid="${esc(r.id)}" aria-label="${esc(r.b + ' ' + r.nm)}${r.ok ? `: ${Math.round(r.pct)}% protein` : ''}">${img(r, 'pci', `<span class="pci-i">${INFO}</span>${r.ok ? `<span class="pci-p t-${tone(r.pct)}">${Math.round(r.pct)}% protein</span>` : ''}`)}
   ${pserv(r) ? `<span class="pcp"><b>${inr0(pserv(r))}</b> per ${esc(perUnit(r))}</span><span class="pc10">${inr0(r.c10)} per 10 g protein</span>` : '<span class="pcp"><b class="np">No price yet</b></span>'}
   <span class="pcn">${esc(r.b + ' ' + r.nm)}</span>
-  <span class="pct">${r.ok ? fact(Math.round(r.ks) + ' kcal') + fact(f1(r.ps) + ' g protein') + verdictPills(r) : fact('No readable label yet')}</span></button>`;
+  ${r.ok ? `<span class="pcf"><b>${Math.round(r.ks)} kcal</b> · <b>${f1(r.ps)} g</b> protein</span><span class="pct">${verdictPills(r)}</span>` : '<span class="pcf">No readable label yet</span>'}</button>`;
 document.addEventListener('error', e => { const t = e.target; if (t.tagName === 'IMG' && t.parentNode && t.parentNode.classList.contains('ph')) { t.parentNode.classList.add('noimg'); t.remove(); } }, true);
 
 /* ---------- search (same engine and filters as the live site) ---------- */
