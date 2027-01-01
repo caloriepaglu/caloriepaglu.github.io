@@ -45,7 +45,7 @@
 .cr:hover .cn{text-decoration:underline;text-underline-offset:2px}
 .leg{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:4px;font-size:12px;color:var(--mute)}
 .leg i{display:inline-block;width:10px;height:10px;margin-right:5px;border-radius:3px;vertical-align:-1px}
-.tabs{display:flex;gap:6px;overflow-x:auto;margin:12px -14px 0;padding:0 14px;scrollbar-width:none}
+.tabs{display:flex;gap:6px;overflow-x:auto;margin:0 -14px 12px;padding:0 14px;scrollbar-width:none}
 .tabs::-webkit-scrollbar{display:none}
 .tabs button{flex:0 0 auto;min-height:36px;padding:0 13px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font-size:13px;font-weight:700;color:var(--ink2)}
 .tabs button[aria-selected=true]{background:var(--ink);border-color:var(--ink);color:#fff}
@@ -137,7 +137,7 @@
   .hero h1{align-self:end}
   .bridge{align-self:start;margin-top:18px;font-size:17px;max-width:34ch}
   .cmp{margin-top:0;padding:18px 18px 14px}
-  .tabs{margin:14px -18px 0;padding:0 18px}
+  .tabs{margin:0 -18px 14px;padding:0 18px}
   .srch{padding-top:52px}
   .sec{padding-top:64px}
 }
@@ -153,10 +153,10 @@
     <div class="wrap hg">
       <h1>Same protein.<br>Different calories.</h1>
       <div class="cmp">
+        <div class="tabs" id="tabs" role="tablist" aria-label="Compare"></div>
         <p class="cmph" id="cmph">Two protein bars, both 20 g protein</p>
         <div id="rows" aria-live="polite"></div>
         <div class="leg"><span><i style="background:var(--ink)"></i>calories from protein</span><span><i style="background:#dcdbd4"></i>everything else</span></div>
-        <div class="tabs" id="tabs" role="tablist" aria-label="Compare"></div>
       </div>
       <p class="bridge" id="bridge"></p>
     </div>
@@ -272,7 +272,7 @@ function pair(anim) {
       <span class="kbar" data-w="${(r.ks / mx * 100).toFixed(1)}" style="width:${anim ? 0 : (r.ks / mx * 100).toFixed(1)}%"><i data-w="${(r.ps * 4 / r.ks * 100).toFixed(1)}" style="width:${anim ? 0 : (r.ps * 4 / r.ks * 100).toFixed(1)}%"></i></span>
       <span class="cn">${esc(r.b)} · ${esc(clean(r.nm))}</span></span></button>`).join('');
   if (anim) requestAnimationFrame(() => requestAnimationFrame(() => document.querySelectorAll('#rows [data-w]').forEach(el => { el.style.width = el.dataset.w + '%'; })));
-  $('#bridge').innerHTML = `That’s <b>${Math.round(a.pct)}%</b> vs <b>${Math.round(b.pct)}%</b> of calories from protein. We call it <b>protein %</b>: higher means leaner.`;
+  $('#bridge').innerHTML = `That’s <b>${Math.round(a.pct)}%</b> vs <b>${Math.round(b.pct)}%</b> of calories from protein. We show this as <b>protein %</b> on every product.`;
 }
 const tile = (r, line) => `<button class="cc" type="button" data-pid="${esc(r.id)}">${img(r)}<span class="cx"><b>${esc(short(r))}</b><small>${line}</small>${badge(r)}</span></button>`;
 function lists() {
