@@ -48,9 +48,18 @@ let P = [], byId = {}, okN = 0, cats = [];
 const img = (r, cls = '', extra = '', eager = false) => `<span class="ph ${cls}${r.im ? '' : ' noimg'}" data-b="${esc(r.b)}">${r.im ? `<img src="${ROOT}${esc(r.im)}" alt="" ${eager ? '' : 'loading="lazy" '}decoding="async">` : ''}${extra}</span>`;
 const badge = (r, word = ' protein') => r.ok ? `<span class="bd b-${tone(r.pct)}">${Math.round(r.pct)}%${word}</span>` : '<span class="bd" style="background:#fff;color:var(--mute)">No label yet</span>';
 const vd = r => { if (!r.ok) return ''; const g = grade(r.pct), c = cword(r); return `<span class="vd"><i class="b-${tone(r.pct)}">${g}</i>${c ? `<i class="b-${CT[c]}">${c}</i>` : ''}</span>`; };
-const card = r => `<button class="pc" type="button" data-pid="${esc(r.id)}">${img(r, '', badge(r))}<span class="tx"><small>${esc(r.b)}</small><span class="nm">${esc(r.nm)}</span>${r.ok
-  ? `<span class="mt">${f1(r.ps)} g protein · ${Math.round(r.ks)} kcal</span><span class="pr">${r.c10 ? `<b>${inr0(r.c10)}</b> per 10 g protein` : 'No price yet'}</span>`
-  : '<span class="mt">No readable label yet</span>'}</span></button>`;
+/* product card ("Card B, 3 in a row"): only the price is bold; name regular; facts and verdict as soft pills */
+const INFO = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 10.8v6"/><circle cx="12" cy="7.4" r=".6"/></svg>';
+const perUnit = r => r.c === 'Bars' ? 'bar' : `${f1(r.sv)} ${r.u}`;
+const pserv = r => r.c10 && r.ps ? r.c10 * r.ps / 10 : null;
+const cap = t => t ? t[0].toUpperCase() + t.slice(1) : t;
+const fact = t => `<i class="pf">${esc(t)}</i>`;
+const vpill = (t, txt) => `<i class="pv-${t}">${esc(txt)}</i>`;
+const verdictPills = r => r.ok ? vpill(tone(r.pct), grade(r.pct)) + (cword(r) ? vpill(CT[cword(r)], cword(r)) : '') : '';
+const card = r => `<button class="pc" type="button" data-pid="${esc(r.id)}" aria-label="${esc(r.b + ' ' + r.nm)}${r.ok ? `: ${Math.round(r.pct)}% protein` : ''}">${img(r, 'pci', `<span class="pci-i">${INFO}</span>${r.ok ? `<span class="pci-p t-${tone(r.pct)}">${Math.round(r.pct)}% protein</span>` : ''}`)}
+  ${pserv(r) ? `<span class="pcp"><b>${inr0(pserv(r))}</b> per ${esc(perUnit(r))}</span><span class="pc10">${inr0(r.c10)} per 10 g protein</span>` : '<span class="pcp"><b class="np">No price yet</b></span>'}
+  <span class="pcn">${esc(r.b + ' ' + r.nm)}</span>
+  <span class="pct">${r.ok ? fact(Math.round(r.ks) + ' kcal') + fact(f1(r.ps) + ' g protein') + verdictPills(r) : fact('No readable label yet')}</span></button>`;
 document.addEventListener('error', e => { const t = e.target; if (t.tagName === 'IMG' && t.parentNode && t.parentNode.classList.contains('ph')) { t.parentNode.classList.add('noimg'); t.remove(); } }, true);
 
 /* ---------- search (same engine and filters as the live site) ---------- */
@@ -121,29 +130,59 @@ const closeTop = () => { if (stack.length) history.back(); };
 addEventListener('keydown', e => { if (e.key === 'Escape' && stack.length && !e.defaultPrevented) closeTop(); });
 
 /* ---------- product sheet ---------- */
+const ISS_TXT = {"Printed calories don't match protein, carbs and fat": 'The calories printed on the pack don’t add up from its protein, carbs and fat. We show the label as printed.'};
+/* price against the category median, in plain words */
+const premTxt = p => p >= 0.9 && p <= 1.1 ? 'Its protein costs about the typical price in its category.' : `Its protein costs ${Math.round(Math.abs(1 - p) * 100)}% ${p < 1 ? 'less' : 'more'} than the typical price in its category.`;
+const fmtDate = d => { const t = new Date(d + 'T00:00:00'); return isNaN(t) ? d : t.toLocaleDateString('en-IN', {day: 'numeric', month: 'short', year: 'numeric'}); };
+const ckDate = d => new Date(d + 'T00:00:00').toLocaleDateString('en-IN', {day: 'numeric', month: 'short'});
+function srcTxt(ns) {
+  const t = (ns || '').toLowerCase();
+  if (!t || t.startsWith('none')) return '';
+  if (/pack image|label|ocr/.test(t)) return 'the pack label';
+  if (/open food facts/.test(t)) return 'Open Food Facts (a community food database)';
+  if (/press|article|launch|funding|business today/.test(t)) return 'the brand’s launch announcement';
+  if (/bigbasket/.test(t)) return 'the BigBasket listing';
+  if (/brand|products\.json|amul\.com|myprotein|lofoods/.test(t)) return 'the brand’s website';
+  return 'the shop listing';
+}
 function labelRows(r) {
   const n = r.n, k = r.sv / 100;
   const L = [['Energy', 'kcal', n.kcal, 0], ['Protein', 'g', n.pro, 0], ['Carbohydrate', 'g', n.carb, 0], ['of which sugars', 'g', n.sug, 1], ['added sugars', 'g', n.asug, 1], ['Fat', 'g', n.fat, 0], ['saturated', 'g', n.sfat, 1], ['Fibre', 'g', n.fib, 0]];
   return L.filter(x => x[2] != null).map(([l, u, v, ind]) => `<tr class="${ind ? 'ind' : ''}"><td>${l}</td><td>${f1(v)} ${u}</td><td>${f1(v * k)} ${u}</td></tr>`).join('');
 }
+const ISSUE = [['price', 'Price'], ['nutrition', 'Nutrition'], ['photo', 'Photo'], ['link', 'Shop link'], ['other', 'Other']];
 function sheetHTML(r) {
   const sw = swapFor(r), offs = r.offs || [], seen = new Set(offs.map(o => o.p));
-  const buy = offs.slice(0, 5).map(o => `<div class="sbuy"><div><b>${esc(o.p)}</b><small>${inr(o.pr)} for ${f1(o.sz)} ${esc(r.u)}${o.mrp && o.mrp > o.pr ? ` · MRP ${inr(o.mrp)}` : ''}</small></div>${o.url ? `<a href="${esc(o.url)}" target="_blank" rel="noopener" data-shop="${esc(o.p)}">Open</a>` : ''}</div>`).join('')
-    + (r.w || []).filter(w => !seen.has(w.p) && w.url).slice(0, 3).map(w => `<div class="sbuy"><div><b>${esc(w.p)}</b><small>Price not captured</small></div><a href="${esc(w.url)}" target="_blank" rel="noopener" data-shop="${esc(w.p)}">Open</a></div>`).join('');
-  const per = `${r.c === 'Bars' ? 'per bar' : 'per serving'} (${f1(r.sv)} ${esc(r.u)})`;
+  const per = `${r.c === 'Bars' ? 'per bar' : 'per serving'} (${f1(r.sv)} ${esc(r.u)}${r.svt ? ', typical serving' : ''})`;
+  const tags = [r.nv ? 'Non-veg' : 'Veg', r.pr === 'cook' ? 'Kitchen staple' : 'Ready to eat', ...(r.tg || [])].map(cap);
+  const buy = offs.map((o, i) => `<div class="sbuy"><div><b>${esc(o.p)}${i === 0 && offs.length > 1 ? '<span class="sbest">Cheapest</span>' : ''}</b><small>${inr(o.pr)} for ${f1(o.sz)} ${esc(r.u)}${o.mrp && o.mrp > o.pr ? ` · MRP ${inr(o.mrp)}` : ''}${o.per ? ` · ${inr(o.per)} per 100 ${esc(r.u)}` : ''}${o.ck ? ` · checked ${ckDate(o.ck)}` : ''}</small></div>${o.url ? `<a href="${esc(o.url)}" target="_blank" rel="noopener" data-shop="${esc(o.p)}">Open</a>` : ''}</div>`).join('')
+    + (r.w || []).filter(w => !seen.has(w.p) && w.url).map(w => `<div class="sbuy"><div><b>${esc(w.p)}</b><small>${w.k === 'search' ? 'Listed here; price not captured' : 'Price not captured'}</small></div><a href="${esc(w.url)}" target="_blank" rel="noopener" data-shop="${esc(w.p)}">${w.k === 'search' ? 'Search' : 'Open'}</a></div>`).join('');
+  const alts = r.ok && r.c10 ? P.filter(x => full(x) && x.im && x.c === r.c && x.id !== r.id && x.pct >= r.pct && x.c10 < r.c10 * .85 && (r.nv || !x.nv)).sort((a, b) => (b.sc ?? 0) - (a.sc ?? 0)).slice(0, 3) : [];
+  const facts = [['Protein source', r.ps_src], ['Sweetener', r.sw], ['Ingredients and claims', r.cl]].filter(x => x[1] && !/^none listed$/i.test(x[1]));
+  const issues = r.ok ? (r.iss || []).filter(i => ISS_TXT[i]).map(i => `<div class="snote">${esc(ISS_TXT[i])}</div>`).join('') : '';
+  const src = srcTxt(r.ns);
   return `${img(r, 'sp', '', true)}
-    <p class="sbr">${esc(r.b)}</p><h2 class="sh2" id="cp-st">${esc(r.nm)}</h2>
+    <p class="sbr">${esc(r.b)}</p><h2 class="sh2" id="cp-st">${esc(r.nm)}</h2>${r.v ? `<p class="svar">${esc(r.v)}</p>` : ''}
+    <div class="stags">${tags.map(fact).join('')}</div>
     ${r.ok ? `<div class="sbig"><b class="t-${tone(r.pct)}">${Math.round(r.pct)}%</b><span>of its calories<br>come from protein</span></div>
     <div class="bar sbar"><i style="width:${Math.min(100, r.pct).toFixed(0)}%"></i></div>
-    <div class="svd">${vd(r)}</div>
-    <div class="sst"><div><b>${f1(r.ps)} g</b><span>protein</span></div><div><b>${Math.round(r.ks)}</b><span>kcal</span></div>${r.c10 ? `<div><b>${inr0(r.c10)}</b><span>per 10 g protein</span></div>` : '<div><b style="font-size:15px;line-height:1.3">No price yet</b><span>we couldn’t find one</span></div>'}</div>
-    <p class="sper">Protein and calories ${per}.</p>`
-    : '<div class="snote">We haven’t found a readable nutrition label for this one yet, so it has no verdict.</div>'}
+    <div class="stags">${verdictPills(r)}</div>
+    <div class="sst">
+      <div><b>${f1(r.ps)} g</b><span>protein</span></div>
+      <div><b>${Math.round(r.ks)}</b><span>kcal</span></div>
+      ${r.c10 ? `<div><b>${inr0(r.c10)}</b><span>per 10 g protein</span></div>` : '<div><b class="np">No price yet</b><span>we couldn’t find one</span></div>'}
+      <div><b>${r.sc ?? '–'}<small>/100</small></b><span>lean score${r.est ? ' (estimated)' : ''}</span></div>
+    </div>
+    <p class="sper">Protein and calories ${per}.${r.c10 && r.prem != null ? ' ' + premTxt(r.prem) : ''}</p>`
+    : (r.part ? `<div class="snote">Only the protein figure (${f1(r.n.pro)} g per 100 ${esc(r.u)}) is published for this product. Without calories we can’t score it yet.</div>` : '<div class="snote">We haven’t found a readable nutrition label for this product yet, so it isn’t scored. Price and links are below.</div>')}
+    ${issues}
     ${sw ? `<button class="sswap" type="button" data-swap="${esc(sw.id)}">${img(sw)}<span><small>Leaner swap</small><strong>${esc(sw.b)} · ${Math.round(sw.pct)}% protein</strong></span>${I.chev}</button>` : ''}
-    ${buy ? `<h3 class="sh3">Where to buy</h3>${buy}` : ''}
-    ${r.ok ? `<details class="slab"><summary>Nutrition label</summary><table><thead><tr><th></th><th>per 100 ${esc(r.u)}</th><th>${per}</th></tr></thead><tbody>${labelRows(r)}</tbody></table></details>` : ''}
-    <a class="sfull" href="${ROOT}#p-${esc(r.id)}">Full details on Calorie Paglu</a>
-    <p class="sfoot">Label checked ${esc(r.dt)}. Prices change often; confirm on the shop before buying.</p>`;
+    <h3 class="sh3">Where to buy</h3>${buy || '<p class="sfoot">No listing captured yet.</p>'}
+    ${alts.length ? `<h3 class="sh3">Same category, more protein per rupee</h3><div class="salts">${alts.map(card).join('')}</div>` : ''}
+    ${r.ok ? `<details class="slab"><summary>Nutrition label</summary><table><thead><tr><th></th><th>per 100 ${esc(r.u)}</th><th>${per}</th></tr></thead><tbody>${labelRows(r)}</tbody></table>${src ? `<p class="sfoot">Source: ${esc(src)}.</p>` : ''}</details>` : ''}
+    ${facts.length ? `<details class="slab"><summary>Details</summary><dl class="sfacts">${facts.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl></details>` : ''}
+    <p class="sfoot">Checked ${esc(fmtDate(r.dt))}. ${r.im ? 'Photo from the retailer or brand listing.' : 'Photo not found yet.'} Prices change often; confirm on the shop before buying.</p>
+    <div class="sfb" data-fbp="${esc(r.id)}"><button class="linkb" type="button" data-fbwrong>Spot a wrong number? Tell us</button></div>`;
 }
 function openSheet(id, opt = {}) {
   const r = byId[id]; if (!r) return;
@@ -280,7 +319,20 @@ function build() {
   $('#cp-ls').addEventListener('click', e => { const b = e.target.closest('[data-lsort]'); if (b) { L.sort = b.dataset.lsort; L.shown = 24; renderList(); } });
   $('#cp-sb').addEventListener('click', e => {
     const s = e.target.closest('[data-swap]'); if (s) { track('swap_clicked', {product_id: s.dataset.swap}); openSheet(s.dataset.swap, {from: 'swap'}); return; }
-    const a = e.target.closest('[data-shop]'); if (a) track('shop_clicked', {shop: a.dataset.shop});
+    const a = e.target.closest('[data-shop]'); if (a) { track('shop_clicked', {shop: a.dataset.shop}); return; }
+    const pc = e.target.closest('[data-pid]'); if (pc) { openSheet(pc.dataset.pid, {from: 'alternative'}); return; }
+    const box = e.target.closest('[data-fbp]'); if (!box) return;
+    if (e.target.closest('[data-fbwrong]')) {
+      box.innerHTML = `<b>What looks wrong?</b><div class="sfbk">${ISSUE.map(([k, l]) => `<button type="button" data-fbk="${k}" aria-pressed="false">${l}</button>`).join('')}</div><textarea rows="2" maxlength="500" placeholder="Optional: what should it say? A link helps."></textarea><button class="sfbs" type="button" data-fbsend disabled>Send</button>`;
+      track('feedback_prompt_shown', {prompt: 'product_issue', product_id: box.dataset.fbp}); return;
+    }
+    const k = e.target.closest('[data-fbk]');
+    if (k) { k.setAttribute('aria-pressed', k.getAttribute('aria-pressed') !== 'true'); box.querySelector('[data-fbsend]').disabled = !box.querySelector('[data-fbk][aria-pressed=true]'); return; }
+    if (e.target.closest('[data-fbsend]')) {
+      const r = byId[box.dataset.fbp];
+      track('feedback_submitted', {feedback_type: 'product_issue', product_id: r.id, brand: r.b, product_name: r.nm, category: r.c, issue: [...box.querySelectorAll('[data-fbk][aria-pressed=true]')].map(b => b.dataset.fbk).join(','), message: box.querySelector('textarea').value.trim()});
+      box.innerHTML = '<b>Thanks! We’ll re-check this product.</b>';
+    }
   });
   /* anywhere on the page: product tiles, shelf buttons, "see all" */
   document.addEventListener('click', e => {
@@ -321,5 +373,5 @@ const get = id => { const r = byId[id] || (P.length ? null : (typeof CP_SEED !==
 const pickIds = ids => ids.map(get).filter(r => r && r.c10);
 
 return {ready, get, pickIds, all: () => P, okN: () => okN, cats: () => cats, search, swapFor, openSheet, openList, attachSearch,
-  full, img, badge, vd, card, short, count, reduce, tone, grade, cword, per10, claim, noun, catLabel, esc, f1, nf, inr0, track};
+  full, img, badge, vd, card, pserv, short, count, reduce, tone, grade, cword, per10, claim, noun, catLabel, esc, f1, nf, inr0, track};
 })();

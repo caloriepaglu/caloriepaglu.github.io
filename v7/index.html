@@ -71,17 +71,7 @@
 .sec{padding-top:44px}
 .shd{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:12px}
 .shd p{margin:0;font-size:13px;color:var(--mute);text-align:right}
-.row{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:0 20px 4px;scrollbar-width:none}
-.row::-webkit-scrollbar{display:none}
-.cc{flex:0 0 156px;scroll-snap-align:start;display:flex;flex-direction:column;padding:0;border:1px solid var(--line);border-radius:18px;background:#fff;text-align:left;overflow:hidden;transition:transform .15s,box-shadow .15s}
-.cc:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgb(0 0 0/.08)}
-.cc .ph{height:118px;border-radius:0}
-.cx{display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:10px 12px 12px;flex:1}
-.cx b{font-size:14px;line-height:1.2}
-.cx small{font-size:13px;color:var(--mute)}
-.cx .bd{margin-top:6px}
-.g4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.g4 .cc{flex:auto}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 10px;align-items:start}
 .all{display:block;margin:20px auto 0;min-height:44px;border:0;background:none;font-size:15px;font-weight:700;text-decoration:underline;text-underline-offset:4px}
 .shelves{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .shelves button{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:56px;padding:0 16px;border-radius:16px;border:1px solid var(--line);background:#fff;font-size:15px;font-weight:700;text-align:left}
@@ -123,10 +113,7 @@
 @media (min-width:760px){.rules{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}.method{padding:56px 0 48px}}
 @media (max-width:380px){.ct b{font-size:26px}}
 @media (min-width:760px){
-  .row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));overflow:visible;margin:0;padding:0}
-  .row .cc:nth-child(n+5){display:none}
-  .g4{grid-template-columns:repeat(4,minmax(0,1fr))}
-  .cc .ph{height:150px}
+  .g3{grid-template-columns:repeat(6,minmax(0,1fr));gap:24px 14px}
   .shelves{grid-template-columns:repeat(4,minmax(0,1fr))}
 }
 @media (min-width:900px){
@@ -182,12 +169,12 @@
 
   <section class="wrap sec">
     <div class="shd"><h2>Caught</h2><p>Big protein claim, mostly other calories</p></div>
-    <div class="row" id="caught"></div>
+    <div class="hrow" id="caught"></div>
   </section>
 
   <section class="wrap sec">
     <div class="shd"><h2>The real deal</h2><p>Lots of protein, few calories</p></div>
-    <div class="g4" id="real"></div>
+    <div class="g3" id="real"></div>
     <button class="all" type="button" data-list>See all <span data-okn>1,285</span> products →</button>
   </section>
 
@@ -274,7 +261,7 @@ function pair(anim) {
   if (anim) requestAnimationFrame(() => requestAnimationFrame(() => document.querySelectorAll('#rows [data-w]').forEach(el => { el.style.width = el.dataset.w + '%'; })));
   $('#bridge').innerHTML = `That’s <b>${Math.round(a.pct)}%</b> vs <b>${Math.round(b.pct)}%</b> of calories from protein. We show this as <b>protein %</b> on every product.`;
 }
-const tile = (r, line) => `<button class="cc" type="button" data-pid="${esc(r.id)}">${img(r)}<span class="cx"><b>${esc(short(r))}</b><small>${line}</small>${badge(r)}</span></button>`;
+
 function lists() {
   const caught = CP.pickIds(CAUGHT);
   if (CP.all().length) {   // a few more from live data: 10 g+ protein per serving but under 20% of calories from protein
@@ -282,8 +269,14 @@ function lists() {
     CP.all().filter(r => CP.full(r) && r.im && !r.nv && r.pr === 'ready' && r.ps >= 10 && r.pct < 20).sort((x, y) => y.ps - x.ps)
       .forEach(r => { if (caught.length < 8 && !used.has(r.b)) { used.add(r.b); caught.push(r); } });
   }
-  $('#caught').innerHTML = caught.map(r => tile(r, `Says ${esc(claim(r))} · ${Math.round(r.ks)} kcal`)).join('');
-  $('#real').innerHTML = CP.pickIds(REAL).map(r => tile(r, `${f1(r.ps)} g protein in ${Math.round(r.ks)} kcal`)).join('');
+  $('#caught').innerHTML = caught.map(CP.card).join('');
+  const real = CP.pickIds(REAL);
+  if (CP.all().length) {   // two more from live data: mostly protein and not costly, one per brand
+    const used = new Set(real.map(r => r.b));
+    CP.all().filter(r => CP.full(r) && r.im && !r.nv && r.pr === 'ready' && r.pct >= 45 && r.c10 <= 40).sort((x, y) => (y.sc ?? 0) - (x.sc ?? 0))
+      .forEach(r => { if (real.length < 6 && !used.has(r.b)) { used.add(r.b); real.push(r); } });
+  }
+  $('#real').innerHTML = real.map(CP.card).join('');
 }
 function shelves() {
   const have = new Map(CP.cats().map(x => [x.c, x.n]));
