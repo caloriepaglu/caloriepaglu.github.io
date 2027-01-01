@@ -14,7 +14,7 @@ const nf = v => v.toLocaleString('en-IN');
 /* verdicts: same cut-offs as the live site */
 const grade = p => p >= 35 ? 'High protein' : p >= 20 ? 'Mid protein' : 'Low protein';
 const tone = p => p >= 35 ? 'g' : p >= 20 ? 'a' : 'r';
-const cword = r => !r.c10 ? null : r.c10 <= 30 ? 'Cheap' : r.c10 <= 60 ? 'Mid-price' : 'Costly';
+const cword = r => !r.c10 || !r.pv ? null : r.c10 <= 30 ? 'Cheap' : r.c10 <= 60 ? 'Mid-price' : 'Costly';  // no price verdict on an unconfirmed price
 const CT = {Cheap: 'g', 'Mid-price': 'a', Costly: 'r'};
 const CAT_LABEL = {'Milk, lassi & curd': 'Milk & lassi', 'Peanut butter & spreads': 'Peanut butter', 'Oats, muesli & cereal': 'Oats & muesli', 'Bread, atta & staples': 'Bread & atta', 'Soya & ready-to-cook': 'Soya', 'Ice cream & desserts': 'Ice cream', 'Makhana & roasted': 'Makhana'};
 const catLabel = c => CAT_LABEL[c] || c;
@@ -66,7 +66,8 @@ document.addEventListener('error', e => { const t = e.target; if (t.tagName === 
 const REL = (a, b) => ((b._rel || 0) + (b.ok ? 0 : -50) + (b.sc || 0) / 60) - ((a._rel || 0) + (a.ok ? 0 : -50) + (a.sc || 0) / 60);
 const SORTS = {
   dens: (a, b) => (b.dens ?? -1) - (a.dens ?? -1),
-  c10: (a, b) => (a.c10 ?? 1e9) - (b.c10 ?? 1e9),
+  // only confirmed prices (pv) can rank: unconfirmed ones come after all confirmed ones
+  c10: (a, b) => ((a.pv ? 0 : 1) - (b.pv ? 0 : 1)) || (a.c10 ?? 1e9) - (b.c10 ?? 1e9),
   ks: (a, b) => (a.ks ?? 1e9) - (b.ks ?? 1e9),
   rel: REL,
 };
@@ -157,9 +158,9 @@ function sheetHTML(r) {
   const sw = swapFor(r), offs = r.offs || [], seen = new Set(offs.map(o => o.p));
   const per = `${r.c === 'Bars' ? 'per bar' : 'per serving'} (${f1(r.sv)} ${esc(r.u)}${r.svt ? ', typical serving' : ''})`;
   const tags = [r.nv ? 'Non-veg' : 'Veg', r.pr === 'cook' ? 'Kitchen staple' : 'Ready to eat', ...(r.tg || [])].map(cap);
-  const buy = offs.map((o, i) => `<div class="sbuy"><div><b>${esc(o.p)}${i === 0 && offs.length > 1 ? '<span class="sbest">Cheapest</span>' : ''}</b><small>${inr(o.pr)} for ${f1(o.sz)} ${esc(r.u)}${o.mrp && o.mrp > o.pr ? ` · MRP ${inr(o.mrp)}` : ''}${o.per ? ` · ${inr(o.per)} per 100 ${esc(r.u)}` : ''}${o.ck ? ` · checked ${ckDate(o.ck)}` : ''}</small></div>${o.url ? `<a href="${esc(o.url)}" target="_blank" rel="noopener" data-shop="${esc(o.p)}">Open</a>` : ''}</div>`).join('')
+  const buy = offs.map((o, i) => `<div class="sbuy"><div><b>${esc(o.p)}${i === 0 && offs.length > 1 && r.pv ? '<span class="sbest">Best price</span>' : ''}</b><small>${inr(o.pr)} for ${f1(o.sz)} ${esc(r.u)}${o.mrp && o.mrp > o.pr ? ` · MRP ${inr(o.mrp)}` : ''}${o.per ? ` · ${inr(o.per)} per 100 ${esc(r.u)}` : ''}${o.dl ? ' · one-off deal' : ''}${o.t ? ` · confirmed ${ckDate(o.ck)}` : o.ck ? ` · seen ${ckDate(o.ck)}, not yet confirmed` : ' · not yet confirmed'}</small></div>${o.url ? `<a href="${esc(o.url)}" target="_blank" rel="noopener" data-shop="${esc(o.p)}">Open</a>` : ''}</div>`).join('')
     + (r.w || []).filter(w => !seen.has(w.p) && w.url).map(w => `<div class="sbuy"><div><b>${esc(w.p)}</b><small>${w.k === 'search' ? 'Listed here; price not captured' : 'Price not captured'}</small></div><a href="${esc(w.url)}" target="_blank" rel="noopener" data-shop="${esc(w.p)}">${w.k === 'search' ? 'Search' : 'Open'}</a></div>`).join('');
-  const alts = r.ok && r.c10 ? P.filter(x => full(x) && x.im && x.c === r.c && x.id !== r.id && x.pct >= r.pct && x.c10 < r.c10 * .85 && (r.nv || !x.nv)).sort((a, b) => (b.sc ?? 0) - (a.sc ?? 0)).slice(0, 3) : [];
+  const alts = r.ok && r.c10 ? P.filter(x => full(x) && x.pv && x.im && x.c === r.c && x.id !== r.id && x.pct >= r.pct && x.c10 < r.c10 * .85 && (r.nv || !x.nv)).sort((a, b) => (b.sc ?? 0) - (a.sc ?? 0)).slice(0, 3) : [];
   const facts = [['Protein source', r.ps_src], ['Sweetener', r.sw], ['Ingredients and claims', r.cl]].filter(x => x[1] && !/^none listed$/i.test(x[1]));
   const issues = r.ok ? (r.iss || []).filter(i => ISS_TXT[i]).map(i => `<div class="snote">${esc(ISS_TXT[i])}</div>`).join('') : '';
   const src = srcTxt(r.ns);
@@ -172,7 +173,7 @@ function sheetHTML(r) {
     <div class="sst">
       <div><b>${f1(r.ps)} g</b><span>protein</span></div>
       <div><b>${Math.round(r.ks)}</b><span>kcal</span></div>
-      ${r.c10 ? `<div><b>${inr0(r.c10)}</b><span>per 10 g protein</span></div>` : '<div><b class="np">No price yet</b><span>we couldn’t find one</span></div>'}
+      ${r.c10 ? `<div><b>${inr0(r.c10)}</b><span>per 10 g protein${r.pv ? '' : ', unconfirmed'}</span></div>` : '<div><b class="np">No price yet</b><span>we couldn’t find one</span></div>'}
       <div><b>${r.sc ?? '–'}<small>/100</small></b><span>lean score${r.est ? ' (estimated)' : ''}</span></div>
     </div>
     <p class="sper">Protein and calories ${per}.${r.c10 && r.prem != null ? ' ' + premTxt(r.prem) : ''}</p>`
@@ -588,6 +589,7 @@ const ready = (async () => {
     r.ks = r.ok ? r.n.kcal * r.sv / 100 : null;
     byId[r.id] = r;
   });
+  P.forEach(r => (r.alias || []).forEach(a => { byId[a] = byId[a] || r; }));  // merged duplicates: old #p- links still open
   P.forEach(indexProduct);
   buildSug();
   okN = P.filter(full).length;
