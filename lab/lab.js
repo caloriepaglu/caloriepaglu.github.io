@@ -204,14 +204,21 @@ function listRows() {
   const b = L.q && wantsNV(L.q, parseQuery(L.q).C) || L.cat === 'Meat snacks' ? a : vegFirst(a);
   return L.q ? fullFirst(b) : b;
 }
-function renderList() {
+function renderList(glide) {
   const a = listRows();
   $('#cp-lh').textContent = L.q ? `“${L.q}”` : L.cat === 'All' ? 'All products' : catLabel(L.cat);
   $('#cp-ln').textContent = `${nf(a.length)} product${a.length === 1 ? '' : 's'}`;
   $('#cp-lc').innerHTML = [{c: 'All'}, ...cats].map(x => `<button type="button" data-lcat="${esc(x.c)}" aria-pressed="${L.cat === x.c}">${esc(catLabel(x.c))}</button>`).join('');
+  centerChip(!!glide);
   $('#cp-ls').innerHTML = SORT_LBL.filter(([k]) => k !== 'rel' || L.q).map(([k, l]) => `<button type="button" data-lsort="${k}" aria-pressed="${L.sort === k}">${l}</button>`).join('');
   $('#cp-lg').innerHTML = a.length ? a.slice(0, L.shown).map(card).join('') : `<p class="lnone" style="grid-column:1/-1">Nothing matches${L.q ? ` “${esc(L.q)}”` : ''}. Try a brand or a food, like “lassi”.</p>`;
   $('#cp-lm').hidden = a.length <= L.shown;
+}
+/* keep the selected shelf in the middle of the filter row */
+function centerChip(smooth) {
+  const row = $('#cp-lc'), b = row && row.querySelector('[aria-pressed=true]'); if (!b) return;
+  const go = () => row.scrollTo({left: Math.max(0, b.offsetLeft - (row.clientWidth - b.offsetWidth) / 2), behavior: smooth && !reduce ? 'smooth' : 'auto'});
+  requestAnimationFrame(go);
 }
 function openList(opt = {}) {
   Object.assign(L, {cat: 'All', q: '', sort: 'dens'}, opt, {shown: 24});
@@ -315,7 +322,14 @@ function build() {
   let lt;
   $('#cp-lq').addEventListener('input', e => { clearTimeout(lt); lt = setTimeout(() => { const q = e.target.value.trim(); L.q = q; L.sort = q ? 'rel' : (L.sort === 'rel' ? 'dens' : L.sort); L.shown = 24; renderList(); }, 200); });
   $('#cp-lf').addEventListener('submit', e => { e.preventDefault(); $('#cp-lq').blur(); });
-  $('#cp-lc').addEventListener('click', e => { const b = e.target.closest('[data-lcat]'); if (b) { L.cat = b.dataset.lcat; L.shown = 24; renderList(); $('#cp-list').scrollTop = 0; } });
+  $('#cp-lc').addEventListener('click', e => {
+    const b = e.target.closest('[data-lcat]'); if (!b) return;
+    const row = $('#cp-lc'), x = row.scrollLeft;
+    L.cat = b.dataset.lcat; L.shown = 24; renderList(true); row.scrollLeft = x; $('#cp-list').scrollTop = 0;
+    track('list_shelf', {category: L.cat});
+  });
+  /* mouse wheel scrolls the filter row sideways on desktop */
+  $('#cp-lc').addEventListener('wheel', e => { const row = e.currentTarget; if (Math.abs(e.deltaY) > Math.abs(e.deltaX) && row.scrollWidth > row.clientWidth) { row.scrollLeft += e.deltaY; e.preventDefault(); } }, {passive: false});
   $('#cp-ls').addEventListener('click', e => { const b = e.target.closest('[data-lsort]'); if (b) { L.sort = b.dataset.lsort; L.shown = 24; renderList(); } });
   $('#cp-sb').addEventListener('click', e => {
     const s = e.target.closest('[data-swap]'); if (s) { track('swap_clicked', {product_id: s.dataset.swap}); openSheet(s.dataset.swap, {from: 'swap'}); return; }
