@@ -44,7 +44,8 @@ h2{font-size:21px}
 .dr:hover,.dr.on{background:var(--soft)}
 .dr .ph{width:52px;height:52px;border-radius:10px}
 .dr .ph img{mix-blend-mode:normal}
-.dr .nm{font-size:14px;font-weight:700;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.dr .nm{font-size:14px;font-weight:700;line-height:1.25;min-width:0}
+.dr .nt{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .dr .nm small{display:block;font-size:12px;font-weight:500;color:var(--mute)}
 .dr .pv{text-align:right}
 .dr .pv b{display:block;font-size:20px;font-weight:900;line-height:1}
@@ -55,6 +56,23 @@ h2{font-size:21px}
 .dall{display:block;width:100%;margin-top:4px;padding:12px;border:0;border-top:1px solid var(--line);background:none;font-size:14px;font-weight:700;text-align:center;border-radius:0 0 12px 12px}
 .dall:hover{background:var(--soft)}
 .dnone{padding:14px 12px;font-size:14px;color:var(--ink2)}
+
+.hh{padding:8px 8px 4px}
+.hh b{display:block;font-size:15px}
+.hh small{font-size:13px;color:var(--mute)}
+.hx{display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;align-items:center;width:100%;padding:8px;border:0;border-radius:10px;background:none;text-align:left}
+.hx:hover,.hx:focus-visible{background:var(--soft)}
+.hx .si{width:34px;height:34px;border-radius:50%;background:var(--soft);display:grid;place-items:center}
+.hx .si svg{width:16px;height:16px;fill:none;stroke:var(--ink);stroke-width:2.4;stroke-linecap:round}
+.hx b{display:block;font-size:15px}
+.ch{display:flex;flex-wrap:wrap;gap:5px;margin-top:3px}
+.ch span{background:var(--soft);border-radius:999px;padding:1px 8px;font-size:12px}
+.hx:hover .ch span{background:#fff}
+.ch .y,.hx:hover .ch .y{background:#fff3b0}
+.dund{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:8px 10px 6px}
+.dund small{font-size:12px;font-weight:700;color:var(--mute)}
+.dund .ch{margin:0}
+.dr .nm em{display:block;font-style:normal;font-size:12px;font-weight:500;color:var(--ink2);margin-top:1px}
 
 /* product sheet */
 #cp-scrim{position:fixed;inset:0;z-index:60;background:rgb(12 12 12/.38);opacity:0;pointer-events:none;transition:opacity .2s}

@@ -76,8 +76,16 @@ function search(q) {
     else { r._rel = 1; if (!r.ok) return false; }
     return true;
   });
-  return out.sort(C.sort ? SORTS[C.sort] : REL);
+  /* keep only solid matches, so "lean bar under ₹100" sorted leanest-first doesn't lead with a milkshake */
+  let res = out;
+  if (Q.concepts.length) { const top = Math.max(0, ...out.map(r => r._rel)); res = out.filter(r => r._rel >= top * .5); }
+  res.sort(C.sort ? SORTS[C.sort] : REL);
+  return wantsNV(q, C) ? res : vegFirst(res);
 }
+/* only a few non-veg products: keep them below veg ones unless someone asks for them */
+const NVQ = /\b(chicken|eggs?|fish|tuna|prawns?|meat|mutton|jerky|non[- ]?veg|nonveg)\b/i;
+const wantsNV = (q, C) => (C && C.diet === 'nv') || NVQ.test(q || '');
+const vegFirst = a => a.filter(r => !r.nv).concat(a.filter(r => r.nv));
 
 /* a leaner product from the same shelf: clearly more protein per calorie, similar protein, not much pricier */
 function swapFor(r) {
@@ -146,11 +154,12 @@ function openSheet(id, opt = {}) {
 
 /* ---------- product list ---------- */
 const L = {cat: 'All', q: '', sort: 'dens', shown: 24};
-const SORT_LBL = [['rel', 'Best match'], ['dens', 'Most protein'], ['c10', 'Cheapest protein'], ['ks', 'Fewest kcal']];
+const SORT_LBL = [['rel', 'Best match'], ['dens', 'Leanest'], ['c10', 'Cheapest protein'], ['ks', 'Fewest kcal']];
 function listRows() {
   let a = L.q ? search(L.q) : P.filter(r => r.ok);
   if (L.cat !== 'All') a = a.filter(r => r.c === L.cat);
-  return L.sort === 'rel' ? a : a.slice().sort(SORTS[L.sort]);
+  if (L.sort !== 'rel') a = a.slice().sort(SORTS[L.sort]);
+  return L.q && wantsNV(L.q, parseQuery(L.q).C) || L.cat === 'Meat snacks' ? a : vegFirst(a);
 }
 function renderList() {
   const a = listRows();
@@ -173,6 +182,11 @@ function openList(opt = {}) {
 
 /* ---------- live search box with instant verdicts ---------- */
 const TRY = ['Yoga Bar', 'Amul lassi', 'protein chips', 'skyr', 'peanut butter'];
+const EXQ = ['chocolate bar under 200 kcal', 'lean bar under ₹100', '20 g protein drink', 'chips under ₹50', 'high protein curd'];
+const HINT_CATS = ['Bars', 'Chips & puffs', 'Yogurt & skyr', 'Shakes', 'Milk, lassi & curd'];
+const SI = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg>';
+/* what the search understood, as chips: concepts grey, limits (kcal, price, protein) yellow */
+const undChips = Q => Q.und.map((u, i) => `<span class="${i >= Q.concepts.length ? 'y' : ''}">${esc(u)}</span>`).join('');
 let sid = 0;
 function attachSearch(form, opt = {}) {
   const input = form.querySelector('input'), box = form.querySelector('.drop');
@@ -189,13 +203,17 @@ function attachSearch(form, opt = {}) {
     if (!q) {
       rows = []; all = [];
       if (opt.inline) { close(); return; }
-      box.innerHTML = `<div class="dsug">Try</div><div class="dchips">${TRY.map(t => `<button type="button" data-try="${esc(t)}">${esc(t)}</button>`).join('')}</div>`;
+      box.innerHTML = opt.hints
+        ? `<div class="hh"><b>Ask it like you’d ask a friend</b><small>Tap one to try it</small></div>${EXQ.map(x => `<button class="hx" type="button" data-try="${esc(x)}"><span class="si">${SI}</span><span><b>${esc(x)}</b><span class="ch">${undChips(parseQuery(x))}</span></span></button>`).join('')}
+          <div class="hh" style="padding-top:12px"><b>Or jump to a shelf</b></div><div class="dchips">${HINT_CATS.filter(c => cats.some(x => x.c === c)).map(c => `<button type="button" data-hcat="${esc(c)}">${esc(c === 'Bars' ? 'Protein bars' : catLabel(c))}</button>`).join('')}</div>`
+        : `<div class="dsug">Try</div><div class="dchips">${TRY.map(t => `<button type="button" data-try="${esc(t)}">${esc(t)}</button>`).join('')}</div>`;
       show(); return;
     }
     if (!P.length) { rows = []; all = []; box.innerHTML = '<p class="dnone">Loading products…</p>'; show(); ready.then(render); return; }
     all = search(q); rows = all.slice(0, limit); on = -1;
+    const QQ = parseQuery(q), und = opt.hints && Object.keys(QQ.C).length ? `<div class="dund"><small>Looking for</small><span class="ch">${undChips(QQ)}</span></div>` : '';
     box.innerHTML = rows.length
-      ? rows.map((r, i) => `<button type="button" class="dr" role="option" id="${uid}-${i}" data-i="${i}">${img(r)}<span class="nm"><small>${esc(r.b)}</small>${esc(r.nm)}</span><span class="pv">${r.ok ? `<b class="t-${tone(r.pct)}">${Math.round(r.pct)}%</b><span>protein</span>` : '<span>No label yet</span>'}</span></button>`).join('')
+      ? und + rows.map((r, i) => `<button type="button" class="dr" role="option" id="${uid}-${i}" data-i="${i}">${img(r)}<span class="nm"><small>${esc(r.b)}</small><span class="nt">${esc(r.nm)}</span>${opt.hints && r.ok ? `<em>${f1(r.ps)} g protein · ${Math.round(r.ks)} kcal</em>` : ''}</span><span class="pv">${r.ok ? `<b class="t-${tone(r.pct)}">${Math.round(r.pct)}%</b><span>protein</span>` : '<span>No label yet</span>'}</span></button>`).join('')
         + (all.length > limit ? `<button type="button" class="dall" data-allq>See all ${nf(all.length)} results</button>` : '')
       : `<p class="dnone">Nothing found for “${esc(q)}”. Try a brand or a food, like “lassi”.</p>`;
     show();
@@ -214,7 +232,8 @@ function attachSearch(form, opt = {}) {
   box.addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
     if (b.dataset.i != null) pick(rows[+b.dataset.i]);
-    else if (b.dataset.try) { input.value = b.dataset.try; render(); input.focus(); }
+    else if (b.dataset.try) { input.value = b.dataset.try; render(); input.focus(); track('search_example_tapped', {query: b.dataset.try}); }
+    else if (b.dataset.hcat) { close(); input.blur(); openList({cat: b.dataset.hcat}); }
     else if (b.hasAttribute('data-allq')) { const q = input.value.trim(); close(); openList({q}); }
   });
   form.addEventListener('submit', e => {
@@ -225,7 +244,8 @@ function attachSearch(form, opt = {}) {
     if (rows.length === 1) { pick(rows[0]); return; }
     close(); input.blur(); openList({q});
   });
-  if (!opt.inline) document.addEventListener('click', e => { if (!form.contains(e.target)) close(); });
+  /* composedPath, not contains: a tapped suggestion is already replaced by results when this runs */
+  if (!opt.inline) document.addEventListener('click', e => { if (!e.composedPath().includes(form)) close(); });
   return {render, close, input};
 }
 
@@ -235,7 +255,7 @@ function footer() {
   el.className = 'ft';
   el.innerHTML = `<div class="wrap"><p>Calorie Paglu compares ${nf(okN)} high-protein packaged foods sold in India by how much of their calories come from protein, and what that protein costs.</p>
     <nav><a href="${ROOT}#method">How we score</a><a href="${ROOT}">Full site</a><a href="https://www.instagram.com/caloriepaglu/" target="_blank" rel="noopener">Instagram</a></nav>
-    <p class="lab">Test designs:${['v3', 'v4', 'v5', 'v6'].map(v => `<a href="${ROOT}${v}/"${v === VER ? ' aria-current="page"' : ''}>${v}</a>`).join('')}</p></div>`;
+    <p class="lab">Test designs:${['v3', 'v4', 'v5', 'v6', 'v7'].map(v => `<a href="${ROOT}${v}/"${v === VER ? ' aria-current="page"' : ''}>${v}</a>`).join('')}</p></div>`;
 }
 function build() {
   document.body.insertAdjacentHTML('beforeend', `<div id="cp-scrim"></div>
@@ -284,6 +304,7 @@ const ready = (async () => {
   P.forEach(r => { if (r.ok) cnt[r.c] = (cnt[r.c] || 0) + 1; });
   cats = CAT_ORDER.filter(c => c !== 'Other' && cnt[c] >= 5).map(c => ({c, n: cnt[c]}));
   document.querySelectorAll('[data-okn]').forEach(el => { el.textContent = nf(okN); });
+  document.querySelectorAll('[data-okn-ph]').forEach(el => { el.placeholder = el.dataset.oknPh.replace('{n}', nf(okN)); });
   build();
   const h = location.hash;
   if (h.startsWith('#p-') && byId[h.slice(3)]) { history.replaceState(null, '', location.pathname + location.search); openSheet(h.slice(3), {from: 'link'}); }
