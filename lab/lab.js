@@ -280,13 +280,13 @@ function attachSearch(form, opt = {}) {
     all = search(q); rows = all.slice(0, limit); on = -1;
     const und = opt.hints ? filtersLine(parseQuery(q)) : '';
     box.innerHTML = rows.length
-      ? und + rows.map((r, i) => resultRow(r, i, uid)).join('')
+      ? und + (opt.hints ? `<div class="dgrid">${rows.map(card).join('')}</div>` : rows.map((r, i) => resultRow(r, i, uid)).join(''))
         + (all.length > limit ? `<button type="button" class="dall" data-allq>See all ${nf(all.length)} results</button>` : '')
-      : (() => { const sim = opt.hints ? similarTo(q).slice(0, 4) : []; return `<div class="dnone"><b>We don’t have “${esc(q)}” yet.</b><div data-reqbox><button class="linkb" type="button" data-req="${esc(q)}">Request this product</button></div></div>${sim.length ? `<div class="hh"><b>Similar products</b></div>${sim.map(r => resultRow(r)).join('')}` : ''}`; })();
+      : (() => { const sim = opt.hints ? similarTo(q).slice(0, 4) : []; return `<div class="dnone"><b>We don’t have “${esc(q)}” yet.</b><div data-reqbox><button class="linkb" type="button" data-req="${esc(q)}">Request this product</button></div></div>${sim.length ? `<div class="hh"><b>Similar products</b></div><div class="dgrid">${sim.map(card).join('')}</div>` : ''}`; })();
     show();
     clearTimeout(tq); tq = setTimeout(() => track('search', {q, results: all.length}), 1200);
   }
-  const hi = () => { box.querySelectorAll('.dr').forEach((b, i) => b.classList.toggle('on', i === on)); if (on >= 0) { input.setAttribute('aria-activedescendant', `${uid}-${on}`); box.querySelector(`#${uid}-${on}`).scrollIntoView({block: 'nearest'}); } };
+  const hi = () => { const items = box.querySelectorAll('.dr[data-i], .dgrid .pc'); items.forEach((b, i) => b.classList.toggle('on', i === on)); if (on >= 0 && items[on]) { if (items[on].id) input.setAttribute('aria-activedescendant', items[on].id); items[on].scrollIntoView({block: 'nearest'}); } };
   input.addEventListener('input', render);
   input.addEventListener('focus', () => { if (opt.screen && isPhone()) return; if (!opt.inline || input.value.trim()) render(); });
   if (opt.screen) {
@@ -304,7 +304,7 @@ function attachSearch(form, opt = {}) {
   box.addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
     if (b.dataset.i != null) pick(rows[+b.dataset.i]);
-    else if (b.dataset.pid) { close(); input.blur(); openSheet(b.dataset.pid, {from: 'similar'}); }
+    else if (b.dataset.pid) { const hit = rows.find(r => r.id === b.dataset.pid); if (hit) { pick(hit); return; } close(); input.blur(); openSheet(b.dataset.pid, {from: 'similar'}); }
     else if (b.dataset.try) { input.value = b.dataset.try; render(); input.focus(); track('search_example_tapped', {query: b.dataset.try}); }
     else if (b.dataset.hcat) { close(); input.blur(); openList({cat: b.dataset.hcat}); }
     else if (b.hasAttribute('data-clrrec')) { store.set('cp-recent', []); render(); input.focus(); }
@@ -364,7 +364,7 @@ function buildSearch() {
     else if (b.dataset.hcat) { inp.blur(); openList({cat: b.dataset.hcat}); }
     else if (b.hasAttribute('data-clrrec')) { store.set('cp-recent', []); renderScreen(); }
     else if (b.hasAttribute('data-allq')) { const q = inp.value.trim(); addRecent(q); inp.blur(); openList({q}); }
-    else if (b.dataset.pid && b.classList.contains('dr')) { addRecent(inp.value); inp.blur(); track('search_pick', {q: inp.value, product_id: b.dataset.pid, screen: true}); }   // the page-wide handler opens the product
+    else if (b.dataset.pid && inp.value.trim()) { addRecent(inp.value); inp.blur(); track('search_pick', {q: inp.value, product_id: b.dataset.pid, screen: true}); }   // the page-wide handler opens the product
   });
 }
 function renderScreen() {
@@ -378,9 +378,9 @@ function renderScreen() {
     return;
   }
   if (!P.length) { el.innerHTML = '<p class="dnone">Loading products…</p>'; ready.then(renderScreen); return; }
-  const all = search(q), rows = all.slice(0, 20);
+  const all = search(q), rows = all.slice(0, 18);
   el.innerHTML = rows.length
-    ? filtersLine(parseQuery(q)) + rows.map(r => resultRow(r)).join('') + (all.length > rows.length ? `<button type="button" class="dall" data-allq>See all ${nf(all.length)} results</button>` : '')
+    ? filtersLine(parseQuery(q)) + `<div class="lgrid ssgrid">${rows.map(card).join('')}</div>` + (all.length > rows.length ? `<button type="button" class="lmore" data-allq>See all ${nf(all.length)} results</button>` : '')
     : emptyHTML(q);
 }
 function openSearch(prefill = '') {

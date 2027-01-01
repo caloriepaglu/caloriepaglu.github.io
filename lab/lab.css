@@ -72,6 +72,10 @@ h2{font-size:21px}
 .dund{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:8px 10px 6px}
 .dund small{font-size:12px;font-weight:700;color:var(--mute)}
 .dund .ch{margin:0}
+.dgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 12px;padding:8px 8px 10px}
+.dgrid .pc.on .pci{border-color:var(--ink)}
+.ssgrid{padding-top:8px}
+.ssb .lmore{margin-top:4px}
 .dr .nm em{display:block;font-style:normal;font-size:12px;font-weight:500;color:var(--ink2);margin-top:1px}
 
 /* product sheet */
