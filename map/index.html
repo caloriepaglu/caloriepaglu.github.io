@@ -170,7 +170,7 @@ function dots() {
   top.forEach(d => g.appendChild(d));   // lit dots drawn on top
   const n = base().filter(r => !any || lit(r)).length;
   const why = [S.cat !== 'All' && catLabel(S.cat), S.zone && ZONES[S.zone][0], hits && `“${S.q}”`].filter(Boolean);
-  $('#mnote').innerHTML = any ? `<b>${nf(n)}</b> lit up · ${esc(why.join(' + '))} <button type="button" data-clear>Clear</button>` : `${nf(n)} products`;
+  $('#mnote').innerHTML = any ? `<b>${nf(n)}</b> lit up · ${esc(why.join(' + '))} <button type="button" data-clear>Clear</button>` : 'Every product on one chart';
 }
 function nearest(e, rad) {
   const b = svg.getBoundingClientRect(), x = e.clientX - b.left, y = e.clientY - b.top, any = anyF();

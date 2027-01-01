@@ -43,6 +43,7 @@ const I = {
 };
 
 let P = [], byId = {}, okN = 0, cats = [];
+const TOTAL = '1,000+';   // never show the exact product count
 
 /* ---------- small renderers ---------- */
 const img = (r, cls = '', extra = '', eager = false) => `<span class="ph ${cls}${r.im ? '' : ' noimg'}" data-b="${esc(r.b)}">${r.im ? `<img src="${ROOT}${esc(r.im)}" alt="" ${eager ? '' : 'loading="lazy" '}decoding="async">` : ''}${extra}</span>`;
@@ -395,7 +396,7 @@ const lastTok = raw => ((raw || '').trim().split(/\s+/).pop() || '');
 
 /* ---------- rotating placeholder: "Search" + an example that slides up every few seconds ---------- */
 const PH_WORDS = ['chocolate bar under 200 kcal', 'Yoga Bar', 'Greek yogurt', 'chips under ₹50', 'high protein curd', 'makhana', '20 g protein drink', 'peanut butter', 'Amul lassi', 'lean bar under ₹100'];
-const phItem = k => k % (PH_WORDS.length + 1) === 0 ? `${okN ? nf(okN) : 'all'} products` : `“${PH_WORDS[(k % (PH_WORDS.length + 1)) - 1]}”`;
+const phItem = k => k % (PH_WORDS.length + 1) === 0 ? `${TOTAL} products` : `“${PH_WORDS[(k % (PH_WORDS.length + 1)) - 1]}”`;
 function rotatePlaceholder(input) {
   if (!input || input._rph) return; input._rph = true;
   const form = input.parentNode;
@@ -509,7 +510,7 @@ function footer() {
   const el = document.getElementById('ft'); if (!el) return;
   const test = /^v\d$/.test(VER), home = !test && VER !== 'map';
   el.className = 'ft';
-  el.innerHTML = `<div class="wrap"><p>Calorie Paglu compares ${nf(okN)} high-protein packaged foods sold in India by how much of their calories come from protein, and what that protein costs.</p>
+  el.innerHTML = `<div class="wrap"><p>Calorie Paglu compares ${TOTAL} high-protein packaged foods sold in India by how much of their calories come from protein, and what that protein costs.</p>
     <nav><a href="${document.getElementById('method') ? '#method' : ROOT + '#method'}">How it’s scored</a>${home ? `<a href="${ROOT}map/">Protein map</a>` : `<a href="${ROOT}">Home</a>`}<a href="https://www.instagram.com/caloriepaglu/" target="_blank" rel="noopener">Instagram</a><button type="button" class="linkb" data-fbopen>Send feedback</button></nav>
     <div class="ffb" data-fbo hidden></div>
     <p class="fine">Not medical or nutrition advice. We count visits and clicks anonymously to improve the site. No sign-up, no ads.</p>
@@ -529,7 +530,7 @@ function build() {
   document.body.insertAdjacentHTML('beforeend', `<div id="cp-scrim"></div>
   <aside id="cp-sheet" role="dialog" aria-modal="true" aria-labelledby="cp-st"><div class="cp-grab"><button class="cp-x" type="button" aria-label="Close">${I.x}</button></div><div id="cp-sb"></div></aside>
   <section id="cp-list" role="dialog" aria-modal="true" aria-label="Products" data-sec="list">
-    <div class="lt"><div class="wrap ltr"><button class="ib lback" type="button" aria-label="Back">${I.back}</button><form id="cp-lf" role="search"><label class="sr" for="cp-lq">Search products</label><input id="cp-lq" type="search" placeholder="Search ${nf(okN)} products" autocomplete="off" enterkeyhint="search"></form></div>
+    <div class="lt"><div class="wrap ltr"><button class="ib lback" type="button" aria-label="Back">${I.back}</button><form id="cp-lf" role="search"><label class="sr" for="cp-lq">Search products</label><input id="cp-lq" type="search" placeholder="Search ${TOTAL} products" autocomplete="off" enterkeyhint="search"></form></div>
     <div class="lcats" id="cp-lc"></div></div>
     <div class="wrap"><div class="lhd"><div><h2 id="cp-lh"></h2><p id="cp-ln"></p></div><div class="lsort" id="cp-ls" role="group" aria-label="Sort"></div></div><div class="lgrid" id="cp-lg"></div><button class="lmore" id="cp-lm" type="button">Show more</button></div>
   </section>`);
@@ -596,8 +597,8 @@ const ready = (async () => {
   const cnt = {};
   P.forEach(r => { if (full(r)) cnt[r.c] = (cnt[r.c] || 0) + 1; });
   cats = CAT_ORDER.filter(c => c !== 'Other' && cnt[c] >= 5).map(c => ({c, n: cnt[c]}));
-  document.querySelectorAll('[data-okn]').forEach(el => { el.textContent = nf(okN); });
-  document.querySelectorAll('[data-okn-ph]').forEach(el => { el.placeholder = el.dataset.oknPh.replace('{n}', nf(okN)); });
+  document.querySelectorAll('[data-okn]').forEach(el => { el.textContent = TOTAL; });
+  document.querySelectorAll('[data-okn-ph]').forEach(el => { el.placeholder = el.dataset.oknPh.replace('{n}', TOTAL); });
   document.querySelectorAll('.rph-w i').forEach(i => { if (/ products$/.test(i.textContent)) i.textContent = phItem(0); });
   build();
   const h = location.hash, clean = () => history.replaceState(null, '', location.pathname + location.search);
