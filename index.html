@@ -147,7 +147,7 @@
   <button class="ib" id="sbtn" type="button" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
 </header></div>
 <main>
-  <section class="hero">
+  <section class="hero" id="compare" data-sec="compare">
     <div class="wrap hg">
       <h1>Same protein.<br>Different calories.</h1>
       <div class="cmp">
@@ -160,7 +160,7 @@
     </div>
   </section>
 
-  <section class="wrap srch" id="srch">
+  <section class="wrap srch" id="srch" data-sec="search_chips">
     <h2>What’s really in your snack?</h2>
     <form class="sf" id="sf" role="search">
       <label class="sr" for="q">Search products</label>
@@ -180,18 +180,18 @@
 
   <section class="wrap sec">
     <div class="shd"><h2>Caught</h2><p>Big protein claim, mostly other calories</p></div>
-    <div class="hrow" id="caught"></div>
+    <div class="hrow" id="caught" data-sec="caught"></div>
   </section>
 
   <section class="wrap sec">
     <div class="shd"><h2>The real deal</h2><p>Lots of protein, few calories</p></div>
-    <div class="g3" id="real"></div>
-    <button class="all" type="button" data-list>See all <span data-okn>1,285</span> products →</button>
+    <div class="g3" id="real" data-sec="real_deal"></div>
+    <button class="all" type="button" data-list data-sec="real_deal_see_all">See all <span data-okn>1,285</span> products →</button>
   </section>
 
   <section class="wrap sec">
     <h2 style="margin-bottom:12px">Browse by shelf</h2>
-    <div class="shelves" id="shelves">
+    <div class="shelves" id="shelves" data-sec="shelves">
       <button type="button" data-cat="Bars">Protein bars</button>
       <button type="button" data-cat="Yogurt &amp; skyr">Yogurt &amp; skyr</button>
       <button type="button" data-cat="Chips &amp; puffs">Chips &amp; puffs</button>
@@ -308,6 +308,11 @@ $('#tabs').addEventListener('click', e => {
 const s = CP.attachSearch($('#sf'), {hints: true, limit: 8, screen: true});
 CP.rotatePlaceholder(s.input);
 $('#sbtn').addEventListener('click', () => { if (CP.isPhone()) CP.openSearch(); else s.input.focus(); });
+/* which sections people reach (same event as the old site) */
+const seenSec = new Set();
+const io2 = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting && !seenSec.has(e.target.id)) { seenSec.add(e.target.id); CP.track('section_viewed', {section: e.target.id}); } }), {threshold: .35});
+['compare', 'srch', 'caught', 'real', 'shelves', 'method'].forEach(id => { const el = document.getElementById(id); if (el) io2.observe(el); });
+$('.mapc').addEventListener('click', () => CP.track('map_link_clicked', {from: 'home'}));
 $('#rm').addEventListener('click', () => {
   const open = $('#method').classList.toggle('open');
   $('#rm').textContent = open ? 'Show less' : 'Read more';

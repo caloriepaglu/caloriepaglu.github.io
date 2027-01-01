@@ -183,7 +183,7 @@ function pick(id) {
   S.sel = id; dots();
   const r = CP.get(id); if (!r) { $('#pick').innerHTML = ''; return; }
   $('#pick').innerHTML = `<div class="pick">${img(r)}<div><b>${esc(r.nm)}</b><small>${esc(r.b)} · ${esc(catLabel(r.c))}</small><div class="s"><b class="t-${tone(r.pct)}">${Math.round(r.pct)}%</b> protein · <b>${inr0(r.c10)}</b> per 10 g · ${Math.round(r.ks)} kcal</div></div><button type="button" data-pid="${esc(r.id)}" data-from="map">View</button></div>`;
-  CP.track('map_dot', {product_id: id});
+  CP.track('map_dot_tapped', {product_id: id});
 }
 function zoneList() {
   const el = $('#zl');
@@ -213,8 +213,8 @@ svg.addEventListener('pointerleave', () => { S.hov = null; $('#tip').style.displ
 svg.addEventListener('click', e => { const p = nearest(e, e.pointerType === 'mouse' ? 14 : 24); if (p) pick(p.id); });
 
 document.addEventListener('click', e => {
-  const c = e.target.closest('[data-mc]'); if (c) { S.cat = c.dataset.mc; S.zn = 12; cats(); redraw(); CP.track('map_shelf', {category: S.cat}); return; }
-  const z = e.target.closest('[data-z]'); if (z) { S.zone = S.zone === z.dataset.z ? '' : z.dataset.z; S.zn = 12; redraw(); if (S.zone) { CP.track('map_corner', {zone: S.zone}); if (!document.body.classList.contains('fs')) setTimeout(() => $('#zl').scrollIntoView({block: 'start', behavior: CP.reduce ? 'auto' : 'smooth'}), 60); } return; }
+  const c = e.target.closest('[data-mc]'); if (c) { S.cat = c.dataset.mc; S.zn = 12; cats(); redraw(); CP.track('map_category_selected', {category: S.cat}); return; }
+  const z = e.target.closest('[data-z]'); if (z) { S.zone = S.zone === z.dataset.z ? '' : z.dataset.z; S.zn = 12; redraw(); if (S.zone) { CP.track('map_corner_selected', {zone: S.zone, category: S.cat}); if (!document.body.classList.contains('fs')) setTimeout(() => $('#zl').scrollIntoView({block: 'start', behavior: CP.reduce ? 'auto' : 'smooth'}), 60); } return; }
   if (e.target.closest('[data-zmore]')) { S.zn += 24; zoneList(); return; }
   if (e.target.closest('[data-clear]')) { Object.assign(S, {cat: 'All', zone: '', q: ''}); hits = null; $('#fq').value = ''; cats(); redraw(); }
 });
@@ -225,7 +225,7 @@ $('#fq').addEventListener('input', e => {
     S.q = e.target.value.trim();
     hits = S.q ? new Set(CP.search(S.q).filter(CP.full).map(r => r.id)) : null;
     redraw();
-    if (S.q) CP.track('map_find', {q: S.q, results: hits.size});
+    if (S.q) CP.track('map_find', {query: S.q.slice(0, 80), results: hits.size});
   }, 200);
 });
 $('#ff').addEventListener('submit', e => { e.preventDefault(); $('#fq').blur(); });
@@ -236,7 +236,7 @@ function fs(on) {
   $('#fsb span').textContent = on ? 'Close' : 'Full screen';
   $('#fsb').setAttribute('aria-label', on ? 'Close full screen' : 'Open the map full screen');
   requestAnimationFrame(draw);
-  if (on) CP.track('map_fullscreen');
+  CP.track(on ? 'map_fullscreen_opened' : 'map_fullscreen_closed');
 }
 $('#fsb').addEventListener('click', () => fs(!document.body.classList.contains('fs')));
 addEventListener('keydown', e => { if (e.key === 'Escape' && document.body.classList.contains('fs')) fs(false); });

@@ -120,6 +120,7 @@ function pushLayer(name, hash) {
 function hideLayer(name) {
   document.body.classList.remove('cp-' + name);
   if (name === 'search') { const i = document.getElementById('cp-ssq'); if (i) i.blur(); }
+  if (name === 'sheet') endView();
   if (!stack.length) document.body.classList.remove('cp-lock');
   const f = focusBack[name]; if (f && f.focus && document.contains(f)) f.focus({preventScroll: true});
 }
@@ -185,8 +186,11 @@ function sheetHTML(r) {
     <p class="sfoot">Checked ${esc(fmtDate(r.dt))}. ${r.im ? 'Photo from the retailer or brand listing.' : 'Photo not found yet.'} Prices change often; confirm on the shop before buying.</p>
     <div class="sfb" data-fbp="${esc(r.id)}"><button class="linkb" type="button" data-fbwrong>Spot a wrong number? Tell us</button></div>`;
 }
+let viewing = null;
+const endView = () => { if (viewing) { track('product_view_ended', {product_id: viewing.id, seconds: Math.round((Date.now() - viewing.t) / 1000)}); viewing = null; } };
 function openSheet(id, opt = {}) {
   const r = byId[id]; if (!r) return;
+  endView();
   const sb = $('#cp-sb'), inPlace = stack[stack.length - 1] === 'sheet';
   if (inPlace && !reduce) {
     sb.classList.add('swapping');
@@ -195,7 +199,8 @@ function openSheet(id, opt = {}) {
   if (inPlace) history.replaceState(history.state, '', '#p-' + id);
   else pushLayer('sheet', '#p-' + id);
   setTimeout(() => $('#cp-sheet .cp-x').focus({preventScroll: true}), 40);
-  track('product_viewed', {product_id: id, brand: r.b, product_name: r.nm, category: r.c, scored: !!r.ok, from: opt.from || ''});
+  track('product_viewed', {product_id: id, brand: r.b, product_name: r.nm, category: r.c, food_type: r.pr, scored: !!r.ok, source: opt.from || 'tile', position: opt.pos || null, nested: inPlace});
+  viewing = {id, t: Date.now()};
 }
 
 /* ---------- product list ---------- */
@@ -232,13 +237,14 @@ function centerChip(smooth) {
   requestAnimationFrame(go);
 }
 function openList(opt = {}) {
+  const from = opt.from || ''; opt = {...opt}; delete opt.from;
   Object.assign(L, {cat: 'All', q: '', sort: 'dens'}, opt, {shown: 24});
   if (L.q && !opt.sort) L.sort = 'rel';
   $('#cp-lq').value = L.q; $('#cp-lq').dispatchEvent(new Event('change'));
   renderList();
   $('#cp-list').scrollTop = 0;
   if (!stack.includes('list')) pushLayer('list', '#all');
-  track(L.q ? 'search_see_all' : 'category_tile_selected', {category: L.cat, q: L.q});
+  if (L.q) track('search_see_all', {query: L.q.slice(0, 80), sort: L.sort, from}); else track('category_tile_selected', {category: L.cat, from});
 }
 
 /* ---------- live search box with instant verdicts ---------- */
@@ -266,7 +272,7 @@ function attachSearch(form, opt = {}) {
   input.autocomplete = 'off'; input.setAttribute('enterkeyhint', 'search');
   const show = () => { box.hidden = false; input.setAttribute('aria-expanded', 'true'); };
   const close = () => { box.hidden = true; on = -1; input.setAttribute('aria-expanded', 'false'); input.removeAttribute('aria-activedescendant'); };
-  const pick = r => { if (!opt.inline) close(); input.blur(); addRecent(input.value); track('search_pick', {q: input.value, product_id: r.id}); (opt.onPick || (x => openSheet(x.id, {from: 'search'})))(r); };
+  const pick = r => { if (!opt.inline) close(); input.blur(); addRecent(input.value); track('search_pick', {query: input.value.trim().slice(0, 80), product_id: r.id, where: 'dropdown'}); (opt.onPick || (x => openSheet(x.id, {from: 'search'})))(r); };
   let emptyD, dsort = 'rel';
   function render(settled) {
     const q = input.value.trim();
@@ -296,7 +302,7 @@ function attachSearch(form, opt = {}) {
         + (all.length > limit ? `<button type="button" class="dall" data-allq>See all ${nf(all.length)} results</button>` : '')
       : (() => { const sim = opt.hints ? similarTo(q).slice(0, 4) : []; return `<div class="dnone"><b>We don’t have “${esc(q)}” yet.</b><div data-reqbox><button class="linkb" type="button" data-req="${esc(q)}">Request this product</button></div></div>${sim.length ? `<div class="hh"><b>Similar products</b></div><div class="dgrid">${sim.map(card).join('')}</div>` : ''}`; })();
     show();
-    clearTimeout(tq); tq = setTimeout(() => track('search_performed', {q, results: all.length}), 1200);
+    clearTimeout(tq); tq = setTimeout(() => track('search_performed', {query: q.slice(0, 80), results: all.length, zero_results: !all.length, where: 'dropdown'}), 1200);
   }
   const hi = () => { const items = box.querySelectorAll('.dr[data-i], .dgrid .pc'); items.forEach((b, i) => b.classList.toggle('on', i === on)); if (on >= 0 && items[on]) { if (items[on].id) input.setAttribute('aria-activedescendant', items[on].id); items[on].scrollIntoView({block: 'nearest'}); } };
   input.addEventListener('input', () => render(false));
@@ -317,11 +323,11 @@ function attachSearch(form, opt = {}) {
     const b = e.target.closest('button'); if (!b) return;
     if (b.dataset.i != null) pick(rows[+b.dataset.i]);
     else if (b.dataset.pid) { const hit = rows.find(r => r.id === b.dataset.pid); if (hit) { pick(hit); return; } close(); input.blur(); openSheet(b.dataset.pid, {from: 'similar'}); }
-    else if (b.dataset.try) { input.value = b.dataset.try; input.dispatchEvent(new Event('change')); render(true); input.focus(); track(b.classList.contains('sgr') ? 'search_suggestion_tapped' : 'search_example_tapped', {query: b.dataset.try.trim()}); }
-    else if (b.dataset.hcat) { close(); input.blur(); openList({cat: b.dataset.hcat}); }
-    else if (b.hasAttribute('data-clrrec')) { store.set('cp-recent', []); render(); input.focus(); }
+    else if (b.dataset.try) { input.value = b.dataset.try; input.dispatchEvent(new Event('change')); render(true); input.focus(); track(tryKind(b), {query: b.dataset.try.trim(), where: 'dropdown'}); }
+    else if (b.dataset.hcat) { close(); input.blur(); openList({cat: b.dataset.hcat, from: 'search_hint'}); }
+    else if (b.hasAttribute('data-clrrec')) { store.set('cp-recent', []); render(); input.focus(); track('search_recent_cleared', {where: 'dropdown'}); }
     else if (b.hasAttribute('data-allq')) { const q = input.value.trim(); addRecent(q); close(); openList(dsort === 'rel' ? {q} : {q, sort: dsort}); }
-    else if (b.dataset.ssort) { dsort = b.dataset.ssort; render(true); input.focus(); track('search_sort', {sort: dsort}); }
+    else if (b.dataset.ssort) { dsort = b.dataset.ssort; render(true); input.focus(); track('filter_changed', {filter: 'sort', value: dsort, where: 'dropdown', query: input.value.trim().slice(0, 80)}); }
   });
   form.addEventListener('submit', e => {
     e.preventDefault();
@@ -383,6 +389,7 @@ function sortRows(rows, sort, q) {
 }
 /* suggestion rows: the typed part plain, the rest bold */
 const suggRows = (sugg, typed) => sugg.map(t => { const i = t.toLowerCase().lastIndexOf(typed.toLowerCase()); const pre = i >= 0 ? t.slice(0, i + typed.length) : ''; return `<button class="sgr" type="button" data-try="${esc(t)} ">${SI}<span>${esc(pre)}<b>${esc(t.slice(pre.length))}</b></span></button>`; }).join('');
+const tryKind = b => b.classList.contains('sgr') ? 'search_suggestion_tapped' : b.closest('.sschips, .drec') ? 'search_recent_tapped' : 'search_example_tapped';
 const lastTok = raw => ((raw || '').trim().split(/\s+/).pop() || '');
 
 /* ---------- rotating placeholder: "Search" + an example that slides up every few seconds ---------- */
@@ -438,29 +445,29 @@ function emptyHTML(q) {
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-req]'); if (!b) return;
   e.stopPropagation();
-  track('product_requested', {q: b.dataset.req});
+  track('product_requested', {query: b.dataset.req.slice(0, 80)});
   b.closest('[data-reqbox]').innerHTML = `<p class="ethanks">Thanks! We’ll look for “${esc(b.dataset.req)}”.</p>`;
 }, true);
 
 /* ---------- full-screen search on phones, like Blinkit: opens with the keyboard up ---------- */
 function buildSearch() {
-  document.body.insertAdjacentHTML('beforeend', `<section id="cp-search" role="dialog" aria-modal="true" aria-label="Search">
+  document.body.insertAdjacentHTML('beforeend', `<section id="cp-search" role="dialog" aria-modal="true" aria-label="Search" data-sec="search_screen">
     <div class="ssh"><div class="wrap sshr"><button class="ib sback" type="button" aria-label="Back">${I.back}</button><form id="cp-ssf" role="search"><label class="sr" for="cp-ssq">Search products</label><input id="cp-ssq" type="search" placeholder="Search products" data-okn-ph="Search {n} products" autocomplete="off" enterkeyhint="search"></form></div></div>
     <div class="wrap ssb" id="cp-ssb"></div></section>`);
   const inp = $('#cp-ssq');
   const rp = rotatePlaceholder(inp);
   let tq;
   $('#cp-search .sback').addEventListener('click', closeTop);
-  inp.addEventListener('input', () => { renderScreen(false); clearTimeout(tq); const q = inp.value.trim(); if (q) tq = setTimeout(() => track('search_performed', {q, results: search(q).length, screen: true}), 1200); });
+  inp.addEventListener('input', () => { renderScreen(false); clearTimeout(tq); const q = inp.value.trim(); if (q) tq = setTimeout(() => { const n = liveSearch(inp.value).rows.length; track('search_performed', {query: q.slice(0, 80), results: n, zero_results: !n, where: 'search_screen'}); }, 1200); });
   $('#cp-ssf').addEventListener('submit', e => { e.preventDefault(); const q = inp.value.trim(); if (!q) return; addRecent(q); inp.blur(); openList(SSORT === 'rel' ? {q} : {q, sort: SSORT}); });
   $('#cp-ssb').addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
-    if (b.dataset.try != null) { inp.value = b.dataset.try; inp.dispatchEvent(new Event('change')); renderScreen(true); inp.focus(); track(b.classList.contains('sgr') ? 'search_suggestion_tapped' : 'search_example_tapped', {query: b.dataset.try.trim(), screen: true}); }
-    else if (b.dataset.hcat) { inp.blur(); openList({cat: b.dataset.hcat}); }
-    else if (b.hasAttribute('data-clrrec')) { store.set('cp-recent', []); renderScreen(); }
+    if (b.dataset.try != null) { inp.value = b.dataset.try; inp.dispatchEvent(new Event('change')); renderScreen(true); inp.focus(); track(tryKind(b), {query: b.dataset.try.trim(), where: 'search_screen'}); }
+    else if (b.dataset.hcat) { inp.blur(); openList({cat: b.dataset.hcat, from: 'search_hint'}); }
+    else if (b.hasAttribute('data-clrrec')) { store.set('cp-recent', []); renderScreen(); track('search_recent_cleared', {where: 'search_screen'}); }
     else if (b.hasAttribute('data-allq')) { const q = inp.value.trim(); addRecent(q); inp.blur(); openList(SSORT === 'rel' ? {q} : {q, sort: SSORT}); }
-    else if (b.dataset.ssort) { SSORT = b.dataset.ssort; inp.blur(); renderScreen(true); track('search_sort', {sort: SSORT, screen: true}); }
-    else if (b.dataset.pid && inp.value.trim()) { addRecent(inp.value); inp.blur(); track('search_pick', {q: inp.value, product_id: b.dataset.pid, screen: true}); }   // the page-wide handler opens the product
+    else if (b.dataset.ssort) { SSORT = b.dataset.ssort; inp.blur(); renderScreen(true); track('filter_changed', {filter: 'sort', value: SSORT, where: 'search_screen', query: inp.value.trim().slice(0, 80)}); }
+    else if (b.dataset.pid && inp.value.trim()) { addRecent(inp.value); inp.blur(); track('search_pick', {query: inp.value.trim().slice(0, 80), product_id: b.dataset.pid, where: 'search_screen'}); }   // the page-wide handler opens the product
   });
 }
 let emptyT, SSORT = 'rel';
@@ -492,7 +499,7 @@ function openSearch(prefill = '') {
   SSORT = 'rel'; inp.value = prefill || ''; inp.dispatchEvent(new Event('change')); renderScreen(); $('#cp-search').scrollTop = 0;
   if (!stack.includes('search')) pushLayer('search', '#search');
   inp.focus();   // runs inside the tap, so phones bring the keyboard up
-  track('search_opened');
+  track('search_opened', {prefilled: !!prefill});
 }
 buildSearch();
 
@@ -520,7 +527,7 @@ function footer() {
 function build() {
   document.body.insertAdjacentHTML('beforeend', `<div id="cp-scrim"></div>
   <aside id="cp-sheet" role="dialog" aria-modal="true" aria-labelledby="cp-st"><div class="cp-grab"><button class="cp-x" type="button" aria-label="Close">${I.x}</button></div><div id="cp-sb"></div></aside>
-  <section id="cp-list" role="dialog" aria-modal="true" aria-label="Products">
+  <section id="cp-list" role="dialog" aria-modal="true" aria-label="Products" data-sec="list">
     <div class="lt"><div class="wrap ltr"><button class="ib lback" type="button" aria-label="Back">${I.back}</button><form id="cp-lf" role="search"><label class="sr" for="cp-lq">Search products</label><input id="cp-lq" type="search" placeholder="Search ${nf(okN)} products" autocomplete="off" enterkeyhint="search"></form></div>
     <div class="lcats" id="cp-lc"></div></div>
     <div class="wrap"><div class="lhd"><div><h2 id="cp-lh"></h2><p id="cp-ln"></p></div><div class="lsort" id="cp-ls" role="group" aria-label="Sort"></div></div><div class="lgrid" id="cp-lg"></div><button class="lmore" id="cp-lm" type="button">Show more</button></div>
@@ -529,23 +536,23 @@ function build() {
   $('#cp-scrim').addEventListener('click', closeTop);
   $('#cp-sheet .cp-x').addEventListener('click', closeTop);
   $('#cp-list .lback').addEventListener('click', closeTop);
-  $('#cp-lm').addEventListener('click', () => { L.shown += 24; renderList(); track('list_show_more', {shown: L.shown, category: L.cat, q: L.q}); });
+  $('#cp-lm').addEventListener('click', () => { L.shown += 24; renderList(); track('list_show_more', {shown: L.shown, category: L.cat, query: L.q || null}); });
   $('#cp-lg').addEventListener('click', e => { const b = e.target.closest('[data-lcat]'); if (b) { L.cat = b.dataset.lcat; L.shown = 24; renderList(true); } });
   let lt;
-  $('#cp-lq').addEventListener('input', e => { clearTimeout(lt); lt = setTimeout(() => { const q = e.target.value.trim(); if (q !== L.q) L.cat = 'All'; L.q = q; L.sort = q ? 'rel' : (L.sort === 'rel' ? 'dens' : L.sort); L.shown = 24; renderList(); }, 200); });
+  $('#cp-lq').addEventListener('input', e => { clearTimeout(lt); lt = setTimeout(() => { const q = e.target.value.trim(); if (q !== L.q) L.cat = 'All'; L.q = q; if (q) track('search_performed', {query: q.slice(0, 80), results: search(q).length, zero_results: !search(q).length, where: 'list'}); L.sort = q ? 'rel' : (L.sort === 'rel' ? 'dens' : L.sort); L.shown = 24; renderList(); }, 200); });
   $('#cp-lf').addEventListener('submit', e => { e.preventDefault(); $('#cp-lq').blur(); });
   $('#cp-lc').addEventListener('click', e => {
     const b = e.target.closest('[data-lcat]'); if (!b) return;
     const row = $('#cp-lc'), x = row.scrollLeft;
     L.cat = b.dataset.lcat; L.shown = 24; renderList(true); row.scrollLeft = x; $('#cp-list').scrollTop = 0;
-    track('list_shelf', {category: L.cat});
+    track('filter_changed', {filter: 'category', value: L.cat, where: 'list', query: L.q || null});
   });
   /* mouse wheel scrolls the filter row sideways on desktop */
   $('#cp-lc').addEventListener('wheel', e => { const row = e.currentTarget; if (Math.abs(e.deltaY) > Math.abs(e.deltaX) && row.scrollWidth > row.clientWidth) { row.scrollLeft += e.deltaY; e.preventDefault(); } }, {passive: false});
-  $('#cp-ls').addEventListener('click', e => { const b = e.target.closest('[data-lsort]'); if (b) { L.sort = b.dataset.lsort; L.shown = 24; renderList(true); } });
+  $('#cp-ls').addEventListener('click', e => { const b = e.target.closest('[data-lsort]'); if (b) { L.sort = b.dataset.lsort; L.shown = 24; renderList(true); track('filter_changed', {filter: 'sort', value: L.sort, where: 'list', category: L.cat, query: L.q || null}); } });
   $('#cp-sb').addEventListener('click', e => {
-    const s = e.target.closest('[data-swap]'); if (s) { track('swap_clicked', {product_id: s.dataset.swap}); openSheet(s.dataset.swap, {from: 'swap'}); return; }
-    const a = e.target.closest('[data-shop]'); if (a) { const r = byId[($('#cp-sb [data-fbp]') || {}).dataset?.fbp]; track('shop_link_clicked', {shop: a.dataset.shop, product_id: r && r.id, brand: r && r.b}); return; }
+    const s = e.target.closest('[data-swap]'); if (s) { track('leaner_swap_clicked', {product_id: s.dataset.swap, from_product: viewing && viewing.id}); openSheet(s.dataset.swap, {from: 'swap'}); return; }
+    const a = e.target.closest('[data-shop]'); if (a) { const r = byId[($('#cp-sb [data-fbp]') || {}).dataset?.fbp], o = r && (r.offs || []).find(x => x.p === a.dataset.shop); track('shop_link_clicked', {product_id: r && r.id, brand: r && r.b, product_name: r && r.nm, category: r && r.c, platform: a.dataset.shop, price: o ? o.pr : null, best_value: !!a.closest('.sbuy') && !!a.closest('.sbuy').querySelector('.sbest'), price_known: !!o}); return; }
     const pc = e.target.closest('[data-pid]'); if (pc) { openSheet(pc.dataset.pid, {from: 'alternative'}); return; }
     const box = e.target.closest('[data-fbp]'); if (!box) return;
     if (e.target.closest('[data-fbwrong]')) {
@@ -563,9 +570,10 @@ function build() {
   /* anywhere on the page: product tiles, shelf buttons, "see all" */
   document.addEventListener('click', e => {
     if (e.target.closest('.drop, #cp-sb')) return;
-    const p = e.target.closest('[data-pid]'); if (p) { openSheet(p.dataset.pid, {from: p.dataset.from || 'tile'}); return; }
-    const c = e.target.closest('[data-cat]'); if (c) { openList({cat: c.dataset.cat}); return; }
-    const l = e.target.closest('[data-list]'); if (l) openList({});
+    const sec = el => { const s2 = el.closest('[data-sec]'); return s2 ? s2.dataset.sec : ''; };
+    const p = e.target.closest('[data-pid]'); if (p) { openSheet(p.dataset.pid, {from: p.dataset.from || sec(p) || 'tile', pos: [...p.parentNode.children].indexOf(p) + 1}); return; }
+    const c = e.target.closest('[data-cat]'); if (c) { openList({cat: c.dataset.cat, from: sec(c) || 'page'}); return; }
+    const l = e.target.closest('[data-list]'); if (l) openList({from: sec(l) || 'see_all'});
   });
   footer();
 }
