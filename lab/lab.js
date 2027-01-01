@@ -192,7 +192,6 @@ function openSheet(id, opt = {}) {
   if (stack[stack.length - 1] === 'sheet') history.replaceState(history.state, '', '#p-' + id);
   else pushLayer('sheet', '#p-' + id);
   setTimeout(() => $('#cp-sheet .cp-x').focus({preventScroll: true}), 40);
-  addViewed(id);
   track('product_viewed', {product_id: id, brand: r.b, category: r.c, from: opt.from || ''});
 }
 
@@ -201,6 +200,7 @@ const L = {cat: 'All', q: '', sort: 'dens', shown: 24};
 const SORT_LBL = [['rel', 'Best match'], ['dens', 'Leanest'], ['c10', 'Cheapest protein'], ['ks', 'Fewest kcal']];
 function listRows() {
   let a = L.q ? search(L.q) : P.filter(full);
+  if (L.q && !a.length) a = liveSearch(L.q).rows;
   L.none = !!L.q && !a.length;   // the search itself found nothing (not just this shelf)
   if (L.cat !== 'All') a = a.filter(r => r.c === L.cat);
   if (L.sort !== 'rel') a = a.slice().sort(SORTS[L.sort]);
@@ -245,10 +245,9 @@ const SI = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10
 /* limits the search read from a sentence (kcal, price, protein, veg), as one plain line */
 const plainLimit = u => u === 'most protein per calorie' ? 'leanest first' : u.replace(/^≤ /, 'up to ').replace(/(\d+) g\+ /, '$1 g or more ');
 const filtersLine = Q => { const l = Q.und.slice(Q.concepts.length).map(plainLimit); return l.length ? `<p class="dfil">Filters: ${esc(l.join(' · '))}</p>` : ''; };
-/* recent searches and recently viewed products live in this browser only */
+/* recent searches live in this browser only */
 const store = {get: k => { try { return JSON.parse(localStorage.getItem(k) || '[]'); } catch (e) { return []; } }, set: (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }};
 const addRecent = q => { q = (q || '').trim(); if (q.length < 2) return; store.set('cp-recent', [q, ...store.get('cp-recent').filter(x => x.toLowerCase() !== q.toLowerCase())].slice(0, 8)); };
-const addViewed = id => store.set('cp-viewed', [id, ...store.get('cp-viewed').filter(x => x !== id)].slice(0, 12));
 const isPhone = () => matchMedia('(max-width: 759px)').matches;
 const recentChips = () => store.get('cp-recent').map(t => `<button type="button" data-try="${esc(t)}">${SI}${esc(t)}</button>`).join('');
 const exampleRows = () => EXQ.map(x => `<button class="hx" type="button" data-try="${esc(x)}"><span class="si">${SI}</span><span><b>${esc(x)}</b></span></button>`).join('');
@@ -264,7 +263,8 @@ function attachSearch(form, opt = {}) {
   const show = () => { box.hidden = false; input.setAttribute('aria-expanded', 'true'); };
   const close = () => { box.hidden = true; on = -1; input.setAttribute('aria-expanded', 'false'); input.removeAttribute('aria-activedescendant'); };
   const pick = r => { if (!opt.inline) close(); input.blur(); addRecent(input.value); track('search_pick', {q: input.value, product_id: r.id}); (opt.onPick || (x => openSheet(x.id, {from: 'search'})))(r); };
-  function render() {
+  let emptyD;
+  function render(settled) {
     const q = input.value.trim();
     if (!q) {
       rows = []; all = [];
@@ -277,17 +277,25 @@ function attachSearch(form, opt = {}) {
       show(); return;
     }
     if (!P.length) { rows = []; all = []; box.innerHTML = '<p class="dnone">Loading products…</p>'; show(); ready.then(render); return; }
-    all = search(q); rows = all.slice(0, limit); on = -1;
+    const live = opt.hints ? liveSearch(input.value) : {rows: search(q), sugg: []};
+    all = live.rows; rows = all.slice(0, limit); on = -1;
+    const sg = opt.hints ? suggRows(live.sugg.slice(0, 3), lastTok(input.value)) : '';
+    clearTimeout(emptyD);
+    if (!rows.length && opt.hints && (q.length < 3 || !settled)) {
+      if (sg) { box.innerHTML = `<div class="sgl">${sg}</div>`; show(); }
+      else if (q.length >= 3) emptyD = setTimeout(() => render(true), 700);
+      return;
+    }
     const und = opt.hints ? filtersLine(parseQuery(q)) : '';
     box.innerHTML = rows.length
-      ? und + (opt.hints ? `<div class="dgrid">${rows.map(card).join('')}</div>` : rows.map((r, i) => resultRow(r, i, uid)).join(''))
+      ? (opt.hints ? sg : '') + und + (opt.hints ? `<div class="dgrid">${rows.map(card).join('')}</div>` : rows.map((r, i) => resultRow(r, i, uid)).join(''))
         + (all.length > limit ? `<button type="button" class="dall" data-allq>See all ${nf(all.length)} results</button>` : '')
       : (() => { const sim = opt.hints ? similarTo(q).slice(0, 4) : []; return `<div class="dnone"><b>We don’t have “${esc(q)}” yet.</b><div data-reqbox><button class="linkb" type="button" data-req="${esc(q)}">Request this product</button></div></div>${sim.length ? `<div class="hh"><b>Similar products</b></div><div class="dgrid">${sim.map(card).join('')}</div>` : ''}`; })();
     show();
     clearTimeout(tq); tq = setTimeout(() => track('search', {q, results: all.length}), 1200);
   }
   const hi = () => { const items = box.querySelectorAll('.dr[data-i], .dgrid .pc'); items.forEach((b, i) => b.classList.toggle('on', i === on)); if (on >= 0 && items[on]) { if (items[on].id) input.setAttribute('aria-activedescendant', items[on].id); items[on].scrollIntoView({block: 'nearest'}); } };
-  input.addEventListener('input', render);
+  input.addEventListener('input', () => render(false));
   input.addEventListener('focus', () => { if (opt.screen && isPhone()) return; if (!opt.inline || input.value.trim()) render(); });
   if (opt.screen) {
     const mode = () => { input.readOnly = isPhone(); if (isPhone()) close(); };
@@ -305,7 +313,7 @@ function attachSearch(form, opt = {}) {
     const b = e.target.closest('button'); if (!b) return;
     if (b.dataset.i != null) pick(rows[+b.dataset.i]);
     else if (b.dataset.pid) { const hit = rows.find(r => r.id === b.dataset.pid); if (hit) { pick(hit); return; } close(); input.blur(); openSheet(b.dataset.pid, {from: 'similar'}); }
-    else if (b.dataset.try) { input.value = b.dataset.try; render(); input.focus(); track('search_example_tapped', {query: b.dataset.try}); }
+    else if (b.dataset.try) { input.value = b.dataset.try; render(true); input.focus(); track(b.classList.contains('sgr') ? 'search_suggestion_tapped' : 'search_example_tapped', {query: b.dataset.try.trim()}); }
     else if (b.dataset.hcat) { close(); input.blur(); openList({cat: b.dataset.hcat}); }
     else if (b.hasAttribute('data-clrrec')) { store.set('cp-recent', []); render(); input.focus(); }
     else if (b.hasAttribute('data-allq')) { const q = input.value.trim(); addRecent(q); close(); openList({q}); }
@@ -323,6 +331,46 @@ function attachSearch(form, opt = {}) {
   if (!opt.inline) document.addEventListener('click', e => { if (!e.composedPath().includes(form)) close(); });
   return {render, close, input};
 }
+
+/* ---------- search as you type ----------
+   The engine matches word starts only from 4 letters. While a word is still being typed, its start is
+   completed from words that appear in product names, brands and shelves, most common first. */
+let SUG = [];
+function buildSug() {
+  const m = new Map();
+  P.forEach(r => {
+    const seen = new Set();
+    (norm(r.nm) + ' ' + norm(r.c)).split(' ').forEach(w => { if (w.length >= 3 && !STOP.has(w) && !/\d/.test(w) && !seen.has(w)) { seen.add(w); m.set(w, (m.get(w) || 0) + 1); } });
+    const b = norm(r.b); if (b && !seen.has(b)) m.set(b, (m.get(b) || 0) + 1);
+  });
+  const best = new Map();   // one spelling per word: "chips" and "chip" count together
+  m.forEach((n, t) => { const k = t.includes(' ') ? t : stem(t), cur = best.get(k); best.set(k, cur ? {t: cur.n >= n ? cur.t : t, n: cur.n + n} : {t, n}); });
+  SUG = [...best.values()].filter(x => x.n >= 2).sort((a, b) => b.n - a.n);
+}
+function completions(tok, n = 4) {
+  tok = tok.toLowerCase(); const out = [];
+  for (const x of SUG) { if (x.t !== tok && (x.t.startsWith(tok) || x.t.includes(' ' + tok))) { out.push(x.t); if (out.length >= n + 2) break; } }
+  return out.filter(t => !out.some(u => u !== t && u.startsWith(t))).slice(0, n);   // "choco" goes when "chocolate" is there
+}
+function liveSearch(raw) {
+  const q = (raw || '').trim(); if (!q) return {rows: [], sugg: []};
+  let rows = search(q);
+  const toks = q.split(/\s+/), last = toks[toks.length - 1].toLowerCase(), head = toks.slice(0, -1).join(' ');
+  let sugg = [];
+  if (!/\s$/.test(raw) && /^[a-z]+$/.test(last)) {
+    const comps = completions(last);
+    sugg = comps.map(w => (head ? head + ' ' : '') + w);
+    if (last.length < 4 || !rows.length) {
+      const seen = new Set(rows.map(r => r.id));
+      sugg.slice(0, 3).forEach(sq => search(sq).forEach(r => { if (!seen.has(r.id)) { seen.add(r.id); rows.push(r); } }));
+      rows = fullFirst(rows);
+    }
+  }
+  return {rows, sugg};
+}
+/* suggestion rows: the typed part plain, the rest bold */
+const suggRows = (sugg, typed) => sugg.map(t => { const i = t.toLowerCase().lastIndexOf(typed.toLowerCase()); const pre = i >= 0 ? t.slice(0, i + typed.length) : ''; return `<button class="sgr" type="button" data-try="${esc(t)} ">${SI}<span>${esc(pre)}<b>${esc(t.slice(pre.length))}</b></span></button>`; }).join('');
+const lastTok = raw => ((raw || '').trim().split(/\s+/).pop() || '');
 
 /* ---------- nothing found ---------- */
 function similarTo(q) {
@@ -356,32 +404,40 @@ function buildSearch() {
   const inp = $('#cp-ssq');
   let tq;
   $('#cp-search .sback').addEventListener('click', closeTop);
-  inp.addEventListener('input', () => { renderScreen(); clearTimeout(tq); const q = inp.value.trim(); if (q) tq = setTimeout(() => track('search', {q, results: search(q).length, screen: true}), 1200); });
+  inp.addEventListener('input', () => { renderScreen(false); clearTimeout(tq); const q = inp.value.trim(); if (q) tq = setTimeout(() => track('search', {q, results: search(q).length, screen: true}), 1200); });
   $('#cp-ssf').addEventListener('submit', e => { e.preventDefault(); const q = inp.value.trim(); if (!q) return; addRecent(q); inp.blur(); openList({q}); });
   $('#cp-ssb').addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
-    if (b.dataset.try != null) { inp.value = b.dataset.try; renderScreen(); inp.focus(); track('search_example_tapped', {query: b.dataset.try, screen: true}); }
+    if (b.dataset.try != null) { inp.value = b.dataset.try; renderScreen(true); inp.focus(); track(b.classList.contains('sgr') ? 'search_suggestion_tapped' : 'search_example_tapped', {query: b.dataset.try.trim(), screen: true}); }
     else if (b.dataset.hcat) { inp.blur(); openList({cat: b.dataset.hcat}); }
     else if (b.hasAttribute('data-clrrec')) { store.set('cp-recent', []); renderScreen(); }
     else if (b.hasAttribute('data-allq')) { const q = inp.value.trim(); addRecent(q); inp.blur(); openList({q}); }
     else if (b.dataset.pid && inp.value.trim()) { addRecent(inp.value); inp.blur(); track('search_pick', {q: inp.value, product_id: b.dataset.pid, screen: true}); }   // the page-wide handler opens the product
   });
 }
-function renderScreen() {
-  const q = $('#cp-ssq').value.trim(), el = $('#cp-ssb');
+let emptyT;
+function renderScreen(settled) {
+  const raw = $('#cp-ssq').value, q = raw.trim(), el = $('#cp-ssb');
+  clearTimeout(emptyT);
   if (!q) {
-    const rec = recentChips(), seen = store.get('cp-viewed').map(id => byId[id]).filter(r => r && full(r));
+    const rec = recentChips();
     el.innerHTML = (rec ? `<div class="ssh2"><h3>Recent searches</h3><button type="button" class="linkb" data-clrrec>Clear</button></div><div class="sschips">${rec}</div>` : '')
-      + (seen.length ? `<div class="ssh2"><h3>Recently viewed</h3></div><div class="hrow">${seen.map(card).join('')}</div>` : '')
       + `<div class="ssh2"><h3>Ask it like you’d ask a friend</h3></div>${exampleRows()}`
       + (cats.length ? `<div class="ssh2"><h3>Shelves</h3></div><div class="sschips">${cats.slice(0, 10).map(x => `<button type="button" data-hcat="${esc(x.c)}">${esc(x.c === 'Bars' ? 'Protein bars' : catLabel(x.c))}</button>`).join('')}</div>` : '');
     return;
   }
   if (!P.length) { el.innerHTML = '<p class="dnone">Loading products…</p>'; ready.then(renderScreen); return; }
-  const all = search(q), rows = all.slice(0, 18);
-  el.innerHTML = rows.length
-    ? filtersLine(parseQuery(q)) + `<div class="lgrid ssgrid">${rows.map(card).join('')}</div>` + (all.length > rows.length ? `<button type="button" class="lmore" data-allq>See all ${nf(all.length)} results</button>` : '')
-    : emptyHTML(q);
+  const {rows: all, sugg} = liveSearch(raw), rows = all.slice(0, 18), sg = suggRows(sugg, lastTok(raw));
+  if (!rows.length) {
+    if (q.length < 3 || !settled) {   // still typing: keep what's on screen, decide after a short pause
+      if (sg) el.innerHTML = `<div class="sgl">${sg}</div>`;
+      else if (q.length >= 3) emptyT = setTimeout(() => renderScreen(true), 700);
+      return;
+    }
+    el.innerHTML = emptyHTML(q); return;
+  }
+  el.innerHTML = (sg ? `<div class="sgl">${sg}</div>` : '') + filtersLine(parseQuery(q))
+    + `<div class="lgrid ssgrid">${rows.map(card).join('')}</div>` + (all.length > rows.length ? `<button type="button" class="lmore" data-allq>See all ${nf(all.length)} results</button>` : '');
 }
 function openSearch(prefill = '') {
   if (!stack.includes('search')) pushLayer('search', '#search');
@@ -463,6 +519,7 @@ const ready = (async () => {
     byId[r.id] = r;
   });
   P.forEach(indexProduct);
+  buildSug();
   okN = P.filter(full).length;
   const cnt = {};
   P.forEach(r => { if (full(r)) cnt[r.c] = (cnt[r.c] || 0) + 1; });

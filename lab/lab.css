@@ -72,6 +72,14 @@ h2{font-size:21px}
 .dund{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:8px 10px 6px}
 .dund small{font-size:12px;font-weight:700;color:var(--mute)}
 .dund .ch{margin:0}
+.sgl{padding:2px 0 6px}
+.drop .sgl{padding:4px 4px 6px}
+.sgr{display:flex;align-items:center;gap:12px;width:100%;min-height:44px;padding:6px 8px;border:0;border-radius:10px;background:none;text-align:left;font-size:15px;color:var(--ink2)}
+.ssb .sgr{padding:6px 0;border-bottom:1px solid var(--line);border-radius:0}
+.sgr:hover{background:var(--soft)}
+.ssb .sgr:hover{background:none}
+.sgr svg{flex:0 0 auto;width:16px;height:16px;fill:none;stroke:var(--mute);stroke-width:2.2;stroke-linecap:round}
+.sgr b{color:var(--ink);font-weight:700}
 .dgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 12px;padding:8px 8px 10px}
 .dgrid .pc.on .pci{border-color:var(--ink)}
 .ssgrid{padding-top:8px}
