@@ -179,8 +179,8 @@ function sheetHTML(r) {
     ${sw ? `<button class="sswap" type="button" data-swap="${esc(sw.id)}">${img(sw)}<span><small>Leaner swap</small><strong>${esc(sw.b)} · ${Math.round(sw.pct)}% protein</strong></span>${I.chev}</button>` : ''}
     <h3 class="sh3">Where to buy</h3>${buy || '<p class="sfoot">No listing captured yet.</p>'}
     ${alts.length ? `<h3 class="sh3">Same category, more protein per rupee</h3><div class="salts">${alts.map(card).join('')}</div>` : ''}
-    ${r.ok ? `<details class="slab"><summary>Nutrition label</summary><table><thead><tr><th></th><th>per 100 ${esc(r.u)}</th><th>${per}</th></tr></thead><tbody>${labelRows(r)}</tbody></table>${src ? `<p class="sfoot">Source: ${esc(src)}.</p>` : ''}</details>` : ''}
-    ${facts.length ? `<details class="slab"><summary>Details</summary><dl class="sfacts">${facts.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl></details>` : ''}
+    ${r.ok ? `<details class="slab" open><summary>Nutrition label</summary><table><thead><tr><th></th><th>per 100 ${esc(r.u)}</th><th>${per}</th></tr></thead><tbody>${labelRows(r)}</tbody></table>${src ? `<p class="sfoot">Source: ${esc(src)}.</p>` : ''}</details>` : ''}
+    ${facts.length ? `<details class="slab" open><summary>Details</summary><dl class="sfacts">${facts.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl></details>` : ''}
     <p class="sfoot">Checked ${esc(fmtDate(r.dt))}. ${r.im ? 'Photo from the retailer or brand listing.' : 'Photo not found yet.'} Prices change often; confirm on the shop before buying.</p>
     <div class="sfb" data-fbp="${esc(r.id)}"><button class="linkb" type="button" data-fbwrong>Spot a wrong number? Tell us</button></div>`;
 }
