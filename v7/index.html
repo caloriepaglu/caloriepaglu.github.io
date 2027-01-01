@@ -292,12 +292,9 @@ $('#tabs').addEventListener('click', e => {
   CP.track('compare_tab', {pair: PAIRS[pi].tab});
 });
 
-const s = CP.attachSearch($('#sf'), {hints: true, limit: 6});
-/* on phones, lift the search box to the top so suggestions have room above the keyboard */
-s.input.addEventListener('focus', () => {
-  if (innerWidth < 760) { const y = $('#srch').getBoundingClientRect().top + scrollY - 6; if (Math.abs(scrollY - y) > 20) scrollTo({top: y, behavior: CP.reduce ? 'auto' : 'smooth'}); }
-});
-$('#sbtn').addEventListener('click', () => { s.input.focus(); });
+/* desktop: suggestions drop down under the box; phones: a full search screen opens with the keyboard up */
+const s = CP.attachSearch($('#sf'), {hints: true, limit: 6, screen: true});
+$('#sbtn').addEventListener('click', () => { if (CP.isPhone()) CP.openSearch(); else s.input.focus(); });
 $('#rm').addEventListener('click', () => {
   const open = $('#method').classList.toggle('open');
   $('#rm').textContent = open ? 'Show less' : 'Read more';
