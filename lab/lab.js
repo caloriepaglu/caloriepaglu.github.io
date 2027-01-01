@@ -258,7 +258,7 @@ function footer() {
   const el = document.getElementById('ft'); if (!el) return;
   el.className = 'ft';
   el.innerHTML = `<div class="wrap"><p>Calorie Paglu compares ${nf(okN)} high-protein packaged foods sold in India by how much of their calories come from protein, and what that protein costs.</p>
-    <nav><a href="${document.getElementById('method') ? '#method' : ROOT + '#method'}">How we score</a><a href="${ROOT}">Full site</a><a href="https://www.instagram.com/caloriepaglu/" target="_blank" rel="noopener">Instagram</a></nav>
+    <nav><a href="${document.getElementById('method') ? '#method' : ROOT + '#method'}">How it’s scored</a><a href="${ROOT}">Full site</a><a href="https://www.instagram.com/caloriepaglu/" target="_blank" rel="noopener">Instagram</a></nav>
     <p class="lab">Test designs:${['v3', 'v4', 'v5', 'v6', 'v7'].map(v => `<a href="${ROOT}${v}/"${v === VER ? ' aria-current="page"' : ''}>${v}</a>`).join('')}</p></div>`;
 }
 function build() {

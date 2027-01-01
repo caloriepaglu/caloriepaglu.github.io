@@ -119,6 +119,7 @@
 .rm::after{content:"";width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-3px)}
 .method.open .rm::after{transform:rotate(-135deg) translate(-2px,-2px)}
 .method+.ft,.ft{margin-top:0}
+@media (max-width:759px){.scale{grid-template-columns:1fr 1fr 1.3fr}.scale.pz{grid-template-columns:1fr 1fr 1fr}}
 @media (min-width:760px){.rules{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}.method{padding:56px 0 48px}}
 @media (max-width:380px){.ct b{font-size:26px}}
 @media (min-width:760px){
@@ -212,21 +213,19 @@
     <div class="wrap">
       <h2>How it’s scored</h2>
       <div class="rules">
-        <div><h3>Label, not the pack</h3><p>Protein and calories per serving, read from each product’s nutrition label.</p>
-          <p class="more">Where two sources disagreed, we kept the label whose protein, carbs and fat add up to its calories.</p></div>
-        <div><h3>Protein %</h3><p>Share of calories that comes from protein. 10 g of protein in a 100 kcal snack is 40%.</p>
-          <p class="more">Protein has 4 kcal per gram. It tells you whether a “20 g protein” bar is a protein food or a dessert with a protein claim.</p></div>
-        <div><h3>₹ per 10 g protein</h3><p>What 10 g of protein costs at the cheapest shop we found.</p>
-          <p class="more">Compared with the median of its own shelf. Ready-to-eat foods and kitchen staples are kept apart, so a bar is never ranked against raw soya chunks.</p></div>
+        <div><h3>Protein share of calories</h3><p>Protein has 4 kcal per gram, so 10 g of protein in a 100 kcal snack means 40% of its calories are protein.</p>
+          <p class="more">It tells you whether a “20 g protein” bar is a protein food or a dessert with a protein claim.</p></div>
+        <div><h3>Price per 10 g of protein</h3><p>The cheapest pack found, worked down to what 10 g of protein costs.</p>
+          <p class="more">Compared with the median of its own category. Ready-to-eat foods and kitchen staples are kept apart, so a bar is never ranked against raw soya chunks.</p></div>
+        <div><h3>Lean score, out of 100</h3><p>60% protein share and 40% price.</p>
+          <p class="more">Full marks for protein share at 50% of calories from protein. Full marks for price at ₹4 per 10 g, zero at ₹40.</p></div>
       </div>
-      <div class="scale" aria-label="Protein grades"><div><b>Low</b>under 20%</div><div><b>Mid</b>20–35%</div><div><b>High protein</b>35% and up</div></div>
+      <div class="scale" aria-label="Protein grades"><div><b>Low protein</b>under 20%</div><div><b>Mid protein</b>20–35%</div><div><b>High protein</b>35% and up</div></div>
       <div class="more">
         <div class="scale pz" aria-label="Price grades"><div><b>Costly</b>over ₹60 per 10 g</div><div><b>Mid-price</b>₹30–60</div><div><b>Cheap</b>₹30 or less</div></div>
         <div class="notes">
-          <h3>Lean score, out of 100</h3>
-          <p>60% protein share (full marks at 50% of calories from protein) and 40% price (full marks at ₹4 per 10 g, zero at ₹40).</p>
-          <h3>Where the data comes from</h3>
-          <p>Built from two research sets compiled in December 2026, plus a third pass of 112 products from brand websites and new launches. 143 products appeared in both of the first two sets. Where both had a label, 49 agreed and 24 disagreed, usually because one copy recorded per-serving figures as per-100 g. Pack sizes of the same product are grouped.</p>
+          <h3>Where the numbers come from</h3>
+          <p>Protein and calories are read from each product’s nutrition label, per serving. Built from two research sets compiled in December 2026, plus a third pass of 112 products from brand websites and new launches. 143 products appeared in both of the first two sets. Where both had a label, 49 agreed and 24 disagreed, usually because one copy recorded per-serving figures as per-100 g; we kept the panel whose protein, carbs and fat add up to its calories. Pack sizes of the same product are grouped.</p>
           <p>Prices are one listing per shop on the day checked and move often. Product photos come from retailer and brand listings. Veg or non-veg is read from each product’s name and ingredients (egg, meat, fish, gelatine and collagen count as non-veg); check the mark on the pack.</p>
           <p>Products whose label couldn’t be read, or whose price we couldn’t find, are hidden unless you search for them. Assorted and combo packs are left out unless they print one label for the whole pack. Protein powders are out of scope.</p>
         </div>
