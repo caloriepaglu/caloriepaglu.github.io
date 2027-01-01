@@ -72,6 +72,11 @@ h2{font-size:21px}
 .dund{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:8px 10px 6px}
 .dund small{font-size:12px;font-weight:700;color:var(--mute)}
 .dund .ch{margin:0}
+.schips{display:flex;gap:6px;overflow-x:auto;margin:10px -20px 4px;padding:0 20px;scrollbar-width:none}
+.schips::-webkit-scrollbar{display:none}
+.schips button{flex:0 0 auto;min-height:34px;padding:0 12px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font-size:13px;font-weight:600;color:var(--ink2);white-space:nowrap}
+.schips button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.drop .schips{margin:6px 0 2px;padding:0 8px}
 .sgl{padding:2px 0 6px}
 .drop .sgl{padding:4px 4px 6px}
 .sgr{display:flex;align-items:center;gap:12px;width:100%;min-height:44px;padding:6px 8px;border:0;border-radius:10px;background:none;text-align:left;font-size:15px;color:var(--ink2)}
@@ -167,8 +172,9 @@ body.cp-list #cp-list{visibility:visible;opacity:1;transform:none;transition:opa
 .lhd{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:18px;padding-bottom:12px}
 .lhd h2{font-size:22px}
 .lhd p{margin:2px 0 0;font-size:14px;color:var(--mute)}
-.lsort{display:flex;gap:2px;padding:3px;border-radius:999px;background:var(--soft)}
-.lsort button{border:0;background:none;border-radius:999px;padding:7px 12px;font-size:13px;font-weight:700;color:var(--ink2)}
+.lsort{display:flex;gap:2px;padding:3px;border-radius:999px;background:var(--soft);max-width:100%;overflow-x:auto;scrollbar-width:none}
+.lsort::-webkit-scrollbar{display:none}
+.lsort button{flex:0 0 auto;border:0;background:none;border-radius:999px;padding:7px 12px;font-size:13px;font-weight:700;color:var(--ink2);white-space:nowrap}
 .lsort button[aria-pressed=true]{background:#fff;color:var(--ink);box-shadow:0 1px 4px rgb(0 0 0/.12)}
 .lgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 10px;padding-bottom:24px;align-items:start}
 @media (min-width:640px){.lgrid{grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 14px}}

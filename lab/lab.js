@@ -263,7 +263,7 @@ function attachSearch(form, opt = {}) {
   const show = () => { box.hidden = false; input.setAttribute('aria-expanded', 'true'); };
   const close = () => { box.hidden = true; on = -1; input.setAttribute('aria-expanded', 'false'); input.removeAttribute('aria-activedescendant'); };
   const pick = r => { if (!opt.inline) close(); input.blur(); addRecent(input.value); track('search_pick', {q: input.value, product_id: r.id}); (opt.onPick || (x => openSheet(x.id, {from: 'search'})))(r); };
-  let emptyD;
+  let emptyD, dsort = 'rel';
   function render(settled) {
     const q = input.value.trim();
     if (!q) {
@@ -278,7 +278,7 @@ function attachSearch(form, opt = {}) {
     }
     if (!P.length) { rows = []; all = []; box.innerHTML = '<p class="dnone">Loading products…</p>'; show(); ready.then(render); return; }
     const live = opt.hints ? liveSearch(input.value) : {rows: search(q), sugg: []};
-    all = live.rows; rows = all.slice(0, limit); on = -1;
+    all = opt.hints ? sortRows(live.rows, dsort, q) : live.rows; rows = all.slice(0, limit); on = -1;
     const sg = opt.hints ? suggRows(live.sugg.slice(0, 3), lastTok(input.value)) : '';
     clearTimeout(emptyD);
     if (!rows.length && opt.hints && (q.length < 3 || !settled)) {
@@ -288,7 +288,7 @@ function attachSearch(form, opt = {}) {
     }
     const und = opt.hints ? filtersLine(parseQuery(q)) : '';
     box.innerHTML = rows.length
-      ? (opt.hints ? sg : '') + und + (opt.hints ? `<div class="dgrid">${rows.map(card).join('')}</div>` : rows.map((r, i) => resultRow(r, i, uid)).join(''))
+      ? (opt.hints ? sg + sortChips(dsort) : '') + und + (opt.hints ? `<div class="dgrid">${rows.map(card).join('')}</div>` : rows.map((r, i) => resultRow(r, i, uid)).join(''))
         + (all.length > limit ? `<button type="button" class="dall" data-allq>See all ${nf(all.length)} results</button>` : '')
       : (() => { const sim = opt.hints ? similarTo(q).slice(0, 4) : []; return `<div class="dnone"><b>We don’t have “${esc(q)}” yet.</b><div data-reqbox><button class="linkb" type="button" data-req="${esc(q)}">Request this product</button></div></div>${sim.length ? `<div class="hh"><b>Similar products</b></div><div class="dgrid">${sim.map(card).join('')}</div>` : ''}`; })();
     show();
@@ -316,7 +316,8 @@ function attachSearch(form, opt = {}) {
     else if (b.dataset.try) { input.value = b.dataset.try; render(true); input.focus(); track(b.classList.contains('sgr') ? 'search_suggestion_tapped' : 'search_example_tapped', {query: b.dataset.try.trim()}); }
     else if (b.dataset.hcat) { close(); input.blur(); openList({cat: b.dataset.hcat}); }
     else if (b.hasAttribute('data-clrrec')) { store.set('cp-recent', []); render(); input.focus(); }
-    else if (b.hasAttribute('data-allq')) { const q = input.value.trim(); addRecent(q); close(); openList({q}); }
+    else if (b.hasAttribute('data-allq')) { const q = input.value.trim(); addRecent(q); close(); openList(dsort === 'rel' ? {q} : {q, sort: dsort}); }
+    else if (b.dataset.ssort) { dsort = b.dataset.ssort; render(true); input.focus(); track('search_sort', {sort: dsort}); }
   });
   form.addEventListener('submit', e => {
     e.preventDefault();
@@ -368,6 +369,14 @@ function liveSearch(raw) {
   }
   return {rows, sugg};
 }
+/* sort chips for live results (same four as the product list) */
+const SORT_CHIPS = [['rel', 'Best match'], ['dens', 'Leanest'], ['c10', 'Cheapest protein'], ['ks', 'Fewest kcal']];
+const sortChips = cur => `<div class="schips" role="group" aria-label="Sort">${SORT_CHIPS.map(([k, l]) => `<button type="button" data-ssort="${k}" aria-pressed="${cur === k}">${l}</button>`).join('')}</div>`;
+function sortRows(rows, sort, q) {
+  if (!sort || sort === 'rel') return rows;
+  const a = rows.slice().sort(SORTS[sort]);
+  return fullFirst(wantsNV(q, parseQuery(q).C) ? a : vegFirst(a));
+}
 /* suggestion rows: the typed part plain, the rest bold */
 const suggRows = (sugg, typed) => sugg.map(t => { const i = t.toLowerCase().lastIndexOf(typed.toLowerCase()); const pre = i >= 0 ? t.slice(0, i + typed.length) : ''; return `<button class="sgr" type="button" data-try="${esc(t)} ">${SI}<span>${esc(pre)}<b>${esc(t.slice(pre.length))}</b></span></button>`; }).join('');
 const lastTok = raw => ((raw || '').trim().split(/\s+/).pop() || '');
@@ -405,17 +414,18 @@ function buildSearch() {
   let tq;
   $('#cp-search .sback').addEventListener('click', closeTop);
   inp.addEventListener('input', () => { renderScreen(false); clearTimeout(tq); const q = inp.value.trim(); if (q) tq = setTimeout(() => track('search', {q, results: search(q).length, screen: true}), 1200); });
-  $('#cp-ssf').addEventListener('submit', e => { e.preventDefault(); const q = inp.value.trim(); if (!q) return; addRecent(q); inp.blur(); openList({q}); });
+  $('#cp-ssf').addEventListener('submit', e => { e.preventDefault(); const q = inp.value.trim(); if (!q) return; addRecent(q); inp.blur(); openList(SSORT === 'rel' ? {q} : {q, sort: SSORT}); });
   $('#cp-ssb').addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
     if (b.dataset.try != null) { inp.value = b.dataset.try; renderScreen(true); inp.focus(); track(b.classList.contains('sgr') ? 'search_suggestion_tapped' : 'search_example_tapped', {query: b.dataset.try.trim(), screen: true}); }
     else if (b.dataset.hcat) { inp.blur(); openList({cat: b.dataset.hcat}); }
     else if (b.hasAttribute('data-clrrec')) { store.set('cp-recent', []); renderScreen(); }
-    else if (b.hasAttribute('data-allq')) { const q = inp.value.trim(); addRecent(q); inp.blur(); openList({q}); }
+    else if (b.hasAttribute('data-allq')) { const q = inp.value.trim(); addRecent(q); inp.blur(); openList(SSORT === 'rel' ? {q} : {q, sort: SSORT}); }
+    else if (b.dataset.ssort) { SSORT = b.dataset.ssort; inp.blur(); renderScreen(true); track('search_sort', {sort: SSORT, screen: true}); }
     else if (b.dataset.pid && inp.value.trim()) { addRecent(inp.value); inp.blur(); track('search_pick', {q: inp.value, product_id: b.dataset.pid, screen: true}); }   // the page-wide handler opens the product
   });
 }
-let emptyT;
+let emptyT, SSORT = 'rel';
 function renderScreen(settled) {
   const raw = $('#cp-ssq').value, q = raw.trim(), el = $('#cp-ssb');
   clearTimeout(emptyT);
@@ -427,7 +437,7 @@ function renderScreen(settled) {
     return;
   }
   if (!P.length) { el.innerHTML = '<p class="dnone">Loading products…</p>'; ready.then(renderScreen); return; }
-  const {rows: all, sugg} = liveSearch(raw), rows = all.slice(0, 18), sg = suggRows(sugg, lastTok(raw));
+  const live = liveSearch(raw), all = sortRows(live.rows, SSORT, q), rows = all.slice(0, 18), sg = suggRows(live.sugg, lastTok(raw));
   if (!rows.length) {
     if (q.length < 3 || !settled) {   // still typing: keep what's on screen, decide after a short pause
       if (sg) el.innerHTML = `<div class="sgl">${sg}</div>`;
@@ -436,13 +446,13 @@ function renderScreen(settled) {
     }
     el.innerHTML = emptyHTML(q); return;
   }
-  el.innerHTML = (sg ? `<div class="sgl">${sg}</div>` : '') + filtersLine(parseQuery(q))
+  el.innerHTML = (sg ? `<div class="sgl">${sg}</div>` : '') + sortChips(SSORT) + filtersLine(parseQuery(q))
     + `<div class="lgrid ssgrid">${rows.map(card).join('')}</div>` + (all.length > rows.length ? `<button type="button" class="lmore" data-allq>See all ${nf(all.length)} results</button>` : '');
 }
 function openSearch(prefill = '') {
   if (!stack.includes('search')) pushLayer('search', '#search');
   const inp = $('#cp-ssq');
-  inp.value = prefill || ''; renderScreen(); $('#cp-search').scrollTop = 0;
+  SSORT = 'rel'; inp.value = prefill || ''; renderScreen(); $('#cp-search').scrollTop = 0;
   inp.focus();   // runs inside the tap, so phones bring the keyboard up
   track('search_opened');
 }
@@ -470,7 +480,7 @@ function build() {
   $('#cp-lm').addEventListener('click', () => { L.shown += 24; renderList(); });
   $('#cp-lg').addEventListener('click', e => { const b = e.target.closest('[data-lcat]'); if (b) { L.cat = b.dataset.lcat; L.shown = 24; renderList(true); } });
   let lt;
-  $('#cp-lq').addEventListener('input', e => { clearTimeout(lt); lt = setTimeout(() => { const q = e.target.value.trim(); L.q = q; L.sort = q ? 'rel' : (L.sort === 'rel' ? 'dens' : L.sort); L.shown = 24; renderList(); }, 200); });
+  $('#cp-lq').addEventListener('input', e => { clearTimeout(lt); lt = setTimeout(() => { const q = e.target.value.trim(); if (q !== L.q) L.cat = 'All'; L.q = q; L.sort = q ? 'rel' : (L.sort === 'rel' ? 'dens' : L.sort); L.shown = 24; renderList(); }, 200); });
   $('#cp-lf').addEventListener('submit', e => { e.preventDefault(); $('#cp-lq').blur(); });
   $('#cp-lc').addEventListener('click', e => {
     const b = e.target.closest('[data-lcat]'); if (!b) return;
