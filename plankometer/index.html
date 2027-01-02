@@ -397,6 +397,11 @@ $('yesClear').addEventListener('click',()=>{store.holds=[];save();renderHome()})
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&$('hold').classList.contains('on'))wake(true)});
 
 renderHome();
+// Opened from the home-screen widget (?start or #start): go straight to the countdown.
+if(/[?&]start\b/.test(location.search)||location.hash==='#start'){
+  try{history.replaceState(null,'',location.pathname)}catch(e){}
+  startReady();
+}
 }
 </script>
 </body>
